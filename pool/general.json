@@ -26038,5 +26038,229 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-11-29T07:30:37Z"
+ },
+ {
+  "id": "q_6399c6522ebef45b",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In which year did the Constitution of India come into effect?",
+  "qHi": "भारत का संविधान किस वर्ष लागू हुआ था?",
+  "optsEn": [
+   "1947",
+   "1950",
+   "1952",
+   "1948"
+  ],
+  "optsHi": [
+   "1947",
+   "1950",
+   "1952",
+   "1948"
+  ],
+  "correct": 1,
+  "explainEn": "The Constitution of India came into effect on 26 January 1950, a day now celebrated annually as Republic Day.",
+  "sourceHint": "Constitution of India, Preamble and Archives",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:33:50Z"
+ },
+ {
+  "id": "q_e8ea5eec5bf71259",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Indian state has the highest recorded reserves of natural uranium as of recent Geological Survey of India reports?",
+  "qHi": "भारतीय भूवैज्ञानिक सर्वेक्षण की हालिया रिपोर्टों के अनुसार किस भारतीय राज्य में प्राकृतिक यूरेनियम के सबसे अधिक भंडार दर्ज किए गए हैं?",
+  "optsEn": [
+   "Jharkhand",
+   "Andhra Pradesh",
+   "Meghalaya",
+   "Rajasthan"
+  ],
+  "optsHi": [
+   "झारखंड",
+   "आंध्र प्रदेश",
+   "मेघालय",
+   "राजस्थान"
+  ],
+  "correct": 1,
+  "explainEn": "Andhra Pradesh hosts the Tummalapalle uranium mine, which is estimated to have one of the largest uranium reserves in the world.",
+  "sourceHint": "Department of Atomic Energy, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:34:30Z"
+ },
+ {
+  "id": "q_88777cbd2e4b59c9",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which classical dance form of India traditionally traces its primary textual foundation to the Natya Shastra and the Abhinaya Darpana?",
+  "qHi": "भारत की किस शास्त्रीय नृत्य शैली का पारंपरिक रूप से मुख्य ग्रंथ नाट्यशास्त्र और अभिनय दर्पण से जुड़ा है?",
+  "optsEn": [
+   "Kathakali",
+   "Manipuri",
+   "Bharatanatyam",
+   "Odissi"
+  ],
+  "optsHi": [
+   "कथकली",
+   "मणिपुरी",
+   "भरतनाट्यम",
+   "ओडिसी"
+  ],
+  "correct": 2,
+  "explainEn": "Bharatanatyam relies heavily on the principles of theatre and expression laid down in Bharata Muni's Natya Shastra and Nandikeshvara's Abhinaya Darpana.",
+  "sourceHint": "Centre for Cultural Resources and Training (CCRT)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:34:30Z"
+ },
+ {
+  "id": "q_ee54b969af6f796b",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which archaeological site in India yielded the earliest evidence of ploughed agricultural fields in the world?",
+  "qHi": "भारत के किस पुरातात्विक स्थल से दुनिया में जुते हुए कृषि खेतों के सबसे शुरुआती साक्ष्य मिले हैं?",
+  "optsEn": [
+   "Lothal",
+   "Kalibangan",
+   "Dholavira",
+   "Rakhigarhi"
+  ],
+  "optsHi": [
+   "लोथल",
+   "कालीबंगा",
+   "धोलावीरा",
+   "राखीगढ़ी"
+  ],
+  "correct": 1,
+  "explainEn": "Excavations at Kalibangan in Rajasthan revealed an early Indus Valley civilization ploughed field grid pattern.",
+  "sourceHint": "Archaeological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:34:30Z"
+ },
+ {
+  "id": "q_8ef4d3e087ff2c1a",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian monetary policy, what does the term 'MSF' stand for?",
+  "qHi": "भारतीय मौद्रिक नीति के संदर्भ में, 'MSF' शब्द का क्या अर्थ है?",
+  "optsEn": [
+   "Marginal Standing Facility",
+   "Minimum Savings Fund",
+   "Monetary Stabilization Fund",
+   "Market Security Framework"
+  ],
+  "optsHi": [
+   "मार्जिनल स्टैंडिंग फैसिलिटी",
+   "मिनिमम सेविंग्स फंड",
+   "मॉनेटरी स्टेबिलाइजेशन फंड",
+   "मार्केट सिक्योरिटी फ्रेमवर्क"
+  ],
+  "correct": 0,
+  "explainEn": "MSF is a window for scheduled banks to borrow overnight from the Reserve Bank of India against approved government securities.",
+  "sourceHint": "Reserve Bank of India publications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:34:30Z"
+ },
+ {
+  "id": "q_6ed8060f2568a2ef",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Indian mathematician's work on partition numbers was famously analyzed in the book 'The Man Who Knew Infinity'?",
+  "qHi": "संख्याओं के विभाजन (partition numbers) पर किस भारतीय गणितज्ञ के कार्य का विश्लेषण पुस्तक 'द मैन हू न्यू इनफिनिटी' में किया गया था?",
+  "optsEn": [
+   "C. R. Rao",
+   "P. C. Mahalanobis",
+   "Srinivasa Ramanujan",
+   "Shreeram Abhyankar"
+  ],
+  "optsHi": [
+   "सी. आर. राव",
+   "पी. सी. महालनोबिस",
+   "श्रीनिवास रामानुजन",
+   "श्रीराम अभ्यंकर"
+  ],
+  "correct": 2,
+  "explainEn": "Srinivasa Ramanujan collaborated with G. H. Hardy on asymptotic formulae for the partition function, which is a central theme in his biography by Robert Kanigel.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:34:30Z"
+ },
+ {
+  "id": "q_d713afbda1dc9025",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which biogeographic zone of India is characterized by the presence of the Nilgiri Tahr and the Shola forests?",
+  "qHi": "भारत के किस जैव-भौगोलिक क्षेत्र की विशेषता नीलगिरि तहर और शोला वनों की उपस्थिति है?",
+  "optsEn": [
+   "Western Ghats",
+   "Deccan Peninsula",
+   "North-East India",
+   "Eastern Ghats"
+  ],
+  "optsHi": [
+   "पश्चिमी घाट",
+   "दक्कन प्रायद्वीप",
+   "उत्तर-पूर्व भारत",
+   "पूर्वी घाट"
+  ],
+  "correct": 0,
+  "explainEn": "The Western Ghats biogeographic zone features unique high-altitude montane forests known as Sholas, home to the endangered Nilgiri Tahr.",
+  "sourceHint": "Wildlife Institute of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:34:30Z"
+ },
+ {
+  "id": "q_99ba7802c57f976b",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Indian princely state was integrated into the Indian Union following a police action codenamed Operation Polo in 1948?",
+  "qHi": "1948 में 'ऑपरेशन पोलो' कूट नाम वाले पुलिस कार्रवाई के बाद किस भारतीय रियासत को भारतीय संघ में एकीकृत किया गया था?",
+  "optsEn": [
+   "Junagadh",
+   "Hyderabad",
+   "Travancore",
+   "Bhopal"
+  ],
+  "optsHi": [
+   "जूनागढ़",
+   "हैदराबाद",
+   "त्रावणकोर",
+   "भोपाल"
+  ],
+  "correct": 1,
+  "explainEn": "Operation Polo was the code name of the 1948 police action in which the Indian Armed Forces ended the rule of Nizam of Hyderabad.",
+  "sourceHint": "Ministry of Defence, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:34:30Z"
  }
 ]

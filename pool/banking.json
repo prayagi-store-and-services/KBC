@@ -46254,5 +46254,313 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-11-29T07:30:33Z"
+ },
+ {
+  "id": "q_0e0570939aa65e39",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the letter 'L' stand for in the Liquidity Coverage Ratio under Basel III norms?",
+  "qHi": "बेसल III मानदंडों के तहत तरलता कवरेज अनुपात (Liquidity Coverage Ratio) में 'L' अक्षर का क्या अर्थ है?",
+  "optsEn": [
+   "Liability",
+   "Leverage",
+   "Liquidity",
+   "Ledger"
+  ],
+  "optsHi": [
+   "देयता (Liability)",
+   "लिवरेज (Leverage)",
+   "तरलता (Liquidity)",
+   "बही-खाता (Ledger)"
+  ],
+  "correct": 2,
+  "explainEn": "LCR stands for Liquidity Coverage Ratio, which ensures that banks have an adequate stock of unencumbered high-quality liquid assets.",
+  "sourceHint": "Basel Committee on Banking Supervision guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:33:46Z"
+ },
+ {
+  "id": "q_ca67f33e7cb6cb11",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which money market instrument is an unsecured promissory note issued by corporates?",
+  "qHi": "कौन सा मुद्रा बाजार उपकरण कॉर्पोरेट द्वारा जारी किया गया एक असुरक्षित promissory note है?",
+  "optsEn": [
+   "Treasury Bill",
+   "Commercial Paper",
+   "Certificate of Deposit",
+   "Cash Management Bill"
+  ],
+  "optsHi": [
+   "राजकोषीय बिल",
+   "वाणिज्यिक पत्र",
+   "जमा प्रमाणपत्र",
+   "नकद प्रबंधन बिल"
+  ],
+  "correct": 1,
+  "explainEn": "Commercial Paper is an unsecured, short-term debt instrument issued by corporations, typically for financing short-term liabilities.",
+  "sourceHint": "RBI Handbook of Statistics on Indian Economy",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:33:46Z"
+ },
+ {
+  "id": "q_24d9942e3eae5eed",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Priority Sector Lending norms for domestic commercial banks, what is the overall target percentage for lending to the priority sector?",
+  "qHi": "घरेलू वाणिज्यिक बैंकों के लिए प्राथमिकता प्राप्त क्षेत्र ऋण (Priority Sector Lending) मानदंडों के तहत, प्राथमिकता क्षेत्र को ऋण देने का कुल लक्ष्य प्रतिशत क्या है?",
+  "optsEn": [
+   "40 percent",
+   "75 percent",
+   "18 percent",
+   "10 percent"
+  ],
+  "optsHi": [
+   "40 प्रतिशत",
+   "75 प्रतिशत",
+   "18 प्रतिशत",
+   "10 प्रतिशत"
+  ],
+  "correct": 0,
+  "explainEn": "Domestic commercial banks are required to allocate 40 percent of their Adjusted Net Bank Credit to the priority sector.",
+  "sourceHint": "RBI Master Directions on Priority Sector Lending",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:33:46Z"
+ },
+ {
+  "id": "q_f8d0684b05a34096",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which term describes the rate of interest charged by the central bank on loans extended to commercial banks against government securities under the Liquidity Adjustment Facility?",
+  "qHi": "तरलता समायोजन सुविधा के तहत सरकारी प्रतिभूतियों के खिलाफ वाणिज्यिक बैंकों को दिए गए ऋण पर केंद्रीय बैंक द्वारा ली जाने वाली ब्याज दर को कौन सा शब्द दर्शाता है?",
+  "optsEn": [
+   "Bank Rate",
+   "Repo Rate",
+   "Reverse Repo Rate",
+   "Marginal Standing Facility Rate"
+  ],
+  "optsHi": [
+   "बैंक दर",
+   "रेपो रेट",
+   "रिवर्स रेपो रेट",
+   "सीमांत स्थायी सुविधा दर"
+  ],
+  "correct": 1,
+  "explainEn": "Repo rate is the rate at which the central bank lends money to commercial banks against collateral such as government securities.",
+  "sourceHint": "RBI Monetary Policy Report",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:33:46Z"
+ },
+ {
+  "id": "q_e03f430b35b96719",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which payment system in India operates round-the-clock on a real-time basis for interbank high-value transactions?",
+  "qHi": "भारत में कौन सी भुगतान प्रणाली अंतरबैंक उच्च-मूल्य लेनदेन के लिए वास्तविक समय के आधार पर चौबीसों घंटे काम करती है?",
+  "optsEn": [
+   "National Electronic Funds Transfer",
+   "Immediate Payment Service",
+   "Real Time Gross Settlement",
+   "Unified Payments Interface"
+  ],
+  "optsHi": [
+   "राष्ट्रीय इलेक्ट्रॉनिक फंड ट्रांसफर",
+   "तत्काल भुगतान सेवा",
+   "रियल टाइम ग्रॉस सेटलमेंट",
+   "यूनिफाइड पेमेंट इंटरफेस"
+  ],
+  "correct": 2,
+  "explainEn": "RTGS is a funds transfer system where transfer of money takes place from one bank to another on a real-time and gross basis.",
+  "sourceHint": "NPCI and RBI Payment Systems data",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:33:46Z"
+ },
+ {
+  "id": "q_1b1fd0fb18de2273",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the 'C' stand for in the CAMELS rating framework used by regulators to evaluate banks?",
+  "qHi": "नियामकों द्वारा बैंकों का मूल्यांकन करने के लिए उपयोग किए जाने वाले CAMELS रेटिंग ढांचे में 'C' का क्या अर्थ है?",
+  "optsEn": [
+   "Capital Adequacy",
+   "Currency",
+   "Collateral",
+   "Credit"
+  ],
+  "optsHi": [
+   "पूंजी पर्याप्तता",
+   "मुद्रा",
+   "संपार्श्विक",
+   "ऋण"
+  ],
+  "correct": 0,
+  "explainEn": "CAMELS stands for Capital Adequacy, Asset Quality, Management, Earnings, Liquidity, and Sensitivity.",
+  "sourceHint": "RBI Supervisory Framework guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:33:46Z"
+ },
+ {
+  "id": "q_fb1811e782d476e4",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the minimum net worth requirement stipulated by SEBI for a credit rating agency to operate in India?",
+  "qHi": "भारत में काम करने वाली क्रेडिट रेटिंग एजेंसी के लिए सेबी द्वारा निर्धारित न्यूनतम नेट वर्थ की आवश्यकता क्या है?",
+  "optsEn": [
+   "10 crore rupees",
+   "25 crore rupees",
+   "50 crore rupees",
+   "100 crore rupees"
+  ],
+  "optsHi": [
+   "10 करोड़ रुपये",
+   "25 करोड़ रुपये",
+   "50 करोड़ रुपये",
+   "100 करोड़ रुपये"
+  ],
+  "correct": 1,
+  "explainEn": "According to the SEBI (Credit Rating Agencies) Regulations, a credit rating agency must maintain a minimum net worth of 25 crore rupees.",
+  "sourceHint": "SEBI Credit Rating Agencies Regulations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:34:25Z"
+ },
+ {
+  "id": "q_45419146b3904dda",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, what is the statutory period within which a cheque return memo due to insufficiency of funds must be presented back or notice must be given to the drawer for dishonour?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत, धन की अपर्याप्तता के कारण चेक वापसी मेमो मिलने के बाद ड्रावर को नोटिस देने की वैधानिक अवधि कितने दिनों की होती है?",
+  "optsEn": [
+   "15 days",
+   "30 days",
+   "45 days",
+   "90 days"
+  ],
+  "optsHi": [
+   "15 दिन",
+   "30 दिन",
+   "45 दिन",
+   "90 दिन"
+  ],
+  "correct": 1,
+  "explainEn": "Under Section 138 of the Negotiable Instruments Act, the payee must make a demand for payment by giving a notice in writing within 30 days of receiving information of the dishonour of the cheque.",
+  "sourceHint": "Negotiable Instruments Act 1881",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:34:25Z"
+ },
+ {
+  "id": "q_2e557fe22be5325a",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of priority sector lending (PSL) in India, what is the overall sub-target set for lending to Small and Marginal Farmers for domestic commercial banks?",
+  "qHi": "भारत में प्राथमिकता प्राप्त क्षेत्र को ऋण (PSL) के संदर्भ में, घरेलू वाणिज्यिक बैंकों के लिए छोटे और सीमांत किसानों को ऋण देने का कुल उप-लक्ष्य क्या है?",
+  "optsEn": [
+   "7.5 percent of ANBC",
+   "10.0 percent of ANBC",
+   "12.0 percent of ANBC",
+   "15.0 percent of ANBC"
+  ],
+  "optsHi": [
+   "ANBC का 7.5 प्रतिशत",
+   "ANBC का 10.0 प्रतिशत",
+   "ANBC का 12.0 प्रतिशत",
+   "ANBC का 15.0 प्रतिशत"
+  ],
+  "correct": 0,
+  "explainEn": "RBI guidelines on priority sector lending stipulate a sub-target of 7.5 percent of Adjusted Net Bank Credit (ANBC) for Small and Marginal Farmers.",
+  "sourceHint": "RBI Master Directions on Priority Sector Lending",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:34:25Z"
+ },
+ {
+  "id": "q_f9f1ae656f580d3e",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "As per the Basel III capital regulations implemented in India, what is the minimum Capital Conservation Buffer (CCB) requirement that banks must maintain in the form of Common Equity Tier 1 capital?",
+  "qHi": "भारत में लागू बेसल III पूंजी नियमों के अनुसार, बैंकों को कॉमन इक्विटी टियर 1 पूंजी के रूप में न्यूनतम पूंजी संरक्षण बफर (CCB) कितना बनाए रखना आवश्यक है?",
+  "optsEn": [
+   "1.25 percent",
+   "2.00 percent",
+   "2.50 percent",
+   "3.00 percent"
+  ],
+  "optsHi": [
+   "1.25 प्रतिशत",
+   "2.00 प्रतिशत",
+   "2.50 प्रतिशत",
+   "3.00 प्रतिशत"
+  ],
+  "correct": 2,
+  "explainEn": "Under Basel III guidelines, banks are required to maintain a Capital Conservation Buffer of 2.5% in the form of Common Equity Tier 1 (CET1) capital.",
+  "sourceHint": "RBI Guidelines on Basel III Capital Regulations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:34:25Z"
+ },
+ {
+  "id": "q_478445c0821292f7",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which institution in India functions as the principal apex agency for the promotion, financing, and development of micro, small, and medium enterprises (MSMEs)?",
+  "qHi": "भारत में कौन सी संस्था सूक्ष्म, लघु और मध्यम उद्यमों (MSMEs) के संवर्धन, वित्तपोषण और विकास के लिए प्रमुख शीर्ष एजेंसी के रूप में कार्य करती है?",
+  "optsEn": [
+   "SIDBI",
+   "NABARD",
+   "EXIM Bank",
+   "IFCI"
+  ],
+  "optsHi": [
+   "सिडबी (SIDBI)",
+   "नाबार्ड (NABARD)",
+   "एक्जिम बैंक (EXIM Bank)",
+   "आईएफसीआई (IFCI)"
+  ],
+  "correct": 0,
+  "explainEn": "The Small Industries Development Bank of India (SIDBI) is established as the principal financial institution for the promotion, financing and development of the MSME sector.",
+  "sourceHint": "SIDBI Act 1989 / Ministry of MSME",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:34:25Z"
  }
 ]

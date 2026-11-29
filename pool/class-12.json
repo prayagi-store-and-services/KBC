@@ -42698,5 +42698,369 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-11-29T07:31:25Z"
+ },
+ {
+  "id": "q_5b35d5eed572108a",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the primary product of the light reaction in photosynthesis?",
+  "qHi": "प्रकाश संश्लेषण में प्रकाश अभिक्रिया का प्राथमिक उत्पाद क्या है?",
+  "optsEn": [
+   "Glucose",
+   "ATP and NADPH",
+   "Starch",
+   "Carbon dioxide"
+  ],
+  "optsHi": [
+   "ग्लूकोज",
+   "एटीपी और एनएडीपीएच",
+   "स्टार्च",
+   "कार्बन डाइऑक्साइड"
+  ],
+  "correct": 1,
+  "explainEn": "The light-dependent reactions of photosynthesis produce ATP and NADPH, which are then used in the Calvin cycle.",
+  "sourceHint": "NCERT Class 11 Biology",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:32:21Z"
+ },
+ {
+  "id": "q_97d24616e818f63a",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organelle is responsible for the formation of the acrosome in human sperm during fertilization?",
+  "qHi": "मानو शुक्राणु में निषेचन के दौरान एक्रोसोम के निर्माण के लिए कौन सा कोशिकांग उत्तरदायी है?",
+  "optsEn": [
+   "Endoplasmic reticulum",
+   "Golgi apparatus",
+   "Mitochondria",
+   "Ribosome"
+  ],
+  "optsHi": [
+   "अंतर्द्रव्यी जालिका",
+   "गॉल्जी उपकरण",
+   "माइटोकॉन्ड्रिया",
+   "राइबोसोम"
+  ],
+  "correct": 1,
+  "explainEn": "The acrosome of the sperm is derived from the Golgi apparatus during spermiogenesis.",
+  "sourceHint": "NCERT Class 12 Biology, Chapter 3: Human Reproduction",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:32:51Z"
+ },
+ {
+  "id": "q_aa08e2b52e45c08b",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the primary product formed when glucose undergoes glycolysis in the cytoplasm of a cell?",
+  "qHi": "जब कोशिका के साइटोप्लाज्म में ग्लूकोज का ग्लाइकोलिसिस होता है, तो प्राथमिक उत्पाद क्या बनता है?",
+  "optsEn": [
+   "Acetyl-CoA",
+   "Pyruvic acid",
+   "Citric acid",
+   "Lactic acid"
+  ],
+  "optsHi": [
+   "एसिटिल-कोए",
+   "पाइरुविक अम्ल",
+   "साइट्रिक अम्ल",
+   "लेक्टिक अम्ल"
+  ],
+  "correct": 1,
+  "explainEn": "Glycolysis is the breakdown of glucose into pyruvic acid, yielding ATP and NADH.",
+  "sourceHint": "NCERT Class 12 Biology, Chapter 14: Respiration in Plants",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:32:51Z"
+ },
+ {
+  "id": "q_72e8e794c5b206e1",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which enzyme is used to join the Okazaki fragments during DNA replication?",
+  "qHi": "डीएनए प्रतिकृति के दौरान ओकाजाकी खंडों को जोड़ने के लिए किस एंजाइम का उपयोग किया जाता है?",
+  "optsEn": [
+   "DNA polymerase",
+   "RNA polymerase",
+   "DNA ligase",
+   "Helicase"
+  ],
+  "optsHi": [
+   "डीएनए पोलीमरेज़",
+   "आरएनए पोलीमरेज़",
+   "डीएनए लाइगेज़",
+   "हेलिकेज"
+  ],
+  "correct": 2,
+  "explainEn": "DNA ligase seals the gaps in the sugar-phosphate backbone by joining Okazaki fragments on the lagging strand.",
+  "sourceHint": "NCERT Class 12 Biology, Chapter 6: Molecular Basis of Inheritance",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:32:51Z"
+ },
+ {
+  "id": "q_c099fbb2e482a891",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the hybridization of the central metal atom in the coordination complex [Co(NH3)6]3+?",
+  "qHi": "उपसहसंयोजन यौगिक [Co(NH3)6]3+ में केंद्रीय धातु परमाणु का प्रसंकरण (हाइड्रिब्रिडाइजेशन) क्या है?",
+  "optsEn": [
+   "sp3",
+   "dsp2",
+   "sp3d2",
+   "d2sp3"
+  ],
+  "optsHi": [
+   "sp3",
+   "dsp2",
+   "sp3d2",
+   "d2sp3"
+  ],
+  "correct": 3,
+  "explainEn": "Co3+ in the presence of strong field ligand NH3 undergoes d2sp3 inner orbital hybridization, forming an octahedral diamagnetic complex.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 5: Coordination Compounds",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:32:51Z"
+ },
+ {
+  "id": "q_7b6512294ebc3466",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following compounds will give a positive iodoform test?",
+  "qHi": "निम्नलिखित में से कौन सा यौगिक धनात्मक आयोडोफॉर्म परीक्षण देगा?",
+  "optsEn": [
+   "Benzyl alcohol",
+   "Ethanol",
+   "Propan-1-ol",
+   "Methanol"
+  ],
+  "optsHi": [
+   "बेंजीन अल्कोहल",
+   "एथेनॉल",
+   "प्रोपेन-1-ऑल",
+   "मेथेनॉल"
+  ],
+  "correct": 1,
+  "explainEn": "Compounds containing the CH3-CH(OH)- group or CH3CO- group give a positive iodoform test; ethanol contains this structural unit.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 11: Alcohols, Phenols and Ethers",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:32:51Z"
+ },
+ {
+  "id": "q_f623b643a86a644d",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following elements exhibits a maximum oxidation state of +7 in the 3d transition series?",
+  "qHi": "3d संक्रमण श्रेणी में निम्नलिखित में से कौन सा तत्व अधिकतम +7 ऑक्सीकरण अवस्था प्रदर्शित करता है?",
+  "optsEn": [
+   "Chromium",
+   "Manganese",
+   "Iron",
+   "Titanium"
+  ],
+  "optsHi": [
+   "क्रोमियम",
+   "मैंगनीज",
+   "आयरन",
+   "टाइटेनियम"
+  ],
+  "correct": 1,
+  "explainEn": "Manganese has 5 unpaired 3d electrons and 2 4s electrons, allowing it to exhibit a maximum oxidation state of +7.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 4: The d- and f-Block Elements",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:32:51Z"
+ },
+ {
+  "id": "q_992db6e9b176ac12",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the order of reaction for radioactive decay of unstable isotopes?",
+  "qHi": "अस्थिर आइसोटोप के रेडियोधर्मी क्षय के लिए अभिक्रिया की कोटि क्या होती है?",
+  "optsEn": [
+   "Zero order",
+   "First order",
+   "Second order",
+   "Fractional order"
+  ],
+  "optsHi": [
+   "शून्य कोटि",
+   "प्रथम कोटि",
+   "द्वितीय कोटि",
+   "आंशिक कोटि"
+  ],
+  "correct": 1,
+  "explainEn": "All radioactive decay processes follow first-order kinetics where the rate of disintegration is directly proportional to the number of radioactive atoms present.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 3: Chemical Kinetics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:32:51Z"
+ },
+ {
+  "id": "q_dfbf3aa1bea97f0d",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "During the British colonial period in India, the 'Drain of Wealth' theory was prominently propounded and critiqued by which nationalist leader?",
+  "qHi": "भारत में ब्रिटिश औपनिवेशिक काल के दौरान, 'धन की निकासी' (ड्रेन ऑफ वेल्थ) के सिद्धांत को प्रमुखता से किसने प्रतिपादित और विश्लेषित किया था?",
+  "optsEn": [
+   "Bal Gangadhar Tilak",
+   "Dadabhai Naoroji",
+   "Gopal Krishna Gokhale",
+   "Mahadev Govind Ranade"
+  ],
+  "optsHi": [
+   "बाल गंगाधर तिलक",
+   "दादाभाई नौरोजी",
+   "गोपाल कृष्ण गोखले",
+   "महादेव गोविंद रानाडे"
+  ],
+  "correct": 1,
+  "explainEn": "Dadabhai Naoroji propounded the Drain of Wealth theory, explaining how India's wealth was being transferred to Britain without adequate economic return, notably in his book 'Poverty and Un-British Rule in India'.",
+  "sourceHint": "NCERT Class 12 History, Themes in Indian History Part III",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:34:07Z"
+ },
+ {
+  "id": "q_fc6a9460f4f6ffb5",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In macroeconomics, which of the following represents the component of aggregate demand that is independent of the level of income?",
+  "qHi": "समष्टि अर्थशास्त्र में, निम्नलिखित में से कौन समग्र मांग के उस घटक को दर्शाता है जो आय के स्तर से स्वतंत्र होता है?",
+  "optsEn": [
+   "Autonomous consumption",
+   "Induced investment",
+   "Marginal propensity to consume",
+   "Induced consumption"
+  ],
+  "optsHi": [
+   "स्वायत्त उपभोग (Autonomous consumption)",
+   "प्रेरित निवेश (Induced investment)",
+   "सीमांत उपभोग प्रवृत्ति (Marginal propensity to consume)",
+   "प्रेरित उपभोग (Induced consumption)"
+  ],
+  "correct": 0,
+  "explainEn": "Autonomous consumption refers to the minimum level of consumption that occurs even when the income level is zero.",
+  "sourceHint": "NCERT Class 12 Introductory Macroeconomics, Chapter 4",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:34:07Z"
+ },
+ {
+  "id": "q_899b86bb34e68c2b",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "According to Mendel's laws of inheritance, what is the phenotypic ratio observed in the F2 generation of a classic monohybrid cross?",
+  "qHi": "मेंडल के वंशागति के नियमों के अनुसार, एक क्लासिक संकर क्रॉस (मोनोहाइब्रिड क्रॉस) की F2 पीढ़ी में देखे जाने वाले दृश्यप्ररूप (फेनोटाइपिक) अनुपात क्या है?",
+  "optsEn": [
+   "1:2:1",
+   "3:1",
+   "9:3:3:1",
+   "1:1"
+  ],
+  "optsHi": [
+   "1:2:1",
+   "3:1",
+   "9:3:3:1",
+   "1:1"
+  ],
+  "correct": 1,
+  "explainEn": "In a monohybrid cross, the F2 generation exhibits a phenotypic ratio of 3:1 (dominant to recessive) and a genotypic ratio of 1:2:1.",
+  "sourceHint": "NCERT Class 12 Biology, Chapter 5",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:34:07Z"
+ },
+ {
+  "id": "q_3216a67c3f0c2fee",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian literature and history, the 'Ilbert Bill' controversy during the viceroyalty of Lord Ripon primarily dealt with which issue?",
+  "qHi": "भारतीय साहित्य और इतिहास के संदर्भ में, लॉर्ड रिपन के वायसरायकाल के दौरान 'इल्बर्ट बिल' विवाद मुख्य रूप से किस मुद्दे से संबंधित था?",
+  "optsEn": [
+   "Imposition of vernacular press censorship",
+   "Trial of European British subjects by Indian judges",
+   "Reduction of the age limit for the Indian Civil Service",
+   "Levying of custom duties on cotton imports"
+  ],
+  "optsHi": [
+   "देशी भाषा प्रेस सेंसरशिप लगाना",
+   "भारतीय न्यायाधीशों द्वारा यूरोपीय ब्रिटिश नागरिकों का मुकदमा चलाना",
+   "भारतीय सिविल सेवा के लिए आयु सीमा घटाना",
+   "सूती आयात पर सीमा शुल्क लगाना"
+  ],
+  "correct": 1,
+  "explainEn": "The Ilbert Bill introduced in 1883 sought to allow Indian magistrates and judges to try British offenders in criminal cases, sparking intense controversy.",
+  "sourceHint": "NCERT Class 12 History, Themes in Indian History Part III",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:34:07Z"
+ },
+ {
+  "id": "q_3c20c611f330ffb0",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which chemical compound is formed when primary aliphatic amines react with nitrous acid (HNO2) at low temperatures (0-5 °C)?",
+  "qHi": "कम तापमान (0-5 °C) पर जब प्राथमिक एलिफैटिक एमीन नाइट्रस एसिड (HNO2) के साथ प्रतिक्रिया करते हैं, तो कौन सा रासायनिक यौगिक बनता है?",
+  "optsEn": [
+   "Stable diazonium salts",
+   "Aliphatic diazo compounds",
+   "Unstable aliphatic diazonium salts leading to alcohols",
+   "Secondary amines"
+  ],
+  "optsHi": [
+   "स्थिर डायजेनियम लवण",
+   "एलिफैटिक डाइजो यौगिक",
+   "अस्थिर एलिफैटिक डायजेनियम लवण जो अल्कोहल बनाते हैं",
+   "द्वितीयक एमीन"
+  ],
+  "correct": 2,
+  "explainEn": "Primary aliphatic amines react with nitrous acid to form aliphatic diazonium salts, which are highly unstable and decompose immediately to yield nitrogen gas and alcohols.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 13 (Amines)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T20:34:07Z"
  }
 ]
