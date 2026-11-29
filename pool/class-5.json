@@ -36146,5 +36146,173 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-11-28T20:07:16Z"
+ },
+ {
+  "id": "q_37c8e222eae59898",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "In which season do we mostly wear warm woolen clothes in India?",
+  "qHi": "भारत में हम ज्यादातर गर्म ऊनी कपड़े किस ऋतु में पहनते हैं?",
+  "optsEn": [
+   "Summer",
+   "Monsoon",
+   "Winter",
+   "Spring"
+  ],
+  "optsHi": [
+   "गर्मी",
+   "वर्षा",
+   "सर्दी",
+   "वसन्त"
+  ],
+  "correct": 2,
+  "explainEn": "Winter is the cold season in India when woolen clothes are worn to stay warm.",
+  "sourceHint": "NCERT Class 5 Environmental Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:29:35Z"
+ },
+ {
+  "id": "q_72fa2a21e6ea00e0",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which traditional Indian stepwell structure is designed to collect and store rainwater?",
+  "qHi": "वर्षा के जल को एकत्र करने और संग्रहित करने के लिए कौन सी पारंपरिक भारतीय सीढ़ीनुमा कुएं की संरचना डिज़ाइन की गई है?",
+  "optsEn": [
+   "Baoli",
+   "Bridge",
+   "Dam",
+   "Canal"
+  ],
+  "optsHi": [
+   "बावली",
+   "पुल",
+   "बांध",
+   "नहर"
+  ],
+  "correct": 0,
+  "explainEn": "Baolis or stepwells were historically built in India for rainwater harvesting and storage.",
+  "sourceHint": "NCERT Class 5 Environmental Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:31:09Z"
+ },
+ {
+  "id": "q_b4648c43e4ce56b1",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What type of map symbol is commonly used to show mountains and physical features?",
+  "qHi": "पहाड़ों और भौतिक विशेषताओं को दिखाने के लिए आमतौर पर किस प्रकार के मानचित्र प्रतीक का उपयोग किया जाता है?",
+  "optsEn": [
+   "Political map",
+   "Road map",
+   "Physical map",
+   "Weather map"
+  ],
+  "optsHi": [
+   "राजनीतिक मानचित्र",
+   "सड़क मानचित्र",
+   "भौतिक मानचित्र",
+   "मौसम मानचित्र"
+  ],
+  "correct": 2,
+  "explainEn": "Physical maps show natural features like mountains, rivers, and plateaus.",
+  "sourceHint": "NCERT Class 5 Social Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:31:09Z"
+ },
+ {
+  "id": "q_51f355fa34b13fe7",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which food preservation method involves removing water content from food items to prevent spoilage?",
+  "qHi": "खाद्य पदार्थों को खराब होने से बचाने के लिए उनमें से पानी की मात्रा को हटाने की विधि को क्या कहते हैं?",
+  "optsEn": [
+   "Freezing",
+   "Drying",
+   "Pickling",
+   "Boiling"
+  ],
+  "optsHi": [
+   "फ्रीजिंग",
+   "सुखाना",
+   "अचार बनाना",
+   "उबालना"
+  ],
+  "correct": 1,
+  "explainEn": "Drying or dehydration removes moisture, preventing microorganisms from growing.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:31:09Z"
+ },
+ {
+  "id": "q_b7266eb84302c18c",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Ants leave a trail on the ground that other ants follow. What do they use to create this trail?",
+  "qHi": "चींटियां जमीन पर एक निशान छोड़ती हैं जिसका पीछा अन्य चींटियां करती हैं। वे इस निशान को बनाने के लिए किसका उपयोग करती हैं?",
+  "optsEn": [
+   "Sound waves",
+   "Scents or chemicals",
+   "Visual marks",
+   "Heat signals"
+  ],
+  "optsHi": [
+   "ध्वनि तरंगें",
+   "गंध या रसायन",
+   "दृश्य चिह्न",
+   "गर्मी संकेत"
+  ],
+  "correct": 1,
+  "explainEn": "Ants release chemicals called pheromones on the ground to guide others in their colony.",
+  "sourceHint": "NCERT Class 5 Environmental Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:31:09Z"
+ },
+ {
+  "id": "q_4b4a53ff6be57fd7",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which part of a plant is responsible for absorbing water and minerals from the soil?",
+  "qHi": "पौधे का कौन सा भाग मिट्टी से पानी और खनिजों को अवशोषित करने के लिए जिम्मेदार है?",
+  "optsEn": [
+   "Leaf",
+   "Flower",
+   "Root",
+   "Stem"
+  ],
+  "optsHi": [
+   "पत्ती",
+   "फूल",
+   "जड़",
+   "तना"
+  ],
+  "correct": 2,
+  "explainEn": "Roots grow underground to absorb water and essential minerals for the plant.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:31:09Z"
  }
 ]

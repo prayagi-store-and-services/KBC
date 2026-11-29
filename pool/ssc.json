@@ -26234,5 +26234,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-11-28T20:06:43Z"
+ },
+ {
+  "id": "q_150a59101c5d80e9",
+  "group": "ssc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which Mughal Emperor built the Buland Darwaza at Fatehpur Sikri?",
+  "qHi": "किस मुगल सम्राट ने फतेहपुर सीकरी में बुलंद दरवाजा बनवाया था?",
+  "optsEn": [
+   "Babur",
+   "Akbar",
+   "Shah Jahan",
+   "Aurangzeb"
+  ],
+  "optsHi": [
+   "बाबर",
+   "अकबर",
+   "शाहजहाँ",
+   "औरंगजेब"
+  ],
+  "correct": 1,
+  "explainEn": "Akbar built the Buland Darwaza in 1601 AD at Fatehpur Sikri to commemorate his victory over Gujarat.",
+  "sourceHint": "NCERT Class 7 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:29:25Z"
  }
 ]

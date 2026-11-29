@@ -25898,5 +25898,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-11-28T20:07:11Z"
+ },
+ {
+  "id": "q_a2ce7b5b6bbc061d",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "In which city is the iconic Gateway of India monument located?",
+  "qHi": "प्रसिद्ध गेटवे ऑफ़ इंडिया स्मारक किस शहर में स्थित है?",
+  "optsEn": [
+   "New Delhi",
+   "Kolkata",
+   "Mumbai",
+   "Chennai"
+  ],
+  "optsHi": [
+   "नई दिल्ली",
+   "कोलकाता",
+   "मुंबई",
+   "चेन्नई"
+  ],
+  "correct": 2,
+  "explainEn": "The Gateway of India is an arch-monument built during the 20th century in Mumbai.",
+  "sourceHint": "Archaeological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:29:32Z"
+ },
+ {
+  "id": "q_ea339c28d73130da",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the standard full form of ISRO in India's space program?",
+  "qHi": "भारत के अंतरिक्ष कार्यक्रम में ISRO का मानक पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Indian Space Research Organisation",
+   "International Satellite Radio Office",
+   "Indian Science and Research Operations",
+   "Integrated System for Rocket Operations"
+  ],
+  "optsHi": [
+   "इंडियन स्पेस रिसर्च ऑर्गनाइजेशन",
+   "इंटरनेशनल सैटेलाइट रेडियो ऑफिस",
+   "इंडियन साइंस एंड रिसर्च ऑपरेशंस",
+   "इंटीग्रेटेड सिस्टम फॉर रॉकेट ऑपरेशंस"
+  ],
+  "correct": 0,
+  "explainEn": "ISRO stands for the Indian Space Research Organisation, the national space agency of India.",
+  "sourceHint": "ISRO Official Website",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:29:32Z"
+ },
+ {
+  "id": "q_0b23405d6e88aeae",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which gas is absorbed by plants from the atmosphere during photosynthesis?",
+  "qHi": "प्रकाश संश्लेषण के दौरान पौधे वायुमंडल से कौन सी गैस अवशोषित करते हैं?",
+  "optsEn": [
+   "Oxygen",
+   "Carbon dioxide",
+   "Nitrogen",
+   "Hydrogen"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "कार्बन डाइऑक्साइड",
+   "नाइट्रोजन",
+   "हाइड्रोजन"
+  ],
+  "correct": 1,
+  "explainEn": "Plants take in carbon dioxide from the air to perform photosynthesis and produce energy.",
+  "sourceHint": "NCERT Biology",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:29:32Z"
+ },
+ {
+  "id": "q_7fc4d7f38ca0060c",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the currency used in the Republic of India?",
+  "qHi": "भारतीय गणराज्य में प्रयुक्त मुद्रा कौन सी है?",
+  "optsEn": [
+   "Taka",
+   "Rupee",
+   "Yen",
+   "Dollar"
+  ],
+  "optsHi": [
+   "टका",
+   "रुपया",
+   "येन",
+   "डॉलर"
+  ],
+  "correct": 1,
+  "explainEn": "The official currency of India is the Indian Rupee.",
+  "sourceHint": "Reserve Bank of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:29:32Z"
+ },
+ {
+  "id": "q_9522d5e2ff308272",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which monument in India is known as the 'Crown of Palaces' and was built by Shah Jahan?",
+  "qHi": "भारत में किस स्मारक को 'महलों का ताज' कहा जाता है और इसे शाहजहाँ ने बनवाया था?",
+  "optsEn": [
+   "Qutub Minar",
+   "Taj Mahal",
+   "Red Fort",
+   "Hawa Mahal"
+  ],
+  "optsHi": [
+   "कुतुब मीनार",
+   "ताजमहल",
+   "लाल किला",
+   "हवा महल"
+  ],
+  "correct": 1,
+  "explainEn": "The Taj Mahal is a mausoleum built by the Mughal emperor Shah Jahan in memory of his wife Mumtaz Mahal.",
+  "sourceHint": "Archaeological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:30:37Z"
  }
 ]

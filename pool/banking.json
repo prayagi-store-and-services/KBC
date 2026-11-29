@@ -46002,5 +46002,257 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-11-28T20:06:47Z"
+ },
+ {
+  "id": "q_e918cfde186ca4cf",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which organization regulates the microfinance institutions (MFIs) in India?",
+  "qHi": "भारत में सूक्ष्म वित्त संस्थानों (MFI) को कौन सा संगठन विनियमित करता है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "Securities and Exchange Board of India",
+   "Small Industries Development Bank of India",
+   "Ministry of Finance"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "भारतीय प्रतिभूति और विनिमय बोर्ड",
+   "भारतीय लघु उद्योग विकास बैंक",
+   "वित्त मंत्रालय"
+  ],
+  "correct": 0,
+  "explainEn": "The Reserve Bank of India (RBI) acts as the primary regulator for all microfinance institutions operating as Non-Banking Financial Companies in India.",
+  "sourceHint": "RBI official guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:29:29Z"
+ },
+ {
+  "id": "q_92ee2099c0777193",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which institution issues the one-rupee currency note in India?",
+  "qHi": "भारत में एक रुपये का करेंसी नोट कौन सा संस्थान जारी करता है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "State Bank of India",
+   "Ministry of Finance",
+   "NITI Aayog"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "भारतीय स्टेट बैंक",
+   "वित्त मंत्रालय",
+   "नीति आयोग"
+  ],
+  "correct": 2,
+  "explainEn": "One-rupee currency notes and coins are issued by the Ministry of Finance, while all other currency notes are issued by the Reserve Bank of India.",
+  "sourceHint": "Reserve Bank of India Act",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:29:29Z"
+ },
+ {
+  "id": "q_08ca2a5071b84ea4",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the full form of the banking term 'ATM'?",
+  "qHi": "बैंकिंग शब्द 'ATM' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Automated Teller Machine",
+   "Any Time Money",
+   "Automated Transaction Method",
+   "Authorized Teller Machine"
+  ],
+  "optsHi": [
+   "ऑटोमेटेड टेलर मशीन",
+   "एनी टाइम मनी",
+   "ऑटोमेटेड ट्रांजैक्शन मेथड",
+   "ऑथराइज्ड टेलर मशीन"
+  ],
+  "correct": 0,
+  "explainEn": "ATM stands for Automated Teller Machine, an electronic telecommunication device that enables customers to perform financial transactions.",
+  "sourceHint": "Banking terminology standards",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:29:29Z"
+ },
+ {
+  "id": "q_d7568250328f3401",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following is considered the primary tool used by the Reserve Bank of India to control inflation by regulating money supply through the buying and selling of government securities?",
+  "qHi": "निम्नलिखित में से किसे सरकारी प्रतिभूतियों की खरीद और बिक्री के माध्यम से धन की आपूर्ति को विनियमित करके मुद्रास्फीति को नियंत्रित करने के लिए भारतीय रिजर्व बैंक द्वारा उपयोग किया जाने वाला प्राथमिक उपकरण माना जाता है?",
+  "optsEn": [
+   "Open Market Operations",
+   "Cash Reserve Ratio",
+   "Statutory Liquidity Ratio",
+   "Bank Rate"
+  ],
+  "optsHi": [
+   "खुला बाजार संचालन",
+   "नकद आरक्षित अनुपात",
+   "वैधानिक तरलता अनुपात",
+   "बैंक दर"
+  ],
+  "correct": 0,
+  "explainEn": "Open Market Operations (OMOs) involve the direct sale and purchase of government securities and Treasury bills by the central bank to adjust the rupee liquidity conditions in the market.",
+  "sourceHint": "Reserve Bank of India official website and RBI publications on monetary policy",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:30:33Z"
+ },
+ {
+  "id": "q_15f955077d94a5f9",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the term 'Basel III' primarily refer to in the context of the Indian banking sector?",
+  "qHi": "भारतीय बैंकिंग क्षेत्र के संदर्भ में 'बेसल III' शब्द मुख्य रूप से किससे संबंधित है?",
+  "optsEn": [
+   "International regulatory framework for bank capital adequacy",
+   "Guidelines for establishing foreign branches of Indian banks",
+   "Standardized protocols for digital retail payments",
+   "Insolvency resolution framework for non-performing assets"
+  ],
+  "optsHi": [
+   "बैंक पूंजी पर्याप्तता के लिए अंतर्राष्ट्रीय विनियामक ढांचा",
+   "भारतीय बैंकों की विदेशी शाखाएं स्थापित करने के दिशा-निर्देश",
+   "डिजिटल खुदरा भुगतानों के लिए मानकीकृत प्रोटोकॉल",
+   "गैर-निष्पादित संपत्तियों के लिए दिवाला समाधान ढांचा"
+  ],
+  "correct": 0,
+  "explainEn": "Basel III is a globally agreed framework developed by the Basel Committee on Banking Supervision (BCBS) to strengthen bank capital requirements and introduce new regulatory requirements on bank liquidity and bank leverage.",
+  "sourceHint": "RBI Master Circulars on Basel III capital regulations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:30:33Z"
+ },
+ {
+  "id": "q_0428bb7e78a0813e",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following institutions acts as the apex institution for financing and promoting micro, small, and medium enterprises (MSME) in India?",
+  "qHi": "निम्नलिखित में से कौन सी संस्था भारत में सूक्ष्म, लघु और मध्यम उद्यमों (MSME) को वित्तपोषण और बढ़ावा देने के लिए शीर्ष संस्था के रूप में कार्य करती है?",
+  "optsEn": [
+   "SIDBI",
+   "NABARD",
+   "EXIM Bank",
+   "IFCI"
+  ],
+  "optsHi": [
+   "सिडबी (SIDBI)",
+   "नाबार्ड (NABARD)",
+   "एक्जिम बैंक (EXIM Bank)",
+   "आईएफसीआई (IFCI)"
+  ],
+  "correct": 0,
+  "explainEn": "Small Industries Development Bank of India (SIDBI) is the principal financial institution for the promotion, financing, and development of the Micro, Small and Medium Enterprise (MSME) sector.",
+  "sourceHint": "SIDBI statutory mandate and Ministry of MSME annual reports",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:30:33Z"
+ },
+ {
+  "id": "q_cf55124360ee9bfa",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the primary objective of the Prompt Corrective Action (PCA) framework invoked by the Reserve Bank of India for commercial banks?",
+  "qHi": "वाणिज्यिक बैंकों के लिए भारतीय रिजर्व बैंक द्वारा शुरू किए गए त्वरित सुधार कार्रवाई (PCA) ढांचे का प्राथमिक उद्देश्य क्या है?",
+  "optsEn": [
+   "To monitor financially weak banks and intervene early to restore financial health",
+   "To facilitate the merger of public sector banks into larger entities",
+   "To set the retail interest rates for priority sector lending",
+   "To regulate digital wallet licensing and compliance"
+  ],
+  "optsHi": [
+   "आर्थिक रूप से कमज़ोर बैंकों की निगरानी करना और वित्तीय स्वास्थ्य को बहाल करने के लिए जल्दी हस्तक्षेप करना",
+   "सार्वजनिक क्षेत्र के बैंकों का बड़ी संस्थाओं में विलय सुगम बनाना",
+   "प्राथमिकता प्राप्त क्षेत्र ऋण के लिए खुदरा ब्याज दरें निर्धारित करना",
+   "डिजिटल वॉलेट लाइसेंसिंग और अनुपालन को विनियमित करना"
+  ],
+  "correct": 0,
+  "explainEn": "The PCA framework allows the RBI to monitor key parameters such as capital, asset quality, and profitability of commercial banks and take corrective measures when these parameters breach thresholds.",
+  "sourceHint": "RBI guidelines on Prompt Corrective Action Framework",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:30:33Z"
+ },
+ {
+  "id": "q_395033259814fead",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the context of banking operations, what does the term 'CASA ratio' measure?",
+  "qHi": "बैंकिंग संचालन के संदर्भ में, 'CASA अनुपात' शब्द क्या मापता है?",
+  "optsEn": [
+   "Proportion of deposits coming from Current Accounts and Savings Accounts",
+   "Ratio of cash reserves maintained against statutory deposit liabilities",
+   "Capital adequacy ratio calculated for scheduled commercial banks",
+   "Cost of assets allocated for supporting administrative expenses"
+  ],
+  "optsHi": [
+   "चालू खातों और बचत खातों से आने वाली जमा राशि का अनुपात",
+   "वैधानिक जमा देनदारियों के विरुद्ध रखे गए नकद भंडार का अनुपात",
+   "अनुसूचित वाणिज्यिक बैंकों के लिए गणना किया गया पूंजी पर्याप्तता अनुपात",
+   "प्रशासनिक खर्चों का समर्थन करने के लिए आवंटित परिसंपत्तियों की लागत"
+  ],
+  "correct": 0,
+  "explainEn": "The CASA (Current Account Savings Account) ratio measures how much deposit a bank has in the form of current and savings accounts, which are cheaper sources of funds compared to term deposits.",
+  "sourceHint": "Banking financial analysis textbooks and commercial bank balance sheet disclosures",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:30:33Z"
+ },
+ {
+  "id": "q_a95bf452eb1de43f",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization in India regulates and develops the agricultural and rural banking sector at the national level, acting as a refinance institution?",
+  "qHi": "भारत में कौन सा संगठन राष्ट्रीय स्तर पर कृषि और ग्रामीण बैंकिंग क्षेत्र को विनियमित और विकसित करता है, जो पुनर्वित्त संस्थान के रूप में कार्य करता है?",
+  "optsEn": [
+   "NABARD",
+   "SIDBI",
+   "SEBI",
+   "IRDAI"
+  ],
+  "optsHi": [
+   "नाबार्ड (NABARD)",
+   "सिडबी (SIDBI)",
+   "सेबी (SEBI)",
+   "इरडा (IRDAI)"
+  ],
+  "correct": 0,
+  "explainEn": "National Bank for Agriculture and Rural Development (NABARD) is an apex development financial institution in India, established under an Act of Parliament in 1982 for agriculture and rural development.",
+  "sourceHint": "NABARD Act, 1981 and RBI website",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:30:33Z"
  }
 ]

@@ -31134,5 +31134,229 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-11-28T20:06:25Z"
+ },
+ {
+  "id": "q_b0fdce2e7b92c6d2",
+  "group": "class-8",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the age of retirement for judges of High Courts in India?",
+  "qHi": "भारत में उच्च न्यायालयों के न्यायाधीशों की सेवानिवृत्ति की आयु क्या है?",
+  "optsEn": [
+   "60 years",
+   "62 years",
+   "65 years",
+   "70 years"
+  ],
+  "optsHi": [
+   "60 वर्ष",
+   "62 वर्ष",
+   "65 वर्ष",
+   "70 वर्ष"
+  ],
+  "correct": 1,
+  "explainEn": "According to the Constitution of India, High Court judges retire at the age of 62.",
+  "sourceHint": "NCERT Class 8 Civics, Judiciary",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:29:10Z"
+ },
+ {
+  "id": "q_98cc3fa35d043761",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In which state is the famous Jim Corbett National Park situated?",
+  "qHi": "प्रसिद्ध जिम कॉर्बेट राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+  "optsEn": [
+   "Madhya Pradesh",
+   "Uttarakhand",
+   "Assam",
+   "Rajasthan"
+  ],
+  "optsHi": [
+   "मध्य प्रदेश",
+   "उत्तराखंड",
+   "असम",
+   "राजस्थान"
+  ],
+  "correct": 1,
+  "explainEn": "Jim Corbett National Park is located in the Nainital district of Uttarakhand.",
+  "sourceHint": "NCERT Class 8 Geography, Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:30:09Z"
+ },
+ {
+  "id": "q_47daa0fbc508259e",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which micro-organism is commercially used for the large-scale production of alcohol and wine by converting sugar into alcohol through fermentation?",
+  "qHi": "चीनी को किण्वन के माध्यम से अल्कोहल में बदलकर अल्कोहल और शराब के बड़े पैमाने पर उत्पादन के लिए व्यावसायिक रूप से किस सूक्ष्म जीव का उपयोग किया जाता है?",
+  "optsEn": [
+   "Lactobacillus",
+   "Yeast",
+   "Amoeba",
+   "Penicillium"
+  ],
+  "optsHi": [
+   "लैक्टोबैसिलस",
+   "यीस्ट",
+   "अमीबा",
+   "पेनिसिलियम"
+  ],
+  "correct": 1,
+  "explainEn": "Yeast reproduces rapidly and respires anaerobically, converting sugars into alcohol and carbon dioxide during fermentation.",
+  "sourceHint": "NCERT Class 8 Science Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:31:15Z"
+ },
+ {
+  "id": "q_be751b52deb77729",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of the Indian Parliament, what is the minimum quorum required to constitute a meeting of either House of the Parliament?",
+  "qHi": "भारतीय संसद के संदर्भ में, संसद के किसी भी सदन की बैठक के गठन के लिए आवश्यक न्यूनतम कोरम (गणपूर्ति) कितना है?",
+  "optsEn": [
+   "One-tenth of the total number of members of that House",
+   "One-fourth of the total number of members of that House",
+   "One-third of the total number of members of that House",
+   "One-half of the total number of members of that House"
+  ],
+  "optsHi": [
+   "उस सदन के सदस्यों की कुल संख्या का दसवां हिस्सा",
+   "उस सदन के सदस्यों की कुल संख्या का एक चौथाई",
+   "उस सदन के सदस्यों की कुल संख्या का एक तिहाई",
+   "उस सदन के सदस्यों की कुल संख्या का आधा"
+  ],
+  "correct": 0,
+  "explainEn": "Under Article 100(3) of the Constitution of India, the quorum to constitute a meeting of either House is one-tenth of the total members.",
+  "sourceHint": "Constitution of India, Article 100",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:31:15Z"
+ },
+ {
+  "id": "q_49f44f1e51a40944",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which metal is electroplated on objects like bicycle handlebars and bath taps to give them a bright, shiny appearance and to protect them from corrosion and scratching?",
+  "qHi": "साइकिल के हैंडल और बाथरूम के नलों जैसी वस्तुओं पर चमकदार उपस्थिति देने तथा उन्हें संक्षारण और खरोंच से बचाने के लिए किस धातु की विद्युत लेपन किया जाता है?",
+  "optsEn": [
+   "Copper",
+   "Gold",
+   "Chromium",
+   "Iron"
+  ],
+  "optsHi": [
+   "तांबा",
+   "सोना",
+   "क्रोमियम",
+   "लोहा"
+  ],
+  "correct": 2,
+  "explainEn": "Chromium has a shiny appearance, does not corrode, and resists scratches, making it ideal for electroplating on various objects.",
+  "sourceHint": "NCERT Class 8 Science Chapter 14",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:31:15Z"
+ },
+ {
+  "id": "q_e08ba0900a38d0a3",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which distinct type of coal contains the highest percentage of carbon and burns with the least smoke, making it of the highest quality?",
+  "qHi": "किस विशिष्ट प्रकार के कोयले में कार्बन का प्रतिशत सबसे अधिक होता है और यह सबसे कम धुएं के साथ जलता है, जिससे यह उच्चतम गुणवत्ता वाला होता है?",
+  "optsEn": [
+   "Peat",
+   "Lignite",
+   "Bituminous",
+   "Anthracite"
+  ],
+  "optsHi": [
+   "पीट",
+   "लिग्नाइट",
+   "बिटुमिनस",
+   "एन्थरासाइट"
+  ],
+  "correct": 3,
+  "explainEn": "Anthracite is the highest rank of coal, containing between 86% and 97% carbon, and burns cleanly with very little smoke.",
+  "sourceHint": "NCERT Class 8 Science Chapter 5",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:31:15Z"
+ },
+ {
+  "id": "q_ab55d5d671a33af4",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of wildlife conservation in India, what is the primary objective of establishing a Biosphere Reserve?",
+  "qHi": "भारत में वन्यजीव संरक्षण के संदर्भ में, बायोस्फीयर रिजर्व स्थापित करने का प्राथमिक उद्देश्य क्या है?",
+  "optsEn": [
+   "Exclusively breeding endangered tigers in captivity",
+   "Conserving biodiversity and the traditional life of the humans inhabiting the area",
+   "Extracting timber sustainably for commercial furniture industries",
+   "Generating hydroelectric power for nearby urban settlements"
+  ],
+  "optsHi": [
+   "कैद में लुप्तप्राय बाघों का विशेष रूप से प्रजनन करना",
+   "जैव विविधता और क्षेत्र में रहने वाले मनुष्यों के पारंपरिक जीवन का संरक्षण करना",
+   "वाणिज्यिक फर्नीचर उद्योगों के लिए टिकाऊ रूप से लकड़ी निकालना",
+   "आसपास की शहरी बस्तियों के लिए जलविद्युत उत्पन्न करना"
+  ],
+  "correct": 1,
+  "explainEn": "Biosphere reserves are large areas of protected land meant for conserving biodiversity and the sustainable use of resources, including the cultural traditions of local inhabitants.",
+  "sourceHint": "NCERT Class 8 Science Chapter 7",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:31:15Z"
+ },
+ {
+  "id": "q_d85e6e3758a5638d",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific crop is categorized as a Kharif crop that requires standing water in fields during its growth and is a staple food for a large portion of the world's population?",
+  "qHi": "किस विशिष्ट फसल को खरीफ फसल के रूप में वर्गीकृत किया जाता है जिसके विकास के दौरान खेतों में खड़े पानी की आवश्यकता होती है और यह दुनिया की एक बड़ी आबादी का मुख्य भोजन है?",
+  "optsEn": [
+   "Wheat",
+   "Barley",
+   "Paddy",
+   "Gram"
+  ],
+  "optsHi": [
+   "गेहूं",
+   "जौ",
+   "धान",
+   "चना"
+  ],
+  "correct": 2,
+  "explainEn": "Paddy (rice) is a major Kharif crop grown in the rainy season because it requires abundant water for proper growth.",
+  "sourceHint": "NCERT Class 8 Science Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-29T07:31:15Z"
  }
 ]
