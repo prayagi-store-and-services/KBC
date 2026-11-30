@@ -26486,5 +26486,201 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-11-29T20:34:20Z"
+ },
+ {
+  "id": "q_a88ffab0d20e9a2b",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which mountain range separates the Gangetic plain from the Deccan plateau?",
+  "qHi": "कौन सी पर्वत श्रृंखला गंगा के मैदान को दक्कन के पठार سے الگ करती है?",
+  "optsEn": [
+   "Aravalli",
+   "Vindhya",
+   "Nilgiri",
+   "Satpura"
+  ],
+  "optsHi": [
+   "अरावली",
+   "विंध्य",
+   "नीलगिरी",
+   "सतपुड़ा"
+  ],
+  "correct": 1,
+  "explainEn": "The Vindhya range traditionally marks the boundary between the northern Indo-Gangetic plain and the southern Deccan plateau.",
+  "sourceHint": "Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:25:46Z"
+ },
+ {
+  "id": "q_34dc6c0a163f9c54",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "During the reign of which Delhi Sultanate ruler was the administrative revenue system known as 'Daag' (branding of horses) and 'Huliya' (descriptive roll of soldiers) strictly implemented?",
+  "qHi": "दिल्ली सल्तनत के किस शासक के शासनकाल में 'दाग' (घोड़ों को दागना) और 'हुलिया' (सैनिकों का वर्णनात्मक रोल) नामक प्रशासनिक राजस्व प्रणाली को सख्ती से लागू किया गया था?",
+  "optsEn": [
+   "Iltutmish",
+   "Balban",
+   "Alauddin Khilji",
+   "Muhammad bin Tughluq"
+  ],
+  "optsHi": [
+   "इltutmish (इल्तुतमिश)",
+   "बलबन",
+   "अलाउद्दीन खिलजी",
+   "मोहम्मद बिन तुगलक"
+  ],
+  "correct": 2,
+  "explainEn": "Alauddin Khilji introduced the system of Daag and Huliya to maintain military efficiency and prevent corruption in the armed forces.",
+  "sourceHint": "NCERT Medieval India History Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:27:22Z"
+ },
+ {
+  "id": "q_db2700e8a328d90b",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Government of India Act 1935, the residuary powers were vested in which authority?",
+  "qHi": "भारत सरकार अधिनियम 1935 के तहत, अवशिष्ट शक्तियां किस प्राधिकारी में निहित थीं?",
+  "optsEn": [
+   "Federal Legislature",
+   "Provincial Legislatures",
+   "Governor-General",
+   "Secretary of State for India"
+  ],
+  "optsHi": [
+   "संघीय विधायिका",
+   "प्रांतीय विधायिकाएं",
+   "गवर्नर-जनरल",
+   "भारत के लिए राज्य सचिव"
+  ],
+  "correct": 2,
+  "explainEn": "Unlike the modern Indian Constitution where residuary powers lie with Parliament, the Government of India Act 1935 vested residuary powers in the Governor-General.",
+  "sourceHint": "Indian Polity by M. Laxmikanth / Historical Background",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:27:22Z"
+ },
+ {
+  "id": "q_f94bc24a3880f03e",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian economy, what does the term 'Narrow Money' (M1) primarily comprise?",
+  "qHi": "भारतीय अर्थव्यवस्था के संदर्भ में, 'संकुचित मुद्रा' (Narrow Money या M1) में मुख्य रूप से क्या शामिल है?",
+  "optsEn": [
+   "Currency with public plus demand deposits with banks",
+   "Total post office savings bank deposits",
+   "Currency with public plus total time deposits with banks",
+   "Demand deposits plus long-term fixed deposits"
+  ],
+  "optsHi": [
+   "जनता के पास मुद्रा और बैंकों के पास मांग जमा",
+   "कुल डाकघर बचत बैंक जमा",
+   "जनता के पास मुद्रा और बैंकों के पास कुल सावधि जमा",
+   "मांग जमा और दीर्घकालिक सावधि जमा"
+  ],
+  "correct": 0,
+  "explainEn": "Narrow money (M1) is defined as currency with the public plus demand deposits with the banking system (current and savings accounts).",
+  "sourceHint": "Reserve Bank of India (RBI) Bulletin / Indian Economy by Ramesh Singh",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:27:22Z"
+ },
+ {
+  "id": "q_66dc05a3f933467c",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which site of the Indus Valley Civilization is known for the presence of a dockyard?",
+  "qHi": "सिंधु घाटी सभ्यता का कौन सा स्थल गोदीवाड़ा (डॉकयार्ड) की उपस्थिति के लिए जाना जाता है?",
+  "optsEn": [
+   "Harappa",
+   "Mohenjo-daro",
+   "Lothal",
+   "Kalibangan"
+  ],
+  "optsHi": [
+   "हड़प्पा",
+   "मोहनजोदड़ो",
+   "लोथल",
+   "कालीबंगा"
+  ],
+  "correct": 2,
+  "explainEn": "Lothal, located in Gujarat, is well-known for its massive brick basin structure identified by archaeologists as a tidal dockyard.",
+  "sourceHint": "NCERT Class 12 History - Themes in Indian History Part I",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:27:22Z"
+ },
+ {
+  "id": "q_8fb878abe241fe02",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which article of the Directive Principles of State Policy (DPSP) directs the State to organize Village Panchayats?",
+  "qHi": "राज्य के नीति निर्देशक तत्वों (DPSP) का कौन सा अनुच्छेद राज्य को ग्राम पंचायतों को संगठित करने का निर्देश देता है?",
+  "optsEn": [
+   "Article 39A",
+   "Article 40",
+   "Article 44",
+   "Article 48"
+  ],
+  "optsHi": [
+   "अनुच्छेद 39क",
+   "अनुच्छेद 40",
+   "अनुच्छेद 44",
+   "अनुच्छेद 48"
+  ],
+  "correct": 1,
+  "explainEn": "Article 40 of the Constitution of India directs the State to organize village panchayats and endow them with necessary powers to function as units of self-government.",
+  "sourceHint": "Constitution of India, Part IV",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:27:22Z"
+ },
+ {
+  "id": "q_6f2b12fdd85f47db",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the process of photosynthesis, photolysis of water takes place during which of the following reactions?",
+  "qHi": "प्रकाश संश्लेषण की प्रक्रिया में, जल का प्रकाश अपघटन (फोटोलीसिस) निम्नलिखित में से किस अभिक्रिया के दौरान होता है?",
+  "optsEn": [
+   "Light-dependent reaction",
+   "Calvin cycle",
+   "Dark reaction",
+   "Photorespiration"
+  ],
+  "optsHi": [
+   "प्रकाश-निर्भर अभिक्रिया",
+   "केल्विन चक्र",
+   "अंधेरे की अभिक्रिया",
+   "फोटोरेस्पिरेशन"
+  ],
+  "correct": 0,
+  "explainEn": "Photolysis of water occurs during the light-dependent reactions of photosynthesis in the thylakoid membrane, releasing oxygen, electrons, and protons.",
+  "sourceHint": "NCERT Class 11 Biology - Photosynthesis in Higher Plants",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:27:22Z"
  }
 ]

@@ -36482,5 +36482,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-11-29T20:33:54Z"
+ },
+ {
+  "id": "q_5518c6751a0ae2ac",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Seed dispersal in plants like drumstick and maple takes place through:",
+  "qHi": "सहजन और मेपल जैसे पौधों में बीजों का प्रकीर्णन किसके माध्यम से होता है?",
+  "optsEn": [
+   "Water",
+   "Wind",
+   "Explosion",
+   "Animals"
+  ],
+  "optsHi": [
+   "पानी",
+   "हवा",
+   "विस्फोट",
+   "जानवर"
+  ],
+  "correct": 1,
+  "explainEn": "Winged seeds of drumstick and maple are carried away by the wind.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:25:26Z"
+ },
+ {
+  "id": "q_fce62eeb2fdc196f",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What type of map shows natural features like mountains and rivers?",
+  "qHi": "किस प्रकार का मानचित्र पहाड़ों और नदियों जैसी प्राकृतिक विशेषताओं को दर्शाता है?",
+  "optsEn": [
+   "Political map",
+   "Physical map",
+   "Road map",
+   "Thematic map"
+  ],
+  "optsHi": [
+   "राजनीतिक मानचित्र",
+   "भौतिक मानचित्र",
+   "सड़क मानचित्र",
+   "थीमैटिक मानचित्र"
+  ],
+  "correct": 1,
+  "explainEn": "Physical maps show natural landforms such as mountains, plains, and rivers.",
+  "sourceHint": "NCERT Class 5 Social Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:25:26Z"
+ },
+ {
+  "id": "q_e5e8a5a947a8dff9",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of these animals is known to have a very strong sense of smell and is used by police for tracking?",
+  "qHi": "इनमें से किस जानवर की सूंघने की शक्ति बहुत तेज मानी जाती है और पुलिस द्वारा ट्रैकिंग के लिए उपयोग किया जाता है?",
+  "optsEn": [
+   "Dog",
+   "Cow",
+   "Cat",
+   "Horse"
+  ],
+  "optsHi": [
+   "कुत्ता",
+   "गाय",
+   "बिल्ली",
+   "घोड़ा"
+  ],
+  "correct": 0,
+  "explainEn": "Dogs have a heightened sense of smell, which makes them useful for security and tracking tasks.",
+  "sourceHint": "NCERT Class 5 EVS Chapter Super Senses",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:26:59Z"
  }
 ]

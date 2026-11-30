@@ -46562,5 +46562,313 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-11-29T20:34:25Z"
+ },
+ {
+  "id": "q_d0f1d670abf9fe29",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the term 'CASA' refer to in banking?",
+  "qHi": "बैंकिंग में 'CASA' शब्द किससे संबंधित है?",
+  "optsEn": [
+   "Current Account and Savings Account",
+   "Credit Asset and Savings Assets",
+   "Centralized Automated Savings Application",
+   "Collateral and Secured Advances"
+  ],
+  "optsHi": [
+   "करेंट अकाउंट और सेविंग्स अकाउंट",
+   "क्रेडिट एसेट और सेविंग्स एसेट्स",
+   "सेंट्रलाइज्ड ऑटोमेटेड सेविंग्स एप्लीकेशन",
+   "कोलैट्रल और सिक्योरड एडवांसेज"
+  ],
+  "correct": 0,
+  "explainEn": "CASA stands for Current Account Savings Account, which refers to bank accounts that combine current and savings account features.",
+  "sourceHint": "Banking Theory and Practice",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:25:19Z"
+ },
+ {
+  "id": "q_35c340066aeedd80",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the term 'Repo Rate' signify in the monetary policy of India?",
+  "qHi": "भारत की मौद्रिक नीति में 'रेपो रेट' शब्द का क्या तात्पर्य है?",
+  "optsEn": [
+   "The rate at which commercial banks lend to the RBI",
+   "The rate at which the RBI lends short-term funds to commercial banks",
+   "The rate charged by commercial banks to corporate borrowers",
+   "The interest rate paid on savings bank accounts"
+  ],
+  "optsHi": [
+   "वह दर जिस पर व्यावसायिक बैंक आरबीआई को ऋण देते हैं",
+   "वह दर जिस पर आरबीआई व्यावसायिक बैंकों को अल्पकालिक धन उधार देता है",
+   "कॉर्पोरेट उधारकर्ताओं से व्यावसायिक बैंकों द्वारा ली जाने वाली दर",
+   "बचत बैंक खातों पर भुगतान किया जाने वाला ब्याज दर"
+  ],
+  "correct": 1,
+  "explainEn": "Repo rate is the interest rate at which the central bank lends money to commercial banks in the event of any shortfall of funds.",
+  "sourceHint": "Reserve Bank of India website",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:26:51Z"
+ },
+ {
+  "id": "q_212278da425e8f0c",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under which ministry does the Department of Financial Services operate?",
+  "qHi": "वित्तीय सेवा विभाग किस मंत्रालय के अंतर्गत आता है?",
+  "optsEn": [
+   "Ministry of Commerce and Industry",
+   "Ministry of Corporate Affairs",
+   "Ministry of Finance",
+   "Ministry of Home Affairs"
+  ],
+  "optsHi": [
+   "वाणिज्य और उद्योग मंत्रालय",
+   "कॉर्पोरेट मामलों के मंत्रालय",
+   "वित्त मंत्रालय",
+   "गृह मंत्रालय"
+  ],
+  "correct": 2,
+  "explainEn": "The Department of Financial Services is one of the departments under the Ministry of Finance, Government of India.",
+  "sourceHint": "Government of India allocation of business rules",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:26:51Z"
+ },
+ {
+  "id": "q_2e0ce74a0f7e6f7f",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the primary objective of establishing Small Finance Banks in India?",
+  "qHi": "भारत में लघु वित्त बैंकों की स्थापना का प्राथमिक उद्देश्य क्या है?",
+  "optsEn": [
+   "To finance large infrastructure projects",
+   "To provide financial inclusion to unserved and underserved sections",
+   "To handle foreign exchange reserves",
+   "To regulate the stock market"
+  ],
+  "optsHi": [
+   "बड़ी बुनियादी ढांचा परियोजनाओं को वित्त पोषित करना",
+   "अछूते और कम सेवा प्राप्त वर्गों को वित्तीय समावेशन प्रदान करना",
+   "विदेशी मुद्रा भंडार को संभालना",
+   "शेयर बाजार को विनियमित करना"
+  ],
+  "correct": 1,
+  "explainEn": "Small Finance Banks are niche banks set up with the objective of furthering financial inclusion by providing basic banking services to unserved and underserved sections.",
+  "sourceHint": "RBI guidelines on Small Finance Banks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:26:51Z"
+ },
+ {
+  "id": "q_959e6d97baa49cea",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does 'C' stand for in the context of the financial acronym 'CASA' account?",
+  "qHi": "वित्तीय संक्षिप्त नाम 'CASA' खाते के संदर्भ में 'C' का क्या अर्थ है?",
+  "optsEn": [
+   "Current",
+   "Capital",
+   "Credit",
+   "Collateral"
+  ],
+  "optsHi": [
+   "करेंट (चालू)",
+   "कैपिटल",
+   "क्रेडिट",
+   "कॉलेटरल"
+  ],
+  "correct": 0,
+  "explainEn": "CASA stands for Current Account Savings Account, referring to bank deposits in current and savings accounts.",
+  "sourceHint": "Banking terminology standards",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:26:51Z"
+ },
+ {
+  "id": "q_a424344c8bced2e9",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization acts as the central clearing house for repo transactions in corporate bonds in India?",
+  "qHi": "भारत में कॉर्पोरेट बॉन्ड में रेपो लेनदेन के लिए केंद्रीय निकासी गृह के रूप में कौन सा संगठन कार्य करता है?",
+  "optsEn": [
+   "CCIL",
+   "NPCI",
+   "IRDAI",
+   "TRAI"
+  ],
+  "optsHi": [
+   "सीसीआईएल",
+   "एनपीसीआई",
+   "इरडाई",
+   "ट्राई"
+  ],
+  "correct": 0,
+  "explainEn": "The Clearing Corporation of India Limited (CCIL) provides centralized clearing and settlement services for transactions in money, G-secs, foreign exchange, and corporate bonds.",
+  "sourceHint": "CCIL official portal",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:26:51Z"
+ },
+ {
+  "id": "q_2489b9da3d559773",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Marginal Cost of Funds based Lending Rate (MCLR) system, which component constitutes the major share of the calculation for banks?",
+  "qHi": "फंड आधारित ऋण दर (MCLR) प्रणाली की सीमांत लागत के तहत, कौन सा घटक बैंकों के लिए गणना का प्रमुख हिस्सा बनता है?",
+  "optsEn": [
+   "Negative carry on CRR",
+   "Operating cost",
+   "Marginal cost of funds",
+   "Tenor premium"
+  ],
+  "optsHi": [
+   "CRR पर नेगेटिव कैरी",
+   "संचालन लागत",
+   "फंड की सीमांत लागत",
+   "टेनोर प्रीमियम"
+  ],
+  "correct": 2,
+  "explainEn": "Marginal cost of funds is the primary component of MCLR, accounting for the interest rate given on new deposits.",
+  "sourceHint": "RBI Master Directions on Interest Rates on Advances",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:27:28Z"
+ },
+ {
+  "id": "q_ac252f8f4b9481b6",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the minimum Net Owned Fund requirement prescribed by RBI to set up an NBFC-ICC?",
+  "qHi": "एक नई गैर-बैंकिंग वित्तीय कंपनी (NBFC-ICC) की स्थापना के लिए भारतीय रिजर्व बैंक द्वारा निर्धारित न्यूनतम शुद्ध स्वामित्व कोष (NOF) की आवश्यकता क्या है?",
+  "optsEn": [
+   "Rs 2 crore",
+   "Rs 5 crore",
+   "Rs 10 crore",
+   "Rs 20 crore"
+  ],
+  "optsHi": [
+   "2 करोड़ रुपये",
+   "5 करोड़ रुपये",
+   "10 करोड़ रुपये",
+   "20 करोड़ रुपये"
+  ],
+  "correct": 2,
+  "explainEn": "RBI revised the minimum Net Owned Fund (NOF) for NBFC-Investment and Credit Company (ICC) to Rs 10 crore.",
+  "sourceHint": "RBI Master Directions - NBFC",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:27:28Z"
+ },
+ {
+  "id": "q_2d00dd4bfc082868",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific instrument was introduced by the Reserve Bank of India to absorb durable liquidity from the banking system through variable rate reverse repo auctions?",
+  "qHi": "परिवर्तनीय दर रिवर्स रेपो नीलामियों के माध्यम से बैंकिंग प्रणाली से टिकाऊ तरलता को अवशोषित करने के लिए भारतीय रिजर्व बैंक द्वारा कौन सा विशिष्ट उपकरण पेश किया गया था?",
+  "optsEn": [
+   "Standing Deposit Facility",
+   "Variable Rate Repo",
+   "Incremental Cash Reserve Ratio",
+   "Market Stabilization Scheme"
+  ],
+  "optsHi": [
+   "स्थाई जमा सुविधा",
+   "परिवर्तनीय दर रेपो",
+   "वृद्धिशील नकद आरक्षित अनुपात",
+   "बाजार स्थिरीकरण योजना"
+  ],
+  "correct": 3,
+  "explainEn": "The Market Stabilization Scheme (MSS) was introduced to absorb structural liquidity of a more durable nature.",
+  "sourceHint": "RBI Annual Report",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:27:28Z"
+ },
+ {
+  "id": "q_85d2f6e3f6b605cc",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Basel III norms, what is the minimum Capital Conservation Buffer (CCB) requirement that banks in India are required to maintain as a percentage of Risk-Weighted Assets?",
+  "qHi": "बेसल III मानदंडों के तहत, भारत में बैंकों को जोखिम-भारित संपत्तियों के प्रतिशत के रूप में न्यूनतम पूंजी संरक्षण बफर (CCB) आवश्यकता क्या रखनी होगी?",
+  "optsEn": [
+   "1.00%",
+   "2.50%",
+   "4.50%",
+   "8.00%"
+  ],
+  "optsHi": [
+   "1.00%",
+   "2.50%",
+   "4.50%",
+   "8.00%"
+  ],
+  "correct": 1,
+  "explainEn": "Under Basel III, Indian banks must maintain a Capital Conservation Buffer of 2.5% in addition to the minimum CET1 ratio.",
+  "sourceHint": "RBI Basel III Guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:27:28Z"
+ },
+ {
+  "id": "q_a024e465de810c13",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which entity in India acts as the central nodal agency responsible for operating the Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE)?",
+  "qHi": "भारत में कौन सी संस्था सूक्ष्म और लघु उद्यमों के लिए क्रेडिट गारंटी फंड ट्रस्ट (CGTMSE) के संचालन के लिए जिम्मेदार केंद्रीय नोडल एजेंसी के रूप में कार्य करती है?",
+  "optsEn": [
+   "SIDBI",
+   "NABARD",
+   "EXIM Bank",
+   "IFCI"
+  ],
+  "optsHi": [
+   "सिडबी",
+   "नाबार्ड",
+   "एक्सिम बैंक",
+   "आईएफसीआई"
+  ],
+  "correct": 0,
+  "explainEn": "CGTMSE is jointly set up by the Ministry of Micro, Small and Medium Enterprises (MSME) and SIDBI.",
+  "sourceHint": "SIDBI Official Portal / CGTMSE Guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:27:28Z"
  }
 ]

@@ -36678,5 +36678,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-11-29T20:34:02Z"
+ },
+ {
+  "id": "q_f2241b78e18d6686",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which language is featured alongside Hindi on the front panel of Indian currency notes?",
+  "qHi": "भारतीय करेंसी नोटों के अग्रभाग पर हिंदी के साथ कौन सी भाषा प्रमुखता से मुद्रित होती है?",
+  "optsEn": [
+   "Sanskrit",
+   "English",
+   "Marathi",
+   "Tamil"
+  ],
+  "optsHi": [
+   "संस्कृत",
+   "अंग्रेज़ी",
+   "मराठी",
+   "तमिल"
+  ],
+  "correct": 1,
+  "explainEn": "The denominational value of an Indian banknote is written in 17 languages, with Hindi and English appearing on the front.",
+  "sourceHint": "Reserve Bank of India publications / NCERT",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:25:33Z"
+ },
+ {
+  "id": "q_8b9f73f0949f49f8",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following describes a displacement reaction?",
+  "qHi": "निम्नलिखित में से कौन सी विस्थापन अभिक्रिया को दर्शाती है?",
+  "optsEn": [
+   "Calcium oxide reacting with water",
+   "Iron reacting with copper sulphate solution",
+   "Heating of lead nitrate",
+   "Electrolysis of water"
+  ],
+  "optsHi": [
+   "कैल्शियम ऑक्साइड की पानी के साथ अभिक्रिया",
+   "आयरन की कॉपर सल्फेट विलयन के साथ अभिक्रिया",
+   "लेड नाइट्रेट का गर्म होना",
+   "जल का विद्युत अपघटन"
+  ],
+  "correct": 1,
+  "explainEn": "When iron reacts with copper sulphate solution, iron displaces copper from the solution because iron is more reactive than copper.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:27:08Z"
+ },
+ {
+  "id": "q_05b023164f80ce00",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In which physiographic division of India is the Bhakra Nangal Dam located?",
+  "qHi": "भाखड़ा नांगल बांध भारत के किस भू-आकृतिक खंड में स्थित है?",
+  "optsEn": [
+   "The Northern Plains",
+   "The Peninsular Plateau",
+   "The Himalayas",
+   "The Thar Desert"
+  ],
+  "optsHi": [
+   "उत्तरी मैदान",
+   "प्रायद्वीपीय पठार",
+   "हिमालय",
+   "थार मरुस्थल"
+  ],
+  "correct": 2,
+  "explainEn": "The Bhakra Nangal Dam is built on the Sutlej River in the foothills of the Himalayas.",
+  "sourceHint": "NCERT Class 10 Geography, Chapter 3",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:27:08Z"
+ },
+ {
+  "id": "q_5ee269a19afcfe32",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the image distance ($v$) for an object placed at the focus ($F$) of a convex lens?",
+  "qHi": "उत्तर लेंस के फोकस ($F$) पर रखी वस्तु के लिए प्रतिबिंब की दूरी ($v$) क्या होगी?",
+  "optsEn": [
+   "At optical center",
+   "At twice the focal length",
+   "At infinity",
+   "At principal focus"
+  ],
+  "optsHi": [
+   "प्रकाशिक केंद्र पर",
+   "फोकस दूरी से दोगुनी दूरी पर",
+   "अनंत पर",
+   "मुख्य फोकस पर"
+  ],
+  "correct": 2,
+  "explainEn": "When an object is placed at the principal focus of a convex lens, the refracted rays become parallel to each other and meet at infinity, forming a highly magnified image at infinity.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 10",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:27:08Z"
+ },
+ {
+  "id": "q_7e23fa30bb41757f",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following is a non-renewable resource?",
+  "qHi": "निम्नलिखित में से कौन सा एक अनवीकरणीय संसाधन है?",
+  "optsEn": [
+   "Solar energy",
+   "Wind energy",
+   "Coal",
+   "Forests"
+  ],
+  "optsHi": [
+   "सौर ऊर्जा",
+   "पवन ऊर्जा",
+   "कोयला",
+   "वन"
+  ],
+  "correct": 2,
+  "explainEn": "Coal is formed over millions of years and cannot be replenished quickly once exhausted, making it a non-renewable resource.",
+  "sourceHint": "NCERT Class 10 Geography, Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:27:08Z"
  }
 ]

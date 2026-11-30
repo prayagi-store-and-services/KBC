@@ -26262,5 +26262,257 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-11-29T20:34:30Z"
+ },
+ {
+  "id": "q_c76f777291f10dab",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "How many players are on the field for a single team in a standard match of cricket?",
+  "qHi": "क्रिकेट के एक मानक मैच में मैदान पर एक टीम के कितने खिलाड़ी होते हैं?",
+  "optsEn": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "optsHi": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "correct": 2,
+  "explainEn": "A standard cricket team consists of eleven players on the field.",
+  "sourceHint": "ICC Official Laws of Cricket",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:25:23Z"
+ },
+ {
+  "id": "q_802860bb25409d0e",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which gas do green plants predominantly absorb from the atmosphere for photosynthesis?",
+  "qHi": "हरे पौधे प्रकाश संश्लेषण के लिए वायुमंडल से मुख्य रूप से कौन सी गैस सोखते हैं?",
+  "optsEn": [
+   "Oxygen",
+   "Carbon dioxide",
+   "Nitrogen",
+   "Hydrogen"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "कार्बन डाइऑक्साइड",
+   "नाइट्रोजन",
+   "हाइड्रोजन"
+  ],
+  "correct": 1,
+  "explainEn": "Plants absorb carbon dioxide and release oxygen during the process of photosynthesis.",
+  "sourceHint": "NCERT Science Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:25:23Z"
+ },
+ {
+  "id": "q_21213b1fdc2152b2",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which planet in our solar system has the most confirmed moons?",
+  "qHi": "हमारे सौर मंडल में किस ग्रह के सबसे अधिक पुष्ट चंद्रमा हैं?",
+  "optsEn": [
+   "Jupiter",
+   "Saturn",
+   "Uranus",
+   "Neptune"
+  ],
+  "optsHi": [
+   "बृहस्पति",
+   "शनि",
+   "यूरेनस",
+   "नेपच्यून"
+  ],
+  "correct": 1,
+  "explainEn": "Saturn holds the record for having the largest number of confirmed orbiting moons in the solar system, surpassing Jupiter.",
+  "sourceHint": "NASA Solar System Exploration",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:26:55Z"
+ },
+ {
+  "id": "q_3a7e5ed397c95ea2",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under which Article of the Constitution of India is the establishment of a Finance Commission mandated every five years?",
+  "qHi": "भारत के संविधान के किस अनुच्छेद के तहत हर पाँच वर्ष में एक वित्त आयोग के गठन का प्रावधान है?",
+  "optsEn": [
+   "Article 263",
+   "Article 280",
+   "Article 315",
+   "Article 324"
+  ],
+  "optsHi": [
+   "अनुच्छेद 263",
+   "अनुच्छेद 280",
+   "अनुच्छेद 315",
+   "अनुच्छेद 324"
+  ],
+  "correct": 1,
+  "explainEn": "Article 280 of the Constitution provides for the constitution of a Finance Commission by the President of India every five years or earlier.",
+  "sourceHint": "Constitution of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:27:55Z"
+ },
+ {
+  "id": "q_c731f30d8bead166",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "The classical dance form Sattriya, recognized by the Sangeet Natak Akademi, originated in which state?",
+  "qHi": "संगीत नाटक अकादमी द्वारा मान्यता प्राप्त शास्त्रीय नृत्य शैली 'सत्रिया' की उत्पत्ति किस राज्य में हुई थी?",
+  "optsEn": [
+   "Manipur",
+   "Assam",
+   "Odisha",
+   "West Bengal"
+  ],
+  "optsHi": [
+   "मणिपुर",
+   "असम",
+   "ओडिशा",
+   "पश्चिम बंगाल"
+  ],
+  "correct": 1,
+  "explainEn": "Sattriya is a major Indian classical dance form that originated in Assam, introduced by the 15th-century saint Srimanta Sankardev.",
+  "sourceHint": "Ministry of Culture, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:27:55Z"
+ },
+ {
+  "id": "q_fd54af6e3fef3406",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Mughal emperor shifted the imperial capital permanently from Agra to Shahjahanabad (Delhi) in 1648?",
+  "qHi": "किस मुगल सम्राट ने 1648 में अपनी शाही राजधानी को आगरा से शाहजहाँबाद (दिल्ली) स्थायी रूप से स्थानांतरित किया था?",
+  "optsEn": [
+   "Akbar",
+   "Jahangir",
+   "Shah Jahan",
+   "Aurangzeb"
+  ],
+  "optsHi": [
+   "अकबर",
+   "जहाँगीर",
+   "शाहजहाँ",
+   "औरंगजेब"
+  ],
+  "correct": 2,
+  "explainEn": "Shah Jahan completed the construction of Shahjahanabad and shifted his court and capital there from Agra in 1648.",
+  "sourceHint": "NCERT History Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:27:55Z"
+ },
+ {
+  "id": "q_a7bdcd9c3d794471",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which biosphere reserve, located at the tri-junction of Kerala, Tamil Nadu, and Karnataka, was the first to be included in the World Network of Biosphere Reserves from India?",
+  "qHi": "केरल, तमिलनाडु और कर्नाटक के त्रिकोणीय जंक्शन पर स्थित कौन सा बायोस्फीयर रिजर्व, भारत से विश्व बायोस्फीयर रिजर्व नेटवर्क में शामिल होने वाला पहला रिजर्व था?",
+  "optsEn": [
+   "Sundarbans Biosphere Reserve",
+   "Nilgiri Biosphere Reserve",
+   "Nanda Devi Biosphere Reserve",
+   "Gulf of Mannar Biosphere Reserve"
+  ],
+  "optsHi": [
+   "सुंदरबन बायोस्फीयर रिजर्व",
+   "नीलगिरी बायोस्फीयर रिजर्व",
+   "नंदा देवी बायोस्फीयर रिजर्व",
+   "मन्नार की खाड़ी बायोस्फीयर रिजर्व"
+  ],
+  "correct": 1,
+  "explainEn": "The Nilgiri Biosphere Reserve was established in 1986 and was India's first biosphere reserve to be designated under UNESCO's Man and the Biosphere Programme.",
+  "sourceHint": "UNESCO Man and the Biosphere Programme",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:27:55Z"
+ },
+ {
+  "id": "q_01e0dd6a6401a6ee",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Who wrote the seminal 19th-century economic critique of British rule in India titled 'Poverty and Un-British Rule in India'?",
+  "qHi": "'पोवर्टी एंड अन-ब्रिटिश रूल इन इंडिया' नामक पुस्तक, जिसमें 19वीं शताब्दी के ब्रिटिश शासन की आर्थिक आलोचना की गई है, किसने लिखी थी?",
+  "optsEn": [
+   "Dadabhai Naoroji",
+   "R. C. Dutt",
+   "Mahadev Govind Ranade",
+   "Gopal Krishna Gokhale"
+  ],
+  "optsHi": [
+   "दादाभाई नौरोजी",
+   "आर. सी. दत्त",
+   "महादेव गोविंद रानाडे",
+   "गोपाल कृष्ण गोखले"
+  ],
+  "correct": 0,
+  "explainEn": "Dadabhai Naoroji authored 'Poverty and Un-British Rule in India', which famously detailed the 'Drain of Wealth' theory.",
+  "sourceHint": "NCERT Modern Indian History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:27:55Z"
+ },
+ {
+  "id": "q_bc342d931bea903d",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In Indian constitutional law, the Ninth Schedule was added to the Constitution by which Amendment Act?",
+  "qHi": "भारतीय संवैधानिक कानून में, संविधान की नौवीं अनुसूची किस संशोधन अधिनियम द्वारा जोड़ी गई थी?",
+  "optsEn": [
+   "First Amendment Act, 1951",
+   "Fourth Amendment Act, 1955",
+   "Seventh Amendment Act, 1956",
+   "Forty-Second Amendment Act, 1976"
+  ],
+  "optsHi": [
+   "पहला संशोधन अधिनियम, 1951",
+   "चौथा संशोधन अधिनियम, 1955",
+   "सातवाँ संशोधन अधिनियम, 1956",
+   "बयालीसवाँ संशोधन अधिनियम, 1976"
+  ],
+  "correct": 0,
+  "explainEn": "The Ninth Schedule was added by the Constitution (First Amendment) Act, 1951 to protect land reform laws from judicial review.",
+  "sourceHint": "Supreme Court of India judgements / Constitution of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-11-30T08:27:55Z"
  }
 ]
