@@ -31610,5 +31610,285 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-11-30T08:28:04Z"
+ },
+ {
+  "id": "q_3cec1ccefbb9e41c",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Who drafted the final version of the Constitution of India as the Chairman of the Drafting Committee?",
+  "qHi": "प्रारूप समिति के अध्यक्ष के रूप में भारत के संविधान के अंतिम संस्करण का मसौदा किसने तैयार किया था?",
+  "optsEn": [
+   "Dr. B. R. Ambedkar",
+   "Mahatma Gandhi",
+   "Jawaharlal Nehru",
+   "Dr. Rajendra Prasad"
+  ],
+  "optsHi": [
+   "डॉ. बी. आर. अम्बेडकर",
+   "महात्मा गांधी",
+   "जवाहरलाल नेहरू",
+   "डॉ. राजेन्द्र प्रसाद"
+  ],
+  "correct": 0,
+  "explainEn": "Dr. B. R. Ambedkar was the Chairman of the Drafting Committee of the Constituent Assembly.",
+  "sourceHint": "NCERT Class 8 Civics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-01T02:06:24Z"
+ },
+ {
+  "id": "q_c0ec869233b7e3cf",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which type of resource is coal, which takes millions of years to form and cannot be easily replaced once consumed?",
+  "qHi": "कोयला किस प्रकार का संसाधन है, जिसके निर्माण में लाखों वर्ष लगते हैं और एक बार उपभोग होने के बाद इसे आसानी से प्रतिस्थापित नहीं किया जा सकता है?",
+  "optsEn": [
+   "Renewable resource",
+   "Non-renewable resource",
+   "Biotic resource",
+   "Ubiquitous resource"
+  ],
+  "optsHi": [
+   "नवीकरणीय संसाधन",
+   "अनवीकरणीय संसाधन",
+   "जैविक संसाधन",
+   "सर्वव्यापी संसाधन"
+  ],
+  "correct": 1,
+  "explainEn": "Coal is a non-renewable resource because its stock gets exhausted with use and cannot be renewed quickly.",
+  "sourceHint": "NCERT Class 8 Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-01T02:06:24Z"
+ },
+ {
+  "id": "q_d411cbff759a831f",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "During which famous movement in 1930 did Mahatma Gandhi march to Dandi to break the salt law?",
+  "qHi": "1930 के किस प्रसिद्ध आंदोलन के दौरान महात्मा गांधी ने नमक कानून तोड़ने के लिए दांडी मार्च किया था?",
+  "optsEn": [
+   "Non-Cooperation Movement",
+   "Quit India Movement",
+   "Civil Disobedience Movement",
+   "Khilafat Movement"
+  ],
+  "optsHi": [
+   "असहयोग आंदोलन",
+   "भारत छोड़ो आंदोलन",
+   "सविनय अवज्ञा आंदोलन",
+   "खिलाफत आंदोलन"
+  ],
+  "correct": 2,
+  "explainEn": "The Dandi March marked the beginning of the Civil Disobedience Movement in 1930.",
+  "sourceHint": "NCERT Class 8 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-01T02:06:24Z"
+ },
+ {
+  "id": "q_55b36c617746f872",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What name is given to the upper tier of the Indian Parliament consisting of the Rajya Sabha and the Lok Sabha along with the President?",
+  "qHi": "राष्ट्रपति के साथ-साथ राज्यसभा और लोकसभा से मिलकर बनने वाले भारतीय संसद के उच्च सदन या निकाय को क्या कहा जाता है?",
+  "optsEn": [
+   "Judiciary",
+   "Executive",
+   "Legislature",
+   "Cabinet"
+  ],
+  "optsHi": [
+   "न्यायपालिका",
+   "कार्यपालिका",
+   "विधायिका",
+   "मंत्रिमंडल"
+  ],
+  "correct": 2,
+  "explainEn": "The Parliament of India is the legislature of the Union, consisting of the President and two houses.",
+  "sourceHint": "NCERT Class 8 Civics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-01T02:06:24Z"
+ },
+ {
+  "id": "q_6b37e05d35e20337",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "During which historical period in India were the administrative units known as 'Parganas' further divided into units called 'Gramas' or villages?",
+  "qHi": "भारत के किस ऐतिहासिक काल में 'परगना' नामक प्रशासनिक इकाइयों को आगे 'ग्राम' या गाँवों नामक इकाइयों में विभाजित किया गया था?",
+  "optsEn": [
+   "Mauryan Empire",
+   "Gupta Empire",
+   "Delhi Sultanate",
+   "Mughal Empire"
+  ],
+  "optsHi": [
+   "मौर्य साम्राज्य",
+   "गुप्त साम्राज्य",
+   "दिल्ली सल्तनत",
+   "मुगल साम्राज्य"
+  ],
+  "correct": 3,
+  "explainEn": "Under the Mughal administration, provinces (Subas) were divided into Sarkars, Sarkars into Parganas, and Parganas into villages (Gramas).",
+  "sourceHint": "NCERT Class 7/8 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-01T02:07:22Z"
+ },
+ {
+  "id": "q_57ce3aa4d32a7f9d",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of the Indian Constitution, which fundamental right guarantees protection against arrest and detention in certain cases?",
+  "qHi": "भारतीय संविधान के संदर्भ में, कौन सा मौलिक अधिकार कुछ मामलों में गिरफ्तारी और हिरासत के खिलाफ संरक्षण की गारंटी देता है?",
+  "optsEn": [
+   "Right to Equality",
+   "Right to Freedom",
+   "Right against Exploitation",
+   "Right to Freedom of Religion"
+  ],
+  "optsHi": [
+   "समानता का अधिकार",
+   "स्वतंत्रता का अधिकार",
+   "शोषण के खिलाफ अधिकार",
+   "धर्म की स्वतंत्रता का अधिकार"
+  ],
+  "correct": 1,
+  "explainEn": "Articles 20 and 22 under the Right to Freedom guarantee protection in respect of conviction for offenses and against arrest in certain cases.",
+  "sourceHint": "NCERT Class 8 Civics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-01T02:07:22Z"
+ },
+ {
+  "id": "q_4e8ba637dea0dce7",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which synthetic fiber is known for its wrinkle resistance, retention of crease, and frequent blending with natural fibers like cotton to form 'Terrycot'?",
+  "qHi": "किस सिंथेटिक फाइबर को सिलवट प्रतिरोध, क्रीज बनाए रखने और 'टेरीकॉट' बनाने के लिए कपास जैसे प्राकृतिक फाइबर के साथ बार-बार मिलाने के लिए जाना जाता है?",
+  "optsEn": [
+   "Nylon",
+   "Rayon",
+   "Polyester",
+   "Acrylic"
+  ],
+  "optsHi": [
+   "नायलॉन",
+   "रेयान",
+   "पॉलिएस्टर",
+   "एक्रिलिक"
+  ],
+  "correct": 2,
+  "explainEn": "Polyester does not get wrinkled easily, remains crisp, and is easily washed, often blended with cotton to make Terrycot.",
+  "sourceHint": "NCERT Class 8 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-01T02:07:22Z"
+ },
+ {
+  "id": "q_f757753370f62c06",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which micro-organism is primarily responsible for the conversion of milk into curd through the production of lactic acid?",
+  "qHi": "लैक्टिक एसिड के उत्पादन के माध्यम से दूध को दही में बदलने के लिए मुख्य रूप से कौन सा सूक्ष्म जीव जिम्मेदार है?",
+  "optsEn": [
+   "Rhizobium",
+   "Lactobacillus",
+   "Penicillium",
+   "Plasmodium"
+  ],
+  "optsHi": [
+   "राइजोबियम",
+   "लैक्टोबैसिलस",
+   "पेनिसिलियम",
+   "प्लाज्मोडियम"
+  ],
+  "correct": 1,
+  "explainEn": "Lactobacillus multiplies in milk and converts it into curd by producing lactic acid.",
+  "sourceHint": "NCERT Class 8 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-01T02:07:22Z"
+ },
+ {
+  "id": "q_6d0d49b9bc0c062c",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which mineral resource is extracted extensively in the Kolar Gold Fields of Karnataka, which has historically been one of the deepest mines in the world?",
+  "qHi": "कर्नाटक के कोलार गोल्ड फील्ड्स में बड़े पैमाने पर कौन सा खनिज संसाधन निकाला जाता है, जो ऐतिहासिक रूप से दुनिया की सबसे गहरी खानों में से एक रही है?",
+  "optsEn": [
+   "Iron ore",
+   "Bauxite",
+   "Manganese",
+   "Gold"
+  ],
+  "optsHi": [
+   "लोह अयस्क",
+   "बॉक्साइट",
+   "मैंगनीज",
+   "सोना"
+  ],
+  "correct": 3,
+  "explainEn": "Kolar in Karnataka is famous for gold deposits and mines.",
+  "sourceHint": "NCERT Class 8 Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-01T02:07:22Z"
+ },
+ {
+  "id": "q_abd1082e9d5aca02",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the process of cell division, what is the term used for a single-celled organism dividing into two equal halves, as seen in Amoeba?",
+  "qHi": "कोशिका विभाजन की प्रक्रिया में, अमीबा में देखे जाने वाले दो समान हिस्सों में विभाजित होने वाले एकल-कोशिका वाले जीव के लिए किस शब्द का उपयोग किया जाता है?",
+  "optsEn": [
+   "Budding",
+   "Binary fission",
+   "Spore formation",
+   "Fragmentation"
+  ],
+  "optsHi": [
+   "मुकुलन",
+   "द्विआधारी विखंडन",
+   "बीजाणु निर्माण",
+   "खंडन"
+  ],
+  "correct": 1,
+  "explainEn": "Amoeba reproduces by binary fission, where the nucleus divides into two, followed by the division of its body.",
+  "sourceHint": "NCERT Class 8 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-01T02:07:22Z"
  }
 ]

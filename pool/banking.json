@@ -46870,5 +46870,229 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-11-30T08:27:28Z"
+ },
+ {
+  "id": "q_772d6820bcaf0767",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following is the maximum limit of digits in a Permanent Account Number (PAN) issued in India?",
+  "qHi": "भारत में जारी किए जाने वाले स्थायी खाता संख्या (PAN) में अंकों और अक्षरों की अधिकतम सीमा कितनी होती है?",
+  "optsEn": [
+   "8",
+   "10",
+   "12",
+   "14"
+  ],
+  "optsHi": [
+   "8",
+   "10",
+   "12",
+   "14"
+  ],
+  "correct": 1,
+  "explainEn": "A PAN is a ten-digit alphanumeric number issued in the form of a laminated card by the Income Tax Department.",
+  "sourceHint": "Income Tax Department of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-01T02:06:14Z"
+ },
+ {
+  "id": "q_7cd10e1986c3fa17",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What type of account is typically opened by salaried individuals who wish to deposit their earnings and withdraw money frequently?",
+  "qHi": "वेतनभोगी व्यक्तियों द्वारा आमतौर पर किस प्रकार का खाता खोला जाता है जो अपनी कमाई जमा करना चाहते हैं और बार-बार पैसे निकालना चाहते हैं?",
+  "optsEn": [
+   "Current Account",
+   "Savings Account",
+   "Fixed Deposit Account",
+   "Recurring Deposit Account"
+  ],
+  "optsHi": [
+   "चालू खाता (करेंट अकाउंट)",
+   "बचत खाता (सेविंग्स अकाउंट)",
+   "सावधि जमा खाता (फिक्स्ड डिपॉजिट अकाउंट)",
+   "आवर्ती जमा खाता (रिकरिंग डिपॉजिट अकाउंट)"
+  ],
+  "correct": 1,
+  "explainEn": "A savings account is designed to help individuals save money while allowing frequent deposits and withdrawals with certain limits.",
+  "sourceHint": "NCERT Business Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-01T02:06:14Z"
+ },
+ {
+  "id": "q_da859f3993b58afb",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the term 'CASA' stand for in the context of commercial banking in India?",
+  "qHi": "भारत में वाणिज्यिक बैंकिंग के संदर्भ में 'CASA' शब्द का क्या अर्थ है?",
+  "optsEn": [
+   "Current Account Savings Account",
+   "Capital Asset and Statutory Assets",
+   "Credit and Savings Allocation",
+   "Core Accounting and Settlement Arrangement"
+  ],
+  "optsHi": [
+   "करंट अकाउंट सेविंग्स अकाउंट",
+   "कैपिटल एसेट एंड स्टेटटोरी एसेट्स",
+   "क्रेडिट एंड सेविंग्स एलोकेशन",
+   "कोर अकाउंटिंग एंड सेटलमेंट अरेंजमेंट"
+  ],
+  "correct": 0,
+  "explainEn": "CASA stands for Current Account Savings Account, which represents the bank deposits in current and savings accounts that typically offer low or zero interest.",
+  "sourceHint": "Indian Institute of Banking and Finance (IIBF) study material",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-01T02:07:10Z"
+ },
+ {
+  "id": "q_2bb4a62a24ba2ba7",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the context of the Indian money market, what is the maximum maturity period of a Treasury Bill (T-Bill)?",
+  "qHi": "भारतीय मुद्रा बाजार के संदर्भ में, ट्रेजरी बिल (टी-बिल) की अधिकतम परिपक्वता अवधि क्या है?",
+  "optsEn": [
+   "91 days",
+   "182 days",
+   "364 days",
+   "730 days"
+  ],
+  "optsHi": [
+   "91 दिन",
+   "182 दिन",
+   "364 दिन",
+   "730 दिन"
+  ],
+  "correct": 2,
+  "explainEn": "Treasury Bills are short-term debt instruments issued by the Government of India presently issued in three tenors: 91 days, 182 days, and 364 days.",
+  "sourceHint": "Reserve Bank of India FAQ on Government Securities",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-01T02:07:10Z"
+ },
+ {
+  "id": "q_1abfe7fa156eef83",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which committee was constituted by the Reserve Bank of India to review the guidelines on Customer Service in Banks?",
+  "qHi": "बैंकों में ग्राहक सेवा पर दिशा-निर्देशों की समीक्षा के लिए भारतीय रिजर्व बैंक द्वारा किस समिति का गठन किया गया था?",
+  "optsEn": [
+   "Narasimham Committee",
+   "Damodaran Committee",
+   "Usha Thorat Committee",
+   "Nachiket Mor Committee"
+  ],
+  "optsHi": [
+   "न नरसिंहम समिति",
+   "दामोदरन समिति",
+   "उषा थोरात समिति",
+   "नचिकेता मोर समिति"
+  ],
+  "correct": 1,
+  "explainEn": "The Committee on Customer Service in Banks (Damodaran Committee) was set up by RBI to look into banking customer service issues.",
+  "sourceHint": "RBI Official Notifications and Reports",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-01T02:07:10Z"
+ },
+ {
+  "id": "q_4c4b7d5dba72e3ec",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the primary objective of introducing the 'Prompt Corrective Action' (PCA) framework by the RBI for commercial banks?",
+  "qHi": "वाणिज्यिक बैंकों के लिए आरबीआई द्वारा 'शीघ्र सुधारात्मक कार्रवाई' (PCA) ढांचा शुरू करने का प्राथमिक उद्देश्य क्या है?",
+  "optsEn": [
+   "To increase rural branch penetration",
+   "To monitor and intervene early in banks facing financial stress",
+   "To facilitate cross-border mergers and acquisitions",
+   "To regulate digital payment gateways"
+  ],
+  "optsHi": [
+   "ग्रामीण शाखा पहुंच बढ़ाना",
+   "वित्तीय तनाव का सामना कर रहे बैंकों की शुरुआती निगरानी और हस्तक्षेप करना",
+   "सीमा पार विलय और अधिग्रहण को सुगम बनाना",
+   "डिजिटल भुगतान गेटवे को विनियमित करना"
+  ],
+  "correct": 1,
+  "explainEn": "The PCA framework enables the RBI to intervene at an early stage to maintain the financial health of banks that breach certain regulatory thresholds like capital, asset quality, and profitability.",
+  "sourceHint": "RBI Master Directions on PCA Framework",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-01T02:07:10Z"
+ },
+ {
+  "id": "q_270798e957a6f679",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does 'S' stand for in the financial acronym 'LEI', which is used for identifying legal entities in financial transactions?",
+  "qHi": "वित्तीय लेनदेन में कानूनी संस्थाओं की पहचान के लिए उपयोग किए जाने वाले वित्तीय संक्षिप्त नाम 'LEI' में 'S' का क्या अर्थ है?",
+  "optsEn": [
+   "System",
+   "Securities",
+   "Settlement",
+   "Society"
+  ],
+  "optsHi": [
+   "सिस्टम",
+   "सिक्योरिटीज",
+   "सेटलमेंट",
+   "सोसाइटी"
+  ],
+  "correct": 0,
+  "explainEn": "LEI stands for Legal Entity Identifier, which is a 20-character alphanumeric code used to uniquely identify parties to financial transactions worldwide.",
+  "sourceHint": "RBI Circulars on Legal Entity Identifier",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-01T02:07:10Z"
+ },
+ {
+  "id": "q_acd51df545479958",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following acts governs the establishment and operations of Regional Rural Banks (RRBs) in India?",
+  "qHi": "भारत में क्षेत्रीय ग्रामीण बैंकों (RRBs) की स्थापना and संचालन को निम्नलिखित में से कौन सा अधिनियम नियंत्रित करता है?",
+  "optsEn": [
+   "Banking Regulation Act, 1949",
+   "Reserve Bank of India Act, 1934",
+   "Regional Rural Banks Act, 1976",
+   "Negotiable Instruments Act, 1881"
+  ],
+  "optsHi": [
+   "बैंकिंग विनियमन अधिनियम, 1949",
+   "भारतीय रिजर्व बैंक अधिनियम, 1934",
+   "क्षेत्रीय ग्रामीण बैंक अधिनियम, 1976",
+   "परक्राम्य लिखित अधिनियम, 1881"
+  ],
+  "correct": 2,
+  "explainEn": "Regional Rural Banks are established under the Regional Rural Banks Act, 1976 to provide sufficient banking and credit facilities for agriculture and rural sectors.",
+  "sourceHint": "NABARD and RBI statutory guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-01T02:07:10Z"
  }
 ]
