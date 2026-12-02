@@ -36762,5 +36762,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-01T02:07:17Z"
+ },
+ {
+  "id": "q_6f730792fc365d97",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of these is a Rabi crop in India?",
+  "qHi": "इनमें से कौन सी भारत में रबी की फसल है?",
+  "optsEn": [
+   "Wheat",
+   "Rice",
+   "Cotton",
+   "Maize"
+  ],
+  "optsHi": [
+   "गेहूं",
+   "चावल",
+   "कपास",
+   "मक्का"
+  ],
+  "correct": 0,
+  "explainEn": "Wheat is sown in winter and harvested in spring, making it a Rabi crop.",
+  "sourceHint": "NCERT Class 5 Social Studies / EVS",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-02T02:33:32Z"
+ },
+ {
+  "id": "q_761463bf5e2483ff",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which sense organ helps humans detect different tastes such as sweet, sour, salty, and bitter?",
+  "qHi": "कौन सा ज्ञानेंद्रिय मनुष्यों को मीठा, खट्टा, नमकीन और कड़वा जैसे विभिन्न स्वादों का पता लगाने में मदद करता है?",
+  "optsEn": [
+   "Nose",
+   "Skin",
+   "Tongue",
+   "Ear"
+  ],
+  "optsHi": [
+   "नाक",
+   "त्वचा",
+   "जीभ",
+   "कान"
+  ],
+  "correct": 2,
+  "explainEn": "The tongue has taste buds that help in identifying various tastes.",
+  "sourceHint": "NCERT Class 5 EVS",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-02T02:34:28Z"
  }
 ]

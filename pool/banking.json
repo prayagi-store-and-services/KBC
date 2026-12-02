@@ -47094,5 +47094,285 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-01T02:07:10Z"
+ },
+ {
+  "id": "q_238580c3bf017a1e",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the primary function of the central bank of a country?",
+  "qHi": "किसी देश के केंद्रीय बैंक का मुख्य कार्य क्या है?",
+  "optsEn": [
+   "Regulating the monetary policy and currency issuance",
+   "Providing retail loans to individual farmers",
+   "Selling insurance policies to corporate clients",
+   "Maintaining commercial savings accounts for the public"
+  ],
+  "optsHi": [
+   "मौद्रिक नीति और मुद्रा जारी करने का विनियमन करना",
+   "व्यक्तिगत किसानों को खुदरा ऋण प्रदान करना",
+   "कॉर्पोरेट ग्राहकों को बीमा पॉलिसी बेचना",
+   "जनता के लिए वाणिज्यिक बचत खाते बनाए रखना"
+  ],
+  "correct": 0,
+  "explainEn": "A central bank, such as the Reserve Bank of India, is responsible for managing a nation's currency, money supply, and interest rates.",
+  "sourceHint": "Reserve Bank of India Act",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-02T02:33:25Z"
+ },
+ {
+  "id": "q_b7f75b9244a59a87",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which term describes the interest rate at which the central bank lends short-term funds to commercial banks?",
+  "qHi": "उस ब्याज दर को क्या कहते हैं जिस पर केंद्रीय बैंक वाणिज्यिक बैंकों को अल्पकालिक धन उधार देता है?",
+  "optsEn": [
+   "Repo Rate",
+   "Savings Deposit Rate",
+   "Prime Lending Rate",
+   "Fixed Deposit Rate"
+  ],
+  "optsHi": [
+   "रेपो दर",
+   "बचत जमा दर",
+   "प्रधान ऋण दर",
+   "सावधि जमा दर"
+  ],
+  "correct": 0,
+  "explainEn": "Repo rate is the rate at which the central bank of a country lends money to commercial banks in the event of any shortfall of funds.",
+  "sourceHint": "RBI Glossary of Banking Terms",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-02T02:33:25Z"
+ },
+ {
+  "id": "q_7df37696deddc7a3",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which financial instrument is used to transfer funds instantly between bank accounts 24/7 in India?",
+  "qHi": "भारत में बैंक खातों के बीच 24/7 तुरंत धन हस्तांतरित करने के लिए किस वित्तीय साधन का उपयोग किया जाता है?",
+  "optsEn": [
+   "Immediate Payment Service",
+   "National Savings Certificate",
+   "Treasury Bill",
+   "Letter of Credit"
+  ],
+  "optsHi": [
+   "इमीडिएट पेमेंट सर्विस",
+   "राष्ट्रीय बचत प्रमाण पत्र",
+   "राजकोषीय विपत्र",
+   "साख पत्र"
+  ],
+  "correct": 0,
+  "explainEn": "IMPS provides robust and real-time fund transfer which is accessible at all times through various channels like mobile banking.",
+  "sourceHint": "NPCI Guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-02T02:33:25Z"
+ },
+ {
+  "id": "q_8aa956c239e652c8",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, a cheque is valid for payment for how many months from its date of issuance by default?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत, एक चेक अपने जारी होने की तारीख से कितने महीनों तक भुगतान के लिए वैध होता है?",
+  "optsEn": [
+   "One month",
+   "Three months",
+   "Six months",
+   "Twelve months"
+  ],
+  "optsHi": [
+   "एक महीना",
+   "तीन महीने",
+   "छह महीने",
+   "बारह महीने"
+  ],
+  "correct": 1,
+  "explainEn": "The Reserve Bank of India directed that the validity period of cheques, demand drafts, pay orders, and banker's cheques was reduced from 6 months to 3 months from the date of issuance.",
+  "sourceHint": "RBI Circulars and Negotiable Instruments Act",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-02T02:34:21Z"
+ },
+ {
+  "id": "q_468e58e7ed1c4a80",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does 'S' stand for in the acronym 'SFGB' in the context of Indian banking?",
+  "qHi": "भारतीय बैंकिंग के संदर्भ में संक्षिप्त नाम 'SFGB' में 'S' का क्या अर्थ है?",
+  "optsEn": [
+   "Scheduled",
+   "Small",
+   "State",
+   "Standard"
+  ],
+  "optsHi": [
+   "अनुसूचित",
+   "लघु (स्मॉल)",
+   "राज्य",
+   "मानक"
+  ],
+  "correct": 1,
+  "explainEn": "SFGB refers to Small Finance Gold Bank or Small Finance Bank categories introduced to undertake basic banking activities to unserved and underserved sections. Specifically, SFB stands for Small Finance Bank.",
+  "sourceHint": "RBI Guidelines on Small Finance Banks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-02T02:34:21Z"
+ },
+ {
+  "id": "q_4880755300292090",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the context of banking loans, what does 'NPA' stand for?",
+  "qHi": "बैंकिंग ऋण के संदर्भ में, 'NPA' का क्या अर्थ है?",
+  "optsEn": [
+   "Net Performing Asset",
+   "Non-Performing Asset",
+   "Nationalized Payment Authority",
+   "Non-Productive Account"
+  ],
+  "optsHi": [
+   "नेट परफॉर्मिंग एसेट",
+   "नॉन-परफॉर्मिंग एसेट",
+   "नेशनलाइज्ड पेमेंट अथॉरिटी",
+   "नॉन-प्रोडक्टिव अकाउंट"
+  ],
+  "correct": 1,
+  "explainEn": "NPA stands for Non-Performing Asset, which is a loan or advance for which the principal or interest payment remained overdue for a period of 90 days.",
+  "sourceHint": "RBI Master Circular on Prudential Norms",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-02T02:34:21Z"
+ },
+ {
+  "id": "q_c2b3220ab69ff8aa",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Prompt Corrective Action (PCA) framework for commercial banks, which parameter is NOT officially evaluated by the Reserve Bank of India?",
+  "qHi": "वाणिज्यिक बैंकों के लिए त्वरित सुधारात्मक कार्रवाई (PCA) ढांचे के तहत, किस पैरामीटर का मूल्यांकन आधिकारिक तौर पर भारतीय रिजर्व बैंक द्वारा नहीं किया जाता है?",
+  "optsEn": [
+   "Capital to Risk-weighted Assets Ratio",
+   "Net Non-Performing Assets Ratio",
+   "Return on Assets",
+   "Cost-to-Income Ratio"
+  ],
+  "optsHi": [
+   "पूंजी से जोखिम-भारित संपत्ति अनुपात",
+   "शुद्ध गैर-निष्पादित परिसंपत्ति अनुपात",
+   "अमरीकी संपत्ति पर रिटर्न",
+   "लागत-से-आय अनुपात"
+  ],
+  "correct": 3,
+  "explainEn": "The PCA framework evaluates CRAR, Net NPA, Tier 1 Leverage ratio, and Return on Assets (RoA). Cost-to-income ratio is not a PCA trigger parameter.",
+  "sourceHint": "RBI PCA Framework Guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-02T02:35:20Z"
+ },
+ {
+  "id": "q_88bd1463eacc86ec",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of treasury operations, what does the financial acronym 'SOFR', which replaced LIBOR in many jurisdictions, stand for?",
+  "qHi": "ट्रेजरी संचालन के संदर्भ में, वित्तीय संक्षिप्त नाम 'SOFR', जिसने कई न्यायक्षेत्रों में LIBOR की जगह ली है, का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Secured Overnight Financing Rate",
+   "Systemic Overseas Foreign Rate",
+   "Standardized Overnight Floating Return",
+   "State-owned Foreign Reserve"
+  ],
+  "optsHi": [
+   "सिक्योर्ड ओवरनाइट फाइनेंसिंग रेट",
+   "सिस्टमिक ओवरसीज फॉरेन रेट",
+   "स्टैंडर्डाइज्ड ओवरनाइट फ्लोटिंग रिटर्न",
+   "स्टेट-ओन्ड फॉरेन रिजर्व"
+  ],
+  "correct": 0,
+  "explainEn": "SOFR stands for Secured Overnight Financing Rate, published by the Federal Reserve Bank of New York.",
+  "sourceHint": "Financial Stability Board / RBI Reports",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-02T02:35:20Z"
+ },
+ {
+  "id": "q_043a8b7c7c3345cf",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which institution in India acts as the principal regulator for Micro Finance Institutions (MFIs) that are registered as Non-Banking Financial Companies (NBFC-MFIs)?",
+  "qHi": "भारत में कौन सी संस्था गैर-बैंकिंग वित्तीय कंपनियों (NBFC-MFIs) के रूप में पंजीकृत सूक्ष्म वित्त संस्थानों (MFIs) के लिए मुख्य नियामक के रूप में कार्य करती है?",
+  "optsEn": [
+   "NABARD",
+   "SIDBI",
+   "Reserve Bank of India",
+   "Ministry of Finance"
+  ],
+  "optsHi": [
+   "नाबार्ड",
+   "सिडबी",
+   "भारतीय रिजर्व बैंक",
+   "वित्त मंत्रालय"
+  ],
+  "correct": 2,
+  "explainEn": "RBI regulates all NBFCs, including NBFC-MFIs, under the provisions of the Reserve Bank of India Act, 1934.",
+  "sourceHint": "RBI Notification on Regulatory Framework for MFIs",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-02T02:35:20Z"
+ },
+ {
+  "id": "q_d41b630a46e5316a",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Basel III norms, what minimum level of Capital Conservation Buffer (CCB) must be maintained by Indian scheduled commercial banks as common equity?",
+  "qHi": "बेसल III मानदंडों के तहत, भारतीय अनुसूचित वाणिज्यिक बैंकों को सामान्य इक्विटी के रूप में पूंजी संरक्षण बफर (CCB) का न्यूनतम स्तर कितना बनाए रखना चाहिए?",
+  "optsEn": [
+   "1.00 percent",
+   "1.875 percent",
+   "2.50 percent",
+   "3.00 percent"
+  ],
+  "optsHi": [
+   "1.00 प्रतिशत",
+   "1.875 प्रतिशत",
+   "2.50 प्रतिशत",
+   "3.00 प्रतिशत"
+  ],
+  "correct": 2,
+  "explainEn": "Basel III capital regulations require banks to maintain a Capital Conservation Buffer of 2.5% in the form of Common Equity Tier 1 capital.",
+  "sourceHint": "RBI Basel III Guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-02T02:35:20Z"
  }
 ]

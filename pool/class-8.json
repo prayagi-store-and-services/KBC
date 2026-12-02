@@ -31890,5 +31890,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-01T02:07:22Z"
+ },
+ {
+  "id": "q_8f52e2b0a7a51ff3",
+  "group": "class-8",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following metals is in liquid state at room temperature?",
+  "qHi": "निम्नलिखित में से कौन सा धातु कमरे के तापमान पर तरल अवस्था में होता है?",
+  "optsEn": [
+   "Iron",
+   "Mercury",
+   "Copper",
+   "Aluminium"
+  ],
+  "optsHi": [
+   "लोहा",
+   "पारा",
+   "तांबा",
+   "एल्युमीनियम"
+  ],
+  "correct": 1,
+  "explainEn": "Mercury is the only common metal that is liquid at standard room temperature and pressure.",
+  "sourceHint": "NCERT Class 8 Science, Chapter 4",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-02T02:33:36Z"
+ },
+ {
+  "id": "q_b62bbfaf86e12f47",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the context of the Indian Parliament, what does the term 'Lok Sabha' stand for?",
+  "qHi": "भारतीय संसद के संदर्भ में, 'लोक सभा' शब्द का क्या अर्थ है?",
+  "optsEn": [
+   "Council of States",
+   "House of the People",
+   "Supreme Court",
+   "Cabinet of Ministers"
+  ],
+  "optsHi": [
+   "राज्य सभा",
+   "लोगों की सभा (जनता का सदन)",
+   "उच्चतम न्यायालय",
+   "मंत्रिपरिषद"
+  ],
+  "correct": 1,
+  "explainEn": "Lok Sabha translates to the House of the People, which is the lower house of the Parliament of India.",
+  "sourceHint": "NCERT Class 8 Civics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-02T02:34:32Z"
  }
 ]

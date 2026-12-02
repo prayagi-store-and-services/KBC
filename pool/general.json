@@ -26514,5 +26514,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-11-30T08:27:55Z"
+ },
+ {
+  "id": "q_0fcc3e06a2497ebb",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which biogeographic zone in India is famously known as the home of the one-horned rhinoceros?",
+  "qHi": "भारत का कौन सा जैव-भौगोलिक क्षेत्र एक सींग वाले गैंडे का घर के रूप में प्रसिद्ध है?",
+  "optsEn": [
+   "Western Ghats",
+   "Brahmaputra Valley",
+   "Sundarbans Delta",
+   "Deccan Plateau"
+  ],
+  "optsHi": [
+   "पश्चिमी घाट",
+   "ब्रह्मपुत्र घाटी",
+   "सुंदरबन डेल्टा",
+   "दक्कन का पठार"
+  ],
+  "correct": 1,
+  "explainEn": "The Brahmaputra Valley, particularly Kaziranga National Park in Assam, is renowned for hosting the largest population of the Indian rhinoceros.",
+  "sourceHint": "Wildlife Institute of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-02T02:35:24Z"
+ },
+ {
+  "id": "q_831612c8eb31c965",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Indian classical dance form originates from the state of Kerala and is known for elaborate face makeup and vibrant costumes?",
+  "qHi": "भारत की कौन सी शास्त्रीय नृत्य शैली केरल राज्य से उत्पन्न हुई है और अपने विस्तृत चेहरे के मेकअप तथा जीवंत वेशभूषा के लिए जानी जाती है?",
+  "optsEn": [
+   "Kathakali",
+   "Bharatanatyam",
+   "Kuchipudi",
+   "Manipuri"
+  ],
+  "optsHi": [
+   "कथकली",
+   "भरतनाट्यम",
+   "कुचिपुड़ी",
+   "मणिपुरी"
+  ],
+  "correct": 0,
+  "explainEn": "Kathakali is a major form of classical Indian dance that originated in Kerala, distinguished by its colorful makeup, costumes, and face masks.",
+  "sourceHint": "Ministry of Culture, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-02T02:35:24Z"
+ },
+ {
+  "id": "q_35799cfb1c7cc5f6",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary chemical compound found in natural mica, which is abundantly mined in the states of Jharkhand and Andhra Pradesh?",
+  "qHi": "प्राकृतिक अभ्रक (माइका) में पाया जाने वाला प्रमुख रासायनिक यौगिक कौन सा है, जिसका झारखंड और आंध्र प्रदेश राज्यों में प्रचुर मात्रा में खनन किया जाता है?",
+  "optsEn": [
+   "Calcium Carbonate",
+   "Potassium Aluminum Silicate",
+   "Sodium Chloride",
+   "Magnesium Sulfate"
+  ],
+  "optsHi": [
+   "कैल्शियम कार्बोनेट",
+   "पोटेशियम एल्युमिनियम सिलिकेट",
+   "सोडियम क्लोराइड",
+   "मैग्नीशियम सल्फेट"
+  ],
+  "correct": 1,
+  "explainEn": "Mica is a collection of silicate minerals, with muscovite being the most common, chemically classified as potassium aluminum silicate.",
+  "sourceHint": "Geological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-02T02:35:24Z"
+ },
+ {
+  "id": "q_0df75b82ad5f8838",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which astronomer and mathematician of the Gupta Empire wrote the Aryabhatiya?",
+  "qHi": "गुप्त साम्राज्य के किस खगोलविद् और गणितज्ञ ने 'आर्यभटीय' की रचना की थी?",
+  "optsEn": [
+   "Varahamihira",
+   "Brahmagupta",
+   "Aryabhata",
+   "Bhaskara I"
+  ],
+  "optsHi": [
+   "वराहमिहिर",
+   "ब्रह्मगुप्त",
+   "आर्यभट्ट",
+   "भास्कर प्रथम"
+  ],
+  "correct": 2,
+  "explainEn": "Aryabhata was the classical age mathematician and astronomer who wrote the Aryabhatiya in the 5th century CE.",
+  "sourceHint": "NCERT History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-02T02:35:24Z"
+ },
+ {
+  "id": "q_55b5cd29d80e2b7a",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Constitution of India, which body is responsible for conducting elections to Panchayats and Municipalities in each state?",
+  "qHi": "भारत के संविधान के तहत, प्रत्येक राज्य में पंचायतों और नगर पालिकाओं के चुनाव कराने के लिए कौन सा निकाय जिम्मेदार है?",
+  "optsEn": [
+   "Election Commission of India",
+   "State Election Commission",
+   "Union Public Service Commission",
+   "Ministry of Panchayati Raj"
+  ],
+  "optsHi": [
+   "भारत का चुनाव आयोग",
+   "राज्य चुनाव आयोग",
+   "संघ लोक सेवा आयोग",
+   "पंचायती राज मंत्रालय"
+  ],
+  "correct": 1,
+  "explainEn": "Article 243K and 243ZA of the Constitution mandate the establishment of a State Election Commission for local body elections.",
+  "sourceHint": "Constitution of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-02T02:35:24Z"
  }
 ]
