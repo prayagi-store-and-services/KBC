@@ -36818,5 +36818,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-02T02:34:28Z"
+ },
+ {
+  "id": "q_312a629eb687e25b",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which traditional Indian stepwell is built to store rainwater and provide relief from heat?",
+  "qHi": "वर्षा के जल को संचित करने और गर्मी से राहत पाने के लिए कौन सी पारंपरिक भारतीय सीढ़ीदार कुआँ संरचना बनाई जाती है?",
+  "optsEn": [
+   "Baoli",
+   "Igloo",
+   "Tent",
+   "Stilt house"
+  ],
+  "optsHi": [
+   "बावली",
+   "इग्लू",
+   "तंबू",
+   "बांस का घर"
+  ],
+  "correct": 0,
+  "explainEn": "Baolis or stepwells were historically built in dry regions of India for water storage.",
+  "sourceHint": "NCERT Class 5 EVS Chapter - A Shelter so High / When the Earth Shook context",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:25:25Z"
+ },
+ {
+  "id": "q_014385e355939d04",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which historical monument in Agra was built by Emperor Shah Jahan on the banks of the Yamuna River?",
+  "qHi": "आगरा में यमुना नदी के तट पर सम्राट शाहजहाँ द्वारा कौन सा ऐतिहासिक स्मारक बनवाया गया था?",
+  "optsEn": [
+   "Red Fort",
+   "Qutub Minar",
+   "Taj Mahal",
+   "Hawa Mahal"
+  ],
+  "optsHi": [
+   "लाल किला",
+   "कुतुब मीनार",
+   "ताजमहल",
+   "हवा महल"
+  ],
+  "correct": 2,
+  "explainEn": "The Taj Mahal was commissioned by Shah Jahan in Agra on the Yamuna riverbank.",
+  "sourceHint": "NCERT Social Science / History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:25:25Z"
  }
 ]

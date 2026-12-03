@@ -47374,5 +47374,285 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-02T02:35:20Z"
+ },
+ {
+  "id": "q_84c77af1679d9f9a",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which organization regulates the banking sector in India?",
+  "qHi": "भारत में बैंकिंग क्षेत्र को कौन सा संगठन नियंत्रित करता है?",
+  "optsEn": [
+   "Ministry of Finance",
+   "Reserve Bank of India",
+   "State Bank of India",
+   "Securities and Exchange Board of India"
+  ],
+  "optsHi": [
+   "Ministry of Finance",
+   "Reserve Bank of India",
+   "State Bank of India",
+   "Securities and Exchange Board of India"
+  ],
+  "correct": 1,
+  "explainEn": "The Reserve Bank of India (RBI) is India's central bank and regulatory body responsible for regulation of the Indian banking system.",
+  "sourceHint": "RBI Act 1934",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:24:45Z"
+ },
+ {
+  "id": "q_c784f6a6c7d76fdf",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following is a type of deposit account where money can be deposited any number of times a day?",
+  "qHi": "निम्नलिखित में से किस प्रकार के जमा खाते में दिन में कितनी भी बार पैसे जमा किए जा सकते हैं?",
+  "optsEn": [
+   "Fixed Deposit Account",
+   "Recurring Deposit Account",
+   "Current Account",
+   "Public Provident Fund Account"
+  ],
+  "optsHi": [
+   "Fixed Deposit Account",
+   "Recurring Deposit Account",
+   "Current Account",
+   "Public Provident Fund Account"
+  ],
+  "correct": 2,
+  "explainEn": "Current accounts are designed for business purposes and allow unrestricted deposits and withdrawals.",
+  "sourceHint": "Indian Institute of Banking and Finance",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:24:45Z"
+ },
+ {
+  "id": "q_f12ec58c79720736",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the maximum limit of digits in a Permanent Account Number (PAN) in India?",
+  "qHi": "भारत में स्थायी खाता संख्या (PAN) में अंकों की अधिकतम संख्या कितनी होती है?",
+  "optsEn": [
+   "8",
+   "10",
+   "12",
+   "14"
+  ],
+  "optsHi": [
+   "8",
+   "10",
+   "12",
+   "14"
+  ],
+  "correct": 1,
+  "explainEn": "PAN is a ten-character alphanumeric identifier issued in the form of a laminated card by the Income Tax Department.",
+  "sourceHint": "Income Tax Department of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:24:45Z"
+ },
+ {
+  "id": "q_c89a99b8e726b13d",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which entity issues currency notes in India under the guidance of the Central Government?",
+  "qHi": "केंद्र सरकार के मार्गदर्शन में भारत में मुद्रा नोट कौन जारी करता है?",
+  "optsEn": [
+   "State Bank of India",
+   "Ministry of Finance",
+   "Reserve Bank of India",
+   "Comptroller and Auditor General"
+  ],
+  "optsHi": [
+   "State Bank of India",
+   "Ministry of Finance",
+   "Reserve Bank of India",
+   "Comptroller and Auditor General"
+  ],
+  "correct": 2,
+  "explainEn": "Under Section 22 of the Reserve Bank of India Act, RBI has the sole right to issue bank notes in India.",
+  "sourceHint": "Reserve Bank of India Act",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:24:45Z"
+ },
+ {
+  "id": "q_1c46217f5a33acfd",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does 'C' stand for in the banking term 'KYC'?",
+  "qHi": "बैंकिंग शब्द 'KYC' में 'C' का क्या अर्थ है?",
+  "optsEn": [
+   "Customer",
+   "Credit",
+   "Capital",
+   "Currency"
+  ],
+  "optsHi": [
+   "Customer",
+   "Credit",
+   "Capital",
+   "Currency"
+  ],
+  "correct": 0,
+  "explainEn": "KYC stands for Know Your Customer, which is a mandatory process by financial institutions to verify the identity of their clients.",
+  "sourceHint": "RBI KYC Guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:24:45Z"
+ },
+ {
+  "id": "q_1a1f604ce57fe0ee",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following acts established the Reserve Bank of India?",
+  "qHi": "निम्नलिखित में से किस अधिनियम ने भारतीय रिजर्व बैंक की स्थापना की?",
+  "optsEn": [
+   "Reserve Bank of India Act, 1934",
+   "Banking Regulation Act, 1949",
+   "Imperial Bank of India Act, 1920",
+   "Companies Act, 2013"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक अधिनियम, 1934",
+   "बैंकिंग विनियमन अधिनियम, 1949",
+   "इंपीरियल बैंक ऑफ इंडिया अधिनियम, 1920",
+   "कंपनियां अधिनियम, 2013"
+  ],
+  "correct": 0,
+  "explainEn": "The Reserve Bank of India was established under the Reserve Bank of India Act, 1934, acting on the recommendations of the Hilton Young Commission.",
+  "sourceHint": "RBI official website and history section",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:25:17Z"
+ },
+ {
+  "id": "q_6f09655720b9f5db",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the letter 'L' stand for in the Liquidity Adjustment Facility (LAF) used by the central bank?",
+  "qHi": "केंद्रीय बैंक द्वारा उपयोग किए जाने वाले तरलता समायोजन सुविधा (LAF) में अक्षर 'L' का क्या अर्थ है?",
+  "optsEn": [
+   "Liability",
+   "Liquidity",
+   "Leverage",
+   "Ledger"
+  ],
+  "optsHi": [
+   "दायित्व",
+   "तरलता",
+   "उत्قोलन",
+   "बहीखाता"
+  ],
+  "correct": 1,
+  "explainEn": "LAF stands for Liquidity Adjustment Facility, which is a monetary policy tool used by the RBI.",
+  "sourceHint": "RBI Glossary",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:25:17Z"
+ },
+ {
+  "id": "q_cda041596809bcb6",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the primary objective of monetary policy framework implemented by the Reserve Bank of India?",
+  "qHi": "भारतीय रिजर्व बैंक द्वारा कार्यान्वित मौद्रिक नीति फ्रेमवर्क का प्राथमिक उद्देश्य क्या है?",
+  "optsEn": [
+   "Maintaining price stability while keeping in mind growth",
+   "Direct taxation collection",
+   "Fixing minimum support prices for crops",
+   "Managing foreign direct investment approvals"
+  ],
+  "optsHi": [
+   "विकास को ध्यान में रखते हुए मूल्य स्थिरता बनाए रखना",
+   "प्रत्यक्ष कर संग्रह",
+   "फसलों के लिए न्यूनतम समर्थन मूल्य तय करना",
+   "प्रत्यक्ष विदेशी निवेश स्वीकृतियों का प्रबंधन करना"
+  ],
+  "correct": 0,
+  "explainEn": "The primary objective of the monetary policy is to maintain price stability while keeping in mind the objective of growth, as mandated by the RBI Act.",
+  "sourceHint": "RBI Monetary Policy Report",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:25:17Z"
+ },
+ {
+  "id": "q_5fae0508815dc21e",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which specialized financial institution in India is mandated to provide credit for promotion of agriculture and rural development?",
+  "qHi": "भारत में किस विशिष्ट वित्तीय संस्थान को कृषि और ग्रामीण विकास को बढ़ावा देने के लिए ऋण प्रदान करने का आदेश दिया गया है?",
+  "optsEn": [
+   "SIDBI",
+   "NABARD",
+   "EXIM Bank",
+   "NHB"
+  ],
+  "optsHi": [
+   "सिडबी",
+   "नाबार्ड",
+   "एक्ज़िम बैंक",
+   "एनएचबी"
+  ],
+  "correct": 1,
+  "explainEn": "NABARD (National Bank for Agriculture and Rural Development) was established for providing credit for agriculture and rural development.",
+  "sourceHint": "NABARD Act, 1981",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:25:17Z"
+ },
+ {
+  "id": "q_6937a41ddfc55d44",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following terms refers to the rate at which the central bank lends short-term funds to commercial banks against government securities?",
+  "qHi": "निम्नलिखित में से कौन सा शब्द उस दर को संदर्भित करता है जिस पर केंद्रीय बैंक सरकारी प्रतिभूतियों के मुकाबले वाणिज्यिक बैंकों को अल्पकालिक धन उधार देता है?",
+  "optsEn": [
+   "Cash Reserve Ratio",
+   "Repo Rate",
+   "Reverse Repo Rate",
+   "Statutory Liquidity Ratio"
+  ],
+  "optsHi": [
+   "नकद आरक्षित अनुपात",
+   "रेपो दर",
+   "रिवर्स रेपो दर",
+   "वैधानिक तरलता अनुपात"
+  ],
+  "correct": 1,
+  "explainEn": "Repo Rate is the rate at which the RBI lends short-term money to banks against securities.",
+  "sourceHint": "RBI Monetary Policy Glossary",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:25:17Z"
  }
 ]

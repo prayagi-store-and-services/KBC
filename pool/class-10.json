@@ -37294,5 +37294,313 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-02T02:34:37Z"
+ },
+ {
+  "id": "q_bf53aaad0fad9e0f",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Who elects the members of the Rajya Sabha in India?",
+  "qHi": "भारत में राज्यसभा के सदस्यों का चुनाव कौन करता है?",
+  "optsEn": [
+   "The citizens of India directly",
+   "Elected members of the State Legislative Assemblies",
+   "The Prime Minister and the Cabinet",
+   "Members of the Lok Sabha only"
+  ],
+  "optsHi": [
+   "भारत के नागरिक सीधे",
+   "राज्य विधानसभाओं के निर्वाचित सदस्य",
+   "प्रधान मंत्री और मंत्रिमंडल",
+   "केवल लोकसभा के सदस्य"
+  ],
+  "correct": 1,
+  "explainEn": "The members of the Rajya Sabha are elected by the elected members of the Legislative Assemblies of various states.",
+  "sourceHint": "NCERT Class 10 Political Science (Democratic Politics II), Chapter 5: Popular Struggles and Movements / Parliament working",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:24:09Z"
+ },
+ {
+  "id": "q_dacf9a719cda43cf",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In which part of the human digestive system is digested food finally absorbed into the blood?",
+  "qHi": "मानव पाचन तंत्र के किस भाग में पच हुआ भोजन अंततः रक्त में अवशोषित होता है?",
+  "optsEn": [
+   "Stomach",
+   "Small intestine",
+   "Large intestine",
+   "Oesophagus"
+  ],
+  "optsHi": [
+   "आमाशय",
+   "छोटी आंत",
+   "बड़ी आंत",
+   "ग्रास नली"
+  ],
+  "correct": 1,
+  "explainEn": "The inner surface of the small intestine has numerous finger-like projections called villi, which absorb the digested food into the blood stream.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 6",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:24:59Z"
+ },
+ {
+  "id": "q_d99fb7fc0045aaaf",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the phenomenon of the splitting of white light into its component colors when passing through a glass prism called?",
+  "qHi": "कांच के प्रिज्म से गुजरने पर श्वेत प्रकाश का अपने अवयव रंगों में विभाजित होने की परिघटना क्या कहलाती है?",
+  "optsEn": [
+   "Refraction",
+   "Reflection",
+   "Dispersion",
+   "Scattering"
+  ],
+  "optsHi": [
+   "अपवर्तन",
+   "परावर्तन",
+   "विक्षेपण",
+   "प्रकीर्णन"
+  ],
+  "correct": 2,
+  "explainEn": "The splitting of white light into its seven constituent colors by a glass prism is known as dispersion of light.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 11",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:24:59Z"
+ },
+ {
+  "id": "q_2445c2a1b91efdf5",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which historical event led to the 1922 suspension of the Non-Cooperation Movement by Mahatma Gandhi?",
+  "qHi": "किस ऐतिहासिक घटना के कारण महात्मा गांधी ने 1922 में असहयोग आंदोलन को स्थगित कर दिया था?",
+  "optsEn": [
+   "Jallianwala Bagh massacre",
+   "Chauri Chaura incident",
+   "Rowlatt Act protest",
+   "Dandi March"
+  ],
+  "optsHi": [
+   "जलियांवाला बाग हत्याकांड",
+   "चौरी चौरा कांड",
+   "रॉलेट एक्ट विरोध",
+   "दांडी मार्च"
+  ],
+  "correct": 1,
+  "explainEn": "Following a violent incident at a police station in Chauri Chaura where several policemen were killed, Mahatma Gandhi called off the Non-Cooperation Movement in February 1922.",
+  "sourceHint": "NCERT Class 10 History, Chapter 3",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:24:59Z"
+ },
+ {
+  "id": "q_72918e99b36db642",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which soil type, formed due to intense leaching in tropical and subtropical regions with heavy rainfall, is generally acidic and low in plant nutrients?",
+  "qHi": "भारी वर्षा वाले उष्णकटिबंधीय और उपोष्णकटिबंधीय क्षेत्रों में तीव्र निक्षालन के कारण बनने वाली कौन सी मिट्टी सामान्यतः अम्लीय और पादप पोषक तत्वों में कम होती है?",
+  "optsEn": [
+   "Alluvial soil",
+   "Black soil",
+   "Laterite soil",
+   "Arid soil"
+  ],
+  "optsHi": [
+   "जलोढ़ मृदा",
+   "काली मृदा",
+   "लैटेराइट मृदा",
+   "मरुस्थलीय मृदा"
+  ],
+  "correct": 2,
+  "explainEn": "Laterite soil develops in areas with high temperature and heavy rainfall, resulting in heavy leaching which washes away nutrients, making it acidic.",
+  "sourceHint": "NCERT Class 10 Geography, Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:24:59Z"
+ },
+ {
+  "id": "q_3d5a72eb8f80f7bf",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which chemical compound is the primary constituent of the shiny brown fumes observed during the thermal decomposition of lead nitrate?",
+  "qHi": "लेड नाइट्रेट के तापीय अपघटन के दौरान निकलने वाले चमकीले भूरे रंग के धुएं का मुख्य रासायनिक घटक कौन सा है?",
+  "optsEn": [
+   "Nitrous oxide",
+   "Nitrogen dioxide",
+   "Nitric oxide",
+   "Dinitrogen pentoxide"
+  ],
+  "optsHi": [
+   "नाइट्रस ऑक्साइड",
+   "नाइट्रोजन डाइऑक्साइड",
+   "नाइट्रिक ऑक्साइड",
+   "डाइनाइट्रोजन पेंटाक्साइड"
+  ],
+  "correct": 1,
+  "explainEn": "Thermal decomposition of lead nitrate produces lead oxide, oxygen gas, and nitrogen dioxide, which is characterized by its brown fumes.",
+  "sourceHint": "NCERT Class 10 Science Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:25:35Z"
+ },
+ {
+  "id": "q_aea02679fac2f893",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "During the process of photosynthesis, photolysis of water takes place in association with which photosystem in higher plants?",
+  "qHi": "उच्च पौधों में प्रकाश संश्लेषण की प्रक्रिया के दौरान, जल का प्रकाश-अपघटन (photolysis) किस फोटोसिस्टम से जुड़ा होता है?",
+  "optsEn": [
+   "Photosystem I only",
+   "Photosystem II only",
+   "Both Photosystem I and II simultaneously",
+   "Cytochrome b6f complex"
+  ],
+  "optsHi": [
+   "केवल फोटोसिस्टम I",
+   "केवल फोटोसिस्टम II",
+   "फोटोसिस्टम I और II दोनों एक साथ",
+   "साइट्रोक्रोम b6f कॉम्प्लेक्स"
+  ],
+  "correct": 1,
+  "explainEn": "The oxidation of water molecules releasing oxygen, electrons, and protons (photolysis) is catalyzed by the oxygen-evolving complex associated with Photosystem II.",
+  "sourceHint": "NCERT Class 11 Biology / NCERT Science context",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:25:35Z"
+ },
+ {
+  "id": "q_28d7470f0d53eb9d",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Rome Statute, which international judicial body is responsible for prosecuting individuals for international crimes of genocide, crimes against humanity, and war crimes?",
+  "qHi": "रोम संविधि के तहत, कौन सा अंतर्राष्ट्रीय न्यायिक निकाय व्यक्तियों पर नरसंहार, मानवता के खिलाफ अपराध और युद्ध अपराधों के लिए मुकदमा चलाने के लिए जिम्मेदार है?",
+  "optsEn": [
+   "International Court of Justice",
+   "International Criminal Court",
+   "Permanent Court of Arbitration",
+   "European Court of Human Rights"
+  ],
+  "optsHi": [
+   "अंतर्राष्ट्रीय न्यायालय",
+   "अंतर्राष्ट्रीय आपराधिक न्यायालय",
+   "स्थाई मध्यस्थता न्यायालय",
+   "मानवाधिकारों के लिए यूरोपीय न्यायालय"
+  ],
+  "correct": 1,
+  "explainEn": "The International Criminal Court (ICC), established by the Rome Statute, prosecutes individuals for genocide, war crimes, and crimes against humanity.",
+  "sourceHint": "NCERT Class 9/10 Political Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:25:35Z"
+ },
+ {
+  "id": "q_4c70667ab2e4ddb4",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which crop is classified as a rabi crop in North India while being grown as a kharif crop in parts of southern and eastern India?",
+  "qHi": "कौन सी फसल उत्तर भारत में रबी की फसल के रूप में उगाई जाती है जबकि दक्षिण और पूर्व भारत के कुछ हिस्सों में यह खरीफ की फसल है?",
+  "optsEn": [
+   "Paddy",
+   "Sesamum",
+   "Maize",
+   "Groundnut"
+  ],
+  "optsHi": [
+   "धान",
+   "तिल",
+   "मक्का",
+   "मूंगफली"
+  ],
+  "correct": 2,
+  "explainEn": "Maize is a kharif crop in North India, but in southern states like Andhra Pradesh and Tamil Nadu, it is successfully grown as a rabi crop.",
+  "sourceHint": "NCERT Class 10 Geography Chapter 4",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:25:35Z"
+ },
+ {
+  "id": "q_3f7dd2ae33fd0ad8",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the human nephron, maximum reabsorption of essential nutrients and water takes place in which specific segment?",
+  "qHi": "मानव नेफ्रॉन में, आवश्यक पोषक तत्वों और जल का अधिकतम पुनअवशोषण किस विशिष्ट खंड में होता है?",
+  "optsEn": [
+   "Bowman's capsule",
+   "Proximal convoluted tubule",
+   "Loop of Henle",
+   "Distal convoluted tubule"
+  ],
+  "optsHi": [
+   "बोमैन कैप्सूल",
+   "समीपस्थ संवलित नलिका",
+   "हेनले का लूप",
+   "दूरस्थ संवलित नलिका"
+  ],
+  "correct": 1,
+  "explainEn": "The proximal convoluted tubule (PCT) reabsorbs nearly 70-80 percent of electrolytes and water and all essential nutrients from the filtrate.",
+  "sourceHint": "NCERT Class 10/11 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:25:35Z"
+ },
+ {
+  "id": "q_632bb81e45e998ce",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which treaty or agreement marked the formal beginning of the European integration process after the Second World War leading to the European Coal and Steel Community?",
+  "qHi": "द्वितीय विश्व युद्ध के बाद यूरोपीय एकीकरण प्रक्रिया की औपचारिक शुरुआत किस संधि या समझौते से हुई जिसके परिणामस्वरूप यूरोपीय कोयला और इस्पात समुदाय बना?",
+  "optsEn": [
+   "Treaty of Rome",
+   "Treaty of Paris",
+   "Maastricht Treaty",
+   "Treaty of Lisbon"
+  ],
+  "optsHi": [
+   "रोम की संधि",
+   "पेरिस की संधि",
+   "मास्ट्रिच संधि",
+   "लिस्बन संधि"
+  ],
+  "correct": 1,
+  "explainEn": "The Treaty of Paris (1951) established the European Coal and Steel Community (ECSC), which was the precursor to the European Union.",
+  "sourceHint": "NCERT Class 10 History / World History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T07:25:35Z"
  }
 ]
