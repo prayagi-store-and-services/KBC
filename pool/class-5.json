@@ -36874,5 +36874,229 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-03T07:25:25Z"
+ },
+ {
+  "id": "q_fd474eff17ccf719",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What type of resource is coal considered to be?",
+  "qHi": "कोयले को किस प्रकार का संसाधन माना जाता है?",
+  "optsEn": [
+   "Renewable resource",
+   "Non-renewable resource",
+   "Infinite resource",
+   "Biotic resource"
+  ],
+  "optsHi": [
+   "नवीकरणीय संसाधन",
+   "अनवीकरणीय संसाधन",
+   "असीमित संसाधन",
+   "जैविक संसाधन"
+  ],
+  "correct": 1,
+  "explainEn": "Coal takes millions of years to form and is exhaustible, making it non-renewable.",
+  "sourceHint": "NCERT Geography textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T07:57:42Z"
+ },
+ {
+  "id": "q_7069a7c81fe3a92a",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the main gas used by green plants to make their food?",
+  "qHi": "हरे पौधों द्वारा अपना भोजन बनाने के लिए उपयोग की जाने वाली मुख्य गैस कौन सी है?",
+  "optsEn": [
+   "Oxygen",
+   "Carbon dioxide",
+   "Nitrogen",
+   "Hydrogen"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "कार्बन डाइऑक्साइड",
+   "नाइट्रोजन",
+   "हाइड्रोजन"
+  ],
+  "correct": 1,
+  "explainEn": "Plants take in carbon dioxide from the air during photosynthesis.",
+  "sourceHint": "NCERT Science textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T07:57:42Z"
+ },
+ {
+  "id": "q_43dfa4da7ec7b1de",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of these gases is used by plants to prepare their food during photosynthesis?",
+  "qHi": "प्रकाश संश्लेषण के दौरान पौधे अपना भोजन तैयार करने के लिए इनमें से किस गैस का उपयोग करते हैं?",
+  "optsEn": [
+   "Oxygen",
+   "Carbon dioxide",
+   "Nitrogen",
+   "Hydrogen"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "कार्बन डाइऑक्साइड",
+   "नाइट्रोजन",
+   "हाइड्रोजन"
+  ],
+  "correct": 1,
+  "explainEn": "Plants take in carbon dioxide from the air to make food using sunlight.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:00:34Z"
+ },
+ {
+  "id": "q_908acae048398fa2",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which type of seed disperses mainly by water?",
+  "qHi": "किस प्रकार के बीज मुख्य रूप से पानी द्वारा फैलते हैं?",
+  "optsEn": [
+   "Maple seed",
+   "Cotton seed",
+   "Lotus seed",
+   "Balsam seed"
+  ],
+  "optsHi": [
+   "मेपल का बीज",
+   "कपास का बीज",
+   "कमल का बीज",
+   "बल्सम का बीज"
+  ],
+  "correct": 2,
+  "explainEn": "Lotus and coconut seeds have spongy or fibrous outer coats that help them float and disperse via water.",
+  "sourceHint": "NCERT Class 5 Science Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:00:34Z"
+ },
+ {
+  "id": "q_96edc91ede2c97c5",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the direction of the shadow cast by an object in the morning when the Sun is in the east?",
+  "qHi": "सुबह के समय जब सूर्य पूर्व दिशा में होता है, तब किसी वस्तु की छाया किस दिशा में बनती है?",
+  "optsEn": [
+   "East",
+   "West",
+   "North",
+   "South"
+  ],
+  "optsHi": [
+   "पूर्व",
+   "पश्चिम",
+   "उत्तर",
+   "दक्षिण"
+  ],
+  "correct": 1,
+  "explainEn": "Light travels in a straight line, so an object placed in sunlight casts its shadow in the direction opposite to the Sun.",
+  "sourceHint": "NCERT Class 3/4 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:00:34Z"
+ },
+ {
+  "id": "q_60651a6dcf8a2334",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the process called by which plants release water vapor through tiny pores in their leaves?",
+  "qHi": "उस प्रक्रिया को क्या कहते हैं जिसके द्वारा पौधे अपनी पत्तियों के छोटे छिद्रों के माध्यम से जल वाष्प छोड़ते हैं?",
+  "optsEn": [
+   "Photosynthesis",
+   "Transpiration",
+   "Germination",
+   "Respiration"
+  ],
+  "optsHi": [
+   "प्रकाश संश्लेषण",
+   "वाष्पोत्सर्जन",
+   "अंकुरण",
+   "श्वसन"
+  ],
+  "correct": 1,
+  "explainEn": "Transpiration is the loss of water from plant leaves through microscopic pores called stomata.",
+  "sourceHint": "NCERT Class 6 Science Chapter 7",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:02:36Z"
+ },
+ {
+  "id": "q_c85d0bbeda081574",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which traditional Indian grain is commonly known as pearl millet?",
+  "qHi": "पारंपरिक भारतीय अनाज जिसे आमतौर पर पर्ल मिलिट कहा जाता है, उसका नाम क्या है?",
+  "optsEn": [
+   "Jowar",
+   "Bajra",
+   "Ragi",
+   "Makka"
+  ],
+  "optsHi": [
+   "ज्वार",
+   "बाजरा",
+   "रागी",
+   "मक्का"
+  ],
+  "correct": 1,
+  "explainEn": "Bajra is the Indian name for pearl millet, widely grown in arid regions.",
+  "sourceHint": "NCERT Class 5 Environmental Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:02:36Z"
+ },
+ {
+  "id": "q_5c7509973fff2118",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which organ in the human body filters waste products from the blood to produce urine?",
+  "qHi": "मानव शरीर का कौन सा अंग मूत्र बनाने के लिए रक्त से अपशिष्ट पदार्थों को छानता है?",
+  "optsEn": [
+   "Livers",
+   "Heart",
+   "Kidneys",
+   "Lungs"
+  ],
+  "optsHi": [
+   "यकृत",
+   "हृदय",
+   "गुर्दे",
+   "फेफड़े"
+  ],
+  "correct": 2,
+  "explainEn": "Kidneys are the excretory organs that filter blood and remove waste in the form of urine.",
+  "sourceHint": "NCERT Class 6 Science Chapter 9",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:02:36Z"
  }
 ]

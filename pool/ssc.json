@@ -27326,5 +27326,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-03T07:26:35Z"
+ },
+ {
+  "id": "q_2b189314eb00e9d4",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "As per the Constitution of India, who holds the power to promulgate ordinances during the recess of Parliament?",
+  "qHi": "भारत के संविधान के अनुसार, संसद के स्थगन के दौरान अध्यादेश प्रख्यापित करने की शक्ति किसके पास है?",
+  "optsEn": [
+   "Prime Minister",
+   "President of India",
+   "Chief Justice of India",
+   "Speaker of Lok Sabha"
+  ],
+  "optsHi": [
+   "प्रधान मंत्री",
+   "भारत के राष्ट्रपति",
+   "भारत के मुख्य न्यायाधीश",
+   "लोकसभा अध्यक्ष"
+  ],
+  "correct": 1,
+  "explainEn": "Under Article 123 of the Constitution, the President is empowered to promulgate ordinances during the recess of Parliament.",
+  "sourceHint": "Constitution of India, Article 123",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T07:59:33Z"
+ },
+ {
+  "id": "q_57fd3fc80dd98168",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "During the Rigvedic period, the term 'Niska' originally referred to which of the following?",
+  "qHi": "ऋग्वैदिक काल के दौरान 'निष्क' शब्द मूल रूप से किसे संदर्भित करता था?",
+  "optsEn": [
+   "A gold ornament",
+   "A copper coin",
+   "An iron ploughshare",
+   "A tax on cattle"
+  ],
+  "optsHi": [
+   "एक स्वर्ण आभूषण",
+   "एक तांबे का सिक्का",
+   "एक लोहे का फाल",
+   "मवेशियों पर कर"
+  ],
+  "correct": 0,
+  "explainEn": "In the Rigvedic period, Niska was a popular piece of gold jewelry worn around the neck, which later evolved into a medium of exchange/coin in later Vedic times.",
+  "sourceHint": "NCERT Class 11 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:01:43Z"
+ },
+ {
+  "id": "q_439440d45cad8ba5",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "The 'Kalinga Prize', instituted by UNESCO, is awarded for contributions in which of the following fields?",
+  "qHi": "यूनेस्को द्वारा स्थापित 'कलिंग पुरस्कार' निम्नलिखित में से किस क्षेत्र में योगदान के लिए दिया जाता है?",
+  "optsEn": [
+   "Classical Music",
+   "Conservation of Wildlife",
+   "Popularization of Science",
+   "Peace and Human Rights"
+  ],
+  "optsHi": [
+   "शास्त्रीय संगीत",
+   "वन्य जीवों का संरक्षण",
+   "विज्ञान का लोकैनीकरण",
+   "शांति और मानवाधिकार"
+  ],
+  "correct": 2,
+  "explainEn": "The UNESCO Kalinga Prize for the Popularization of Science is an award given for exceptional skill in presenting scientific ideas to lay people.",
+  "sourceHint": "UNESCO official documentation",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:01:43Z"
+ },
+ {
+  "id": "q_85411dc7cd27b314",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian monetary policy, the Marginal Standing Facility (MSF) rate is always maintained at a higher level than which of the following?",
+  "qHi": "भारतीय मौद्रिक नीति के संदर्भ में, सीमांत स्थायी सुविधा (MSF) दर हमेशा निम्नलिखित में से किससे उच्च स्तर पर बनाए रखी जाती है?",
+  "optsEn": [
+   "Repo Rate",
+   "Reverse Repo Rate",
+   "Bank Rate",
+   "Cash Reserve Ratio"
+  ],
+  "optsHi": [
+   "रेपो रेट",
+   "रिवर्स रेपो रेट",
+   "बैंक रेट",
+   "नकद आरक्षित अनुपात"
+  ],
+  "correct": 0,
+  "explainEn": "MSF is a window for scheduled banks to borrow overnight from the RBI in emergency situations against approved government securities at a rate higher than the repo rate.",
+  "sourceHint": "Reserve Bank of India (RBI) Publications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:01:43Z"
+ },
+ {
+  "id": "q_d47642bfd2fc9aaf",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which of the following Harappan sites is located in the Kutch district of Gujarat and is unique for being divided into three distinct parts?",
+  "qHi": "निम्नलिखित में से कौन सा हड़प्पा स्थल गुजरात के कच्छ जिले में स्थित है और इसे तीन अलग-अलग भागों में विभाजित होने के लिए विशिष्ट माना जाता है?",
+  "optsEn": [
+   "Lothal",
+   "Kalibangan",
+   "Dholavira",
+   "Banawali"
+  ],
+  "optsHi": [
+   "लोथल",
+   "कालीबंगा",
+   "धौलाविरा",
+   "बनावाली"
+  ],
+  "correct": 2,
+  "explainEn": "Dholavira is unique among Harappan cities because most Harappan sites were divided into two parts, whereas Dholavira was divided into three parts: the citadel, the middle town, and the lower town.",
+  "sourceHint": "NCERT Class 12 History - Themes in Indian History Part I",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:01:43Z"
  }
 ]

@@ -47654,5 +47654,369 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-03T07:25:17Z"
+ },
+ {
+  "id": "q_490cc4d6aa808833",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which term is used to describe a general and progressive increase in prices across the economy?",
+  "qHi": "अर्थव्यवस्था में कीमतों में सामान्य और क्रमिक वृद्धि का वर्णन करने के लिए किस शब्द का उपयोग किया जाता है?",
+  "optsEn": [
+   "Inflation",
+   "Deflation",
+   "Recession",
+   "Depreciation"
+  ],
+  "optsHi": [
+   "मुद्रास्फीति",
+   "अपस्फीति",
+   "मंदी",
+   "मूल्यह्रास"
+  ],
+  "correct": 0,
+  "explainEn": "Inflation refers to the general increase in prices and fall in the purchasing value of money over time.",
+  "sourceHint": "NCERT Economics textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T07:57:13Z"
+ },
+ {
+  "id": "q_03f832fd0a05f762",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Priority Sector Lending (PSL) guidelines in India, what is the overall target set for domestic commercial banks for lending to priority sectors as a percentage of Adjusted Net Bank Credit?",
+  "qHi": "भारत में प्राथमिकता प्राप्त क्षेत्र को ऋण (PSL) दिशानिर्देशों के तहत, समायोजित शुद्ध बैंक ऋण के प्रतिशत के रूप में प्राथमिकता वाले क्षेत्रों को ऋण देने के लिए घरेलू वाणिज्यिक बैंकों के लिए समग्र लक्ष्य क्या है?",
+  "optsEn": [
+   "32 percent",
+   "40 percent",
+   "50 percent",
+   "75 percent"
+  ],
+  "optsHi": [
+   "32 प्रतिशत",
+   "40 प्रतिशत",
+   "50 प्रतिशत",
+   "75 प्रतिशत"
+  ],
+  "correct": 1,
+  "explainEn": "Domestic commercial banks and foreign banks with 20 branches and above are required to achieve a Priority Sector Lending target of 40 percent of ANBC or Credit Equivalent Amount of Off-Balance Sheet Exposure, whichever is higher.",
+  "sourceHint": "RBI Master Directions on Priority Sector Lending",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T07:59:59Z"
+ },
+ {
+  "id": "q_560e8b87ed7ae248",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which negotiable instrument is defined under Section 6 of the Negotiable Instruments Act, 1881 as a bill of exchange drawn on a specified banker and payable on demand?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 की धारा 6 के तहत किस परक्राम्य लिखत को एक विशिष्ट बैंकर पर खींचे गए और मांग पर देय विनिमय बिल के रूप में परिभाषित किया गया है?",
+  "optsEn": [
+   "Promissory Note",
+   "Cheque",
+   "Bill of Exchange",
+   "Letter of Credit"
+  ],
+  "optsHi": [
+   "वचन पत्र",
+   "चेक",
+   "विनिमय पत्र",
+   "साख पत्र"
+  ],
+  "correct": 1,
+  "explainEn": "Section 6 of the Negotiable Instruments Act defines a cheque as a bill of exchange drawn on a specified banker and not expressed to be payable otherwise than on demand.",
+  "sourceHint": "The Negotiable Instruments Act, 1881",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T07:59:59Z"
+ },
+ {
+  "id": "q_415cfa750bcfe8d0",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the term 'Basel III' primarily pertain to in the context of global banking?",
+  "qHi": "वैश्विक बैंकिंग के संदर्भ में 'बेसल III' शब्द मुख्य रूप से किससे संबंधित है?",
+  "optsEn": [
+   "Digital currency standards",
+   "Bank capital adequacy and liquidity standards",
+   "Cross-border taxation treaties",
+   "Customer data privacy regulations"
+  ],
+  "optsHi": [
+   "डिजिटल मुद्रा मानक",
+   "बैंक पूंजी पर्याप्तता और तरलता मानक",
+   "सीमा पार कराधान संधियाँ",
+   "ग्राहक डेटा गोपनीयता नियम"
+  ],
+  "correct": 1,
+  "explainEn": "Basel III is a global, voluntary regulatory framework that deals with bank capital adequacy, stress testing, and market liquidity risk standards.",
+  "sourceHint": "Bank for International Settlements (BIS)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T07:59:59Z"
+ },
+ {
+  "id": "q_a986313689e60648",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the context of retail banking, what does 'NEFT' stand for?",
+  "qHi": "खुदरा बैंकिंग के संदर्भ में, 'NEFT' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "National Electronic Funds Transfer",
+   "Net Economic Financial Transaction",
+   "National Exchange For Trade",
+   "New Electronic Foreign Transfer"
+  ],
+  "optsHi": [
+   "नेशनल इलेक्ट्रॉनिक फंड्स ट्रांसफर",
+   "नेट इकोनॉमिक फाइनेंशियल ट्रांजैक्शन",
+   "नेशनल एक्सचेंज फॉर ट्रेड",
+   "न्यू इलेक्ट्रॉनिक फॉरेन ट्रांसफर"
+  ],
+  "correct": 0,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer, an Indian centralized payment system owned and operated by the Reserve Bank of India.",
+  "sourceHint": "RBI Payment Systems Overview",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T07:59:59Z"
+ },
+ {
+  "id": "q_60e82931db181dd6",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which section of the Banking Regulation Act, 1949 restricts a banking company from engaging in trading or non-banking commercial activities?",
+  "qHi": "बैंकिंग विनियमन अधिनियम, 1949 की कौन सी धारा एक बैंकिंग कंपनी को व्यापार या गैर-बैंकिंग वाणिज्यिक गतिविधियों में शामिल होने से प्रतिबंधित करती है?",
+  "optsEn": [
+   "Section 6",
+   "Section 8",
+   "Section 12",
+   "Section 21"
+  ],
+  "optsHi": [
+   "धारा 6",
+   "धारा 8",
+   "धारा 12",
+   "धारा 21"
+  ],
+  "correct": 1,
+  "explainEn": "Section 8 of the Banking Regulation Act, 1949 prohibits a banking company from directly or indirectly dealing in buying or selling or bartering of goods except in connection with the realisation of security given to it.",
+  "sourceHint": "Banking Regulation Act, 1949",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:01:55Z"
+ },
+ {
+  "id": "q_5fdb4b3de1335757",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Basel III guidelines implemented by the Reserve Bank of India, what is the minimum Capital Conservation Buffer (CCB) requirement for commercial banks?",
+  "qHi": "भारतीय रिजर्व बैंक द्वारा कार्यान्वित बेसल III दिशानिर्देशों के तहत, वाणिज्यिक बैंकों के लिए न्यूनतम पूंजी संरक्षण बफर (CCB) आवश्यकता क्या है?",
+  "optsEn": [
+   "1.00%",
+   "1.875%",
+   "2.50%",
+   "3.00%"
+  ],
+  "optsHi": [
+   "1.00%",
+   "1.875%",
+   "2.50%",
+   "3.00%"
+  ],
+  "correct": 2,
+  "explainEn": "RBI guidelines on Basel III capital regulations mandate a Capital Conservation Buffer of 2.50% comprising Common Equity Tier 1 capital.",
+  "sourceHint": "RBI Master Circular on Basel III Capital Regulations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:01:55Z"
+ },
+ {
+  "id": "q_755e3dd0107d01d6",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the maximum tenure allowed for a term deposit under the Liberalised Remittance Scheme (LRS) for resident individuals?",
+  "qHi": "निवासी व्यक्तियों के लिए उदारीकृत प्रेषण योजना (LRS) के तहत सावधि जमा के लिए अनुमति दी गई अधिकतम अवधि क्या है?",
+  "optsEn": [
+   "1 year",
+   "3 years",
+   "5 years",
+   "There is no provision for holding LRS funds in term deposits"
+  ],
+  "optsHi": [
+   "1 वर्ष",
+   "3 वर्ष",
+   "5 वर्ष",
+   "सावधि जमा में एलआरएस फंड रखने का कोई प्रावधान नहीं है"
+  ],
+  "correct": 3,
+  "explainEn": "Resident individuals are allowed to remit funds abroad under LRS for permitted current or capital account transactions, but resident foreign currency accounts or term deposits abroad funded through LRS have specific regulatory limits and restrictions, and LRS funds cannot be parked indefinitely in foreign term deposits without repatriation rules.",
+  "sourceHint": "RBI Master Direction on Liberalised Remittance Scheme",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:01:55Z"
+ },
+ {
+  "id": "q_99cf4ea94a009bf9",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian financial markets, what does the term 'Primary Dealer' primarily deal with?",
+  "qHi": "भारतीय वित्तीय बाजारों के संदर्भ में, 'प्राइमरी डीलर' शब्द मुख्य रूप से किससे संबंधित है?",
+  "optsEn": [
+   "Foreign exchange derivatives",
+   "Government securities in the primary and secondary markets",
+   "Microfinance loans to rural self-help groups",
+   "Equity shares of newly listed public sector undertakings"
+  ],
+  "optsHi": [
+   "विदेशी मुद्रा डेरिवेटिव",
+   "प्राथमिक और द्वितीयक बाजारों में सरकारी प्रतिभूतियां",
+   "ग्रामीण स्व-सहायता समूहों को सूक्ष्म वित्त ऋण",
+   "नयी सूचीबद्ध सार्वजनिक क्षेत्र के उपक्रमों के इक्विटी शेयर"
+  ],
+  "correct": 1,
+  "explainEn": "Primary Dealers (PDs) are registered entities with RBI that underwrite and trade in government securities, acting as market makers in the government debt market.",
+  "sourceHint": "RBI Guidelines on Primary Dealers",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:01:55Z"
+ },
+ {
+  "id": "q_148eb1ed98081244",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which institutional framework governs the setting up and operation of Trade Receivables Discounting System (TReDS) platforms in India?",
+  "qHi": "भारत में व्यापार प्राप्य छूट प्रणाली (TReDS) प्लेटफार्मों की स्थापना और संचालन को कौन सा संस्थागत ढांचा नियंत्रित करता है?",
+  "optsEn": [
+   "Payment and Settlement Systems Act, 2007",
+   "Companies Act, 2013",
+   "Securities Contracts (Regulation) Act, 1956",
+   "Negotiable Instruments Act, 1881"
+  ],
+  "optsHi": [
+   "भुगतान और निपटान प्रणाली अधिनियम, 2007",
+   "कंपनियां अधिनियम, 2013",
+   "प्रतिभूतियां अनुबंध (विनियमन) अधिनियम, 1956",
+   "परक्राम्य लिखत अधिनियम, 1881"
+  ],
+  "correct": 0,
+  "explainEn": "TReDS platforms are electronic platforms for facilitating the financing of trade receivables of MSMEs, regulated by the Reserve Bank of India under the Payment and Settlement Systems Act, 2007.",
+  "sourceHint": "RBI Guidelines on TReDS",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:01:55Z"
+ },
+ {
+  "id": "q_c0816b75a6852e5d",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the voting right limit for a single shareholder in a public sector bank in India, as per the Banking Companies (Acquisition and Transfer of Undertakings) Acts?",
+  "qHi": "बैंकिंग कंपनियां (उपक्रमों का अधिग्रहण और हस्तांतरण) अधिनियम के अनुसार, भारत में सार्वजनिक क्षेत्र के बैंक में एकल शेयरधारक के लिए मतदान अधिकार की सीमा क्या है?",
+  "optsEn": [
+   "10 percent",
+   "15 percent",
+   "26 percent",
+   "Voting rights are unlimited based on shareholding"
+  ],
+  "optsHi": [
+   "10 प्रतिशत",
+   "15 प्रतिशत",
+   "26 प्रतिशत",
+   "शेयरधारिता के आधार पर मतदान अधिकार असीमित हैं"
+  ],
+  "correct": 0,
+  "explainEn": "The Banking Companies (Acquisition and Transfer of Undertakings) Acts restrict the voting rights of any single shareholder in a nationalized bank to 10 percent of the total voting rights of all shareholders.",
+  "sourceHint": "Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970/1980",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:01:55Z"
+ },
+ {
+  "id": "q_f4b98c07bd66ce5d",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific rate is charged by the Reserve Bank of India when it provides overnight liquidity to banks against the collateral of government securities under the Liquidity Adjustment Facility?",
+  "qHi": "जब भारतीय रिजर्व बैंक तरलता समायोजन सुविधा के तहत सरकारी प्रतिभूतियों की संपार्श्विक के मुकाबले बैंकों को रातोंरात तरलता प्रदान करता है, तो कौन सी विशिष्ट दर ली जाती है?",
+  "optsEn": [
+   "Bank Rate",
+   "Repo Rate",
+   "Marginal Standing Facility Rate",
+   "Reverse Repo Rate"
+  ],
+  "optsHi": [
+   "बैंक दर",
+   "रेपो दर",
+   "सीमांत स्थायी सुविधा दर",
+   "रिवर्स रेपो दर"
+  ],
+  "correct": 1,
+  "explainEn": "Repo rate is the interest rate at which the RBI provides overnight liquidity to banks against the collateral of government and other approved securities under the LAF window.",
+  "sourceHint": "RBI Monetary Policy Framework",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:01:55Z"
+ },
+ {
+  "id": "q_39fa093cad6cf5c0",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest (SARFAESI) Act, 2002, what minimum percentage of secured creditors by value must agree to enforce security interest?",
+  "qHi": "वित्तीय परिसंपत्तियों का प्रतिभूतिकरण और पुनर्निर्माण और सुरक्षा हित का प्रवर्तन (SARFAESI) अधिनियम, 2002 के तहत, सुरक्षा हित को लागू करने के लिए मूल्य के हिसाब से सुरक्षित लेनदारों का न्यूनतम कितना प्रतिशत सहमत होना चाहिए?",
+  "optsEn": [
+   "Not less than 50 percent",
+   "Not less than 60 percent",
+   "Not less.than 75 percent",
+   "Simple majority of 51 percent"
+  ],
+  "optsHi": [
+   "50 प्रतिशत से कम नहीं",
+   "60 प्रतिशत से कम नहीं",
+   "75 प्रतिशत से कम नहीं",
+   "51 प्रतिशत का साधारण बहुमत"
+  ],
+  "correct": 1,
+  "explainEn": "Section 13(9) of the SARFAESI Act, 2002 states that in the case of financing by more than one secured creditor, no secured creditor shall be entitled to exercise any of the rights unless-secured creditors representing not less than 60 percent in value of the amount outstanding as on a record date agree to such action.",
+  "sourceHint": "SARFAESI Act, 2002",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:01:55Z"
  }
 ]

@@ -26682,5 +26682,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-03T07:25:21Z"
+ },
+ {
+  "id": "q_f5b33a5c787821b2",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which musical instrument is associated with the legendary artist Pandit Shiv Kumar Sharma?",
+  "qHi": "प्रसिद्ध कलाकार पंडित शिव कुमार शर्मा का संबंध किस वाद्ययंत्र से है?",
+  "optsEn": [
+   "Sitar",
+   "Sarod",
+   "Flute",
+   "Santoor"
+  ],
+  "optsHi": [
+   "सितार",
+   "सरोद",
+   "बांसुरी",
+   "संतूर"
+  ],
+  "correct": 3,
+  "explainEn": "Pandit Shiv Kumar Sharma was an Indian classical musician who popularized the santoor, a folk instrument from Jammu and Kashmir.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:02:05Z"
+ },
+ {
+  "id": "q_45e58f9f84e43439",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary mineral ore from which aluminium is extracted commercially?",
+  "qHi": "वह प्रमुख खनिज अयस्क कौन सा है जिससे व्यावसायिक रूप से एल्युमिनियम निकाला जाता है?",
+  "optsEn": [
+   "Hematite",
+   "Bauxite",
+   "Galena",
+   "Cinnabar"
+  ],
+  "optsHi": [
+   "हेमेटाइट",
+   "बॉักसाइट",
+   "गैलेना",
+   "सिनेबार"
+  ],
+  "correct": 1,
+  "explainEn": "Bauxite is the world's main source of aluminium, consisting mainly of hydrated aluminium oxides.",
+  "sourceHint": "NCERT Class 10 Geography Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:02:05Z"
+ },
+ {
+  "id": "q_2999bdd83f87b222",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which valley in India is famously known as the Cold Desert Biosphere Reserve?",
+  "qHi": "भारत की किस घाटी को 'कोल्ड डेजर्ट बायोस्फीयर रिजर्व' के नाम से जाना जाता है?",
+  "optsEn": [
+   "Silent Valley",
+   "Spiti Valley",
+   "Yumthang Valley",
+   "Ziro Valley"
+  ],
+  "optsHi": [
+   "साइलेंट वैली",
+   "स्पीति घाटी",
+   "युमथांग घाटी",
+   "जीरो घाटी"
+  ],
+  "correct": 1,
+  "explainEn": "The Cold Desert Biosphere Reserve is located in Himachal Pradesh and includes the Pin Valley National Park and surrounding areas in Spiti.",
+  "sourceHint": "Ministry of Environment, Forest and Climate Change, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:02:05Z"
+ },
+ {
+  "id": "q_0fc0af2ed7be74ff",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which planet in our solar system has the moon named Titan?",
+  "qHi": "हमारे सौरमंडल के किस ग्रह का उपग्रह टाइटन है?",
+  "optsEn": [
+   "Jupiter",
+   "Saturn",
+   "Uranus",
+   "Neptune"
+  ],
+  "optsHi": [
+   "बृहस्पति",
+   "शनि",
+   "अरुण",
+   "वरुण"
+  ],
+  "correct": 1,
+  "explainEn": "Titan is the largest moon of Saturn and the only object other than Earth known to have clear evidence of stable bodies of surface liquid.",
+  "sourceHint": "ISRO / NASA Planetary Fact Sheet",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:02:05Z"
+ },
+ {
+  "id": "q_d6bc59d98cec94f8",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In which Indian state is the Kaziranga National Park primarily situated?",
+  "qHi": "काजीरंगा राष्ट्रीय उद्यान मुख्य रूप से किस भारतीय राज्य में स्थित है?",
+  "optsEn": [
+   "Uttarakhand",
+   "Assam",
+   "West Bengal",
+   "Karnataka"
+  ],
+  "optsHi": [
+   "उत्तराखंड",
+   "असम",
+   "पश्चिम बंगाल",
+   "कर्नाटक"
+  ],
+  "correct": 1,
+  "explainEn": "Kaziranga National Park is a UNESCO World Heritage Site located in the Golaghat and Nagaon districts of Assam.",
+  "sourceHint": "UNESCO World Heritage Centre",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T08:02:05Z"
  }
 ]
