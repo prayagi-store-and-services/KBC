@@ -32450,5 +32450,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-04T08:02:44Z"
+ },
+ {
+  "id": "q_5ce65c1180935a21",
+  "group": "class-8",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which microscopic organism converts sugar into alcohol through the process of fermentation?",
+  "qHi": "कौन सा सूक्ष्म जीव किण्वन प्रक्रिया द्वारा चीनी को अल्कोहल में बदलता है?",
+  "optsEn": [
+   "Lactobacillus",
+   "Yeast",
+   "Amoeba",
+   "Plasmodium"
+  ],
+  "optsHi": [
+   "लैक्टोबैसिलस",
+   "यीस्ट",
+   "अमीबा",
+   "प्लास्मोडियम"
+  ],
+  "correct": 1,
+  "explainEn": "Yeast is used for commercial production of alcohol and wine by converting sugar into alcohol through fermentation.",
+  "sourceHint": "NCERT Class 8 Science Chapter 2: Microorganisms: Friend and Foe",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T20:52:44Z"
+ },
+ {
+  "id": "q_b2113c404416a8e6",
+  "group": "class-8",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the primary gas released during the process of combustion?",
+  "qHi": "दहन प्रक्रिया के दौरान मुख्य रूप से कौन सी गैस निकलती है?",
+  "optsEn": [
+   "Oxygen",
+   "Nitrogen",
+   "Carbon dioxide",
+   "Hydrogen"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "नाइट्रोजन",
+   "कार्बन डाइऑक्साइड",
+   "हाइड्रोजन"
+  ],
+  "correct": 2,
+  "explainEn": "Combustion is a chemical reaction involving oxygen where carbon dioxide, heat, and light are released.",
+  "sourceHint": "NCERT Class 8 Science Chapter 6: Combustion and Flame",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T20:52:44Z"
+ },
+ {
+  "id": "q_6a769faef23ea713",
+  "group": "class-8",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which fundamental right guarantees equality of all persons before the law?",
+  "qHi": "कानून के समक्ष सभी व्यक्तियों की समानता की गारंटी कौन सा मौलिक अधिकार देता है?",
+  "optsEn": [
+   "Right to Equality",
+   "Right to Freedom",
+   "Right to Education",
+   "Right to Constitutional Remedies"
+  ],
+  "optsHi": [
+   "समानता का अधिकार",
+   "स्वतंत्रता का अधिकार",
+   "शिक्षा का अधिकार",
+   "संवैधानिक उपचारों का अधिकार"
+  ],
+  "correct": 0,
+  "explainEn": "The Right to Equality ensures that all citizens are equal before the law and enjoy equal protection of the laws.",
+  "sourceHint": "NCERT Class 8 Civics Chapter 1: The Indian Constitution",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T20:52:44Z"
  }
 ]

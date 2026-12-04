@@ -48018,5 +48018,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-04T08:01:55Z"
+ },
+ {
+  "id": "q_aa8bbb6b4d8d5e6d",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the letter 'I' stand for in the abbreviation IFSC, used in electronic fund transfers in India?",
+  "qHi": "भारत में इलेक्ट्रॉनिक फंड ट्रांसफर में प्रयुक्त होने वाले संक्षिप्त नाम IFSC में अक्षर 'I' का क्या अर्थ है?",
+  "optsEn": [
+   "Indian",
+   "International",
+   "Interbank",
+   "Institutional"
+  ],
+  "optsHi": [
+   "इंडियन",
+   "इंटरनेशनल",
+   "इंटरबैंक",
+   "इंस्टीट्यूशनल"
+  ],
+  "correct": 0,
+  "explainEn": "IFSC stands for Indian Financial System Code, an 11-character alphanumeric code used for NEFT, RTGS, and IMPS transactions.",
+  "sourceHint": "Reserve Bank of India website",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T20:54:19Z"
+ },
+ {
+  "id": "q_3178503994d679b0",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Under the Priority Sector Lending (PSL) norms in India, which sector is NOT typically classified as a priority sector?",
+  "qHi": "भारत में प्राथमिकता प्राप्त क्षेत्र ऋण (PSL) के मानदंडों के तहत, आमतौर पर किस क्षेत्र को प्राथमिकता प्राप्त क्षेत्र के रूप में वर्गीकृत नहीं किया जाता है?",
+  "optsEn": [
+   "Agriculture",
+   "Micro Small and Medium Enterprises",
+   "Luxury Real Estate",
+   "Housing"
+  ],
+  "optsHi": [
+   "कृषि",
+   "सूक्ष्म लघु और मध्यम उद्यम",
+   "लक्जरी रियल एस्टेट",
+   "आवास"
+  ],
+  "correct": 2,
+  "explainEn": "Luxury real estate is not a priority sector; RBI mandates PSL for agriculture, MSMEs, export credit, education, housing, social infrastructure, and renewable energy.",
+  "sourceHint": "RBI Master Directions on Priority Sector Lending",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T20:54:19Z"
+ },
+ {
+  "id": "q_9d816982c7da7dfb",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the full form of NEFT, a popular electronic funds transfer system in India?",
+  "qHi": "भारत में एक लोकप्रिय इलेक्ट्रॉनिक फंड ट्रांसफर प्रणाली NEFT का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "National Electronic Fund Transfer",
+   "National Economy Finance Trust",
+   "New Electronic Financial Transaction",
+   "National Exchange Fund Terminal"
+  ],
+  "optsHi": [
+   "नेशनल इलेक्ट्रॉनिक फंड ट्रांसफर",
+   "नेशनल इकोनॉमी फाइनेंस ट्रस्ट",
+   "न्यू इलेक्ट्रॉनिक फाइनेंशियल ट्रांजैक्शन",
+   "नेशनल एक्सचेंज फंड टर्मिनल"
+  ],
+  "correct": 0,
+  "explainEn": "NEFT stands for National Electronic Fund Transfer, an online system for transferring funds from one bank account to another.",
+  "sourceHint": "Reserve Bank of India payment systems",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T20:54:19Z"
+ },
+ {
+  "id": "q_1f0350159e327119",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which organization acts as the central banking institution of India?",
+  "qHi": "कौन सा संगठन भारत के केंद्रीय बैंकिंग संस्थान के रूप में कार्य करता है?",
+  "optsEn": [
+   "State Bank of India",
+   "Ministry of Finance",
+   "Reserve Bank of India",
+   "Life Insurance Corporation"
+  ],
+  "optsHi": [
+   "भारतीय स्टेट बैंक",
+   "वित्त मंत्रालय",
+   "भारतीय रिजर्व बैंक",
+   "भारतीय जीवन बीमा निगम"
+  ],
+  "correct": 2,
+  "explainEn": "The Reserve Bank of India (RBI) is India's central bank and regulatory body responsible for regulation of the Indian banking system.",
+  "sourceHint": "Reserve Bank of India Act, 1934",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T20:54:19Z"
  }
 ]

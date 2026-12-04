@@ -37098,5 +37098,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-04T08:02:36Z"
+ },
+ {
+  "id": "q_7f94d625a38331e9",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of these animals is known as a loyal pet and guards our homes?",
+  "qHi": "इनमें से किस जानवर को एक वफादार पालतू जानवर के रूप में जाना जाता है जो हमारे घरों की रखवाली करता है?",
+  "optsEn": [
+   "Dog",
+   "Tiger",
+   "Lion",
+   "Fox"
+  ],
+  "optsHi": [
+   "कुत्ता",
+   "बाघ",
+   "शेर",
+   "लोमड़ी"
+  ],
+  "correct": 0,
+  "explainEn": "Dogs are commonly kept as pets and are known for guarding homes.",
+  "sourceHint": "NCERT EVS",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T20:52:11Z"
+ },
+ {
+  "id": "q_28c388bab1c7aefd",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which part of a plant is normally under the ground?",
+  "qHi": "पौधे का कौन सा भाग आमतौर पर जमीन के नीचे होता है?",
+  "optsEn": [
+   "Leaf",
+   "Flower",
+   "Root",
+   "Stem"
+  ],
+  "optsHi": [
+   "पत्ती",
+   "फूल",
+   "जड़",
+   "तना"
+  ],
+  "correct": 2,
+  "explainEn": "Roots grow downward into the soil to absorb water and minerals.",
+  "sourceHint": "NCERT Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T20:52:11Z"
+ },
+ {
+  "id": "q_059cd6ea9c0e6e7d",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "How many days are there in a normal non-leap year?",
+  "qHi": "एक सामान्य (लीप वर्ष नहीं) वर्ष में कितने दिन होते हैं?",
+  "optsEn": [
+   "365 days",
+   "366 days",
+   "364 days",
+   "360 days"
+  ],
+  "optsHi": [
+   "365 दिन",
+   "366 दिन",
+   "364 दिन",
+   "360 दिन"
+  ],
+  "correct": 0,
+  "explainEn": "A standard calendar year has 365 days.",
+  "sourceHint": "NCERT Mathematics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T20:52:11Z"
+ },
+ {
+  "id": "q_66a1779cdee57e00",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following is a liquid at room temperature?",
+  "qHi": "निम्नलिखित में से कौन सा कमरे के तापमान पर तरल होता है?",
+  "optsEn": [
+   "Wood",
+   "Iron",
+   "Water",
+   "Stone"
+  ],
+  "optsHi": [
+   "लकड़ी",
+   "लोहा",
+   "पानी",
+   "पत्थर"
+  ],
+  "correct": 2,
+  "explainEn": "Water exists as a liquid under normal room conditions.",
+  "sourceHint": "NCERT Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T20:52:11Z"
  }
 ]

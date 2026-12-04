@@ -44266,5 +44266,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-04T08:01:27Z"
+ },
+ {
+  "id": "q_694e49980c1d4dc6",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What type of data structure operates on a Last In, First Out (LIFO) basis?",
+  "qHi": "कौन सी डेटा संरचना 'लास्ट इन, फर्स्ट आउट' (LIFO) सिद्धांत पर काम करती है?",
+  "optsEn": [
+   "Queue",
+   "Stack",
+   "Tree",
+   "Graph"
+  ],
+  "optsHi": [
+   "कतार (Queue)",
+   "स्टैक (Stack)",
+   "ट्री (Tree)",
+   "ग्राफ (Graph)"
+  ],
+  "correct": 1,
+  "explainEn": "A stack is a linear data structure that follows the LIFO principle where the last element inserted is the first one to be removed.",
+  "sourceHint": "NCERT Class 12 Computer Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T20:53:12Z"
+ },
+ {
+  "id": "q_47149acf4f59bbde",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which process involves plants releasing water vapor through stomata?",
+  "qHi": "किस प्रक्रिया में पौधे रंध्रों (stomata) के माध्यम से जल वाष्प छोड़ते हैं?",
+  "optsEn": [
+   "Photosynthesis",
+   "Transpiration",
+   "Respiration",
+   "Germination"
+  ],
+  "optsHi": [
+   "प्रकाश संश्लेषण",
+   "वाष्पोत्सर्जन",
+   "श्वसन",
+   "अंकुरण"
+  ],
+  "correct": 1,
+  "explainEn": "Transpiration is the biological process by which water is carried from roots to small pores on the underside of leaves, where it changes to vapor and is released.",
+  "sourceHint": "NCERT Class 11 and 12 Biology",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-04T20:53:12Z"
  }
 ]
