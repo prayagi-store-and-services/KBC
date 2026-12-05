@@ -26878,5 +26878,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-05T07:50:34Z"
+ },
+ {
+  "id": "q_99797b0521f5b33b",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which musical instrument is Pandit Ravi Shankar famously associated with?",
+  "qHi": "पंडित रविशंकर किस वाद्य यंत्र से प्रसिद्ध रूप से जुड़े हैं?",
+  "optsEn": [
+   "Sitar",
+   "Flute",
+   "Tabla",
+   "Sarod"
+  ],
+  "optsHi": [
+   "सतार",
+   "बांसुरी",
+   "tabla",
+   "सरोद"
+  ],
+  "correct": 0,
+  "explainEn": "Pandit Ravi Shankar was a legendary virtuoso of the sitar.",
+  "sourceHint": "Ministry of Culture, India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:30:52Z"
+ },
+ {
+  "id": "q_c963cc7437450e6c",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which Indian city is situated on the banks of the river Musi?",
+  "qHi": "कौन सा भारतीय शहर मूसी नदी के तट पर स्थित है?",
+  "optsEn": [
+   "Hyderabad",
+   "Ahmedabad",
+   "Nashik",
+   "Kolkata"
+  ],
+  "optsHi": [
+   "हैदराबाद",
+   "अहमदाबाद",
+   "नासिक",
+   "कोलकाता"
+  ],
+  "correct": 0,
+  "explainEn": "Hyderabad is situated on the banks of the Musi River, a tributary of the Krishna River.",
+  "sourceHint": "NCERT Geography Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:31:47Z"
  }
 ]

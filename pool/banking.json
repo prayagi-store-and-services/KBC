@@ -48522,5 +48522,369 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-05T07:52:49Z"
+ },
+ {
+  "id": "q_838a2f30d4b9e11a",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the letter 'P' stand for in the term 'PAN', which is widely used in Indian banking and taxation?",
+  "qHi": "भारतीय बैंकिंग और कराधान में व्यापक रूप से प्रयुक्त होने वाले शब्द 'PAN' में अक्षर 'P' का क्या अर्थ है?",
+  "optsEn": [
+   "Permanent",
+   "Personal",
+   "Primary",
+   "Public"
+  ],
+  "optsHi": [
+   "परमानेंट (Permanent)",
+   "पर्सनल (Personal)",
+   "प्राइमरी (Primary)",
+   "पब्लिक (Public)"
+  ],
+  "correct": 0,
+  "explainEn": "PAN stands for Permanent Account Number, issued by the Income Tax Department of India.",
+  "sourceHint": "Income Tax Department of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:30:48Z"
+ },
+ {
+  "id": "q_1f08124eb6d755e8",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the expanded form of 'KCC' scheme in Indian agriculture finance?",
+  "qHi": "भारतीय कृषि वित्तपोषण में 'KCC' योजना का विस्तृत रूप क्या है?",
+  "optsEn": [
+   "Kisan Credit Card",
+   "Krishi Cash Certificate",
+   "Kisan Crop Corporation",
+   "Krishi Credit Cooperative"
+  ],
+  "optsHi": [
+   "किसान क्रेडिट कार्ड",
+   "कृषि कैश सर्टिफिकेट",
+   "किसान क्रॉप कॉर्पोरेशन",
+   "कृषि क्रेडिट कोऑपरेटिव"
+  ],
+  "correct": 0,
+  "explainEn": "KCC stands for Kisan Credit Card, introduced to provide adequate and timely credit support to farmers.",
+  "sourceHint": "NABARD / RBI guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:30:48Z"
+ },
+ {
+  "id": "q_64b6a913fa5fe1eb",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the term 'Basel III' primarily pertain to in the context of the Indian banking sector?",
+  "qHi": "भारतीय बैंकिंग क्षेत्र के संदर्भ में 'बेसल III' शब्द मुख्य रूप से किससे संबंधित है?",
+  "optsEn": [
+   "Agricultural credit targets",
+   "International regulatory framework for bank capital adequacy",
+   "Cyber security guidelines for digital payments",
+   "Merger and amalgamation norms for regional rural banks"
+  ],
+  "optsHi": [
+   "कृषि ऋण लक्ष्य",
+   "बैंक पूंजी पर्याप्तता के लिए अंतर्राष्ट्रीय नियामक ढांचा",
+   "डिजिटल भुगतान के लिए साइबर सुरक्षा दिशानिर्देश",
+   "क्षेत्रीय ग्रामीण बैंकों के लिए विलय और समामेलन के मानदंड"
+  ],
+  "correct": 1,
+  "explainEn": "Basel III is an internationally agreed set of measures developed by the Basel Committee on Banking Supervision to strengthen bank capital requirements.",
+  "sourceHint": "Basel Committee on Banking Supervision",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:31:44Z"
+ },
+ {
+  "id": "q_7c338f0a095d6eb7",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, what is the maximum validity period for the presentation of a cheque in a bank from the date of its issuance?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत, जारी करने की तारीख से बैंक में चेक प्रस्तुत करने की अधिकतम वैधता अवधि क्या है?",
+  "optsEn": [
+   "One month",
+   "Three months",
+   "Six months",
+   "Twelve months"
+  ],
+  "optsHi": [
+   "एक महीना",
+   "तीन महीने",
+   "छह महीने",
+   "बारह महीने"
+  ],
+  "correct": 1,
+  "explainEn": "Reserve Bank of India directed that the validity period of cheques, drafts, and pay orders was reduced from six months to three months from the date of issuance.",
+  "sourceHint": "RBI Master Directions",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:31:44Z"
+ },
+ {
+  "id": "q_418466c19de22595",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization in India regulates Mutual Funds and Venture Capital funds?",
+  "qHi": "भारत में कौन सा संगठन म्यूचुअल फंड और वेंचर कैपिटल फंड को नियंत्रित करता है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "Insurance Regulatory and Development Authority of India",
+   "Securities and Exchange Board of India",
+   "Pension Fund Regulatory and Development Authority"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "भारतीय बीमा विनियामक और विकास प्राधिकरण",
+   "भारतीय प्रतिभूति और विनिमय बोर्ड",
+   "पेंशन फंड नियामक और विकास प्राधिकरण"
+  ],
+  "correct": 2,
+  "explainEn": "SEBI was established to protect the interests of investors in securities and to promote the development of the securities market, including mutual funds.",
+  "sourceHint": "SEBI Act, 1992",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:31:44Z"
+ },
+ {
+  "id": "q_869d6c96c4abdf05",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the primary objective of the 'Prompt Corrective Action' (PCA) framework enforced by the Reserve Bank of India?",
+  "qHi": "भारतीय रिजर्व बैंक द्वारा लागू 'त्वरित सुधार कार्यवाही' (PCA) ढाँचे का प्राथमिक उद्देश्य क्या है?",
+  "optsEn": [
+   "To monitor and intervene early in commercial banks showing financial weakness",
+   "To penalize customers for delayed loan repayments",
+   "To promote rural branch expansion of foreign banks",
+   "To regulate foreign exchange reserves"
+  ],
+  "optsHi": [
+   "वित्तीय कमजोरी दिखाने वाले वाणिज्यिक बैंकों की निगरानी करना और उनमें जल्दी हस्तक्षेप करना",
+   "देरी से ऋण चुकौती के लिए ग्राहकों को दंडित करना",
+   "विदेशी बैंकों के ग्रामीण शाखा विस्तार को बढ़ावा देना",
+   "विदेशी मुद्रा भंडार को विनियमित करना"
+  ],
+  "correct": 0,
+  "explainEn": "The PCA framework allows the RBI to step in and take corrective measures against weak banks based on parameters like capital, asset quality, and profitability.",
+  "sourceHint": "RBI Supervisory Guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:31:44Z"
+ },
+ {
+  "id": "q_64b1fb380eb45f63",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the letter 'M' stand for in the context of the 'MSME' classification in India?",
+  "qHi": "भारत में 'MSME' वर्गीकरण के संदर्भ में अक्षर 'M' का क्या अर्थ है?",
+  "optsEn": [
+   "Monetary",
+   "Macro",
+   "Medium",
+   "Mercantile"
+  ],
+  "optsHi": [
+   "मौद्रिक (Monetary)",
+   "मैक्रो (Macro)",
+   "मध्यम (Medium)",
+   "व्यापारिक (Mercantile)"
+  ],
+  "correct": 2,
+  "explainEn": "MSME stands for Micro, Small and Medium Enterprises.",
+  "sourceHint": "Ministry of Micro, Small and Medium Enterprises, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:31:44Z"
+ },
+ {
+  "id": "q_93b1821d3fe4905b",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which financial market segment deals with short-term financial instruments with maturities ranging up to one year?",
+  "qHi": "कौन सा वित्तीय बाजार खंड एक वर्ष तक की परिपक्वता वाले अल्पकालिक वित्तीय उपकरणों से संबंधित है?",
+  "optsEn": [
+   "Capital Market",
+   "Money Market",
+   "Foreign Exchange Market",
+   "Derivatives Market"
+  ],
+  "optsHi": [
+   "पूंजी बाजार",
+   "मुद्रा बाजार",
+   "विदेशी मुद्रा बाजार",
+   "व्युत्पन्न बाजार"
+  ],
+  "correct": 1,
+  "explainEn": "The money market is the financial market in which highly liquid and short-term instruments are traded.",
+  "sourceHint": "NCERT Economics Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:31:44Z"
+ },
+ {
+  "id": "q_ac1e450d83382aa1",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the term 'CASA' ratio refer to in banking terminology?",
+  "qHi": "बैंकिंग शब्दावली में 'CASA' अनुपात किस से संबंधित है?",
+  "optsEn": [
+   "Current Account and Savings Account deposit ratio to total deposits",
+   "Capital Adequacy and Statutory Asset ratio",
+   "Credit Appraisal and Sanction Authority ratio",
+   "Cost Allocation and Statutory Audit ratio"
+  ],
+  "optsHi": [
+   "कुल जमा राशि में चालू खाता और बचत खाता जमा का अनुपात",
+   "पूंजी पर्याप्तता और सांविधिक परिसंपत्ति अनुपात",
+   "क्रेडिट मूल्यांकन और स्वीकृति प्राधिकरण अनुपात",
+   "लागत आवंटन और सांविधिक लेखा परीक्षा अनुपात"
+  ],
+  "correct": 0,
+  "explainEn": "CASA ratio measures the proportion of deposits a bank raises through current and savings accounts compared to its total deposits, representing low-cost funds.",
+  "sourceHint": "Indian Institute of Banking and Finance (IIBF) Study Material",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:31:44Z"
+ },
+ {
+  "id": "q_535277b3a4a5c35c",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, what does Section 6 defines?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत, धारा 6 क्या परिभाषित करती है?",
+  "optsEn": [
+   "Promissory Note",
+   "Bill of Exchange",
+   "Cheque",
+   "Holder in due course"
+  ],
+  "optsHi": [
+   "प्रोमिissory नोट (वचन पत्र)",
+   "विनिमय पत्र",
+   "चेक",
+   "यथाविधि धारक"
+  ],
+  "correct": 2,
+  "explainEn": "Section 6 of the Negotiable Instruments Act, 1881 defines a 'Cheque' as a bill of exchange drawn on a specified banker and not expressed to be payable otherwise than on demand.",
+  "sourceHint": "Negotiable Instruments Act, 1881",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:32:24Z"
+ },
+ {
+  "id": "q_25263be9c8d56bd9",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the minimum aggregate capital required to be maintained by a Small Finance Bank as a percentage of its risk-weighted assets under RBI norms?",
+  "qHi": "RBI मानदंडों के तहत एक लघु वित्त बैंक (Small Finance Bank) द्वारा अपने जोखिम-भारित परिसंपत्तियों के प्रतिशत के रूप में न्यूनतम कुल पूंजी कितनी बनाए रखना आवश्यक है?",
+  "optsEn": [
+   "9 percent",
+   "11.5 percent",
+   "15 percent",
+   "18 percent"
+  ],
+  "optsHi": [
+   "9 प्रतिशत",
+   "11.5 प्रतिशत",
+   "15 प्रतिशत",
+   "18 प्रतिशत"
+  ],
+  "correct": 2,
+  "explainEn": "Small Finance Banks are required to maintain a minimum Capital to Risk-Weighted Assets Ratio (CRAR) of 15% on an ongoing basis, as per the operating guidelines for Small Finance Banks issued by RBI.",
+  "sourceHint": "RBI Guidelines on Small Finance Banks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:32:24Z"
+ },
+ {
+  "id": "q_6b2f317ab7209df1",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which of the following entities is legally exempt from registering with the Securities and Exchange Board of India (SEBI) under the SEBI Act, 1992, while issuing mutual fund units?",
+  "qHi": "सेबी अधिनियम, 1992 के तहत म्यूचुअल फंड इकाइयों को जारी करते समय निम्नलिखित में से कौन सी इकाई भारतीय प्रतिभूति and विनिमय बोर्ड (SEBI) के पास पंजीकरण कराने से कानूनी रूप से छूट प्राप्त है?",
+  "optsEn": [
+   "Venture Capital Funds",
+   "Collective Investment Schemes",
+   "Reserve Bank of India",
+   "Asset Management Companies"
+  ],
+  "optsHi": [
+   "वेंचर कैपिटल फंड",
+   "कलेक्टिव इन्वेस्टमेंट स्कीम",
+   "भारतीय रिजर्व बैंक",
+   "एसेट मैनेजमेंट कंपनियां"
+  ],
+  "correct": 2,
+  "explainEn": "Mutual fund units issued by the Reserve Bank of India or any institution set up by the Central Government are generally exempt from specific registration provisions under the broader administrative frameworks, though the core regulatory powers lie with SEBI for commercial mutual funds.",
+  "sourceHint": "SEBI Act, 1992",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:32:24Z"
+ },
+ {
+  "id": "q_1462581a9305220c",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What does the term 'Duration' measure in the context of fixed-income bond securities?",
+  "qHi": "निश्चित आय वाले बांड प्रतिभूतियों کے संदर्भ में 'अवधि' (Duration) शब्द क्या मापता है?",
+  "optsEn": [
+   "Credit rating downgrade risk",
+   "Price sensitivity of a bond to changes in interest rates",
+   "Time elapsed since the bond issuance",
+   "Probability of default by the issuer"
+  ],
+  "optsHi": [
+   "क्रेडिट रेटिंग में गिरावट का जोखिम",
+   "ब्याज दरों में परिवर्तन के प्रति बांड की कीमत की संवेदनशीलता",
+   "बांड जारी होने के बाद से बीता हुआ समय",
+   "जारीकर्ता द्वारा डिफ़ॉल्ट की संभावना"
+  ],
+  "correct": 1,
+  "explainEn": "Macaulay and Modified Duration measures the price sensitivity of fixed-income securities to changes in interest rates, approximating the percentage change in price for a given change in yield.",
+  "sourceHint": "NCERT and Financial Mathematics Textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:32:24Z"
  }
 ]

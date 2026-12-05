@@ -37434,5 +37434,201 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-05T07:50:43Z"
+ },
+ {
+  "id": "q_d61ce26a6cd1aa2d",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following is the capital of India?",
+  "qHi": "भारत की राजधानी निम्नलिखित में से कौन सी है?",
+  "optsEn": [
+   "Mumbai",
+   "New Delhi",
+   "Kolkata",
+   "Chennai"
+  ],
+  "optsHi": [
+   "मुंबई",
+   "नई दिल्ली",
+   "कोलकाता",
+   "चेन्नई"
+  ],
+  "correct": 1,
+  "explainEn": "New Delhi is the national capital of India.",
+  "sourceHint": "NCERT Class 5 textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:30:55Z"
+ },
+ {
+  "id": "q_deb31ba14d1556f9",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of these plants is known to disperse its seeds by exploding its pods?",
+  "qHi": "इनमें से किस पौधे को अपनी फली के फटने से बीज फैलाने के लिए जाना जाता है?",
+  "optsEn": [
+   "Mango",
+   "Pea",
+   "Coconut",
+   "Lotus"
+  ],
+  "optsHi": [
+   "आम",
+   "मटर",
+   "नारियल",
+   "कमल"
+  ],
+  "correct": 1,
+  "explainEn": "Pea pods dry up and burst open suddenly to scatter their seeds away from the parent plant.",
+  "sourceHint": "NCERT Class 5 Science Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:31:52Z"
+ },
+ {
+  "id": "q_a81148122b15c98e",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the primary gas absorbed by green leaves to prepare food during photosynthesis?",
+  "qHi": "प्रकाश संश्लेषण के दौरान भोजन तैयार करने के लिए हरी पत्तियों द्वारा मुख्य रूप से कौन सी गैस अवशोषित की जाती है?",
+  "optsEn": [
+   "Oxygen",
+   "Carbon dioxide",
+   "Nitrogen",
+   "Hydrogen"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "कार्बन डाइऑक्साइड",
+   "नाइट्रोजन",
+   "हाइड्रोजन"
+  ],
+  "correct": 1,
+  "explainEn": "Plants take in carbon dioxide from the air along with water and sunlight to make their food.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:31:52Z"
+ },
+ {
+  "id": "q_2daa3eef8323563d",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which sense organ helps an ant find its way by following the scent left on the ground by other ants?",
+  "qHi": "कौन सा ज्ञानेन्द्रिय अंग चींटी को अन्य चींटियों द्वारा जमीन पर छोड़ी गई गंध का पीछा करके अपना रास्ता खोजने में मदद करता है?",
+  "optsEn": [
+   "Eyes",
+   "Antennae",
+   "Ears",
+   "Skin"
+  ],
+  "optsHi": [
+   "आंखें",
+   "एंटीना (मूंछें)",
+   "कान",
+   "त्वचा"
+  ],
+  "correct": 1,
+  "explainEn": "Ants use their antennae to smell and follow the scent trail left by other ants in the group.",
+  "sourceHint": "NCERT Class 5 Environmental Studies Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:31:52Z"
+ },
+ {
+  "id": "q_2b0cca0db0f1dadf",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What type of map symbol is generally used to show a railway line?",
+  "qHi": "रेलवे लाइन को दर्शाने के लिए आमतौर पर किस प्रकार के मानचित्र प्रतीक का उपयोग किया जाता है?",
+  "optsEn": [
+   "Blue line",
+   "Black line with crossbars",
+   "Green dotted line",
+   "Red wavy line"
+  ],
+  "optsHi": [
+   "नीली रेखा",
+   "क्रॉसबार वाली काली रेखा",
+   "हरी बिंदीदार रेखा",
+   "लाल लहरदार रेखा"
+  ],
+  "correct": 1,
+  "explainEn": "On standard maps, a railway track is represented by a black line with crossbars similar to railway tracks.",
+  "sourceHint": "NCERT Class 5 Social Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:31:52Z"
+ },
+ {
+  "id": "q_9ec4c2b19a92df5d",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which part of the Earth receives the direct rays of the Sun throughout the year, keeping it generally warm?",
+  "qHi": "पृथ्वी के किस भाग को वर्ष भर सूर्य की सीधी किरणें मिलती हैं, जिससे वह सामान्य रूप से गर्म रहता है?",
+  "optsEn": [
+   "North Pole",
+   "Equator",
+   "South Pole",
+   "Arctic Circle"
+  ],
+  "optsHi": [
+   "उत्तरी ध्रुव",
+   "भूमध्य रेखा",
+   "दक्षिणी ध्रुव",
+   "आर्कटिक वृत्त"
+  ],
+  "correct": 1,
+  "explainEn": "The equator receives direct sunlight throughout the year because of the tilt and shape of the Earth.",
+  "sourceHint": "NCERT Class 5 Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:31:52Z"
+ },
+ {
+  "id": "q_892e4fb10964168c",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of these food items is preserved traditionally by drying it in the sun to make 'amavat' (mango jelly)?",
+  "qHi": "'आम्रपापड़' (आम की जेली) बनाने के लिए इनमें से किस खाद्य पदार्थ को धूप में सुखाकर पारंपरिक रूप से संरक्षित किया जाता है?",
+  "optsEn": [
+   "Milk",
+   "Raw mango",
+   "Rice",
+   "Potato"
+  ],
+  "optsHi": [
+   "दूध",
+   "कच्चा आम",
+   "चावल",
+   "आलू"
+  ],
+  "correct": 1,
+  "explainEn": "Mamiidhipatra or amavat is prepared using pulp extracted from ripe mangoes and dried in the sun over several days.",
+  "sourceHint": "NCERT Class 5 Environmental Studies Chapter 4",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T20:31:52Z"
  }
 ]
