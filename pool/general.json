@@ -26850,5 +26850,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-04T20:52:05Z"
+ },
+ {
+  "id": "q_f3064fcd668f32fc",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which planet in our solar system has the highest number of recognized moons?",
+  "qHi": "हमारे सौरमंडल में किस ग्रह के सबसे अधिक मान्यता प्राप्त उपग्रह (चंद्रमा) हैं?",
+  "optsEn": [
+   "Jupiter",
+   "Saturn",
+   "Uranus",
+   "Neptune"
+  ],
+  "optsHi": [
+   "बृहस्पति",
+   "शनि",
+   "अरुण",
+   "वरुण"
+  ],
+  "correct": 1,
+  "explainEn": "Saturn has the most confirmed moons in the solar system, surpassing Jupiter according to recent astronomical discoveries.",
+  "sourceHint": "NASA Solar System Exploration",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:50:34Z"
  }
 ]

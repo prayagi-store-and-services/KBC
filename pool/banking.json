@@ -48130,5 +48130,397 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-04T20:54:19Z"
+ },
+ {
+  "id": "q_357af3adb213cc8b",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the maximum limit of insurance cover provided by DICGC on bank deposits per depositor per bank?",
+  "qHi": "DICGC द्वारा प्रति जमाकर्ता प्रति बैंक बैंक जमा पर प्रदान किए जाने वाले बीमा कवर की अधिकतम सीमा क्या है?",
+  "optsEn": [
+   "One lakh rupees",
+   "Two lakh rupees",
+   "Five lakh rupees",
+   "Ten lakh rupees"
+  ],
+  "optsHi": [
+   "एक लाख रुपये",
+   "दो लाख रुपये",
+   "पाँच लाख रुपये",
+   "दस लाख रुपये"
+  ],
+  "correct": 2,
+  "explainEn": "Deposit Insurance and Credit Guarantee Corporation (DICGC) provides deposit insurance of up to Rs. 5,00,000 per depositor per insured bank.",
+  "sourceHint": "DICGC official website",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:49:02Z"
+ },
+ {
+  "id": "q_dcbe725517355da4",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does 'S' stand for in the Priority Sector Lending (PSL) guidelines issued by the RBI?",
+  "qHi": "RBI द्वारा जारी प्राथमिकता प्राप्त क्षेत्र ऋण (PSL) दिशानिर्देशों में 'S' का क्या अर्थ है?",
+  "optsEn": [
+   "Social",
+   "Sector",
+   "Savings",
+   "Security"
+  ],
+  "optsHi": [
+   "सोशल",
+   "सेक्टर",
+   "सेविंग्स",
+   "सिक्योरिटी"
+  ],
+  "correct": 1,
+  "explainEn": "PSL stands for Priority Sector Lending, where banks are mandated to lend to specific vulnerable sectors of the economy.",
+  "sourceHint": "RBI Notifications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:49:02Z"
+ },
+ {
+  "id": "q_e1c657794f04b79b",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following is not a component of India's foreign exchange reserves as reported by the Reserve Bank of India?",
+  "qHi": "भारतीय रिजर्व बैंक द्वारा रिपोर्ट किए जाने वाले भारत के विदेशी मुद्रा भंडार का निम्नलिखित में से कौन सा घटक नहीं है?",
+  "optsEn": [
+   "Foreign Currency Assets",
+   "Gold",
+   "Special Drawing Rights",
+   "Government Treasury Bills of Foreign Nations"
+  ],
+  "optsHi": [
+   "विदेशी मुद्रा संपत्ति",
+   "स्वर्ण",
+   "विशेष आहरण अधिकार",
+   "विदेशी राष्ट्रों के सरकारी ट्रेजरी बिल"
+  ],
+  "correct": 3,
+  "explainEn": "India's foreign exchange reserves comprise Foreign Currency Assets (FCAs), Gold, Special Drawing Rights (SDRs), and Reserve Tranche Position in the IMF. Foreign treasury bills are not a standalone reported category distinct from FCAs.",
+  "sourceHint": "RBI Monthly Bulletin and Annual Report",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:50:27Z"
+ },
+ {
+  "id": "q_d0652565a8df7df6",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the term 'Basel III' primarily relate to in the context of the banking sector?",
+  "qHi": "बैंकिंग क्षेत्र के संदर्भ में 'बेसल III' शब्द मुख्य रूप से किससे संबंधित है?",
+  "optsEn": [
+   "International regulatory framework for bank capital adequacy",
+   "Guidelines for digital payment gateway security",
+   "Standardization of cross-border retail remittances",
+   "Policy framework for agricultural micro-credit"
+  ],
+  "optsHi": [
+   "बैंक पूंजी पर्याप्तता के लिए अंतर्राष्ट्रीय नियामक ढांचा",
+   "डिजिटल भुगतान गेटवे सुरक्षा के लिए दिशानिर्देश",
+   "सीमा पार खुदरा प्रेषण का मानकीकरण",
+   "कृषि सूक्ष्म ऋण के लिए नीतिगत ढांचा"
+  ],
+  "correct": 0,
+  "explainEn": "Basel III is an internationally agreed set of measures developed by the Basel Committee on Banking Supervision (BCBS) in response to the financial crisis of 2007-08, focusing on bank capital adequacy, stress testing, and market liquidity risk.",
+  "sourceHint": "Bank for International Settlements (BIS) guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:50:27Z"
+ },
+ {
+  "id": "q_b997d0191c9a886f",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, a cheque is a type of bill of exchange that is drawn on a specified banker and is payable",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत, चेक विनिमय पत्र का एक प्रकार है जो किसी विशिष्ट बैंकर पर लिखा जाता है और देय होता है",
+  "optsEn": [
+   "Only after a mandatory notice period of 30 days",
+   "Always on a specified future date",
+   "Always on demand",
+   "Only after the death of the drawer"
+  ],
+  "optsHi": [
+   "केवल 30 दिनों की अनिवार्य सूचना अवधि के बाद",
+   "हमेशा एक निश्चित भविष्य की तारीख पर",
+   "हमेशा मांग पर",
+   "केवल आरेखक की मृत्यु के बाद"
+  ],
+  "correct": 2,
+  "explainEn": "Section 6 of the Negotiable Instruments Act, 1881 defines a cheque as a bill of exchange drawn on a specified banker and not expressed to be payable otherwise than on demand.",
+  "sourceHint": "Negotiable Instruments Act, 1881",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:50:27Z"
+ },
+ {
+  "id": "q_b3b8c7d7c8559414",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the context of banking technology in India, what does the acronym 'NEFT' stand for?",
+  "qHi": "भारत में बैंकिंग प्रौद्योगिकी के संदर्भ में, संक्षिप्त नाम 'NEFT' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "National Electronic Funds Transfer",
+   "National Economy Finance Trust",
+   "New Electronic Foreign Trade",
+   "National Equity Funding Terminal"
+  ],
+  "optsHi": [
+   "नेशनल इलेक्ट्रॉनिक फंड्स ट्रांसफर",
+   "नेशनल इकोनॉमी फाइनेंस ट्रस्ट",
+   "न्यू इलेक्ट्रॉनिक फॉरेन ट्रेड",
+   "नेशनल इक्विटी फंडिंग टर्मिनल"
+  ],
+  "correct": 0,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer, which is an Indian centralized payment system owned and operated by the Reserve Bank of India.",
+  "sourceHint": "RBI payment systems documentation",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:50:27Z"
+ },
+ {
+  "id": "q_a0fd93229048bd68",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following entities is eligible to issue Commercial Paper in the Indian financial market?",
+  "qHi": "भारतीय वित्तीय बाजार में निम्नलिखित में से कौन सी इकाई कमर्शियल पेपर जारी करने के लिए पात्र है?",
+  "optsEn": [
+   "Individual retail investors",
+   "Primary Dealers and All-Fincancial Institutions",
+   "Self Help Groups registered under NABARD",
+   "Foreign Central Banks operating in India"
+  ],
+  "optsHi": [
+   "व्यक्तिगत खुदरा निवेशक",
+   "प्राथमिक डीलर और सभी वित्तीय संस्थान",
+   "नाबार्ड के तहत पंजीकृत स्वयं सहायता समूह",
+   "भारत में काम करने वाले विदेशी केंद्रीय बैंक"
+  ],
+  "correct": 1,
+  "explainEn": "Commercial Paper (CP) is an unsecured money market instrument issued in the form of a promissory note. Corporates, primary dealers, and All-India Financial Institutions (FIs) meeting the RBI eligibility criteria can issue CPs.",
+  "sourceHint": "RBI Guidelines on Commercial Paper",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:50:27Z"
+ },
+ {
+  "id": "q_e8a30dac0e377f10",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the term 'Stagflation' refer to in macroeconomics?",
+  "qHi": "मैक्रोइकॉनॉमिक्स में 'स्टैगफ्लेशन' शब्द का क्या अर्थ है?",
+  "optsEn": [
+   "High inflation combined with high economic growth and low unemployment",
+   "High inflation combined with stagnant economic growth and high unemployment",
+   "Zero inflation combined with rapid industrial expansion",
+   "Deflation combined with a booming stock market"
+  ],
+  "optsHi": [
+   "उच्च मुद्रास्फीति के साथ उच्च आर्थिक विकास और कम बेरोजगारी",
+   "उच्च मुद्रास्फीति के साथ स्थिर आर्थिक विकास और उच्च बेरोजगारी",
+   "तेजी से औद्योगिक विस्तार के साथ शून्य मुद्रास्फीति",
+   "बूमिंग शेयर बाजार के साथ अपस्फीति"
+  ],
+  "correct": 1,
+  "explainEn": "Stagflation is an economic condition characterized by concurrent high inflation, slow or stagnant economic growth, and high unemployment rates.",
+  "sourceHint": "Standard Economics Textbooks and NCERT",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:50:27Z"
+ },
+ {
+  "id": "q_1bbd58a1239db79a",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, what is the statutory time period within which a complaint must be filed in the magistrate's court after the expiry of the 15-day notice period following the bounce of a cheque?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत, चेक बाउंस होने के बाद 15 दिन की नोटिस अवधि समाप्त होने के बाद मजिस्ट्रेट की अदालत में कितने समय के भीतर शिकायत दर्ज की जानी चाहिए?",
+  "optsEn": [
+   "15 days",
+   "30 days",
+   "45 days",
+   "90 days"
+  ],
+  "optsHi": [
+   "15 दिन",
+   "30 दिन",
+   "45 दिन",
+   "90 दिन"
+  ],
+  "correct": 1,
+  "explainEn": "According to Section 138(c) read with Section 142 of the Negotiable Instruments Act, 1881, the payee must file a complaint within 30 days of the date on which the cause of action arises (which is the day after the 15-day notice period given to the drawer expires).",
+  "sourceHint": "Negotiable Instruments Act, 1881",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:52:49Z"
+ },
+ {
+  "id": "q_94193ce2e0a1ff68",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific category of Non-Banking Financial Companies (NBFCs) is mandated to maintain a minimum Capital to Risk-Weighted Assets Ratio (CRAR) of 15 percent, inclusive of Tier-1 capital of not less than 10 percent?",
+  "qHi": "गैर-बैंकिंग वित्तीय कंपनियों (NBFC) की किस विशिष्ट श्रेणी को 15 प्रतिशत के न्यूनतम पूंजी से जोखिम-भारित संपत्ति अनुपात (CRAR) को बनाए रखना अनिवार्य है, जिसमें 10 प्रतिशत से कम टियर -1 पूंजी शामिल नहीं है?",
+  "optsEn": [
+   "NBFC-Factors",
+   "NBFC-Microfinance Institutions (NBFC-MFI)",
+   "NBFC-Infrastructure Finance Companies (NBFC-IFC)",
+   "Core Investment Companies (CIC)"
+  ],
+  "optsHi": [
+   "NBFC-फैक्टर्स",
+   "NBFC-सूक्ष्म वित्त संस्थान (NBFC-MFI)",
+   "NBFC-इन्फ्रास्ट्रक्चर फाइनेंस कंपनियां (NBFC-IFC)",
+   "कोर इन्वेस्टमेंट कंपनियां (CIC)"
+  ],
+  "correct": 1,
+  "explainEn": "NBFC-MFIs are subject to a special regulatory framework requiring them to maintain a minimum CRAR of 15% with a minimum Tier-1 capital of 10%, unlike standard NBFCs which generally have a 15% CRAR requirement with different Tier-1 thresholds.",
+  "sourceHint": "RBI Master Directions - Non-Banking Financial Company - Systemically Important Non-Deposit taking Company and Deposit taking Company",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:52:49Z"
+ },
+ {
+  "id": "q_f5661492b44355af",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of the Basel III framework implemented by the Reserve Bank of India, what is the calibration of the capital conservation buffer (CCB) expressed as a percentage of Risk-Weighted Assets (RWAs)?",
+  "qHi": "भारतीय रिजर्व बैंक द्वारा कार्यान्वित बेसल III ढांचे के संदर्भ में, जोखिम-भारित संपत्तियों (RWAs) के प्रतिशत के रूप में व्यक्त पूंजी संरक्षण बफर (CCB) का अंश क्या है?",
+  "optsEn": [
+   "1.50 percent",
+   "2.00 percent",
+   "2.50 percent",
+   "3.00 percent"
+  ],
+  "optsHi": [
+   "1.50 प्रतिशत",
+   "2.00 प्रतिशत",
+   "2.50 प्रतिशत",
+   "3.00 प्रतिशत"
+  ],
+  "correct": 2,
+  "explainEn": "Under Basel III norms fully implemented in India, banks are required to maintain a capital conservation buffer of 2.50% in the form of Common Equity Tier 1 (CET1) capital over and above the minimum regulatory capital requirements.",
+  "sourceHint": "RBI Master Circular - Basel III Capital Regulations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:52:49Z"
+ },
+ {
+  "id": "q_085c2873e4292b8c",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which of the following monetary policy instruments acts as a standing facility allowing eligible entities to borrow overnight from the Reserve Bank of India against approved government securities at the Marginal Standing Facility (MSF) rate?",
+  "qHi": "निम्नलिखित में से कौन सा मौद्रिक नीति उपकरण एक स्थायी सुविधा के रूप में कार्य करता है जो पात्र संस्थाओं को सीमांत स्थायी सुविधा (MSF) दर पर स्वीकृत सरकारी प्रतिभूतियों के मुकाबले भारतीय रिजर्व बैंक से रातों-रात उधार लेने की अनुमति देता है?",
+  "optsEn": [
+   "Liquidity Adjustment Facility (LAF) Repo",
+   "Marginal Standing Facility (MSF)",
+   "Open Market Operations (OMO)",
+   "Standing Deposit Facility (SDF)"
+  ],
+  "optsHi": [
+   "तरलता समायोजन सुविधा (LAF) रेपो",
+   "सीमांत स्थायी सुविधा (MSF)",
+   "खुला बाजार संचालन (OMO)",
+   "स्थायी जमा सुविधा (SDF)"
+  ],
+  "correct": 1,
+  "explainEn": "The Marginal Standing Facility (MSF) is a penal rate at which scheduled commercial banks can borrow additional overnight funds from the RBI against their excess SLR holdings, acting as a backstop facility.",
+  "sourceHint": "RBI Report on Currency and Finance / RBI Monetary Policy Documentation",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:52:49Z"
+ },
+ {
+  "id": "q_87348d0750d0f38c",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "As per the provisions of the Insolvency and Bankruptcy Code (IBC), 2016, what is the maximum extended time limit within which the Corporate Insolvency Resolution Process (CIRP) must be mandatorily completed, including any extensions granted?",
+  "qHi": "दिवाला और दिवालियापन संहिता (IBC), 2016 के प्रावधानों के अनुसार, कॉर्पोरेट दिवाला समाधान प्रक्रिया (CIRP) को दी गई किसी भी विस्तार सहित अनिवार्य रूप से किस अधिकतम समय सीमा के भीतर पूरा किया जाना चाहिए?",
+  "optsEn": [
+   "180 days",
+   "270 days",
+   "330 days",
+   "400 days"
+  ],
+  "optsHi": [
+   "180 दिन",
+   "270 दिन",
+   "330 दिन",
+   "400 दिन"
+  ],
+  "correct": 2,
+  "explainEn": "Section 12 of the IBC, 2016 specifies that the CIRP shall be completed within a period of 180 days, but extensions up to a total of 330 days are permitted, including any litigation time, beyond which liquidation is triggered.",
+  "sourceHint": "Insolvency and Bankruptcy Code, 2016",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:52:49Z"
+ },
+ {
+  "id": "q_1e708110e5be0a35",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which institutional mechanism in India's payment ecosystem is exclusively responsible for operating and managing the Bharat Bill Payment System (BBPS)?",
+  "qHi": "भारत के भुगतान पारिस्थितिकी तंत्र में कौन सा संस्थागत तंत्र विशेष रूप से भारत बिल भुगतान प्रणाली (BBPS) के संचालन और प्रबंधन के लिए जिम्मेदार है?",
+  "optsEn": [
+   "National Payments Corporation of India (NPCI)",
+   "Reserve Bank Information Technology Private Limited (ReBIT)",
+   "Clearance Corporation of India Limited (CCIL)",
+   "Credit Information Bureau (India) Limited (CIBIL)"
+  ],
+  "optsHi": [
+   "भारतीय राष्ट्रीय भुगतान निगम (NPCI)",
+   "रिज़र्व बैंक सूचना प्रौद्योगिकी प्राइवेट लिमिटेड (ReBIT)",
+   "क्लियरेंस कॉरपोरेशन ऑफ़ इंडिया लिमिटेड (CCIL)",
+   "क्रेडिट इंफॉर्मेशन ब्यूरो (इंडिया) लिमिटेड (CIBIL)"
+  ],
+  "correct": 0,
+  "explainEn": "Bharat Bill Payment System (BBPS) is an interoperable platform conceptualized by the RBI and operated by the National Payments Corporation of India (NPCI) as the Centralized Operating Unit (BBPOU).",
+  "sourceHint": "NPCI Official Documentation / RBI Payment Systems Reports",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:52:49Z"
  }
 ]

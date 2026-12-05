@@ -37210,5 +37210,229 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-04T20:52:11Z"
+ },
+ {
+  "id": "q_e0efbe3fd933bc7f",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which part of the plant is normally located underground?",
+  "qHi": "पौधे का कौन सा भाग आमतौर पर जमीन के नीचे स्थित होता है?",
+  "optsEn": [
+   "Leaf",
+   "Flower",
+   "Stem",
+   "Root"
+  ],
+  "optsHi": [
+   "पत्ती",
+   "फूल",
+   "तना",
+   "जड़"
+  ],
+  "correct": 3,
+  "explainEn": "Roots grow underground to absorb water and minerals from the soil for the plant.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:49:13Z"
+ },
+ {
+  "id": "q_0488b12f42c1f6ce",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of these seeds travels by floating on water?",
+  "qHi": "इनमें से कौन सा बीज पानी पर तैरकर यात्रा करता है?",
+  "optsEn": [
+   "Lotus",
+   "Maple",
+   "Xanthium",
+   "Balsam"
+  ],
+  "optsHi": [
+   "कमल",
+   "मैपल",
+   "जैंन्थियम",
+   "बाल्म"
+  ],
+  "correct": 0,
+  "explainEn": "Lotus seeds have spongy parts that help them float and travel on water to distant places.",
+  "sourceHint": "NCERT Class 5 Environmental Studies (EVS), Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:50:43Z"
+ },
+ {
+  "id": "q_06ec9598d9b630cf",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What happens to the level of water in a glass when a few pebbles are dropped into it?",
+  "qHi": "जब एक गिलास में कुछ कंकड़ गिराए जाते हैं, तो पानी के स्तर का क्या होता है?",
+  "optsEn": [
+   "It rises",
+   "It falls",
+   "It remains the same",
+   "It vanishes"
+  ],
+  "optsHi": [
+   "यह बढ़ जाता है",
+   "यह घट जाता है",
+   "यह समान रहता है",
+   "यह गायब हो जाता है"
+  ],
+  "correct": 0,
+  "explainEn": "Objects occupy space. When pebbles are dropped into water, they displace water, causing the level to rise.",
+  "sourceHint": "NCERT Class 5 Environmental Studies (EVS), Chapter 10",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:50:43Z"
+ },
+ {
+  "id": "q_de94be36a18c438f",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which instrument is traditionally used by snake charmers in India?",
+  "qHi": "भारत में सपेरों द्वारा पारंपरिक रूप से किस वाद्य यंत्र का उपयोग किया जाता है?",
+  "optsEn": [
+   "Been",
+   "Flute",
+   "Drum",
+   "Sitar"
+  ],
+  "optsHi": [
+   "बीन",
+   "बांसुरी",
+   "ढोल",
+   "सितार"
+  ],
+  "correct": 0,
+  "explainEn": "Snake charmers, known as Kalbeliyas, use a wind instrument called Been to make sounds.",
+  "sourceHint": "NCERT Class 5 Environmental Studies (EVS), Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:50:43Z"
+ },
+ {
+  "id": "q_2de864883cc75951",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which part of a mosquito transmits malaria to humans?",
+  "qHi": "मच्छर का कौन सा हिस्सा इंसानों में मलेरिया फैलाता है?",
+  "optsEn": [
+   "Mouthparts",
+   "Wings",
+   "Antennae",
+   "Legs"
+  ],
+  "optsHi": [
+   "मुख के अंग",
+   "पंख",
+   "एंटेना",
+   "पैर"
+  ],
+  "correct": 0,
+  "explainEn": "Female Anopheles mosquitoes use their mouthparts (proboscis) to bite and transmit the parasite.",
+  "sourceHint": "NCERT Class 5 Environmental Studies (EVS), Chapter 6",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:50:43Z"
+ },
+ {
+  "id": "q_72566240d040f58a",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Sunita Williams went into space in which type of vehicle?",
+  "qHi": "सुनीता विलियम्स किस प्रकार के वाहन से अंतरिक्ष में गई थीं?",
+  "optsEn": [
+   "Spaceship",
+   "Aeroplane",
+   "Helicopter",
+   "Hot air balloon"
+  ],
+  "optsHi": [
+   "अंतरिक्ष यान",
+   "हवाई जहाज",
+   "हेलीकॉप्टर",
+   "गर्म हवा का गुब्बारा"
+  ],
+  "correct": 0,
+  "explainEn": "Astronauts travel into outer space using a specially designed spaceship.",
+  "sourceHint": "NCERT Class 5 Environmental Studies (EVS), Chapter 11",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:50:43Z"
+ },
+ {
+  "id": "q_ccdff0e261e5e8a4",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which state in India has a traditional dance form called Bihu?",
+  "qHi": "भारत के किस राज्य में बिहू नामक पारंपरिक नृत्य शैली है?",
+  "optsEn": [
+   "Assam",
+   "Punjab",
+   "Kerala",
+   "Gujarat"
+  ],
+  "optsHi": [
+   "असम",
+   "पंजाब",
+   "केरल",
+   "गुजरात"
+  ],
+  "correct": 0,
+  "explainEn": "Bihu is a folk dance associated with the state of Assam, celebrated during harvest festivals.",
+  "sourceHint": "NCERT Class 5 Environmental Studies (EVS), Chapter 12",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:50:43Z"
+ },
+ {
+  "id": "q_c4c28915ba0edeb3",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which Indian monument is made entirely of white marble?",
+  "qHi": "कौन सा भारतीय स्मारक पूरी तरह से सफेद संगमरमर से बना है?",
+  "optsEn": [
+   "Taj Mahal",
+   "Red Fort",
+   "Qutub Minar",
+   "Hawa Mahal"
+  ],
+  "optsHi": [
+   "ताजमहल",
+   "लाल किला",
+   "कुतुब मीनार",
+   "हवा महल"
+  ],
+  "correct": 0,
+  "explainEn": "The Taj Mahal in Agra is a mausoleum built using white marble.",
+  "sourceHint": "NCERT Class 5 Social Studies / General Knowledge",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-05T07:50:43Z"
  }
 ]
