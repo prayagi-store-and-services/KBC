@@ -33178,5 +33178,257 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-06T07:39:24Z"
+ },
+ {
+  "id": "q_76828d4addb4e0f1",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the name of the process by which plants prepare their food using sunlight, water, and carbon dioxide?",
+  "qHi": "उस प्रक्रिया का क्या नाम है जिसके द्वारा पौधे सूर्य के प्रकाश, जल और कार्बन डाइऑक्साइड का उपयोग करके अपना भोजन बनाते हैं?",
+  "optsEn": [
+   "Transpiration",
+   "Respiration",
+   "Photosynthesis",
+   "Fermentation"
+  ],
+  "optsHi": [
+   "वाष्पोत्सर्जन",
+   "श्वसन",
+   "प्रकाश संश्लेषण",
+   "किण्वन"
+  ],
+  "correct": 2,
+  "explainEn": "Photosynthesis is the process by which green plants make their food using sunlight, chlorophyll, water, and carbon dioxide.",
+  "sourceHint": "NCERT Class 7 and 8 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:34:33Z"
+ },
+ {
+  "id": "q_b3b4b83a8a79c13d",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following forces is a contact force?",
+  "qHi": "निम्नलिखित में से कौन सा बल संपर्क बल का एक उदाहरण है?",
+  "optsEn": [
+   "Magnetic force",
+   "Electrostatic force",
+   "Frictional force",
+   "Gravitational force"
+  ],
+  "optsHi": [
+   "चुंबकीय बल",
+   "स्थिरवैद्युत बल",
+   "घर्षण बल",
+   "गुरुत्वाकर्षण बल"
+  ],
+  "correct": 2,
+  "explainEn": "Frictional force acts only when two surfaces are in physical contact with each other, making it a contact force.",
+  "sourceHint": "NCERT Class 8 Science Chapter 11",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:34:33Z"
+ },
+ {
+  "id": "q_c7fd6d20c498bffa",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific atmospheric layer experiences a decrease in temperature with increasing altitude, contrasting with the layer directly above it?",
+  "qHi": "वायुमंडल की किस विशिष्ट परत में ऊँचाई बढ़ने के साथ तापमान में कमी आती है, जो इसके ठीक ऊपर वाली परत के विपरीत है?",
+  "optsEn": [
+   "Troposphere",
+   "Stratosphere",
+   "Thermosphere",
+   "Exosphere"
+  ],
+  "optsHi": [
+   "क्षोभमंडल",
+   "समताप मंडल",
+   "तापमंडल",
+   "बहिमंडल"
+  ],
+  "correct": 0,
+  "explainEn": "In the troposphere, temperature decreases with height due to heating from the Earth's surface, unlike the stratosphere where it increases.",
+  "sourceHint": "NCERT Class 7 Geography Chapter 4 (Air)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:35:13Z"
+ },
+ {
+  "id": "q_0c3279e24a25106f",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "During the Indian National Movement, the resolution for 'Purna Swaraj' was formally adopted at which annual session of the Indian National Congress?",
+  "qHi": "भारतीय राष्ट्रीय आंदोलन के दौरान, भारतीय राष्ट्रीय कांग्रेस के किस वार्षिक सत्र में 'पूर्ण स्वराज' का प्रस्ताव औपचारिक रूप से पारित किया गया था?",
+  "optsEn": [
+   "Calcutta Session of 1928",
+   "Lahore Session of 1929",
+   "Karachi Session of 1931",
+   "Faizpur Session of 1937"
+  ],
+  "optsHi": [
+   "कोलकाता अधिवेशन 1928",
+   "लाहौर अधिवेशन 1929",
+   "कराची अधिवेशन 1931",
+   "फैजपुर अधिवेशन 1937"
+  ],
+  "correct": 1,
+  "explainEn": "The Lahore Session of INC in December 1929 under Jawaharlal Nehru's presidency adopted the Purna Swaraj resolution.",
+  "sourceHint": "NCERT Class 8 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:35:13Z"
+ },
+ {
+  "id": "q_3628b328e9ea099f",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which crop is classified as a Kharif crop that requires high temperature, heavy rainfall, and high humidity for its optimal growth?",
+  "qHi": "किस फसल को खरीफ फसल के रूप में वर्गीकृत किया जाता है जिसके सर्वोत्तम विकास के लिए उच्च तापमान, भारी वर्षा और उच्च आर्द्रता की आवश्यकता होती है?",
+  "optsEn": [
+   "Wheat",
+   "Barley",
+   "Rice",
+   "Gram"
+  ],
+  "optsHi": [
+   "गेहूँ",
+   "जौ",
+   "चावल",
+   "चना"
+  ],
+  "correct": 2,
+  "explainEn": "Rice is the major food crop of India requiring high temperature, high humidity, and annual rainfall above 100 cm, making it a Kharif crop.",
+  "sourceHint": "NCERT Class 8 Geography Chapter 4 (Agriculture)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:35:13Z"
+ },
+ {
+  "id": "q_b0c50350229577be",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of the Indian parliamentary system, what is the minimum age requirement prescribed by the Constitution for a person to be elected as a member of the Lok Sabha?",
+  "qHi": "भारतीय संसदीय प्रणाली के संदर्भ में, संविधान द्वारा लोकसभा के सदस्य के रूप में चुने जाने वाले व्यक्ति के लिए न्यूनतम आयु क्या निर्धारित की गई है?",
+  "optsEn": [
+   "21 years",
+   "25 years",
+   "30 years",
+   "35 years"
+  ],
+  "optsHi": [
+   "21 वर्ष",
+   "25 वर्ष",
+   "30 वर्ष",
+   "35 वर्ष"
+  ],
+  "correct": 1,
+  "explainEn": "Article 84(b) of the Constitution of India specifies 25 years as the minimum age for membership of the Lok Sabha.",
+  "sourceHint": "Constitution of India / NCERT Class 8 Civics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:35:13Z"
+ },
+ {
+  "id": "q_98fc771496dc8227",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which synthetic fibre is prepared using wood pulp as a raw material, making it a regenerated fibre that resembles silk in appearance?",
+  "qHi": "लकड़ी की लुगदी को कच्चे माल के रूप में उपयोग करके कौन सा कृत्रिम रेसा तैयार किया जाता है, जिससे यह एक पुनर्जीवित रेसा बनता है जो दिखने में रेशम जैसा होता है?",
+  "optsEn": [
+   "Nylon",
+   "Polリエステル",
+   "Rayon",
+   "Acrylic"
+  ],
+  "optsHi": [
+   "नायलॉन",
+   "पॉलिएस्टर",
+   "रयान",
+   "एक्रिलिक"
+  ],
+  "correct": 2,
+  "explainEn": "Rayon is a man-made fibre obtained from the chemical treatment of wood pulp, hence known as regenerated fibre.",
+  "sourceHint": "NCERT Class 8 Science Chapter 3 (Synthetic Fibres and Plastics)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:35:13Z"
+ },
+ {
+  "id": "q_e55be39d0703320c",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific microorganism is responsible for converting sugars into alcohol and carbon dioxide during the process of fermentation?",
+  "qHi": "किण्वन प्रक्रिया के दौरान शर्करा को अल्कोहल और कार्बन डाइऑक्साइड में बदलने के लिए कौन सा विशिष्ट सूक्ष्मजीव उत्तरदायी है?",
+  "optsEn": [
+   "Lactobacillus",
+   "Yeast",
+   "Rhizobium",
+   "Penicillium"
+  ],
+  "optsHi": [
+   "लैक्टोबैसिलस",
+   "यीस्ट (खमीर)",
+   "राइजोबियम",
+   "पेनिसिलियम"
+  ],
+  "correct": 1,
+  "explainEn": "Yeast is a single-celled fungus used in commercial production of alcohol and wine through fermentation discovered by Louis Pasteur.",
+  "sourceHint": "NCERT Class 8 Science Chapter 2 (Microorganisms: Friend and Foe)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:35:13Z"
+ },
+ {
+  "id": "q_22dfc7a6f0276ad8",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "During the British colonial rule in India, the Ryotwari system of land revenue settlement was primarily introduced in which region?",
+  "qHi": "भारत में ब्रिटिश औपनिवेशिक शासन के दौरान, भू-राजस्व बंदोबस्त की रयतवाड़ी व्यवस्था मुख्य रूप से किस क्षेत्र में शुरू की गई थी?",
+  "optsEn": [
+   "Bengal Presidency",
+   "Madras and Bombay Presidencies",
+   "United Provinces",
+   "Punjab Province"
+  ],
+  "optsHi": [
+   "बंगाल प्रेसीडेंसी",
+   "मद्रास और बॉम्बे प्रेसीडेंसी",
+   "संयुक्त प्रांत",
+   "पंजाब प्रांत"
+  ],
+  "correct": 1,
+  "explainEn": "The Ryotwari system was devised by Captain Alexander Read and Thomas Munro, and introduced mainly in the Madras and Bombay areas.",
+  "sourceHint": "NCERT Class 8 History Chapter 3 (Ruling the Countryside)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:35:13Z"
  }
 ]

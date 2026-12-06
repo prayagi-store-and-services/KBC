@@ -45218,5 +45218,173 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-06T07:38:30Z"
+ },
+ {
+  "id": "q_619f2643468bc559",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the primary gas found in the troposphere of Earth's atmosphere by volume?",
+  "qHi": "आयतन के हिसाब से पृथ्वी के वायुमंडल के क्षोभमंडल में पाई जाने वाली प्राथमिक गैस कौन सी है?",
+  "optsEn": [
+   "Oxygen",
+   "Carbon dioxide",
+   "Nitrogen",
+   "Hydrogen"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "कार्बन डाइऑक्साइड",
+   "नाइट्रोजन",
+   "हाइड्रोजन"
+  ],
+  "correct": 2,
+  "explainEn": "Nitrogen is the most abundant gas in Earth's atmosphere, making up about 78 percent by volume.",
+  "sourceHint": "NCERT Class 11 Geography Chapter 8",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:33:07Z"
+ },
+ {
+  "id": "q_3fd7d45e0bcf6da5",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which subatomic particle carries a negative electrical charge?",
+  "qHi": "कौन सा उपपरमाणु कण ऋणात्मक विद्युत आवेश वहन करता है?",
+  "optsEn": [
+   "Proton",
+   "Neutron",
+   "Electron",
+   "Positron"
+  ],
+  "optsHi": [
+   "प्रोटॉन",
+   "न्यूट्रॉन",
+   "इलेक्ट्रॉन",
+   "पॉज़िट्रॉन"
+  ],
+  "correct": 2,
+  "explainEn": "The electron is a subatomic particle that carries a negative elementary electric charge.",
+  "sourceHint": "NCERT Class 11 Chemistry Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:33:07Z"
+ },
+ {
+  "id": "q_be8dbfc77db72c0c",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following coordination compounds is used as an anticancer drug?",
+  "qHi": "निम्नलिखित में से किस उपसहसंयोजक यौगिक का उपयोग कैंसर रोधी दवा के रूप में किया जाता है?",
+  "optsEn": [
+   "Cisplatin",
+   "Chlorophyll",
+   "Haemoglobin",
+   "EDTA"
+  ],
+  "optsHi": [
+   "सिसप्लैटिन",
+   "क्लोरोफिल",
+   "हीमोग्लोबिन",
+   "ईडिटा"
+  ],
+  "correct": 0,
+  "explainEn": "Cisplatin, a coordination complex of platinum, is widely used in chemotherapy to treat various types of cancers.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 9",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:34:42Z"
+ },
+ {
+  "id": "q_39e228bd4a43d260",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In microeconomics, which market structure is characterized by a single seller and a unique product with no close substitutes?",
+  "qHi": "सूक्ष्मअर्थशास्त्र में, किस बाजार संरचना की विशेषता एक अकेला विक्रेता और एक विशिष्ट उत्पाद है जिसका कोई करीबी विकल्प नहीं है?",
+  "optsEn": [
+   "Perfect competition",
+   "Monopolistic competition",
+   "Oligopoly",
+   "Monopoly"
+  ],
+  "optsHi": [
+   "पूर्ण प्रतियोगिता",
+   "एकाधिकारवादी प्रतियोगिता",
+   "अल्पाधिकार",
+   "एकाधिकार"
+  ],
+  "correct": 3,
+  "explainEn": "A monopoly is defined by the presence of a single firm supplying the entire market with a product that has no close substitutes.",
+  "sourceHint": "NCERT Class 12 Economics - Introductory Microeconomics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:34:42Z"
+ },
+ {
+  "id": "q_b6529d3dc449c851",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the process called in which DNA makes a copy of itself?",
+  "qHi": "उस प्रक्रिया को क्या कहते हैं जिसमें डीएनए अपनी प्रतिलिपि (कॉपी) बनाता है?",
+  "optsEn": [
+   "Transcription",
+   "Translation",
+   "Replication",
+   "Mutation"
+  ],
+  "optsHi": [
+   "प्रतिलेखन (Transcription)",
+   "अनुवाद (Translation)",
+   "प्रतिकृति (Replication)",
+   "उत्परिवर्तन (Mutation)"
+  ],
+  "correct": 2,
+  "explainEn": "DNA replication is the biological process by which a DNA molecule produces two identical replicas of itself.",
+  "sourceHint": "NCERT Class 12 Biology, Chapter 6",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:34:42Z"
+ },
+ {
+  "id": "q_31a28c72d91dc109",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which physical quantity remains conserved in Kepler's second law of planetary motion?",
+  "qHi": "ग्रहीय गति के केप्लर के दूसरे नियम में कौन सी भौतिक मात्रा संरक्षित रहती है?",
+  "optsEn": [
+   "Linear momentum",
+   "Angular momentum",
+   "Total mechanical energy",
+   "Electric charge"
+  ],
+  "optsHi": [
+   "रैखिक संवेग",
+   "कोणीय संवेग",
+   "कुल यांत्रिक ऊर्जा",
+   "विद्युत आवेश"
+  ],
+  "correct": 1,
+  "explainEn": "Kepler's second law states that the areal velocity of a planet is constant, which is a direct consequence of the conservation of angular momentum.",
+  "sourceHint": "NCERT Class 11 Physics, Chapter 8",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:34:42Z"
  }
 ]

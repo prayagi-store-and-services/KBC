@@ -49250,5 +49250,229 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-06T07:38:47Z"
+ },
+ {
+  "id": "q_b7f4db86d4d2b9ea",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the maximum deposit amount covered under the Deposit Insurance and Credit Guarantee Corporation (DICGC) per depositor per bank?",
+  "qHi": "डिपॉजिट इंश्योरेंस एंड क्रेडिट गारंटी कॉरपोरेशन (DICGC) के तहत प्रति जमाकर्ता प्रति बैंक अधिकतम कितनी जमा राशि बीमित होती है?",
+  "optsEn": [
+   "One Lakh Rupees",
+   "Two Lakh Rupees",
+   "Three Lakh Rupees",
+   "Five Lakh Rupees"
+  ],
+  "optsHi": [
+   "एक लाख रुपये",
+   "दो लाख रुपये",
+   "तीन लाख रुपये",
+   "पाँच लाख रुपये"
+  ],
+  "correct": 3,
+  "explainEn": "DICGC provides deposit insurance up to 5 lakh rupees per depositor per insured bank for both principal and interest.",
+  "sourceHint": "DICGC / RBI guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:34:21Z"
+ },
+ {
+  "id": "q_1fbe0c02297d160c",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the letter 'P' stand for in the financial term PAN, issued by the Income Tax Department?",
+  "qHi": "आयकर विभाग द्वारा जारी वित्तीय शब्द PAN में अक्षर 'P' का क्या अर्थ है?",
+  "optsEn": [
+   "Permanent",
+   "Personal",
+   "Public",
+   "Primary"
+  ],
+  "optsHi": [
+   "परमानेंट",
+   "पर्सनल",
+   "पब्लिक",
+   "प्राइमरी"
+  ],
+  "correct": 0,
+  "explainEn": "PAN stands for Permanent Account Number, a ten-digit alphanumeric identifier issued by the Income Tax Department.",
+  "sourceHint": "Income Tax Department of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:34:21Z"
+ },
+ {
+  "id": "q_64472702da53880a",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "In the context of banking in India, what is the full form of ATM?",
+  "qHi": "भारत में बैंकिंग के संदर्भ में, ATM का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Automated Teller Machine",
+   "Any Time Money",
+   "Automatic Transfer Mode",
+   "Automated Transaction Method"
+  ],
+  "optsHi": [
+   "ऑटोमेटेड टेलर मशीन",
+   "एनी टाइम मनी",
+   "ऑटोमैटिक ट्रांसफर मोड",
+   "ऑटोमेटेड ट्रांजैक्शन मेथड"
+  ],
+  "correct": 0,
+  "explainEn": "ATM stands for Automated Teller Machine, an electronic telecommunications device that enables customers to perform financial transactions.",
+  "sourceHint": "Banking glossary, RBI",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:34:21Z"
+ },
+ {
+  "id": "q_97a26107b89f05f1",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following institutions serves as the central bank of India?",
+  "qHi": "निम्नलिखित में से कौन सा संस्थान भारत के केंद्रीय बैंक के रूप में कार्य करता है?",
+  "optsEn": [
+   "State Bank of India",
+   "Reserve Bank of India",
+   "Punjab National Bank",
+   "Life Insurance Corporation"
+  ],
+  "optsHi": [
+   "भारतीय स्टेट बैंक",
+   "भारतीय रिजर्व बैंक",
+   "पंजाब नेशनल बैंक",
+   "भारतीय जीवन बीमा निगम"
+  ],
+  "correct": 1,
+  "explainEn": "The Reserve Bank of India (RBI) is India's central banking institution, which controls the monetary policy of the Indian rupee.",
+  "sourceHint": "Reserve Bank of India Act, 1934",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:34:21Z"
+ },
+ {
+  "id": "q_39901f7fdacd4487",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which instrument is a money market instrument in the Indian financial system?",
+  "qHi": "भारतीय वित्तीय प्रणाली में कौन सा साधन मुद्रा बाजार का साधन है?",
+  "optsEn": [
+   "Treasury Bill",
+   "Equity Share",
+   "Preference Share",
+   "Long-term Infrastructure Bond"
+  ],
+  "optsHi": [
+   "राजकोषीय विपत्र",
+   "इक्विटी शेयर",
+   "पसंद का शेयर",
+   "दीर्घकालिक बुनियादी ढांचा बांड"
+  ],
+  "correct": 0,
+  "explainEn": "Treasury bills are short-term debt instruments issued by the Government of India, making them a key money market instrument.",
+  "sourceHint": "RBI Publications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:34:58Z"
+ },
+ {
+  "id": "q_269455690dacae17",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which financial term refers to the total market value of all finished goods and services produced within a country in a specific time period?",
+  "qHi": "कौन सा वित्तीय शब्द एक निश्चित समय अवधि में देश के भीतर उत्पादित सभी तैयार वस्तुओं और सेवाओं के कुल बाजार मूल्य को संदर्भित करता है?",
+  "optsEn": [
+   "Gross National Product",
+   "Gross Domestic Product",
+   "Net National Product",
+   "Disposable Personal Income"
+  ],
+  "optsHi": [
+   " सकल राष्ट्रीय उत्पाद",
+   "सकल घरेलू उत्पाद",
+   "शुद्ध राष्ट्रीय उत्पाद",
+   "प्रयोज्य व्यक्तिगत आय"
+  ],
+  "correct": 1,
+  "explainEn": "Gross Domestic Product (GDP) is the standard monetary measure of the market value of all the final goods and services produced in a specific time period.",
+  "sourceHint": "NCERT Economics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:34:58Z"
+ },
+ {
+  "id": "q_04604dce308518c2",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the letter 'L' stand for in the Liquidity Adjustment Facility (LAF) used by central banks?",
+  "qHi": "केंद्रीय बैंकों द्वारा प्रयुक्त तरलता समायोजन सुविधा (LAF) में अक्षर 'L' का क्या अर्थ है?",
+  "optsEn": [
+   "Liability",
+   "Liquidity",
+   "Leverage",
+   "Ledger"
+  ],
+  "optsHi": [
+   "दायित्व",
+   "तरलता",
+   "उत्प्रेरक",
+   "खाताबही"
+  ],
+  "correct": 1,
+  "explainEn": "LAF stands for Liquidity Adjustment Facility, which is a monetary policy tool used by the RBI to aid banks in adjusting their daily liquidity mismatches.",
+  "sourceHint": "RBI Glossary",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:34:58Z"
+ },
+ {
+  "id": "q_e78f371226a07d0f",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which institution acts as the principal financial institution for the promotion and financing of Micro, Small and Medium Enterprises (MSMEs) in India?",
+  "qHi": "भारत में सूक्ष्म, लघु और मध्यम उद्यमों (MSMEs) के संवर्धन और वित्तपोषण के लिए कौन सी संस्था प्रमुख वित्तीय संस्थान के रूप में कार्य करती है?",
+  "optsEn": [
+   "SIDBI",
+   "NABARD",
+   "EXIM Bank",
+   "NHB"
+  ],
+  "optsHi": [
+   "सिडबी",
+   "नाबार्ड",
+   "एजिम बैंक",
+   "राष्ट्रीय आवास बैंक"
+  ],
+  "correct": 0,
+  "explainEn": "Small Industries Development Bank of India (SIDBI) is the principal financial institution for the promotion, financing and development of the MSME sector.",
+  "sourceHint": "SIDBI Act, 1989",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:34:58Z"
  }
 ]

@@ -27130,5 +27130,201 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-06T07:39:13Z"
+ },
+ {
+  "id": "q_3fe04738fd4da640",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "How many players make up a standard team on the field in a game of field hockey?",
+  "qHi": "फील्ड हॉकी के खेल में मैदान पर एक मानक टीम में कितने खिलाड़ी होते हैं?",
+  "optsEn": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "optsHi": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "correct": 2,
+  "explainEn": "A standard field hockey team consists of 11 players on the field at any one time.",
+  "sourceHint": "International Hockey Federation rules",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:32:52Z"
+ },
+ {
+  "id": "q_f22b97f2f80d6c0d",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "According to the Constitution of India, which body determines the remuneration and allowances of the Comptroller and Auditor General of India?",
+  "qHi": "भारत के संविधान के अनुसार, भारत के नियंत्रक और महालेखा परीक्षक के पारिश्रमिक और भत्तों का निर्धारण कौन सा निकाय करता है?",
+  "optsEn": [
+   "The President of India",
+   "The Parliament of India",
+   "The Union Cabinet",
+   "The Supreme Court of India"
+  ],
+  "optsHi": [
+   "भारत के राष्ट्रपति",
+   "भारत की संसद",
+   "केंद्रीय मंत्रिमंडल",
+   "भारत का उच्चतम न्यायालय"
+  ],
+  "correct": 1,
+  "explainEn": "Article 148 of the Constitution specifies that the salary and other conditions of service of the CAG shall be such as may be determined by Parliament.",
+  "sourceHint": "Constitution of India, Article 148",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:35:04Z"
+ },
+ {
+  "id": "q_de45438b8d160258",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In classical Indian dance terminology, what does the term 'Abhinaya' primarily refer to?",
+  "qHi": "शास्त्रीय भारतीय नृत्य शब्दावली में, 'अभिनय' शब्द मुख्य रूप से किसे संदर्भित करता है?",
+  "optsEn": [
+   "Footwork and rhythm control",
+   "The expressive use of the body and face to convey a story or emotion",
+   "The instrumental prelude before a performance",
+   "Handwritten manuscripts of dance manuals"
+  ],
+  "optsHi": [
+   "पाद संचालन और ताल नियंत्रण",
+   "किसी कहानी या भावना को व्यक्त करने के लिए शरीर और चेहरे का भावपूर्ण उपयोग",
+   "प्रस्तुति से पहले वाद्य यंत्र की प्रस्तावना",
+   "नृत्य मैनुअल की हस्तलिखित पाण्डुलिपियाँ"
+  ],
+  "correct": 1,
+  "explainEn": "Abhinaya refers to the art of expression in Indian dance, conveying meaning, mood, and narrative to the audience.",
+  "sourceHint": "NCERT Fine Arts textbooks / Sangeet Natak Akademi",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:35:04Z"
+ },
+ {
+  "id": "q_940c3bf32e1264b7",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Mughal Emperor issued the imperial farman granting the East India Company duty-free trade rights in Bengal in the year 1717?",
+  "qHi": "किस मुगल सम्राट ने वर्ष 1717 में ईस्ट इंडिया कंपनी को बंगाल में शुल्क मुक्त व्यापार अधिकार प्रदान करने वाला शाही फरमान जारी किया था?",
+  "optsEn": [
+   "Farrukhsiyar",
+   "Jahandar Shah",
+   "Muhammad Shah",
+   "Bahadur Shah I"
+  ],
+  "optsHi": [
+   "फर्रुख्शियर",
+   "जहांदार शाह",
+   "मुहम्मद शाह",
+   "बहादुर शाह प्रथम"
+  ],
+  "correct": 0,
+  "explainEn": "Emperor Farrukhsiyar issued a famous farman in 1717 granting the British East India Company significant trading privileges, often called the Magna Carta of the Company.",
+  "sourceHint": "NCERT History textbook (Themes in Indian History)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:35:04Z"
+ },
+ {
+  "id": "q_4222946472b0e04b",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "The ancient port city of Muziris, mentioned in classical Greco-Roman texts and early Tamil literature, is located near the coast of which modern Indian state?",
+  "qHi": "शास्त्रीय ग्रीको-रोमन ग्रंथों और शुरुआती तमिल साहित्य में उल्लिखित प्राचीन बंदरगाह शहर मुज़िरिस, किस आधुनिक भारतीय राज्य के तट के पास स्थित है?",
+  "optsEn": [
+   "Maharashtra",
+   "Gujarat",
+   "Kerala",
+   "Odisha"
+  ],
+  "optsHi": [
+   "महाराष्ट्र",
+   "गुजरात",
+   "केरल",
+   "ओडिशा"
+  ],
+  "correct": 2,
+  "explainEn": "Muziris was a major ancient port and trading center in the Periyar delta region on the Malabar Coast of present-day Kerala.",
+  "sourceHint": "Archaeological Survey of India / NCERT",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:35:04Z"
+ },
+ {
+  "id": "q_c681a72e33d2c424",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which planet in our solar system has a rotational axis that is tilted almost completely on its side, lying nearly in the plane of its orbit?",
+  "qHi": "हमारे सौर मंडल में किस ग्रह का घूर्णन अक्ष लगभग पूरी तरह से अपनी धुरी पर झुका हुआ है, जो लगभग इसकी कक्षा के तल में स्थित है?",
+  "optsEn": [
+   "Saturn",
+   "Uranus",
+   "Neptune",
+   "Mars"
+  ],
+  "optsHi": [
+   "शनि",
+   "यूरेनस",
+   "नेपच्यून",
+   "मंगल"
+  ],
+  "correct": 1,
+  "explainEn": "Uranus has a unique axial tilt of approximately 98 degrees, meaning it rotates almost completely on its side.",
+  "sourceHint": "NASA Solar System Exploration / ISRO educational resources",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:35:04Z"
+ },
+ {
+  "id": "q_a8adcebbbd84d4f8",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In economics, what does a 'Giffen good' fundamentally represent?",
+  "qHi": "अर्थशास्त्र में, 'गिफ़ेन वस्तु' (Giffen good) मूल रूप से क्या दर्शाती है?",
+  "optsEn": [
+   "A luxury item whose demand increases exclusively with peer pressure",
+   "An inferior good for which an increase in price paradoxically increases the quantity demanded",
+   "A product whose supply is artificially fixed by government decree",
+   "An export product exempt from international tariffs"
+  ],
+  "optsHi": [
+   "ऐसी विलासिता की वस्तु जिसकी मांग केवल आपसी दबाव से बढ़ती है",
+   "एक घटिया वस्तु जिसके लिए कीमत में वृद्धि से विरोधाभास रूप से उसकी मांग की मात्रा बढ़ जाती है",
+   "एक ऐसा उत्पाद जिसकी आपूर्ति सरकारी आदेश द्वारा कृत्रिम रूप से तय की जाती है",
+   "अंतर्राष्ट्रीय शुल्कों से मुक्त एक निर्यात उत्पाद"
+  ],
+  "correct": 1,
+  "explainEn": "A Giffen good is a low-income, non-luxury product that defies standard economic demand theory by having higher demand when its price rises.",
+  "sourceHint": "NCERT Economics textbook / Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T20:35:04Z"
  }
 ]
