@@ -27858,5 +27858,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-05T20:32:17Z"
+ },
+ {
+  "id": "q_8c67c2f536ed925d",
+  "group": "ssc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the standard unit of measurement for electric current?",
+  "qHi": "विद्युत धारा को मापने की मानक इकाई क्या है?",
+  "optsEn": [
+   "Volt",
+   "Ampere",
+   "Ohm",
+   "Watt"
+  ],
+  "optsHi": [
+   "वोल्ट",
+   "एम्पीयर",
+   "ओम",
+   "वाट"
+  ],
+  "correct": 1,
+  "explainEn": "The SI unit of electric current is the ampere, named after French physicist André-Marie Ampère.",
+  "sourceHint": "NCERT Physics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:36:10Z"
+ },
+ {
+  "id": "q_3759629abb5e67d4",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which hill range lies between the Narmada and Tapti rivers?",
+  "qHi": "नर्मदा और ताप्ती नदियों के बीच कौन सी पहाड़ी श्रृंखला स्थित है?",
+  "optsEn": [
+   "Vindhyas",
+   "Satpura",
+   "Aravalli",
+   "Ajanta"
+  ],
+  "optsHi": [
+   "विंध्याचल",
+   "सातपुड़ा",
+   "अरावली",
+   "अजंता"
+  ],
+  "correct": 1,
+  "explainEn": "The Satpura range is a range of hills in central India, situated between the Narmada river to the north and the Tapti river to the south.",
+  "sourceHint": "NCERT Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:37:02Z"
+ },
+ {
+  "id": "q_bdd9f8d357111072",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which of the following tropical cyclones formed in the Arabian Sea is classified as having crossed the coast near Gujarat or Maharashtra with unusual intensity in recent years?",
+  "qHi": "अरब सागर में उत्पन्न होने वाले निम्नलिखित में से किस उष्णकटिबंधीय चक्रवात को हाल के वर्षों में गुजरात या महाराष्ट्र के पास असामान्य तीव्रता के साथ तट को पार करने के रूप में वर्गीकृत किया गया है?",
+  "optsEn": [
+   "Cyclone Tauktae",
+   "Cyclone Amphan",
+   "Cyclone Yaas",
+   "Cyclone Fani"
+  ],
+  "optsHi": [
+   "चक्रवात ताउते",
+   "चक्रवात अम्फान",
+   "चक्रवात यास",
+   "चक्रवात फणी"
+  ],
+  "correct": 0,
+  "explainEn": "Cyclone Tauktae was an extremely severe cyclonic storm that originated in the Arabian Sea and made landfall in Gujarat in May 2021.",
+  "sourceHint": "IMD Reports / NCERT Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:38:41Z"
+ },
+ {
+  "id": "q_171ac0bbaf2a6db7",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Who among the following founded the 'Atmiya Sabha' in Kolkata in the year 1815 to propagate monotheistic ideals of Vedanta and campaign against social evils?",
+  "qHi": "वेदांत के अद्वैतवादी आदर्शों का प्रचार करने और सामाजिक बुराइयों के खिलाफ अभियान चलाने के लिए वर्ष 1815 में कोलकाता में 'आत्मीय सभा' की स्थापना निम्नलिखित में से किसने की थी?",
+  "optsEn": [
+   "Raja Ram Mohan Roy",
+   "Debendranath Tagore",
+   "Keshab Chandra Sen",
+   "Dwarkanath Tagore"
+  ],
+  "optsHi": [
+   "राजा राम मोहन राय",
+   "देवेन्द्रनाथ टैगोर",
+   "केशव चंद्र सेन",
+   "द्वारकानाथ टैगोर"
+  ],
+  "correct": 0,
+  "explainEn": "Raja Ram Mohan Roy founded Atmiya Sabha in 1815 as a philosophical discussion circle in Calcutta to campaign against idol worship, caste rigidities, and other social ills.",
+  "sourceHint": "NCERT Class 12 History / Modern Indian History by Bipin Chandra",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:38:41Z"
  }
 ]

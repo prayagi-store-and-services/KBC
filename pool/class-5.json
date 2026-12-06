@@ -37630,5 +37630,173 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-05T20:31:52Z"
+ },
+ {
+  "id": "q_67cc054723eaf506",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which bird is known for laying its eggs in the nests of other birds?",
+  "qHi": "किस पक्षी को अन्य पक्षियों के घोंसले में अंडे देने के लिए जाना जाता है?",
+  "optsEn": [
+   "Crow",
+   "Pigeon",
+   "Cuckoo",
+   "Sparrow"
+  ],
+  "optsHi": [
+   "कौवा",
+   "कबूतर",
+   "कोयल",
+   "गौरैया"
+  ],
+  "correct": 2,
+  "explainEn": "The cuckoo (Koel) is famous for laying its eggs in crows' nests.",
+  "sourceHint": "NCERT Class 3-5 Environmental Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:36:22Z"
+ },
+ {
+  "id": "q_82877cb584e1123b",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What type of map is specially designed to show physical features like mountains, rivers, and plains?",
+  "qHi": "किस प्रकार का मानचित्र विशेष रूप से पर्वत, नदियाँ और मैदान जैसी भौतिक विशेषताओं को दिखाने के लिए बनाया जाता है?",
+  "optsEn": [
+   "Political map",
+   "Physical map",
+   "Thematic map",
+   "Road map"
+  ],
+  "optsHi": [
+   "राजनीतिक मानचित्र",
+   "भौतिक मानचित्र",
+   "विषयपरक मानचित्र",
+   "सड़क मानचित्र"
+  ],
+  "correct": 1,
+  "explainEn": "Physical maps show natural features of the Earth such as mountains, plateaus, plains, rivers, and oceans.",
+  "sourceHint": "NCERT Class 6 Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:38:17Z"
+ },
+ {
+  "id": "q_546a5b07174b64e7",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary function of the root system in a typical flowering plant?",
+  "qHi": "एक सामान्य फूल वाले पौधे में जड़ प्रणाली का प्राथमिक कार्य क्या है?",
+  "optsEn": [
+   "Producing seeds for reproduction",
+   "Absorbing water and minerals from the soil",
+   "Manufacturing food through photosynthesis",
+   "Releasing oxygen into the atmosphere"
+  ],
+  "optsHi": [
+   "प्रजनन के लिए बीज उत्पन्न करना",
+   "मिट्टी से पानी और खनिज अवशोषित करना",
+   "प्रकाश संश्लेषण के माध्यम से भोजन बनाना",
+   "वातावरण में ऑक्सीजन छोड़ना"
+  ],
+  "correct": 1,
+  "explainEn": "Roots primarily anchor the plant and absorb water and essential minerals from the soil.",
+  "sourceHint": "NCERT Class 6 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:39:18Z"
+ },
+ {
+  "id": "q_fff1f381831150b0",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which historical monument in Delhi was built using red sandstone and marble and serves as the place from where the Prime Minister hoists the national flag on Independence Day?",
+  "qHi": "दिल्ली का कौन सा ऐतिहासिक स्मारक लाल बलुआ पत्थर और संगमरमर से बनाया गया है और वह स्थान है जहाँ से प्रधानमंत्री स्वतंत्रता दिवस पर राष्ट्रीय ध्वज फहराते हैं?",
+  "optsEn": [
+   "Qutb Minar",
+   "Humayun's Tomb",
+   "Red Fort",
+   "Safdarjung Tomb"
+  ],
+  "optsHi": [
+   "कुतुब मीनार",
+   "हुमायूं का मकबरा",
+   "लाल किला",
+   "सफदरजंग का मकबरा"
+  ],
+  "correct": 2,
+  "explainEn": "The Red Fort in Delhi is made of red sandstone and is the venue for the Prime Minister's Independence Day address.",
+  "sourceHint": "NCERT Class 5 Social Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:39:18Z"
+ },
+ {
+  "id": "q_c9368a33d9c7946e",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the process called by which green plants prepare their own food using sunlight, carbon dioxide, and water?",
+  "qHi": "उस प्रक्रिया को क्या कहते हैं जिसके द्वारा हरे पौधे सूर्य के प्रकाश, कार्बन डाइऑक्साइड और पानी का उपयोग करके अपना भोजन स्वयं बनाते हैं?",
+  "optsEn": [
+   "Respiration",
+   "Transpiration",
+   "Photosynthesis",
+   "Germination"
+  ],
+  "optsHi": [
+   "श्वसन",
+   "वाष्पोत्सर्जन",
+   "प्रकाश संश्लेषण",
+   "अंकुरण"
+  ],
+  "correct": 2,
+  "explainEn": "Photosynthesis is the process used by plants to convert light energy into chemical energy.",
+  "sourceHint": "NCERT Class 6 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:39:18Z"
+ },
+ {
+  "id": "q_7ead780ca2b6e605",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Indian classical dance form originated in the state of Kerala and is known for its elaborate makeup and facial expressions?",
+  "qHi": "कौन सा भारतीय शास्त्रीय नृत्य रूप केरल राज्य में उत्पन्न हुआ और अपनी विस्तृत मेकअप और चेहरे के भावों के लिए जाना जाता है?",
+  "optsEn": [
+   "Bharatanatyam",
+   "Kathakali",
+   "Kuchipudi",
+   "Odissi"
+  ],
+  "optsHi": [
+   "भरतनाट्यम",
+   "कथकली",
+   "कुचिपुड़ी",
+   "ओडिसी"
+  ],
+  "correct": 1,
+  "explainEn": "Kathakali is a major form of classical Indian dance that originated in Kerala, famous for its vibrant costumes and makeup.",
+  "sourceHint": "NCERT Class 6 Social Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:39:18Z"
  }
 ]

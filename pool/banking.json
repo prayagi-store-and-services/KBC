@@ -48886,5 +48886,369 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-05T20:32:24Z"
+ },
+ {
+  "id": "q_e0233fd3e331fe0b",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which term is used in banking to describe a loan that is in default or is close to being in default due to non-repayment?",
+  "qHi": "बैंकिंग में उस ऋण का वर्णन करने के लिए किस शब्द का उपयोग किया जाता है जो पुनर्भुगतान न होने के कारण डिफॉल्ट में है या डिफॉल्ट होने के करीब है?",
+  "optsEn": [
+   "Non-Performing Asset",
+   "Net Present Asset",
+   "Nationalized Primary Asset",
+   "Nominal Portfolio Account"
+  ],
+  "optsHi": [
+   "नॉन-परफॉर्मिंग एसेट (Non-Performing Asset)",
+   "नेट प्रेसिडेंट एसेट (Net Present Asset)",
+   "नेशनलाइज्ड प्राइमरी एसेट (Nationalized Primary Asset)",
+   "नॉमिनल पोर्टफोलियो अकाउंट (Nominal Portfolio Account)"
+  ],
+  "correct": 0,
+  "explainEn": "An asset becomes a Non-Performing Asset (NPA) when principal or interest payment remains overdue for a period of 90 days or more.",
+  "sourceHint": "RBI Master Circular on Prudential Norms",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:36:15Z"
+ },
+ {
+  "id": "q_6877cf54a1a32719",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the letter 'M' stand for in the banking term 'IMPS'?",
+  "qHi": "बैंकिंग शब्द 'IMPS' में अक्षर 'M' का क्या अर्थ है?",
+  "optsEn": [
+   "Monetary",
+   "Mobile",
+   "Merchant",
+   "Maximum"
+  ],
+  "optsHi": [
+   "मॉनेटरी (Monetary)",
+   "मोबाइल (Mobile)",
+   "मर्चेंट (Merchant)",
+   "मैक्सिमम (Maximum)"
+  ],
+  "correct": 1,
+  "explainEn": "IMPS stands for Immediate Payment Service, an instant interbank electronic funds transfer system in India accessible through mobile phones.",
+  "sourceHint": "National Payments Corporation of India (NPCI)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:36:15Z"
+ },
+ {
+  "id": "q_95e5e3c64e8c7a48",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which organization in India acts as the apex institution for financing and promoting rural and agricultural development?",
+  "qHi": "भारत में कौन सा संगठन ग्रामीण और कृषि विकास के वित्तपोषण और संवर्धन के लिए शीर्ष संस्था के रूप में कार्य करता है?",
+  "optsEn": [
+   "SIDBI",
+   "NABARD",
+   "EXIM Bank",
+   "IRDAI"
+  ],
+  "optsHi": [
+   "सिडबी (SIDBI)",
+   "नाबार्ड (NABARD)",
+   "एक्ज़िम बैंक (EXIM Bank)",
+   "इrdai (IRDAI)"
+  ],
+  "correct": 1,
+  "explainEn": "NABARD (National Bank for Agriculture and Rural Development) was established in 1982 to promote sustainable agriculture and rural prosperity.",
+  "sourceHint": "NABARD Act, 1981",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:36:15Z"
+ },
+ {
+  "id": "q_8082ec458f5b86e6",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the full form of the abbreviation ATM in the context of banking services?",
+  "qHi": "बैंकिंग सेवाओं के संदर्भ में संक्षिप्त नाम ATM का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Automated Teller Machine",
+   "Any Time Money",
+   "Automated Transaction Method",
+   "Authorized Teller Machine"
+  ],
+  "optsHi": [
+   "ऑटोमेटेड टेलर मशीन (Automated Teller Machine)",
+   "एनी टाइम मनी (Any Time Money)",
+   "ऑटोमेटेड ट्रांजैक्शन मेथड (Automated Transaction Method)",
+   "ऑथराइज्ड टेलर मशीन (Authorized Teller Machine)"
+  ],
+  "correct": 0,
+  "explainEn": "ATM stands for Automated Teller Machine, an electronic telecommunication device that enables customers to perform financial transactions without a human cashier.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:36:15Z"
+ },
+ {
+  "id": "q_ccf03ab1d7513664",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Basel III norms, what does Tier 1 Capital primarily represent?",
+  "qHi": "बेसल III मानदंडों के तहत, टीयर 1 पूंजी मुख्य रूप से किसका प्रतिनिधित्व करती है?",
+  "optsEn": [
+   "Subordinated debt instruments",
+   "Core capital including equity and disclosed reserves",
+   "General provisions and loan-loss reserves",
+   "Revaluation reserves and undisclosed reserves"
+  ],
+  "optsHi": [
+   "अधीनस्थ ऋण साधन",
+   "इक्विटी और प्रकट भंडार सहित कोर पूंजी",
+   "सामान्य प्रावधान और ऋण-हानि भंडार",
+   "पुनर्मूल्यांकन भंडार और गुप्त भंडार"
+  ],
+  "correct": 1,
+  "explainEn": "Tier 1 capital is a bank's core measure of capital financial strength from a regulator's point of view, consisting mainly of common stock and disclosed reserves.",
+  "sourceHint": "Bank for International Settlements (BIS)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:38:10Z"
+ },
+ {
+  "id": "q_45daf15d00e82a3e",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the primary objective of the Statutory Liquidity Ratio (SLR) maintained by banks?",
+  "qHi": "बैंकों द्वारा बनाए रखे जाने वाले वैधानिक तरलता अनुपात (SLR) का मुख्य उद्देश्य क्या है?",
+  "optsEn": [
+   "To control inflation by reducing money supply directly",
+   "To ensure that commercial banks maintain a safe amount of liquid assets",
+   "To provide direct loans to the agricultural sector",
+   "To finance foreign exchange reserves of the country"
+  ],
+  "optsHi": [
+   "धन की आपूर्ति को सीधे कम करके मुद्रास्फीति को नियंत्रित करना",
+   "यह सुनिश्चित करना कि व्यावसायिक बैंक तरल संपत्तियों की एक सुरक्षित मात्रा बनाए रखें",
+   "कृषि क्षेत्र को प्रत्यक्ष ऋण प्रदान करना",
+   "देश के विदेशी मुद्रा भंडार को वित्तपोषण करना"
+  ],
+  "correct": 1,
+  "explainEn": "SLR is a minimum percentage of deposits that a commercial bank has to maintain in the form of liquid cash, gold, or approved securities before lending to customers.",
+  "sourceHint": "Banking Regulation Act, 1949",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:38:10Z"
+ },
+ {
+  "id": "q_8686340afcafbe63",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization acts as the principal agency for promoting rural development and agricultural credit in India?",
+  "qHi": "भारत में ग्रामीण विकास और कृषि ऋण को बढ़ावा देने के लिए कौन सी संस्था प्रमुख एजेंसी के रूप में कार्य करती है?",
+  "optsEn": [
+   "SIDBI",
+   "NABARD",
+   "EXIM Bank",
+   "IFCI"
+  ],
+  "optsHi": [
+   "सिडबी",
+   "नाबार्ड",
+   "एक्सिम बैंक",
+   "आईएफसीआई"
+  ],
+  "correct": 1,
+  "explainEn": "NABARD (National Bank for Agriculture and Rural Development) was established in 1982 to promote sustainable and equitable agriculture and rural prosperity.",
+  "sourceHint": "NABARD Act, 1981",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:38:10Z"
+ },
+ {
+  "id": "q_555e3a1f1fcb935f",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the 'C' stand for in the acronym 'CASA' account used in banking?",
+  "qHi": "बैंकिंग में प्रयुक्त 'CASA' खाते के संक्षिप्त रूप में 'C' का क्या अर्थ है?",
+  "optsEn": [
+   "Current",
+   "Capital",
+   "Credit",
+   "Collateral"
+  ],
+  "optsHi": [
+   "करेंट (Current)",
+   "कैपिटल (Capital)",
+   "क्रेडिट (Credit)",
+   "कोलटरल (Collateral)"
+  ],
+  "correct": 0,
+  "explainEn": "CASA stands for Current Account Savings Account, referring to bank accounts that combine current and savings account features.",
+  "sourceHint": "Indian Institute of Banking and Finance (IIBF)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:38:10Z"
+ },
+ {
+  "id": "q_686cdb9b7c4642f8",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Prompt Corrective Action (PCA) framework for Scheduled Commercial Banks, what is the mandatory threshold for Net Non-Performing Assets (NNPA) that places a bank in Risk Threshold 3?",
+  "qHi": "अनुसूचित वाणिज्यिक बैंकों के लिए त्वरित सुधार कार्रवाई (PCA) ढांचे के तहत, शुद्ध गैर-निष्पादित परिसंपत्तियों (NNPA) के लिए वह अनिवार्य सीमा क्या है जो किसी बैंक को जोखिम सीमा 3 में रखती है?",
+  "optsEn": [
+   "Exceeding 6%",
+   "Exceeding 9%",
+   "Exceeding 12%",
+   "Exceeding 15%"
+  ],
+  "optsHi": [
+   "6% से अधिक",
+   "9% से अधिक",
+   "12% से अधिक",
+   "15% से अधिक"
+  ],
+  "correct": 2,
+  "explainEn": "As per RBI's revised PCA framework, Risk Threshold 3 for NNPA is triggered when the ratio exceeds 12%.",
+  "sourceHint": "Reserve Bank of India Master Directions",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:38:47Z"
+ },
+ {
+  "id": "q_70d7e80f712a9ac3",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary role of the 'Collateralized Borrowing and Obligation Dealing (CBOD)' segment in the Indian financial market?",
+  "qHi": "भारतीय वित्तीय बाजार में 'कोलेट्रेलाइज्ड बॉरोइंग एंड ऑब्लिगेशन डीलिंग (CBOD)' खंड की प्राथमिक भूमिका क्या है?",
+  "optsEn": [
+   "Foreign exchange hedging",
+   "Repo-equivalent money market instrument for repo transactions in government securities",
+   "Retail mutual fund distribution",
+   "Underwriting corporate initial public offerings"
+  ],
+  "optsHi": [
+   "विदेशी मुद्रा हेजिंग",
+   "सरकारी प्रतिभूतियों में रेपो लेनदेन के लिए रेपो-समकक्ष मुद्रा बाजार उपकरण",
+   "खुदरा म्यूचुअल फंड वितरण",
+   "कॉर्पोरेट प्रारंभिक सार्वजनिक पेशकशों का हामीदारी"
+  ],
+  "correct": 1,
+  "explainEn": "CBLO (now replaced by TREPS, while CBOD serves repo functions) is a money market instrument representing repo obligations backed by government securities.",
+  "sourceHint": "RBI Report on Currency and Finance",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:38:47Z"
+ },
+ {
+  "id": "q_0082a1990863dcae",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which international committee developed the standardized measurement frameworks for Liquidity Coverage Ratio (LCR) and Net Stable Funding Ratio (NSFR)?",
+  "qHi": "किस अंतरराष्ट्रीय समिति ने तरलता कवरेज अनुपात (LCR) और शुद्ध स्थिर वित्तपोषण अनुपात (NSFR) के लिए मानकीकृत माप ढांचे विकसित किए?",
+  "optsEn": [
+   "Financial Action Task Force",
+   "Basel Committee on Banking Supervision",
+   "Committee on Payments and Market Infrastructures",
+   "International Accounting Standards Board"
+  ],
+  "optsHi": [
+   "वित्तीय कार्रवाई कार्य बल",
+   "बैंकिंग पर्यवेक्षण पर बेसल समिति",
+   "भुगतान और बाजार बुनियादी ढांचा समिति",
+   "अंतर्राष्ट्रीय लेखा मानक बोर्ड"
+  ],
+  "correct": 1,
+  "explainEn": "Basel III standards introduced LCR and NSFR, developed by the Basel Committee on Banking Supervision (BCBS).",
+  "sourceHint": "Bank for International Settlements (BIS)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:38:47Z"
+ },
+ {
+  "id": "q_2820102bb3f0823f",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What does the 'S' stand for in the financial market acronym 'SFTR', which regulates securities financing transactions?",
+  "qHi": "वित्तीय बाजार के संक्षिप्त नाम 'SFTR' में 'S' का क्या अर्थ है, जो प्रतिभूति वित्तपोषण लेनदेन को नियंत्रित करता है?",
+  "optsEn": [
+   "Systemic",
+   "Securities",
+   "Settlement",
+   "Sustainable"
+  ],
+  "optsHi": [
+   "सिस्टमिक",
+   "सिक्योरिटीज",
+   "सेटलमेंट",
+   "सस्टेनेबल"
+  ],
+  "correct": 1,
+  "explainEn": "SFTR stands for Securities Financing Transactions Regulation, commonly used in global regulatory frameworks.",
+  "sourceHint": "Financial Stability Board Glossary",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:38:47Z"
+ },
+ {
+  "id": "q_edb7c93716b15973",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary objective of introducing the 'Sovereign Green Bonds' framework by the Government of India?",
+  "qHi": "भारत सरकार द्वारा 'सॉवरेन ग्रीन बॉन्ड' फ्रेमवर्क शुरू करने का प्राथमिक उद्देश्य क्या है?",
+  "optsEn": [
+   "To bail out distressed cooperative banks",
+   "To mobilize resources for green infrastructure projects",
+   "To replace foreign direct investments entirely",
+   "To finance short-term fiscal deficits of state governments"
+  ],
+  "optsHi": [
+   "परेशान सहकारी बैंकों को उबारना",
+   "हरित बुनियादी ढांचा परियोजनाओं के लिए संसाधन जुटाना",
+   "प्रत्यक्ष विदेशी निवेश को पूरी तरह से बदलना",
+   "राज्य सरकारों के अल्पकालिक राजकोषीय घाटे का वित्तपोषण करना"
+  ],
+  "correct": 1,
+  "explainEn": "Sovereign Green Bonds are issued to mobilize funds for eligible green projects contributing to carbon emission reduction.",
+  "sourceHint": "Ministry of Finance, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-06T07:38:47Z"
  }
 ]
