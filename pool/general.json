@@ -27326,5 +27326,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-06T20:35:04Z"
+ },
+ {
+  "id": "q_3e1de302acd84a18",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the name of the currency used in India?",
+  "qHi": "भारत में उपयोग की जाने वाली मुद्रा का नाम क्या है?",
+  "optsEn": [
+   "Taka",
+   "Rupiah",
+   "Rupee",
+   "Ringgit"
+  ],
+  "optsHi": [
+   "टका",
+   "रुपिया",
+   "रुपया",
+   "रिंगित"
+  ],
+  "correct": 2,
+  "explainEn": "The official currency of the Republic of India is the Indian Rupee.",
+  "sourceHint": "Reserve Bank of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-07T08:16:13Z"
+ },
+ {
+  "id": "q_bb4610eaef429dc8",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Kathakali is a classical dance-drama form originating from which Indian state?",
+  "qHi": "कथकली किस भारतीय राज्य की शास्त्रीय नृत्य-नाटक शैली है?",
+  "optsEn": [
+   "Kerala",
+   "Odisha",
+   "Tamil Nadu",
+   "Andhra Pradesh"
+  ],
+  "optsHi": [
+   "केरल",
+   "ओडिशा",
+   "तमिलनाडु",
+   "आंध्र प्रदेश"
+  ],
+  "correct": 0,
+  "explainEn": "Kathakali is renowned for its elaborate costumes and makeup, originating from the southern state of Kerala.",
+  "sourceHint": "Ministry of Culture, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-07T08:17:09Z"
+ },
+ {
+  "id": "q_bab0273b6cc9a179",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which noble gas is commonly used in filling bright advertising signboards?",
+  "qHi": "चमकदार विज्ञापन साइनबोर्ड भरने के लिए आमतौर पर किस उत्कृष्ट गैस (नोबल गैस) का उपयोग किया जाता है?",
+  "optsEn": [
+   "Helium",
+   "Neon",
+   "Argon",
+   "Krypton"
+  ],
+  "optsHi": [
+   "हीलीयम",
+   "नियॉन",
+   "आर्गन",
+   "क्रिप्टन"
+  ],
+  "correct": 1,
+  "explainEn": "Neon gas glows with a reddish-orange light when electricity is passed through it, making it popular for signs.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-07T08:17:09Z"
  }
 ]

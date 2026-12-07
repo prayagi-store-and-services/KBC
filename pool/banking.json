@@ -49474,5 +49474,229 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-06T20:34:58Z"
+ },
+ {
+  "id": "q_8f6c07b2cc59a8e2",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which organization regulates the microfinance institutions in India?",
+  "qHi": "भारत में सूक्ष्म वित्त संस्थानों को कौन सा संगठन विनियमित करता है?",
+  "optsEn": [
+   "SEBI",
+   "RBI",
+   "NABARD",
+   "SIDBI"
+  ],
+  "optsHi": [
+   "सेबी",
+   "भारतीय रिजर्व बैंक",
+   "नाबार्ड",
+   "सिडबी"
+  ],
+  "correct": 1,
+  "explainEn": "The Reserve Bank of India (RBI) is the supreme monetary authority and regulator of microfinance institutions in India.",
+  "sourceHint": "Reserve Bank of India website",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-07T08:15:48Z"
+ },
+ {
+  "id": "q_6fab8b1c3abc6224",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does 'NEFT' stand for in the context of banking fund transfers?",
+  "qHi": "बैंकिंग फंड ट्रांसफर के संदर्भ में 'NEFT' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "National Electronic Funds Transfer",
+   "Net Economic Financial Transfer",
+   "National Equity Fund Technology",
+   "New Electronic Finance Terminal"
+  ],
+  "optsHi": [
+   "National Electronic Funds Transfer",
+   "Net Economic Financial Transfer",
+   "National Equity Fund Technology",
+   "New Electronic Finance Terminal"
+  ],
+  "correct": 0,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer, an online system for transferring funds from one bank account to another.",
+  "sourceHint": "RBI FAQs on NEFT",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-07T08:15:48Z"
+ },
+ {
+  "id": "q_a110a494b2fbe91f",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which institution releases the consumer price index (CPI) data in India?",
+  "qHi": "भारत में उपभोक्ता मूल्य सूचकांक (CPI) डेटा कौन सा संस्थान जारी करता है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "National Statistical Office",
+   "NITI Aayog",
+   "Ministry of Finance"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "राष्ट्रीय सांख्यिकी कार्यालय",
+   "नीति आयोग",
+   "वित्त मंत्रालय"
+  ],
+  "correct": 1,
+  "explainEn": "The National Statistical Office (NSO) under the Ministry of Statistics and Programme Implementation compiles and releases the CPI data.",
+  "sourceHint": "Ministry of Statistics and Programme Implementation",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-07T08:15:48Z"
+ },
+ {
+  "id": "q_ff18d2d9cfb64f09",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following institutions regulates the Micro Finance Institutions (MFIs) in India?",
+  "qHi": "भारत में माइक्रो फाइनेंस संस्थानों (MFI) को निम्नलिखित में से कौन सा संस्थान विनियमित करता है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "Securities and Exchange Board of India",
+   "Small Industries Development Bank of India",
+   "National Bank for Agriculture and Rural Development"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "भारतीय प्रतिभूति and विनिमय बोर्ड",
+   "भारतीय लघु उद्योग विकास बैंक",
+   "राष्ट्रीय कृषि और ग्रामीण विकास बैंक"
+  ],
+  "correct": 0,
+  "explainEn": "The Reserve Bank of India (RBI) is the primary regulator for Non-Banking Financial Company-Micro Finance Institutions (NBFC-MFIs) in India.",
+  "sourceHint": "RBI Master Directions",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-07T08:17:04Z"
+ },
+ {
+  "id": "q_9b06659d10ec606b",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following terms is used to describe a market condition where stock prices are falling consistently?",
+  "qHi": "स्टॉक की कीमतों में लगातार गिरावट की बाजार स्थिति का वर्णन करने के लिए निम्नलिखित में से किस शब्द का उपयोग किया जाता है?",
+  "optsEn": [
+   "Bull market",
+   "Bear market",
+   "Stag market",
+   "Arbitrage market"
+  ],
+  "optsHi": [
+   "बुल मार्केट",
+   "बियर मार्केट",
+   "स्टैग मार्केट",
+   "आर्बिट्रेज मार्केट"
+  ],
+  "correct": 1,
+  "explainEn": "A bear market is a condition in which securities prices fall and pessimism causes the negative sentiment to sustain.",
+  "sourceHint": "SEBI Investor Education",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-07T08:17:04Z"
+ },
+ {
+  "id": "q_4ee99efea48d1f1a",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the letter 'C' stand for in the abbreviation 'CASA' used in banking?",
+  "qHi": "बैंकिंग में प्रयुक्त संक्षिप्त नाम 'CASA' में अक्षर 'C' का क्या अर्थ है?",
+  "optsEn": [
+   "Current",
+   "Credit",
+   "Capital",
+   "Collateral"
+  ],
+  "optsHi": [
+   "करंट",
+   "क्रेडिट",
+   "कैपिटल",
+   "कोलेटरल"
+  ],
+  "correct": 0,
+  "explainEn": "CASA stands for Current Account Savings Account, representing low-cost deposits for banks.",
+  "sourceHint": "Indian Institute of Banking and Finance (IIBF)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-07T08:17:04Z"
+ },
+ {
+  "id": "q_f0b370260d3e0d18",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization in India is responsible for the regulation and supervision of Regional Rural Banks (RRBs)?",
+  "qHi": "भारत में कौन सा संगठन क्षेत्रीय ग्रामीण बैंकों (RRB) के विनियमन और पर्यवेक्षण के लिए जिम्मेदार है?",
+  "optsEn": [
+   "NABARD",
+   "SIDBI",
+   "EXIM Bank",
+   "IRDAI"
+  ],
+  "optsHi": [
+   "नाबार्ड",
+   "सिडबी",
+   "एक्जिम बैंक",
+   "इrdai"
+  ],
+  "correct": 0,
+  "explainEn": "NABARD exercises supervisory jurisdiction over Regional Rural Banks (RRBs) and Cooperative Banks under the NABARD Act.",
+  "sourceHint": "NABARD Official Website",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-07T08:17:04Z"
+ },
+ {
+  "id": "q_7af51834d0c688c8",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the full form of NEFT, a nationwide payment system facilitating one-to-one funds transfers in India?",
+  "qHi": "भारत में वन-टू-वन फंड ट्रांसफर की सुविधा प्रदान करने वाली राष्ट्रव्यापी भुगतान प्रणाली NEFT का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "National Electronic Fund Transfer",
+   "Net Electronic Financial Transaction",
+   "National Express Fund Transfer",
+   "Net Equity Fund Term"
+  ],
+  "optsHi": [
+   "नेशनल इलेक्ट्रॉनिक फंड ट्रांसफर",
+   "नेट इलेक्ट्रॉनिक फाइनेंशियल ट्रांजैक्शन",
+   "नेशनल एक्सप्रेस फंड ट्रांसफर",
+   "नेट इक्विटी फंड टर्म"
+  ],
+  "correct": 0,
+  "explainEn": "NEFT stands for National Electronic Fund Transfer, a payment system operated by the Reserve Bank of India.",
+  "sourceHint": "RBI Payment Systems",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-07T08:17:04Z"
  }
 ]

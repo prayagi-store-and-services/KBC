@@ -37994,5 +37994,173 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-06T20:35:08Z"
+ },
+ {
+  "id": "q_8be8a7ac9ab3b9b4",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which gas do plants take in from the atmosphere for photosynthesis?",
+  "qHi": "पौधे प्रकाश संश्लेषण के लिए वायुमंडल से कौन सी गैस लेते हैं?",
+  "optsEn": [
+   "Oxygen",
+   "Carbon dioxide",
+   "Nitrogen",
+   "Helium"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "कार्बन डाइऑक्साइड",
+   "नाइट्रोजन",
+   "हीलीयम"
+  ],
+  "correct": 1,
+  "explainEn": "Plants absorb carbon dioxide from the air to make their food using sunlight.",
+  "sourceHint": "NCERT Science textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-07T08:16:17Z"
+ },
+ {
+  "id": "q_c75de521c36192cf",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the freezing point of pure water in Celsius?",
+  "qHi": "शुद्ध पानी का हिमांक (फ्रीजिंग प्वाइंट) सेल्सियस में कितना होता है?",
+  "optsEn": [
+   "0 degree",
+   "50 degrees",
+   "100 degrees",
+   "32 degrees"
+  ],
+  "optsHi": [
+   "0 डिग्री",
+   "50 डिग्री",
+   "100 डिग्री",
+   "32 डिग्री"
+  ],
+  "correct": 0,
+  "explainEn": "Pure water freezes at 0 degrees Celsius under standard atmospheric pressure.",
+  "sourceHint": "NCERT Science textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-07T08:16:17Z"
+ },
+ {
+  "id": "q_0fd2eb5873fd65e5",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which type of seed dispersal mechanism is used by plants like pea and touch-me-not, where pods burst open?",
+  "qHi": "मटर और छुई-मुई जैसे पौधों द्वारा बीज प्रकीर्णन की किस विधि का उपयोग किया जाता है, जिसमें फलियाँ फट जाती हैं?",
+  "optsEn": [
+   "Wind dispersal",
+   "Water dispersal",
+   "Explosion or bursting",
+   "Animal dispersal"
+  ],
+  "optsHi": [
+   "वायु प्रकीर्णन",
+   "जल प्रकीर्णन",
+   "विस्फोट या फटना",
+   "पशु प्रकीर्णन"
+  ],
+  "correct": 2,
+  "explainEn": "Some plants have pods that burst or explode when ripe, scattering the seeds away from the parent plant.",
+  "sourceHint": "NCERT Class 5 Science Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-07T08:17:14Z"
+ },
+ {
+  "id": "q_71ccf57186f92fe4",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which traditional Indian stepwell design features steps built down to the water level, historically used for storing water?",
+  "qHi": "किस पारंपरिक भारतीय सीढ़ीदार कुएँ की डिज़ाइन में पानी के स्तर तक सीढ़ियाँ बनी होती हैं, जिनका उपयोग ऐतिहासिक रूप से पानी ذخ करने के लिए किया जाता था?",
+  "optsEn": [
+   "Baoli",
+   "Dam",
+   "Tubewell",
+   "Reservoir"
+  ],
+  "optsHi": [
+   "बावली",
+   "बांध",
+   "ट्यूबवेल",
+   "जलाशय"
+  ],
+  "correct": 0,
+  "explainEn": "Baolis or stepwells are traditional wells or ponds in which the water is reached by descending a set of steps.",
+  "sourceHint": "NCERT Class 5 EVS Chapter 6",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-07T08:17:14Z"
+ },
+ {
+  "id": "q_9eedcae330906d67",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What do we call the blanket of air that surrounds the Earth?",
+  "qHi": "पृथ्वी को घेरने वाली हवा की चादर को हम क्या कहते हैं?",
+  "optsEn": [
+   "Hydrosphere",
+   "Atmosphere",
+   "Lithosphere",
+   "Biosphere"
+  ],
+  "optsHi": [
+   "जलमंडल",
+   "वायुमंडल",
+   "स्थलमंडल",
+   "जीवमंडल"
+  ],
+  "correct": 1,
+  "explainEn": "The atmosphere is the layer of gases surrounding the Earth, held by gravity.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-07T08:17:14Z"
+ },
+ {
+  "id": "q_bbd223068906e607",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which Indian monument was built by Mughal Emperor Shah Jahan in memory of his wife Mumtaz Mahal?",
+  "qHi": "मुगल सम्राट शाहजहाँ ने अपनी पत्नी मुमताज महल की याद में कौन सा भारतीय स्मारक बनवाया था?",
+  "optsEn": [
+   "Qutub Minar",
+   "Red Fort",
+   "Taj Mahal",
+   "Humayun Tomb"
+  ],
+  "optsHi": [
+   "कुतुब मीनार",
+   "लाल किला",
+   "ताजमहल",
+   "हुमायूं का मकबरा"
+  ],
+  "correct": 2,
+  "explainEn": "The Taj Mahal in Agra was commissioned by Shah Jahan in 1631 to house the tomb of his favourite wife, Mumtaz Mahal.",
+  "sourceHint": "NCERT Class 5 History and Culture",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-07T08:17:14Z"
  }
 ]
