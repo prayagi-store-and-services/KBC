@@ -38890,5 +38890,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-07T08:17:46Z"
+ },
+ {
+  "id": "q_676d5318a4b73d15",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which plant hormone is responsible for the cell elongation and bending of shoots towards light?",
+  "qHi": "कौन सा पादप हार्मोन कोशिकाओं की लंबाई बढ़ाने और प्ररोह (shoot) को प्रकाश की ओर मोड़ने के लिए उत्तरदायी है?",
+  "optsEn": [
+   "Auxin",
+   "Gibberellin",
+   "Cytokinin",
+   "Abscisic acid"
+  ],
+  "optsHi": [
+   "ऑक्सिन",
+   "जिबरेलिन",
+   "साइटोकाइनिन",
+   "एब्सिसिक एसिड"
+  ],
+  "correct": 0,
+  "explainEn": "Auxin promotes cell elongation and accumulates on the shaded side, causing phototropism.",
+  "sourceHint": "NCERT Class 10 Science Chapter 7",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-08T02:04:00Z"
  }
 ]

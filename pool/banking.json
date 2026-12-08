@@ -49698,5 +49698,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-07T08:17:04Z"
+ },
+ {
+  "id": "q_d262819e5dfc0794",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the letter 'A' stand for in the financial term ATM?",
+  "qHi": "वित्तीय शब्द एटीएम (ATM) में अक्षर 'A' का क्या अर्थ है?",
+  "optsEn": [
+   "Automated",
+   "Automatic",
+   "Annual",
+   "Audited"
+  ],
+  "optsHi": [
+   "ऑटोमेटेड (Automated)",
+   "ऑटोमैटिक (Automatic)",
+   "एनुअल (Annual)",
+   "ऑडिटेड (Audited)"
+  ],
+  "correct": 0,
+  "explainEn": "ATM stands for Automated Teller Machine, an electronic telecommunications device that enables customers to perform financial transactions.",
+  "sourceHint": "Banking terminology standards",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-08T02:02:28Z"
+ },
+ {
+  "id": "q_e010187e0fb81b97",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which organization in India promotes rural development and agriculture by providing refinance facilities?",
+  "qHi": "भारत में कौन सा संगठन पुनर्वित्त सुविधाएं प्रदान करके ग्रामीण विकास और कृषि को बढ़ावा देता है?",
+  "optsEn": [
+   "SIDBI",
+   "NABARD",
+   "EXIM Bank",
+   "NHB"
+  ],
+  "optsHi": [
+   "सिडबी (SIDBI)",
+   "नाबार्ड (NABARD)",
+   "एक्सिम बैंक (EXIM Bank)",
+   "एनएचबी (NHB)"
+  ],
+  "correct": 1,
+  "explainEn": "NABARD (National Bank for Agriculture and Rural Development) is the apex development bank in India for agriculture and rural sectors.",
+  "sourceHint": "NABARD Act, 1981",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-08T02:02:28Z"
+ },
+ {
+  "id": "q_1d4e6e84e49fff1f",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the full form of PAN, which is mandatory for financial transactions like opening a bank account in India?",
+  "qHi": "PAN का पूर्ण रूप क्या है, जो भारत में बैंक खाता खोलने जैसे वित्तीय लेनदेन के लिए अनिवार्य है?",
+  "optsEn": [
+   "Primary Account Number",
+   "Permanent Account Number",
+   "Personal Asset Number",
+   "Public Aadhaar Number"
+  ],
+  "optsHi": [
+   "प्राइमरी अकाउंट नंबर",
+   "परमानेंट अकाउंट नंबर",
+   "पर्सनल एसेट नंबर",
+   "पब्लिक आधार नंबर"
+  ],
+  "correct": 1,
+  "explainEn": "PAN stands for Permanent Account Number, a ten-digit alphanumeric number issued by the Income Tax Department.",
+  "sourceHint": "Income Tax Department of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-08T02:02:28Z"
+ },
+ {
+  "id": "q_c109a2d33ded231e",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which coin or currency note denomination in India bears the signature of the Governor of the Reserve Bank of India?",
+  "qHi": "भारत में किस सिक्के या करेंसी नोट मूल्यवर्ग पर भारतीय रिजर्व बैंक के गवर्नर के हस्ताक्षर होते हैं?",
+  "optsEn": [
+   "One Rupee Note",
+   "Two Rupee Coin",
+   "Five Rupee Coin",
+   "Twenty Rupee Note"
+  ],
+  "optsHi": [
+   "एक रुपये का नोट",
+   "दो रुपये का सिक्का",
+   "पाँच रुपये का सिक्का",
+   "बीस रुपये का नोट"
+  ],
+  "correct": 3,
+  "explainEn": "All currency notes from Two Rupees and above bear the signature of the RBI Governor, while the One Rupee note bears the Finance Secretary's signature.",
+  "sourceHint": "Reserve Bank of India Act, 1934",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-08T02:02:28Z"
  }
 ]

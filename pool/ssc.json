@@ -28110,5 +28110,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-07T08:16:59Z"
+ },
+ {
+  "id": "q_aa22e6e2b5c854eb",
+  "group": "ssc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the standard unit of measurement for force in the International System of Units (SI)?",
+  "qHi": "अंतर्राष्ट्रीय इकाई प्रणाली (SI) में बल की माप की मानक इकाई क्या है?",
+  "optsEn": [
+   "Joule",
+   "Newton",
+   "Watt",
+   "Pascal"
+  ],
+  "optsHi": [
+   "जूल",
+   "न्यूटन",
+   "वाट",
+   "पास्कल"
+  ],
+  "correct": 1,
+  "explainEn": "The SI unit of force is the Newton, named after Sir Isaac Newton.",
+  "sourceHint": "NCERT Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-08T02:01:59Z"
  }
 ]

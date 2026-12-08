@@ -45806,5 +45806,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-07T08:17:52Z"
+ },
+ {
+  "id": "q_9925ab15e11fe6ef",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the primary function of DNA in living organisms?",
+  "qHi": "जीवित जीवों में डीएनए का प्राथमिक कार्य क्या है?",
+  "optsEn": [
+   "Storage of genetic information",
+   "Direct synthesis of carbohydrates",
+   "Transport of oxygen in blood",
+   "Digestion of dietary lipids"
+  ],
+  "optsHi": [
+   "आनुवंशिक जानकारी का भंडारण",
+   "कार्बोहाइड्रेट का प्रत्यक्ष संश्लेषण",
+   "रक्त में ऑक्सीजन का परिवहन",
+   "आहार संबंधी लिपिड का पाचन"
+  ],
+  "correct": 0,
+  "explainEn": "DNA stores genetic information essential for the development, functioning, and reproduction of all known living organisms.",
+  "sourceHint": "NCERT Class 12 Biology - Molecular Basis of Inheritance",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-08T02:04:32Z"
+ },
+ {
+  "id": "q_d9bf7d078e36985e",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What type of map projection is typically used to represent the entire globe on a flat surface while preserving direction?",
+  "qHi": "दिशा को सुरक्षित रखते हुए समतल सतह पर पूरे ग्लोब को दर्शाने के लिए आमतौर पर किस प्रकार के मानचित्र प्रक्षेप का उपयोग किया जाता है?",
+  "optsEn": [
+   "Mercator projection",
+   "Topographic map",
+   "Cadastral map",
+   "Thematic map"
+  ],
+  "optsHi": [
+   "मरकेटर प्रक्षेप",
+   "स्थलाकृतिक मानचित्र",
+   "कैडस्ट्राल मानचित्र",
+   "विषयगत मानचित्र"
+  ],
+  "correct": 0,
+  "explainEn": "The Mercator projection is a cylindrical map projection that preserves angles and directions, making it useful for navigation.",
+  "sourceHint": "NCERT Class 12 Geography - Practical Work in Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-08T02:04:32Z"
+ },
+ {
+  "id": "q_8c188964273e1a2d",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which Mughal emperor ordered the construction of the Taj Mahal?",
+  "qHi": "किस मुगल सम्राट ने ताजमहल के निर्माण का आदेश दिया था?",
+  "optsEn": [
+   "Akbar",
+   "Jahangir",
+   "Shah Jahan",
+   "Aurangzeb"
+  ],
+  "optsHi": [
+   "अकबर",
+   "जहाँगीर",
+   "शाहजहाँ",
+   "औरंगजेब"
+  ],
+  "correct": 2,
+  "explainEn": "Shah Jahan commissioned the building of the Taj Mahal in Agra as a mausoleum for his wife Mumtaz Mahal.",
+  "sourceHint": "NCERT Class 12 History - Themes in Indian History Part II",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-08T02:04:32Z"
+ },
+ {
+  "id": "q_315793d4bcf04af8",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "In physics, what is the SI unit of electric current?",
+  "qHi": "भौतिकी में, विद्युत धारा की एसआई (SI) इकाई क्या है?",
+  "optsEn": [
+   "Volt",
+   "Ampere",
+   "Ohm",
+   "Watt"
+  ],
+  "optsHi": [
+   "वोल्ट",
+   "एम्पीयर",
+   "ओम",
+   "वाट"
+  ],
+  "correct": 1,
+  "explainEn": "The SI base unit of electric current is the ampere, named after French physicist André-Marie Ampère.",
+  "sourceHint": "NCERT Class 12 Physics - Current Electricity",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-08T02:04:32Z"
  }
 ]
