@@ -49810,5 +49810,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-08T02:02:28Z"
+ },
+ {
+  "id": "q_bbc24385e74f9830",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the primary objective of the monetary policy formulated by the Reserve Bank of India?",
+  "qHi": "भारतीय रिजर्व बैंक द्वारा तैयार की गई मौद्रिक नीति का प्राथमिक उद्देश्य क्या है?",
+  "optsEn": [
+   "Price stability while keeping in mind growth",
+   "Maximizing profit for commercial banks",
+   "Fixing the exchange rate of foreign currencies",
+   "Managing the income tax collection of the government"
+  ],
+  "optsHi": [
+   "विकास को ध्यान में रखते हुए मूल्य स्थिरता",
+   "वाणिज्यिक बैंकों के लिए लाभ को अधिकतम करना",
+   "विदेशी मुद्राओं की विनिमय दर तय करना",
+   "सरकार के आयकर संग्रह का प्रबंधन करना"
+  ],
+  "correct": 0,
+  "explainEn": "The primary objective of the monetary policy of RBI is price stability while keeping in mind the objective of growth.",
+  "sourceHint": "RBI Act, 1934",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-09T11:25:34Z"
+ },
+ {
+  "id": "q_83b6de27eea1f16b",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following is a type of marketable government security in India with a maturity of less than one year?",
+  "qHi": "निम्नलिखित में से कौन सी भारत में एक वर्ष से कम परिपक्वता वाली विपणन योग्य सरकारी प्रतिभूति है?",
+  "optsEn": [
+   "Treasury Bill",
+   "Dated Government Security",
+   "Municipal Bond",
+   "Infrastructure Bond"
+  ],
+  "optsHi": [
+   "राजकोषीय बिल (Treasury Bill)",
+   "तारीख वाली सरकारी प्रतिभूति",
+   "नगरपालिका बांड",
+   "बुनियादी ढांचा बांड"
+  ],
+  "correct": 0,
+  "explainEn": "Treasury Bills are short-term money market instruments issued by the Government of India with maturities of less than one year.",
+  "sourceHint": "Reserve Bank of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-09T11:25:34Z"
+ },
+ {
+  "id": "q_5c7f0e2ca63ae8d7",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the term used for a bank branch that is authorized to deal in foreign exchange in India?",
+  "qHi": "भारत में विदेशी मुद्रा में सौदा करने के लिए अधिकृत बैंक शाखा के लिए किस शब्द का उपयोग किया जाता है?",
+  "optsEn": [
+   "Authorized Dealer",
+   "Foreign Exchange Broker",
+   "External Remittance Agent",
+   "Offshore Banking Unit"
+  ],
+  "optsHi": [
+   "अधिकृत डीलर (Authorized Dealer)",
+   "विदेशी मुद्रा दलाल",
+   "बाहरी प्रेषण एजेंट",
+   "अपतटीय बैंकिंग इकाई"
+  ],
+  "correct": 0,
+  "explainEn": "Banks authorized by the RBI to deal in foreign exchange are designated as Authorized Dealers.",
+  "sourceHint": "Foreign Exchange Management Act (FEMA)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-09T11:25:34Z"
  }
 ]
