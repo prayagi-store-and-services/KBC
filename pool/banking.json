@@ -49894,5 +49894,369 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-09T11:25:34Z"
+ },
+ {
+  "id": "q_dfdb9613887fbbf7",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which term is used to describe a loan given by banks without any collateral or security?",
+  "qHi": "बिना किसी संपार्श्विक (collateral) या सुरक्षा के बैंकों द्वारा दिए जाने वाले ऋण को क्या कहा जाता है?",
+  "optsEn": [
+   "Secured Loan",
+   "Unsecured Loan",
+   "Mortgage Loan",
+   "Pledge Loan"
+  ],
+  "optsHi": [
+   "सुरक्षित ऋण (Secured Loan)",
+   "असुरक्षित ऋण (Unsecured Loan)",
+   "बंधक ऋण (Mortgage Loan)",
+   "pledge loan"
+  ],
+  "correct": 1,
+  "explainEn": "An unsecured loan is granted based on the borrower's creditworthiness rather than any formal collateral.",
+  "sourceHint": "NCERT Business Studies / Banking Basics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:04:10Z"
+ },
+ {
+  "id": "q_6f1bc6d6a6817434",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is a repo rate in the monetary policy of India?",
+  "qHi": "भारत की मौद्रिक नीति में रेपो रेट (Repo Rate) क्या है?",
+  "optsEn": [
+   "Rate at which RBI borrows from commercial banks",
+   "Rate at which RBI lends short-term funds to commercial banks",
+   "Interest rate charged on agricultural loans",
+   "Rate of inflation measured annually"
+  ],
+  "optsHi": [
+   "वह दर जिस पर RBI वाणिज्यिक बैंकों से उधार लेता है",
+   "वह दर जिस पर RBI वाणिज्यिक बैंकों को अल्पकालिक ऋण देता है",
+   "कृषि ऋणों पर लिया जाने वाला ब्याज",
+   "वार्षिक रूप से मापी जाने वाली मुद्रास्फीति की दर"
+  ],
+  "correct": 1,
+  "explainEn": "Repo rate is the interest rate at which the central bank lends money to commercial banks in the event of any shortfall of funds.",
+  "sourceHint": "Reserve Bank of India Monetary Policy",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:04:10Z"
+ },
+ {
+  "id": "q_de0a032b736de652",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which monetary policy tool is defined as the rate at which the Reserve Bank of India lends short-term funds to commercial banks against government securities?",
+  "qHi": "कौन सा मौद्रिक नीति उपकरण उस दर के रूप में परिभाषित किया जाता है जिस पर भारतीय रिजर्व बैंक सरकारी प्रतिभूतियों के मुकाबले वाणिज्यिक बैंकों को अल्पकालिक धन उधार देता है?",
+  "optsEn": [
+   "Repo Rate",
+   "Reverse Repo Rate",
+   "Bank Rate",
+   "Cash Reserve Ratio"
+  ],
+  "optsHi": [
+   "रेपो रेट",
+   "रिवर्स रेपो रेट",
+   "बैंक दर",
+   "नकद आरक्षित अनुपात"
+  ],
+  "correct": 0,
+  "explainEn": "Repo rate is the rate at which the central bank lends short-term money to commercial banks, typically against collateral such as government securities.",
+  "sourceHint": "RBI Official Website and Monetary Policy Reports",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:05:44Z"
+ },
+ {
+  "id": "q_8401a4f76d4035ee",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the letter 'L' stand for in the abbreviation 'MSF', a liquidity management facility used by the Reserve Bank of India?",
+  "qHi": "भारतीय रिजर्व बैंक द्वारा उपयोग की जाने वाली तरलता प्रबंधन सुविधा 'MSF' संक्षिप्ताक्षर में अक्षर 'L' का क्या अर्थ है?",
+  "optsEn": [
+   "Liquidity",
+   "Lending",
+   "Liability",
+   "Leverage"
+  ],
+  "optsHi": [
+   "लिक्विडिटी",
+   "लेंडिंग",
+   "लायबिलिटी",
+   "लीवेज"
+  ],
+  "correct": 0,
+  "explainEn": "MSF stands Marginal Standing Facility, through which scheduled commercial banks can borrow overnight funds from RBI against approved government securities.",
+  "sourceHint": "RBI Master Circulars",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:05:44Z"
+ },
+ {
+  "id": "q_2938dbbfed7a62fe",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the priority sector lending (PSL) guidelines in India, what is the primary objective mandated for banks?",
+  "qHi": "भारत में प्राथमिकता प्राप्त क्षेत्र को ऋण (PSL) दिशानिर्देशों के तहत, बैंकों के लिए अनिवार्य प्राथमिक उद्देश्य क्या है?",
+  "optsEn": [
+   "To ensure adequate credit flow to vulnerable sectors like agriculture and MSMEs",
+   "To provide venture capital exclusively to e-commerce startups",
+   "To finance large infrastructure projects in foreign countries",
+   "To invest entirely in equity markets for high returns"
+  ],
+  "optsHi": [
+   "कृषि और एमएसएमई जैसे कमजोर क्षेत्रों को पर्याप्त ऋण प्रवाह सुनिश्चित करना",
+   "विशेष रूप से ई-कॉमर्स स्टार्टअप्स को उद्यम पूंजी प्रदान करना",
+   "विदेशी देशों में बड़ी बुनियादी ढांचा परियोजनाओं को वित्तपोषित करना",
+   "उच्च रिटर्न के लिए पूरी तरह से इक्विटी बाजारों में निवेश करना"
+  ],
+  "correct": 0,
+  "explainEn": "Priority Sector Lending ensures that vulnerable and weaker sections of the economy, such as agriculture and Micro, Small and Medium Enterprises, receive adequate financial support.",
+  "sourceHint": "RBI Master Directions on Priority Sector Lending",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:05:44Z"
+ },
+ {
+  "id": "q_1abf26b859dfc53d",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the term used for the market where existing securities are bought and sold among investors?",
+  "qHi": "उस बाजार के लिए किस शब्द का उपयोग किया जाता है जहाँ निवेशकों के बीच मौजूदा प्रतिभूतियाँ खरीदी और बेची जाती हैं?",
+  "optsEn": [
+   "Secondary Market",
+   "Primary Market",
+   "Money Market",
+   "Derivatives Market"
+  ],
+  "optsHi": [
+   "माध्यमिक बाजार",
+   "प्राथमिक बाजार",
+   "मुद्रा बाजार",
+   "डेरिवेटिव बाजार"
+  ],
+  "correct": 0,
+  "explainEn": "The secondary market is the financial market where previously issued securities, such as shares and bonds, are bought and sold among investors.",
+  "sourceHint": "NCERT Class 11 Business Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:05:44Z"
+ },
+ {
+  "id": "q_900516fdc7cc1ed3",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the context of Indian banking, what does the term 'CASA' primarily refer to?",
+  "qHi": "भारतीय बैंकिंग के संदर्भ में, 'CASA' शब्द मुख्य रूप से किससे संबंधित है?",
+  "optsEn": [
+   "Current Account and Savings Account",
+   "Credit Asset and Savings Allocation",
+   "Capital Adequacy and Statutory Assets",
+   "Core Accounting and Settlement Architecture"
+  ],
+  "optsHi": [
+   "चालू खाता और बचत खाता",
+   "क्रेडिट संपत्ति और बचत आवंटन",
+   "पूंजी पर्याप्तता और सांविधिक संपत्तियां",
+   "कोर लेखांकन और निपटान वास्तुकला"
+  ],
+  "correct": 0,
+  "explainEn": "CASA stands for Current Account Savings Account, which represents the bank deposits in current and savings accounts that generally offer lower interest rates to banks.",
+  "sourceHint": "Indian Institute of Banking and Finance (IIBF) Study Material",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:05:44Z"
+ },
+ {
+  "id": "q_b549767efb0a09d6",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization manages the Public Debt Office and acts as the banker to the Central and State Governments in India?",
+  "qHi": "भारत में कौन सा संगठन सार्वजनिक ऋण कार्यालय का प्रबंधन करता है और केंद्र और राज्य सरकारों के बैंकर के रूप में कार्य करता है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "State Bank of India",
+   "Ministry of Finance",
+   "Comptroller and Auditor General of India"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "भारतीय स्टेट बैंक",
+   "वित्त मंत्रालय",
+   "भारत के नियंत्रक और महालेखा परीक्षक"
+  ],
+  "correct": 0,
+  "explainEn": "RBI acts as the banker to both Central and State Governments, managing their accounts, payments, and public debt operations under the Reserve Bank of India Act, 1934.",
+  "sourceHint": "RBI Act, 1934",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:05:44Z"
+ },
+ {
+  "id": "q_d8cb15e6c8f31508",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the minimum paid-up voting equity capital required to set up a Small Finance Bank in India under the current RBI guidelines?",
+  "qHi": "वर्तमान आरबीआई दिशानिर्देशों के तहत भारत में एक लघु वित्त बैंक (स्मॉल फाइनेंस बैंक) स्थापित करने के लिए आवश्यक न्यूनतम चुकता मतदान इक्विटी पूंजी क्या है?",
+  "optsEn": [
+   "100 crore rupees",
+   "200 crore rupees",
+   "300 crore rupees",
+   "500 crore rupees"
+  ],
+  "optsHi": [
+   "100 करोड़ रुपये",
+   "200 करोड़ रुपये",
+   "300 करोड़ रुपये",
+   "500 करोड़ रुपये"
+  ],
+  "correct": 1,
+  "explainEn": "According to the RBI licensing guidelines for Small Finance Banks, the minimum initial paid-up voting equity capital is set at 200 crore rupees.",
+  "sourceHint": "RBI Guidelines on On-tap Licensing of Small Finance Banks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:06:42Z"
+ },
+ {
+  "id": "q_81f3fc7a37b41933",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which of the following bodies regulates the Credit Information Companies (CICs) operating in India?",
+  "qHi": "निम्नलिखित में से कौन सा निकाय भारत में संचालित क्रेडिट सूचना कंपनियों (सीआईसी) को विनियमित करता है?",
+  "optsEn": [
+   "Securities and Exchange Board of India",
+   "Insurance Regulatory and Development Authority",
+   "Reserve Bank of India",
+   "Competition Commission of India"
+  ],
+  "optsHi": [
+   "भारतीय प्रतिभूति और विनिमय बोर्ड",
+   "भारतीय बीमा विनियामक और विकास प्राधिकरण",
+   "भारतीय रिजर्व बैंक",
+   "भारतीय प्रतिस्पर्धा आयोग"
+  ],
+  "correct": 2,
+  "explainEn": "Credit Information Companies in India are regulated by the Reserve Bank of India under the Credit Information Companies (Regulation) Act, 2005.",
+  "sourceHint": "Credit Information Companies (Regulation) Act, 2005 / RBI",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:06:42Z"
+ },
+ {
+  "id": "q_2963af6ee3e91084",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which of the following is considered Tier-2 capital for commercial banks under Basel III norms?",
+  "qHi": "बेसल III मानदंडों के तहत निम्नलिखित में से किसे वाणिज्यिक बैंकों के लिए टियर-2 पूंजी माना जाता है?",
+  "optsEn": [
+   "Common Equity Tier 1 capital",
+   "Retained earnings",
+   "General provisions and loan-loss reserves",
+   "Non-cumulative perpetual preference shares"
+  ],
+  "optsHi": [
+   "सामान्य इक्विटी टियर 1 पूंजी",
+   "प्रतिधारित आय",
+   "सामान्य प्रावधान और ऋण-हानि भंडार",
+   "गैर-संचयी चिरस्थायी वरीयता शेयर"
+  ],
+  "correct": 2,
+  "explainEn": "General provisions and loan-loss reserves (up to a certain limit) form part of Tier-2 capital under Basel III capital adequacy guidelines.",
+  "sourceHint": "Basel III Guidelines by Basel Committee on Banking Supervision (BCBS) / RBI Master Circular",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:06:42Z"
+ },
+ {
+  "id": "q_01960684f4e7dc05",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the maximum tenor permitted for Commercial Paper (CP) issued by corporate entities in India as per RBI guidelines?",
+  "qHi": "RBI दिशानिर्देशों के अनुसार भारत में कॉर्पोरेट संस्थाओं द्वारा जारी कमर्शियल पेपर (CP) के लिए अनुमति दी जाने वाली अधिकतम अवधि क्या है?",
+  "optsEn": [
+   "90 days",
+   "182 days",
+   "364 days",
+   "3 years"
+  ],
+  "optsHi": [
+   "90 दिन",
+   "182 दिन",
+   "364 दिन",
+   "3 वर्ष"
+  ],
+  "correct": 2,
+  "explainEn": "Commercial Paper can be issued for maturities between a minimum of 7 days and a maximum of up to one year (364 days) from the date of issue.",
+  "sourceHint": "RBI Guidelines on Money Market Instruments: Commercial Paper",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:06:42Z"
+ },
+ {
+  "id": "q_ee9cab99226eb69f",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian monetary policy, the Liquidity Adjustment Facility (LAF) primarily comprises which of the following instruments?",
+  "qHi": "भारतीय मौद्रिक नीति के संदर्भ में, तरलता समायोजन सुविधा (LAF) में मुख्य रूप से निम्नलिखित में से कौन से उपकरण शामिल हैं?",
+  "optsEn": [
+   "Repo rate and Reverse repo rate",
+   "Cash reserve ratio and Statutory liquidity ratio",
+   "Bank rate and Open market operations",
+   "Marginal standing facility and Base rate"
+  ],
+  "optsHi": [
+   "रेपो दर और रिवर्स रेपो दर",
+   "नकद आरक्षित अनुपात और सांविधिक तरलता अनुपात",
+   "बैंक दर और खुले बाजार की संचालन क्रियाएं",
+   "सीमांत स्थायी सुविधा और आधार दर"
+  ],
+  "correct": 0,
+  "explainEn": "The Liquidity Adjustment Facility (LAF) consists of repo and reverse repo rates, which help banks adjust their daily liquidity requirements with the central bank.",
+  "sourceHint": "RBI Monetary Policy Framework / Report on Currency and Finance",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:06:42Z"
  }
 ]

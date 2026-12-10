@@ -46030,5 +46030,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-09T11:26:13Z"
+ },
+ {
+  "id": "q_ad3e7cb63e596f90",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which organelle is known as the powerhouse of the eukaryotic cell?",
+  "qHi": "किस कोशिकांग को यूकेरियोटिक कोशिका का पावरहाउस कहा जाता है?",
+  "optsEn": [
+   "Ribosome",
+   "Mitochondria",
+   "Golgi apparatus",
+   "Lysosome"
+  ],
+  "optsHi": [
+   "राइबोसोम",
+   "माइटोकॉन्ड्रिया",
+   "गोल्गी उपकरण",
+   "लाइसोसोम"
+  ],
+  "correct": 1,
+  "explainEn": "Mitochondria generate most of the chemical energy needed to power the cell's biochemical reactions.",
+  "sourceHint": "NCERT Class 12 Biology",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:05:29Z"
+ },
+ {
+  "id": "q_7eb5c04bdd70722b",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What type of relation is defined as R = {(a, b) : a <= b} on the set of real numbers?",
+  "qHi": "वास्तविक संख्याओं के समुच्चय पर सम्बन्ध R = {(a, b) : a <= b} किस प्रकार का सम्बन्ध है?",
+  "optsEn": [
+   "Reflexive and transitive, but not symmetric",
+   "Symmetric and transitive, but not reflexive",
+   "Equivalence relation",
+   "Symmetric only"
+  ],
+  "optsHi": [
+   "स्वतुल्य और संक्रामक, लेकिन सममित नहीं",
+   "सममित और संक्रामक, लेकिन स्वतुल्य नहीं",
+   "तुल्यता सम्बन्ध",
+   "केवल सममित"
+  ],
+  "correct": 0,
+  "explainEn": "Every real number is less than or equal to itself (reflexive), and if a<=b and b<=c then a<=c (transitive), but a<=b does not imply b<=a (not symmetric).",
+  "sourceHint": "NCERT Class 12 Mathematics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:05:29Z"
+ },
+ {
+  "id": "q_53ae31f0f9b83c43",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does 'M3' broad money measure in Indian monetary economics include?",
+  "qHi": "भारतीय मौद्रिक अर्थशास्त्र में 'M3' व्यापक मुद्रा माप में क्या शामिल है?",
+  "optsEn": [
+   "Currency with the public only",
+   "Net demand deposits only",
+   "M1 plus net time deposits of commercial banks",
+   "Total post office savings bank deposits"
+  ],
+  "optsHi": [
+   "केवल जनता के पास मुद्रा",
+   "केवल शुद्ध मांग जमा",
+   "M1 और वाणिज्यिक बैंकों की शुद्ध सावधि जमा",
+   "कुल डाकघर बचत बैंक जमा"
+  ],
+  "correct": 2,
+  "explainEn": "M3 represents broad money and is defined as M1 plus net time deposits with the commercial banking system.",
+  "sourceHint": "NCERT Class 12 Economics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:05:29Z"
+ },
+ {
+  "id": "q_9bafcd578f8a6c82",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which metal is refined using the Mond process?",
+  "qHi": "मोंड प्रक्रिया का उपयोग करके किस धातु को परिष्कृत किया जाता है?",
+  "optsEn": [
+   "Copper",
+   "Zinc",
+   "Nickel",
+   "Aluminum"
+  ],
+  "optsHi": [
+   "तांबा",
+   "जस्ता",
+   "निकल",
+   "एल्युमीनियम"
+  ],
+  "correct": 2,
+  "explainEn": "Mond process is a technique used to extract and purify nickel by converting it to nickel tetracarbonyl.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 6",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:06:25Z"
  }
 ]

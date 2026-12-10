@@ -28166,5 +28166,173 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-09T11:25:28Z"
+ },
+ {
+  "id": "q_0bc960052a7e0f72",
+  "group": "ssc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which vitamin is synthesized in the human body by the action of sunlight on the skin?",
+  "qHi": "त्वचा पर सूर्य के प्रकाश के प्रभाव से मानव शरीर में कौन सा विटामिन संश्लेषित होता है?",
+  "optsEn": [
+   "Vitamin A",
+   "Vitamin B",
+   "Vitamin C",
+   "Vitamin D"
+  ],
+  "optsHi": [
+   "विटामिन ए",
+   "विटामिन बी",
+   "विटामिन सी",
+   "विटामिन डी"
+  ],
+  "correct": 3,
+  "explainEn": "Vitamin D is produced in the skin when exposed to ultraviolet B (UVB) rays from sunlight.",
+  "sourceHint": "NCERT Class 6 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:04:05Z"
+ },
+ {
+  "id": "q_e36f951e999d4046",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "The Five-Year Plans of India were historically approved by which body before its replacement by NITI Aayog?",
+  "qHi": "नीति आयोग द्वारा प्रतिस्थापित किए जाने से पहले भारत की पंचवर्षीय योजनाओं का अनुमोदन ऐतिहासिक रूप से किस निकाय द्वारा किया जाता था?",
+  "optsEn": [
+   "Planning Commission",
+   "National Development Council",
+   "Finance Commission",
+   "Union Cabinet"
+  ],
+  "optsHi": [
+   "योजना आयोग",
+   "राष्ट्रीय विकास परिषद",
+   "वित्त आयोग",
+   "केंद्रीय मंत्रिमंडल"
+  ],
+  "correct": 1,
+  "explainEn": "The National Development Council (NDC) was the apex body to take decisions on matters relating to approval of the Five-Year Plans of India.",
+  "sourceHint": "Indian Polity by M. Laxmikanth",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:05:38Z"
+ },
+ {
+  "id": "q_b52ac7b1331d1071",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "The 'Karewa' formations, known for saffron cultivation, are located in which geographical region?",
+  "qHi": "केसर की खेती के लिए जाने जाने वाले 'करेवा' निर्माण किस भौगोलिक क्षेत्र में स्थित हैं?",
+  "optsEn": [
+   "Kashmir Himalayas",
+   "Garhwal Himalayas",
+   "Eastern Ghats",
+   "Chota Nagpur Plateau"
+  ],
+  "optsHi": [
+   "कश्मीर हिमालय",
+   "गढ़वाल हिमालय",
+   "पूर्वी घाट",
+   "छोटा नागपुर पठार"
+  ],
+  "correct": 0,
+  "explainEn": "Karewas are lacustrine deposits (deposits in glacial lakes) found in the Kashmir Himalayas, highly suitable for the cultivation of saffron.",
+  "sourceHint": "NCERT Class 11 Geography, India: Physical Environment",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:06:36Z"
+ },
+ {
+  "id": "q_7692e7a18f3a3826",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Gupta ruler assumed the title of 'Vikramaditya' as mentioned in the Udayagiri cave inscription?",
+  "qHi": "उदयगिरि गुफा अभिलेख के अनुसार किस गुप्त शासक ने 'विक्रमादित्य' की उपाधि धारण की थी?",
+  "optsEn": [
+   "Chandragupta II",
+   "Samudragupta",
+   "Kumaragupta I",
+   "Skandagupta"
+  ],
+  "optsHi": [
+   "चंद्रगुप्त द्वितीय",
+   "समुद्रगुप्त",
+   "कुमारगुप्त प्रथम",
+   "स्कंदगुप्त"
+  ],
+  "correct": 0,
+  "explainEn": "Chandragupta II assumed the title of Vikramaditya. His minister Virasena mentions this in the Udayagiri cave inscription.",
+  "sourceHint": "Tamil Nadu State Board History Textbook Class 11, The Gupta Empire",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:06:36Z"
+ },
+ {
+  "id": "q_cd7204a558977337",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which hill range connects the Eastern Ghats and the Western Ghats?",
+  "qHi": "कौन सी पहाड़ी श्रृंखला पूर्वी घाट और पश्चिमी घाट को जोड़ती है?",
+  "optsEn": [
+   "Nilgiri Hills",
+   "Anaimalai Hills",
+   "Cardamom Hills",
+   "Shevaroy Hills"
+  ],
+  "optsHi": [
+   "नीलगिरी पहाड़ियाँ",
+   "अनाईमुडी पहाड़ियाँ",
+   "इलायची पहाड़ियाँ",
+   "शेवराय पहाड़ियाँ"
+  ],
+  "correct": 0,
+  "explainEn": "The Nilgiri Hills act as a nodal hill system forming the connecting link between the Western Ghats and the Eastern Ghats.",
+  "sourceHint": "NCERT Class 11 Geography, India: Physical Environment, Physiography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:06:36Z"
+ },
+ {
+  "id": "q_775071dbdd11d266",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Who established the Atmiya Sabha in Kolkata in the year 1815?",
+  "qHi": "वर्ष 1815 में कोलकाता में आत्मीय सभा की स्थापना किसने की थी?",
+  "optsEn": [
+   "Raja Ram Mohan Roy",
+   "Debendranath Tagore",
+   "Keshab Chandra Sen",
+   "Ishwar Chandra Vidyasagar"
+  ],
+  "optsHi": [
+   "राजा राम मोहन राय",
+   "देवेंद्रनाथ टैगोर",
+   "केशव चंद्र सेन",
+   "ईश्वर चंद्र विद्यासागर"
+  ],
+  "correct": 0,
+  "explainEn": "Raja Ram Mohan Roy founded the Atmiya Sabha in 1815 in Calcutta as a philosophical discussion circle for promoting monotheistic Hindu vedantic ideals.",
+  "sourceHint": "Modern Indian History by Bipin Chandra",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:06:36Z"
  }
 ]

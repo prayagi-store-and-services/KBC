@@ -27410,5 +27410,201 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-07T08:17:09Z"
+ },
+ {
+  "id": "q_34e8b76d09d33eee",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "National Science Day in India is celebrated to commemorate the discovery of which phenomenon by C.V. Raman?",
+  "qHi": "भारत में राष्ट्रीय विज्ञान दिवस सी.वी. रमन द्वारा किस परिघटना की खोज की याद में मनाया जाता है?",
+  "optsEn": [
+   "Photoelectric Effect",
+   "Raman Effect",
+   "Magnetic Resonance",
+   "Superconductivity"
+  ],
+  "optsHi": [
+   "प्रकाश विद्युत प्रभाव",
+   "रमन प्रभाव",
+   "चुंबकीय अनुनाद",
+   "अतिचालकता"
+  ],
+  "correct": 1,
+  "explainEn": "National Science Day is celebrated on February 28 each year to mark the discovery of the Raman Effect by Indian physicist Sir Chandrasekhara Venkata Raman in 1928.",
+  "sourceHint": "Department of Science and Technology, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:05:47Z"
+ },
+ {
+  "id": "q_7dc785b957a5e568",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Kanha National Park, famous for its reserve of tigers and barasingha, is situated in which state?",
+  "qHi": "बाघों और बारहसिंगा के संरक्षण के लिए प्रसिद्ध कान्हा राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+  "optsEn": [
+   "Uttarakhand",
+   "Assam",
+   "Madhya Pradesh",
+   "Rajasthan"
+  ],
+  "optsHi": [
+   "उत्तराखंड",
+   "असम",
+   "मध्य प्रदेश",
+   "राजस्थान"
+  ],
+  "correct": 2,
+  "explainEn": "Kanha National Park is one of the tiger reserves of India and the largest national park of Madhya Pradesh.",
+  "sourceHint": "Ministry of Environment, Forest and Climate Change",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:05:47Z"
+ },
+ {
+  "id": "q_da80712536de8cc0",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of the Indian Constitution, which Schedule deals with the allocation of seats in the Council of States (Rajya Sabha)?",
+  "qHi": "भारतीय संविधान के संदर्भ में, कौन सी अनुसूची राज्यों की परिषद (राज्यसभा) में सीटों के आवंटन से संबंधित है?",
+  "optsEn": [
+   "Third Schedule",
+   "Fourth Schedule",
+   "Fifth Schedule",
+   "Sixth Schedule"
+  ],
+  "optsHi": [
+   "तीसरी अनुसूची",
+   "चौथी अनुसूची",
+   "पाँचवीं अनुसूची",
+   "छठी अनुसूची"
+  ],
+  "correct": 1,
+  "explainEn": "The Fourth Schedule of the Constitution of India contains provisions relating to the allocation of seats in the Rajya Sabha to the States and Union Territories.",
+  "sourceHint": "Constitution of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:07:06Z"
+ },
+ {
+  "id": "q_aab2ee6769d4d71c",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which classical dance form of India traditionally uses the 'Sattriya Nritya' repertoire originating from Vaishnavite monasteries of a major river island?",
+  "qHi": "भारत के किस शास्त्रीय नृत्य रूप में पारंपरिक रूप से एक प्रमुख नदी द्वीप के वैष्णव मठों से उत्पन्न 'सत्त्रिया नृत्य' भांडार का उपयोग किया जाता है?",
+  "optsEn": [
+   "Manipuri",
+   "Odissi",
+   "Sattriya",
+   "Kathakali"
+  ],
+  "optsHi": [
+   "मणिपुरी",
+   "ओडिसी",
+   "सत्त्रिया",
+   "कथकली"
+  ],
+  "correct": 2,
+  "explainEn": "Sattriya is a classical dance form of Assam that originated in the 15th century CE by the Vaishnavite saint Srimanta Sankaradeva in the Sattras.",
+  "sourceHint": "Sangeet Natak Akademi",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:07:06Z"
+ },
+ {
+  "id": "q_cd93646202f08d74",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Mughal Emperor issued the 'Zil-i-Ilahi' concept and introduced the Mansabdari system for civil and military administration?",
+  "qHi": "किस मुगल सम्राट ने 'जिल्ल-ए-इलाही' अवधारणा जारी की और नागरिक और सैन्य प्रशासन के लिए मनसबदारी प्रणाली की शुरुआत की?",
+  "optsEn": [
+   "Akbar",
+   "Aurangzeb",
+   "Shah Jahan",
+   "Jahangir"
+  ],
+  "optsHi": [
+   "अकबर",
+   "औरंगजेब",
+   "शाहजहाँ",
+   "जहाँगीर"
+  ],
+  "correct": 0,
+  "explainEn": "Akbar instituted the Mansabdari system to grade imperial officials and consolidated the divine theory of kingship (Zil-i-Ilahi).",
+  "sourceHint": "NCERT History Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:07:06Z"
+ },
+ {
+  "id": "q_fe23ed114c2e6936",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which hill range acts as a major watershed separating the Narmada river basin from the Tapti river basin?",
+  "qHi": "कौन सी पहाड़ी श्रृंखला नर्मदा नदी बेसिन को ताप्ती नदी बेसिन से अलग करने वाले एक प्रमुख जल विभाजक के रूप में कार्य करती है?",
+  "optsEn": [
+   "Satpura Range",
+   "Vindhya Range",
+   "Aravalli Range",
+   "Ajanta Range"
+  ],
+  "optsHi": [
+   "सतपुड़ा श्रेणी",
+   "विंध्य श्रेणी",
+   "अरावली श्रेणी",
+   "अजंता श्रेणी"
+  ],
+  "correct": 0,
+  "explainEn": "The Satpura range runs east-west between the Narmada and Tapti rivers, acting as the primary watershed between their basins.",
+  "sourceHint": "Central Water Commission, India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:07:06Z"
+ },
+ {
+  "id": "q_6401a1dda795ef56",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Indian Penal Code (or Bharatiya Nyaya Sanhita), which specific chapter primarily deals with offenses relating to elections?",
+  "qHi": "भारतीय दंड संहिता (या भारतीय न्याय संहिता) के तहत, कौन सा विशिष्ट अध्याय मुख्य रूप से चुनावों से संबंधित अपराधों से संबंधित है?",
+  "optsEn": [
+   "Chapter IX",
+   "Chapter VI",
+   "Chapter XVI",
+   "Chapter XVII"
+  ],
+  "optsHi": [
+   "अध्याय IX",
+   "अध्याय VI",
+   "अध्याय XVI",
+   "अध्याय XVII"
+  ],
+  "correct": 0,
+  "explainEn": "Chapter IX (Sections 171A to 171I) of the IPC specifically deals with offenses relating to elections.",
+  "sourceHint": "Legislative Department, Ministry of Law and Justice, India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:07:06Z"
  }
 ]

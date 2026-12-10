@@ -38302,5 +38302,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-09T11:25:40Z"
+ },
+ {
+  "id": "q_9c59554c4b4f2098",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the national tree of India?",
+  "qHi": "भारत का राष्ट्रीय वृक्ष कौन सा है?",
+  "optsEn": [
+   "Neem tree",
+   "Mango tree",
+   "Banyan tree",
+   "Peepal tree"
+  ],
+  "optsHi": [
+   "नीम का पेड़",
+   "आम का पेड़",
+   "बरगद का पेड़",
+   "पीपल का पेड़"
+  ],
+  "correct": 2,
+  "explainEn": "The banyan tree (Ficus benghalensis) is the national tree of India.",
+  "sourceHint": "Ministry of Environment, Forest and Climate Change, India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:04:16Z"
+ },
+ {
+  "id": "q_e127e46cf77188d2",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the name of the instrument used by scientists to magnify tiny microorganisms?",
+  "qHi": "सूक्ष्म जीवों को देखने के लिए वैज्ञानिकों द्वारा उपयोग किए जाने वाले उपकरण का क्या नाम है?",
+  "optsEn": [
+   "Microscope",
+   "Telescope",
+   "Stethoscope",
+   "Barometer"
+  ],
+  "optsHi": [
+   "माइक्रोस्कोप",
+   "टेलीस्कोप",
+   "स्टेथोस्कोप",
+   "बैरोमीटर"
+  ],
+  "correct": 0,
+  "explainEn": "A microscope is an optical instrument used for viewing very small objects, such as bacteria or cells.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:05:51Z"
+ },
+ {
+  "id": "q_3cd6aa6b1c485854",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which traditional Indian stepwell is designed as a deep multi-storey water reservoir with steps?",
+  "qHi": "सीढ़ियों के साथ गहरे बहु-मंजिला जल भंडार के रूप में कौन सी पारंपरिक भारतीय बावड़ी बनाई गई है?",
+  "optsEn": [
+   "Baoli",
+   "Dam",
+   "Canal",
+   "Tubewell"
+  ],
+  "optsHi": [
+   "बावड़ी",
+   "बांध",
+   "नहर",
+   "ट्यूबवेल"
+  ],
+  "correct": 0,
+  "explainEn": "Stepwells, known as baolis in India, are traditional underground water tanks with steps leading down to the water.",
+  "sourceHint": "NCERT Class 5 Environmental Studies Chapter 6",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:05:51Z"
+ },
+ {
+  "id": "q_d8451b04d9c6a328",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What type of map shows boundaries between countries and states?",
+  "qHi": "किस प्रकार का मानचित्र देशों और राज्यों के बीच की सीमाएँ दिखाता है?",
+  "optsEn": [
+   "Political map",
+   "Physical map",
+   "Thematic map",
+   "Road map"
+  ],
+  "optsHi": [
+   "राजनीतिक मानचित्र",
+   "भौतिक मानचित्र",
+   "थीम आधारित मानचित्र",
+   "सड़क मानचित्र"
+  ],
+  "correct": 0,
+  "explainEn": "Political maps show governmental boundaries of countries, states, and the location of major cities.",
+  "sourceHint": "NCERT Class 5 Social Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:05:51Z"
  }
 ]

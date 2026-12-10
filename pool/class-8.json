@@ -33654,5 +33654,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-08T18:29:53Z"
+ },
+ {
+  "id": "q_fb380b3d9040b535",
+  "group": "class-8",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Who led the revolt of 1857 in Bihar?",
+  "qHi": "बिहार में 1857 के विद्रोह का नेतृत्व किसने किया था?",
+  "optsEn": [
+   "Kunwar Singh",
+   "Begum Hazrat Mahal",
+   "Nana Saheb",
+   "Rani Lakshmibai"
+  ],
+  "optsHi": [
+   "कुंवर सिंह",
+   "बेगम हजरत महल",
+   "नाना साहब",
+   "रानी लक्ष्मीबाई"
+  ],
+  "correct": 0,
+  "explainEn": "Kunwar Singh led the 1857 revolt from Jagdishpur in Bihar.",
+  "sourceHint": "NCERT Class 8 History, Chapter 5",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:04:20Z"
+ },
+ {
+  "id": "q_4db40f2776ce6ef0",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In which part of a plant cell does photosynthesis mainly take place?",
+  "qHi": "पादप कोशिका के किस भाग में मुख्य रूप से प्रकाश संश्लेषण होता है?",
+  "optsEn": [
+   "Chloroplasts",
+   "Nucleus",
+   "Vacuole",
+   "Cell wall"
+  ],
+  "optsHi": [
+   "हरित लवक",
+   "केंद्रक",
+   "रिक्तिका",
+   "कोशिका भित्ति"
+  ],
+  "correct": 0,
+  "explainEn": "Chloroplasts contain chlorophyll, which captures sunlight to carry out photosynthesis.",
+  "sourceHint": "NCERT Class 8 Science, Chapter 8",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T03:06:15Z"
  }
 ]
