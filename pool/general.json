@@ -27606,5 +27606,369 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-10T03:07:06Z"
+ },
+ {
+  "id": "q_bbc597f0426827e4",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "How many players are there on the field in a standard ice hockey team during play?",
+  "qHi": "खेल के दौरान एक मानक आइस हॉकी टीम में मैदान पर कितने खिलाड़ी होते हैं?",
+  "optsEn": [
+   "5",
+   "6",
+   "7",
+   "11"
+  ],
+  "optsHi": [
+   "5",
+   "6",
+   "7",
+   "11"
+  ],
+  "correct": 1,
+  "explainEn": "Each ice hockey team plays with six players on the ice at a time: a goaltender, two defensemen, and three forwards.",
+  "sourceHint": "International Ice Hockey Federation Rule Book",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:46:55Z"
+ },
+ {
+  "id": "q_efd896c2aa2a4d43",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which classical dance form originated in the state of Kerala and is known for its elaborate makeup and facial masks?",
+  "qHi": "कौन सा शास्त्रीय नृत्य रूप केरल राज्य में उत्पन्न हुआ और अपने विस्तृत मेकअप और मुखौटों के लिए जाना जाता है?",
+  "optsEn": [
+   "Bharatanatyam",
+   "Kathakali",
+   "Kuchipudi",
+   "Odissi"
+  ],
+  "optsHi": [
+   "भरतनाट्यम",
+   "कथकली",
+   "कुचिपुड़ी",
+   "ओडिसी"
+  ],
+  "correct": 1,
+  "explainEn": "Kathakali is a major form of classical Indian dance that is celebrated for its remarkable storytelling, distinctive makeup, and vibrant costumes originating from Kerala.",
+  "sourceHint": "Centre for Cultural Resources and Training (CCRT)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:48:09Z"
+ },
+ {
+  "id": "q_8ddc8e6ca3cdec8b",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which chemical element has the highest melting point among all pure elements?",
+  "qHi": "सभी शुद्ध तत्वों में से किस रासायनिक तत्व का गलनांक सबसे अधिक है?",
+  "optsEn": [
+   "Iron",
+   "Platinum",
+   "Tungsten",
+   "Titanium"
+  ],
+  "optsHi": [
+   "लोहा",
+   "प्लैटिनम",
+   "टंगस्टन",
+   "टाइटेनियम"
+  ],
+  "correct": 2,
+  "explainEn": "Tungsten has the highest melting point of all elements in its pure form, melting at 3422 degrees Celsius.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:48:09Z"
+ },
+ {
+  "id": "q_0dddaea286c3a25b",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the context of the Indian banking system, what does the acronym 'NEFT' stand for?",
+  "qHi": "भारतीय बैंकिंग प्रणाली के संदर्भ में, संक्षिप्त नाम 'NEFT' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "National Electronic Funds Transfer",
+   "New Economic Financial Term",
+   "National Economy Foreign Trade",
+   "Net Electronic Fund Transaction"
+  ],
+  "optsHi": [
+   "नेशनल इलेक्ट्रॉनिक फंड्स ट्रांसफर",
+   "न्यू इकोनॉमिक फाइनेंशियल टर्म",
+   "नेशनल इकोनॉमी फॉरेन ट्रेड",
+   "नेट इलेक्ट्रॉनिक फंड ट्रांजैक्शन"
+  ],
+  "correct": 0,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer, an online system for transferring funds between banks operated by the Reserve Bank of India.",
+  "sourceHint": "Reserve Bank of India (RBI) website",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:48:09Z"
+ },
+ {
+  "id": "q_8a93d7d9e3250c34",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which Mughal Emperor had the mausoleum known as Itimad-ud-Daulah built in Agra?",
+  "qHi": "किस मुगल सम्राट ने आगरा में एतमाद-उद्-दौला के मकबरे का निर्माण करवाया था?",
+  "optsEn": [
+   "Akbar",
+   "Jahangir",
+   "Shah Jahan",
+   "Aurangzeb"
+  ],
+  "optsHi": [
+   "अकबर",
+   "जहाँगीर",
+   "शाहजहाँ",
+   "औरंगजेब"
+  ],
+  "correct": 1,
+  "explainEn": "The tomb of Itimad-ud-Daulah was commissioned by Nur Jahan, the wife of Jahangir, for her father Mirza Ghiyas Beg.",
+  "sourceHint": "NCERT History Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:48:09Z"
+ },
+ {
+  "id": "q_b7d7a07f5b6c3655",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which wildlife sanctuary in India is famous as the last remaining natural habitat of the Asiatic lion?",
+  "qHi": "भारत का कौन सा वन्यजीव अभयारण्य एशियाई शेर के अंतिम शेष प्राकृतिक आवास के रूप में प्रसिद्ध है?",
+  "optsEn": [
+   "Jim Corbett National Park",
+   "Kaziranga National Park",
+   "Gir National Park",
+   "Sundarbans National Park"
+  ],
+  "optsHi": [
+   "जिम कॉर्बेट नेशनल पार्क",
+   "काजीरंगा नेशनल पार्क",
+   "गिर नेशनल पार्क",
+   "सुंदरबन नेशनल पार्क"
+  ],
+  "correct": 2,
+  "explainEn": "Gir National Park and Wildlife Sanctuary in Gujarat is the only place in the wild where Asiatic lions are found.",
+  "sourceHint": "Ministry of Environment, Forest and Climate Change, India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:48:09Z"
+ },
+ {
+  "id": "q_fb7ddc250f837dc4",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In which biogeographic zone of India is the Loktak Lake, famous for its floating phumdis, located?",
+  "qHi": "अपने तैरते हुए फुमदियों के लिए प्रसिद्ध लोकटक झील भारत के किस बायोजियोग्राफिक क्षेत्र में स्थित है?",
+  "optsEn": [
+   "North-East India",
+   "Western Ghats",
+   "Gangetic Plain",
+   "Deccan Peninsula"
+  ],
+  "optsHi": [
+   "उत्तर-पूर्व भारत",
+   "पश्चिमी घाट",
+   "गंगा का मैदान",
+   "दक्कन प्रायद्वीप"
+  ],
+  "correct": 0,
+  "explainEn": "Loktak Lake is located in Manipur, which falls under the North-East biogeographic zone of India.",
+  "sourceHint": "Wildlife Institute of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:49:08Z"
+ },
+ {
+  "id": "q_82d2399fec9dda9d",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which classical dance form of India traditionally uses the 'Sattriya' repertoire originating from the 15th-century Vaishnavite monasteries?",
+  "qHi": "भारत की कौन सी शास्त्रीय नृत्य शैली पारंपरिक रूप से 15वीं शताब्दी के वैष्णव मठों से उत्पन्न 'सत्रिया' प्रदर्शनों का उपयोग करती है?",
+  "optsEn": [
+   "Assam",
+   "Odisha",
+   "Kerala",
+   "Manipur"
+  ],
+  "optsHi": [
+   "असम",
+   "ओडिशा",
+   "केरल",
+   "मणिपुर"
+  ],
+  "correct": 0,
+  "explainEn": "Sattriya is a major Indian classical dance form that originated in the Sattras of Assam, introduced by the saint Srimanta Sankaradeva.",
+  "sourceHint": "Sangeet Natak Akademi",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:49:08Z"
+ },
+ {
+  "id": "q_0d11f0d7ed82bd1d",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which element, vital for industrial metallurgy and atomic energy applications, is extracted primarily from monazite sands found in coastal regions of India?",
+  "qHi": "औद्योगिक धातु कर्म और परमाणु ऊर्जा अनुप्रयोगों के लिए महत्वपूर्ण कौन सा तत्व, भारत के तटीय क्षेत्रों में पाए जाने वाले मोनाजाइट रेत से मुख्य रूप से निकाला जाता है?",
+  "optsEn": [
+   "Thorium",
+   "Lithium",
+   "Titanium",
+   "Zirconium"
+  ],
+  "optsHi": [
+   "थोरियम",
+   "लिथियम",
+   "टाइटेनियम",
+   "जिरकोनियम"
+  ],
+  "correct": 0,
+  "explainEn": "India has massive reserves of monazite sand along its coastal tracts, which is a rich source of thorium.",
+  "sourceHint": "Department of Atomic Energy, India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:49:08Z"
+ },
+ {
+  "id": "q_31167a666b32e03c",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Who authored the 17th-century historical chronicle 'Padshahnama', which details the reign of Mughal Emperor Shah Jahan?",
+  "qHi": "17वीं शताब्दी के ऐतिहासिक ग्रंथ 'पादशाहनामा' के लेखक कौन हैं, जो मुगल सम्राट शाहजहाँ के शासनकाल का विवरण देता है?",
+  "optsEn": [
+   "Abdul Hamid Lahori",
+   "Abul Fazl",
+   "Badauni",
+   "Khafi Khan"
+  ],
+  "optsHi": [
+   "अब्दुल हमीद लाहौर",
+   "अबुल फज़ल",
+   "बदायूं",
+   "खाफी खान"
+  ],
+  "correct": 0,
+  "explainEn": "Abdul Hamid Lahori was a traveler and historian during the reign of Shah Jahan who wrote the Padshahnama at the emperor's behest.",
+  "sourceHint": "NCERT History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:49:08Z"
+ },
+ {
+  "id": "q_a22584d1bcf7a96b",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary mineral composition of the Deccan Traps basaltic rock formations in peninsular India?",
+  "qHi": "प्रायद्वीपीय भारत में दक्कन ट्रैप बेसाल्ट चट्टान संरचनाओं की प्राथमिक खनिज संरचना क्या है?",
+  "optsEn": [
+   "Plagioclase feldspar and pyroxene",
+   "Quartz and muscovite mica",
+   "Calcite and dolomite",
+   "Olivine and native gold"
+  ],
+  "optsHi": [
+   "प्लेगियोक्लेज़ फेल्डस्पार और पाइरोक्सीन",
+   "क्वार्ट्ज और मस्कोవైಟ್ माइका",
+   "कैल्साइट और डोलोमाइट",
+   "ऑलििवीन और देशी सोना"
+  ],
+  "correct": 0,
+  "explainEn": "Deccan Traps are formed from flood basalts, which are predominantly composed of plagioclase feldspar and pyroxene minerals.",
+  "sourceHint": "Geological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:49:08Z"
+ },
+ {
+  "id": "q_53eb3e0a2a4039cd",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian monetary policy, which entity holds the statutory responsibility of regulating and supervising asset reconstruction companies (ARCs)?",
+  "qHi": "भारतीय मौद्रिक नीति के संदर्भ में, परिसंपत्ति पुनर्रचना कंपनियों (एआरसी) को विनियमित करने और उनकी निगरानी करने की वैधानिक जिम्मेदारी किस संस्था के पास है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "SEBI",
+   "Ministry of Finance",
+   "Insolvency and Bankruptcy Board of India"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "सेबी",
+   "वित्त मंत्रालय",
+   "भारतीय दिवाला और शोधन अक्षमता बोर्ड"
+  ],
+  "correct": 0,
+  "explainEn": "Under the SARFAESI Act, the Reserve Bank of India regulates and supervises Asset Reconstruction Companies in India.",
+  "sourceHint": "RBI Master Directions",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:49:08Z"
+ },
+ {
+  "id": "q_18a3ec0ded8303e5",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which ancient Indian text contains detailed mathematical rules regarding geometric construction of Vedic fire altars using chords and squares?",
+  "qHi": "किस प्राचीन भारतीय ग्रंथ में ज्या और वर्गों का उपयोग करके वैदिक वेदियों के ज्यामितीय निर्माण से संबंधित विस्तृत गणितीय नियम शामिल हैं?",
+  "optsEn": [
+   "Sulba Sutras",
+   "Aryabhatiya",
+   "Lilavati",
+   "Surya Siddhanta"
+  ],
+  "optsHi": [
+   "शुल्ब सूत्र",
+   "आर्यभटीय",
+   "लीलावती",
+   "सूर्य सिद्धान्त"
+  ],
+  "correct": 0,
+  "explainEn": "The Sulba Sutras are appendixes to the Vedas that contain geometry related to the construction of fire altars, predating Pythagoras' theorem.",
+  "sourceHint": "Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:49:08Z"
  }
 ]

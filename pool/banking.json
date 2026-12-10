@@ -50258,5 +50258,201 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-10T03:06:42Z"
+ },
+ {
+  "id": "q_a5741af8b216531d",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the term 'CASA' stand for in the context of commercial banking deposits?",
+  "qHi": "वाणिज्यिक बैंकिंग जमा के संदर्भ में 'CASA' शब्द का क्या अर्थ है?",
+  "optsEn": [
+   "Current Account Savings Account",
+   "Credit Asset Savings Asset",
+   "Cash Allocation Savings Allocation",
+   "Capital Account Security Asset"
+  ],
+  "optsHi": [
+   "करेंट अकाउंट सेविंग्स अकाउंट (Current Account Savings Account)",
+   "क्रेडिट एसेट सेविंग्स एसेट",
+   "कैश एलोकेशन सेविंग्स एलोकेशन",
+   "कैपिटल अकाउंट सिक्योरिटी एसेट"
+  ],
+  "correct": 0,
+  "explainEn": "CASA stands for Current Account Savings Account, representing the low-cost deposits that banks mobilize from current and savings accounts.",
+  "sourceHint": "Indian Institute of Banking and Finance (IIBF) study material",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:47:24Z"
+ },
+ {
+  "id": "q_4b8cd28d2f5892df",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which statutory body in India is established specifically for the promotion of agriculture, small scale industries, cottage and village industries, and other rural crafts?",
+  "qHi": "भारत में कृषि, लघु उद्योगों, कुटीर और ग्राम उद्योगों तथा अन्य ग्रामीण शिल्पों के संवर्धन के लिए विशेष रूप से स्थापित कौन सा सांविधिक निकाय है?",
+  "optsEn": [
+   "SIDBI",
+   "NABARD",
+   "EXIM Bank",
+   "IRDAI"
+  ],
+  "optsHi": [
+   "सिडबी (SIDBI)",
+   "नाबार्ड (NABARD)",
+   "एक्ज़िम बैंक (EXIM Bank)",
+   "इrdai (IRDAI)"
+  ],
+  "correct": 1,
+  "explainEn": "NABARD (National Bank for Agriculture and Rural Development) was established in 1982 to promote agriculture and rural development in India.",
+  "sourceHint": "NABARD official mandate",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:47:24Z"
+ },
+ {
+  "id": "q_7d1611fc48696bf1",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the full form of the acronym 'NEFT' used in banking transactions?",
+  "qHi": "बैंकिंग लेनदेन में प्रयुक्त होने वाले संक्षिप्त नाम 'NEFT' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "National Electronic Funds Transfer",
+   "New Economic Financial Transfer",
+   "National Equity Fund Transaction",
+   "Net Electronic Finance Terminal"
+  ],
+  "optsHi": [
+   "नेशनल इलेक्ट्रॉनिक फंड्स ट्रांसफर (National Electronic Funds Transfer)",
+   "न्यू इकोनॉमिक फाइनेंशियल ट्रांसफर",
+   "नेशनल इक्विटी फंड ट्रांजैक्शन",
+   "नेट इलेक्ट्रॉनिक फाइनेंस टर्मिनल"
+  ],
+  "correct": 0,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer, a nation-wide centralized payment system owned and operated by the Reserve Bank of India.",
+  "sourceHint": "Reserve Bank of India payment systems",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:47:24Z"
+ },
+ {
+  "id": "q_193e384887de386e",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, a cheque is defined as a bill of exchange drawn on a specified:",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत, चेक को एक विशिष्ट पर लिखी गई विनिमय बिल के रूप में परिभाषित किया गया है:",
+  "optsEn": [
+   "Individual",
+   "Specified banker",
+   "Microfinance institution",
+   "Non-banking financial company"
+  ],
+  "optsHi": [
+   "व्यक्ति",
+   "विशिष्ट बैंकर",
+   "सूक्ष्म वित्त संस्थान",
+   "गैर-बैंकिंग वित्तीय कंपनी"
+  ],
+  "correct": 1,
+  "explainEn": "Section 6 of the Negotiable Instruments Act defines a cheque as a bill of exchange drawn on a specified banker and payable on demand.",
+  "sourceHint": "Negotiable Instruments Act, 1881",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:48:42Z"
+ },
+ {
+  "id": "q_7e340b279ac8c283",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following institutions is the nodal agency for implementing the Pradhan Mantri Jan Dhan Yojana?",
+  "qHi": "निम्नलिखित में से कौन सी संस्था प्रधानमंत्री जन धन योजना को लागू करने के लिए नोडल एजेंसी है?",
+  "optsEn": [
+   "Ministry of Finance",
+   "Reserve Bank of India",
+   "State Bank of India",
+   "NITI Aayog"
+  ],
+  "optsHi": [
+   "वित्त मंत्रालय",
+   "भारतीय रिजर्व बैंक",
+   "भारतीय स्टेट बैंक",
+   "नीति आयोग"
+  ],
+  "correct": 0,
+  "explainEn": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) is a National Mission for Financial Inclusion implemented by the Department of Financial Services, Ministry of Finance.",
+  "sourceHint": "Ministry of Finance PIB",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:48:42Z"
+ },
+ {
+  "id": "q_37090ded4be36b39",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which money market instrument is also known as a zero-coupon bond issued by the Reserve Bank of India?",
+  "qHi": "भारतीय रिजर्व बैंक द्वारा जारी किस मुद्रा बाजार साधन को शून्य-कूपन बांड के रूप में भी जाना जाता है?",
+  "optsEn": [
+   "Certificate of Deposit",
+   "Commercial Paper",
+   "Treasury Bill",
+   "Call Money"
+  ],
+  "optsHi": [
+   "प्रमाण पत्र जमा",
+   "वाणिज्यिक पत्र",
+   "ट्रेजरी बिल",
+   "कॉल मनी"
+  ],
+  "correct": 2,
+  "explainEn": "Treasury bills are short-term money market instruments issued by the RBI on behalf of the Government of India at a discount and redeemed at face value, acting like zero-coupon bonds.",
+  "sourceHint": "RBI Handbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:48:42Z"
+ },
+ {
+  "id": "q_e7f91e5969d766cd",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the letter 'L' stand for in the Liquidity Coverage Ratio as per Basel norms?",
+  "qHi": "बेसल मानदंडों के अनुसार लिक्विडिटी कवरेज रेशियो में अक्षर 'L' का क्या अर्थ है?",
+  "optsEn": [
+   "Leverage",
+   "Liquidity",
+   "Liability",
+   "Ledger"
+  ],
+  "optsHi": [
+   "लीवेज",
+   "लिक्विडिटी",
+   "लायबिलिटी",
+   "लेजर"
+  ],
+  "correct": 1,
+  "explainEn": "LCR stands for Liquidity Coverage Ratio, which is a Basel III metric designed to ensure that banks have an adequate stock of unencumbered high-quality liquid assets.",
+  "sourceHint": "Basel Committee on Banking Supervision",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:48:42Z"
  }
 ]

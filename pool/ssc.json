@@ -28334,5 +28334,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-10T03:06:36Z"
+ },
+ {
+  "id": "q_3de4b9e0c99e6cd6",
+  "group": "ssc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Kaziranga National Park, known for the one-horned rhinoceros, is located in which state?",
+  "qHi": "एक सींग वाले गैंडे के लिए प्रसिद्ध काजीरंगा राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+  "optsEn": [
+   "West Bengal",
+   "Assam",
+   "Odisha",
+   "Bihar"
+  ],
+  "optsHi": [
+   "पश्चिम बंगाल",
+   "असम",
+   "ओडिशा",
+   "बिहार"
+  ],
+  "correct": 1,
+  "explainEn": "Kaziranga National Park is a protected area in the northeast Indian state of Assam.",
+  "sourceHint": "NCERT Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:47:19Z"
+ },
+ {
+  "id": "q_9a9c845716ba5a1b",
+  "group": "ssc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "The chemical formula for common salt is:",
+  "qHi": "साधारण नमक का रासायनिक सूत्र क्या है?",
+  "optsEn": [
+   "NaCl",
+   "Na2CO3",
+   "NaHCO3",
+   "NaOH"
+  ],
+  "optsHi": [
+   "NaCl",
+   "Na2CO3",
+   "NaHCO3",
+   "NaOH"
+  ],
+  "correct": 0,
+  "explainEn": "Common salt is chemically known as sodium chloride, represented by the formula NaCl.",
+  "sourceHint": "NCERT Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:47:19Z"
+ },
+ {
+  "id": "q_14d26434d67c7bda",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Who founded the Satya Shodhak Samaj in 1873?",
+  "qHi": "1873 में सत्यशोधक समाज की स्थापना किसने की थी?",
+  "optsEn": [
+   "Jyotirao Phule",
+   "B. R. Ambedkar",
+   "Swami Vivekananda",
+   "Dayanand Saraswati"
+  ],
+  "optsHi": [
+   "ज्योतिराव फुले",
+   "बी. आर. अंबेडकर",
+   "स्वामी विवेकानंद",
+   "दयानंद सरस्वती"
+  ],
+  "correct": 0,
+  "explainEn": "Jyotirao Phule founded the Satya Shodhak Samaj (Society of Seekers of Truth) on September 24, 1873, to advocate for the rights of depressed classes.",
+  "sourceHint": "NCERT History Class 8",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:48:37Z"
+ },
+ {
+  "id": "q_95703b71e8050f40",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which Mauryan ruler is known for issuing edicts inscribed on rocks and pillar stones across the subcontinent?",
+  "qHi": "किस मौर्य शासक को उपमहाद्वीप भर में चट्टानों और स्तंभों पर उत्कीर्ण अभिलेख जारी करने के लिए जाना जाता है?",
+  "optsEn": [
+   "Chandragupta Maurya",
+   "Bindusara",
+   "Ashoka",
+   "Dasharatha"
+  ],
+  "optsHi": [
+   "चंद्रगुप्त मौर्य",
+   "बिंदुसार",
+   "अशोक",
+   "दशरथ"
+  ],
+  "correct": 2,
+  "explainEn": "Emperor Ashoka is famous for his rock and pillar edicts spread across the Indian subcontinent, propagating his policy of Dhamma.",
+  "sourceHint": "NCERT History Class 6",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:48:37Z"
+ },
+ {
+  "id": "q_b41983fca195fd74",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which Indian state is the leading producer of mica?",
+  "qHi": "कौन सा भारतीय राज्य अभ्रक (माइका) का अग्रणी उत्पादक है?",
+  "optsEn": [
+   "Andhra Pradesh",
+   "Karnataka",
+   "Kerala",
+   "Punjab"
+  ],
+  "optsHi": [
+   "आंध्र प्रदेश",
+   "कर्नाटक",
+   "केरल",
+   "पंजाब"
+  ],
+  "correct": 0,
+  "explainEn": "Andhra Pradesh is the leading producer of mica in India, followed by Rajasthan and Jharkhand.",
+  "sourceHint": "Ministry of Mines, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:48:37Z"
  }
 ]

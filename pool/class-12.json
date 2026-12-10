@@ -46142,5 +46142,257 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-10T03:06:25Z"
+ },
+ {
+  "id": "q_4e0b22b3d477e94d",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which chemical is primarily responsible for the depletion of the ozone layer in the stratosphere?",
+  "qHi": "समताप मंडल में ओजोन परत के क्षरण के लिए मुख्य रूप से कौन सा रसायन जिम्मेदार है?",
+  "optsEn": [
+   "Carbon dioxide",
+   "Chlorofluorocarbons",
+   "Methane",
+   "Nitrogen dioxide"
+  ],
+  "optsHi": [
+   "कार्बन डाइऑक्साइड",
+   "क्लोरोफ्लोरोकार्बन",
+   "मीथेन",
+   "नाइट्रोजन डाइऑक्साइड"
+  ],
+  "correct": 1,
+  "explainEn": "Chlorofluorocarbons (CFCs) release chlorine atoms upon ultraviolet exposure, which break down ozone molecules.",
+  "sourceHint": "NCERT Biology / Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:47:11Z"
+ },
+ {
+  "id": "q_cab273612fcc1b0e",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which sector contributed the largest share to India's Gross Domestic Product in recent decades?",
+  "qHi": "हाल के दशकों में भारत के सकल घरेलू उत्पाद में किस क्षेत्र का योगदान सबसे अधिक रहा है?",
+  "optsEn": [
+   "Primary sector",
+   "Secondary sector",
+   "Tertiary sector",
+   "Quaternary sector"
+  ],
+  "optsHi": [
+   "प्राथमिक क्षेत्र",
+   "द्वितीयक क्षेत्र",
+   "तृतीयक क्षेत्र",
+   "चतुर्धातुक क्षेत्र"
+  ],
+  "correct": 2,
+  "explainEn": "The tertiary sector (services sector) is the largest contributor to India's GDP.",
+  "sourceHint": "NCERT Indian Economic Development",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:47:11Z"
+ },
+ {
+  "id": "q_27d129af62ac46e8",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the term 'ASEAN' stand for in international relations?",
+  "qHi": "अंतरराष्ट्रीय संबंधों में 'ASEAN' शब्द का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Association of South East Asian Nations",
+   "Alliance for South East Asian Networks",
+   "Asian Social and Economic Agreement Network",
+   "Association of Southern and Eastern Asian Nations"
+  ],
+  "optsHi": [
+   "एसोसिएशन ऑफ साउथ ईस्ट एशियन नेशंस",
+   "अलायंस फॉर साउथ ईस्ट एशियन नेटवर्क्स",
+   "एशियन सोशल एंड इकोनॉमिक एग्रीमेंट नेटवर्क",
+   "एसोसिएशन ऑफ सदर्न एंड ईस्टर्न एशियन नेशंस"
+  ],
+  "correct": 0,
+  "explainEn": "ASEAN stands for the Association of South East Asian Nations, a regional intergovernmental organization.",
+  "sourceHint": "NCERT Contemporary World Politics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:47:11Z"
+ },
+ {
+  "id": "q_330e7d23c1816800",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In macroeconomics, which of the following is treated as a flow variable?",
+  "qHi": "समष्टि अर्थशास्त्र में, निम्नलिखित में से किसे प्रवाह चर माना जाता है?",
+  "optsEn": [
+   "Capital",
+   "Wealth",
+   "Investment",
+   "Foreign exchange reserves"
+  ],
+  "optsHi": [
+   "पूंजी",
+   "धन",
+   "निवेश",
+   "विदेशी मुद्रा भंडार"
+  ],
+  "correct": 2,
+  "explainEn": "Investment is measured over a period of time, making it a flow variable, whereas capital and wealth are stock variables measured at a specific point in time.",
+  "sourceHint": "NCERT Class 12 Macroeconomics, Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:48:27Z"
+ },
+ {
+  "id": "q_6d882f1fc65ed37d",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "During which phase of the Indian national movement was the Non-Cooperation Movement launched?",
+  "qHi": "भारतीय राष्ट्रीय आंदोलन के किस चरण के दौरान असहयोग आंदोलन शुरू किया गया था?",
+  "optsEn": [
+   "Moderate phase",
+   "Gandhian era",
+   "Extremist phase",
+   "Cabinet Mission phase"
+  ],
+  "optsHi": [
+   "उदारवादी चरण",
+   "गांधीवादी युग",
+   "उग्रवादी चरण",
+   "कैबिनेट मिशन चरण"
+  ],
+  "correct": 1,
+  "explainEn": "The Non-Cooperation Movement was launched by Mahatma Gandhi in 1920, marking a major milestone in the Gandhian era of the national movement.",
+  "sourceHint": "NCERT Class 12 History, Themes in Indian History Part III",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:48:27Z"
+ },
+ {
+  "id": "q_deaf6d59d938a666",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which type of chemical reaction is involved in the conversion of an alkyl halide into an alcohol using aqueous sodium hydroxide?",
+  "qHi": "जलीय सोडियम हाइड्रोक्साइड का उपयोग करके एल्काइल हैलाइड को अल्कोहल में बदलने में किस प्रकार की रासायनिक प्रतिक्रिया शामिल है?",
+  "optsEn": [
+   "Nucleophilic substitution",
+   "Electrophilic addition",
+   "Free radical substitution",
+   "Electrophilic substitution"
+  ],
+  "optsHi": [
+   "नाभिकरागी प्रतिस्थापन",
+   "इलेक्ट्रॉनरागी संकलन",
+   "मुक्त मूलक प्रतिस्थापन",
+   "इलेक्ट्रॉनरागी प्रतिस्थापन"
+  ],
+  "correct": 0,
+  "explainEn": "Reaction of alkyl halides with aqueous NaOH proceeds via nucleophilic substitution where the hydroxide ion replaces the halide ion.",
+  "sourceHint": "NCERT Class 12 Chemistry Part II, Chapter 10",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:48:27Z"
+ },
+ {
+  "id": "q_d2d09edf5976c3dc",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the order of the Earth's orbit eccentricity variation cycle, also known as Milankovitch cycles?",
+  "qHi": "पृथ्वी की कक्षा की उत्केंद्रता भिन्नता चक्र, जिसे मिलानकोविच चक्र भी कहा जाता है, की अवधि लगभग कितनी होती है?",
+  "optsEn": [
+   "10,000 years",
+   "41,000 years",
+   "100,000 years",
+   "1,000,000 years"
+  ],
+  "optsHi": [
+   "10,000 वर्ष",
+   "41,000 वर्ष",
+   "100,000 वर्ष",
+   "1,000,000 वर्ष"
+  ],
+  "correct": 2,
+  "explainEn": "The eccentricity cycle of Earth's orbit around the Sun operates on a periodicity of approximately 100,000 years.",
+  "sourceHint": "NCERT Class 11 Geography, Fundamentals of Physical Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:48:27Z"
+ },
+ {
+  "id": "q_1a28536ec01fda3b",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which institution acts as the regulator and supervisor of the pension sector in India?",
+  "qHi": "भारत में पेंशन क्षेत्र के नियामक और पर्यवेक्षक के रूप में कौन सी संस्था कार्य करती है?",
+  "optsEn": [
+   "SEBI",
+   "IRDAI",
+   "PFRDA",
+   "RBI"
+  ],
+  "optsHi": [
+   "सेबी",
+   "इरडा",
+   "पीएफआरडीए",
+   "भारतीय रिजर्व बैंक"
+  ],
+  "correct": 2,
+  "explainEn": "The Pension Fund Regulatory and Development Authority (PFRDA) is the statutory body established to promote, develop, and regulate pension sectors in India.",
+  "sourceHint": "NCERT Class 12 Introductory Macroeconomics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:48:27Z"
+ },
+ {
+  "id": "q_749a4118884b28f5",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the context of human geography, which approach emphasizes that human beings are influenced by the physical environment?",
+  "qHi": "मानव भूगोल के संदर्भ में, कौन सा दृष्टिकोण इस बात पर जोर देता है कि मनुष्य भौतिक पर्यावरण से प्रभावित होते हैं?",
+  "optsEn": [
+   "Possibilism",
+   "Environmental determinism",
+   "Neo-determinism",
+   "Spatial organization"
+  ],
+  "optsHi": [
+   "संभववाद",
+   "पर्यावरण निश्चयवाद",
+   "नव-निश्चयवाद",
+   "स्थानिक संगठन"
+  ],
+  "correct": 1,
+  "explainEn": "Environmental determinism is the concept that the physical environment predisposes human societies towards particular development trajectories.",
+  "sourceHint": "NCERT Class 12 Geography, Fundamentals of Human Geography, Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:48:27Z"
  }
 ]

@@ -38414,5 +38414,201 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-10T03:05:51Z"
+ },
+ {
+  "id": "q_d13f526cfd4b8661",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the primary function of leaves in a green plant?",
+  "qHi": "हरे पौधे में पत्तियों का मुख्य कार्य क्या है?",
+  "optsEn": [
+   "To absorb water from the soil",
+   "To anchor the plant",
+   "To prepare food using sunlight",
+   "To produce seeds directly"
+  ],
+  "optsHi": [
+   "मिट्टी से पानी सोखना",
+   "पौधे को सहारा देना",
+   "धूप का उपयोग करके भोजन तैयार करना",
+   "सीधे बीज पैदा करना"
+  ],
+  "correct": 2,
+  "explainEn": "Leaves contain chlorophyll and prepare food for the plant through photosynthesis using sunlight.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:46:59Z"
+ },
+ {
+  "id": "q_182657ee10e4a5d9",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following food items is rich in proteins, helping our body to grow?",
+  "qHi": "निम्नलिखित में से कौन सा खाद्य पदार्थ प्रोटीन से भरपूर है, जो हमारे शरीर को बढ़ने में मदद करता है?",
+  "optsEn": [
+   "Sugar",
+   "Butter",
+   "Pulses",
+   "Rice"
+  ],
+  "optsHi": [
+   "चीनी",
+   "मक्खन",
+   "दाल",
+   "चावल"
+  ],
+  "correct": 2,
+  "explainEn": "Pulses (dals) are rich in proteins, which are known as body-building foods.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:46:59Z"
+ },
+ {
+  "id": "q_2466d0a0682165db",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which traditional Indian harvest festival is celebrated with bonfires, singing, and dancing in January?",
+  "qHi": "जनवरी में अलाव, गायन और नृत्य के साथ कौन सा पारंपरिक भारतीय फसल उत्सव मनाया जाता है?",
+  "optsEn": [
+   "Onam",
+   "Pongal",
+   "Lohri",
+   "Bihu"
+  ],
+  "optsHi": [
+   "ओणम",
+   "पोंगल",
+   "लोहड़ी",
+   "बिहू"
+  ],
+  "correct": 2,
+  "explainEn": "Lohri is celebrated in January, marking the end of winter and the harvesting of sugarcane crops, mainly in northern India.",
+  "sourceHint": "NCERT Class 5 EVS / Cultural Heritage",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:48:13Z"
+ },
+ {
+  "id": "q_53b44da8626d5313",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of these seeds disperses mainly by exploding or bursting open when ripe?",
+  "qHi": "इनमें से कौन सा बीज पकने पर मुख्य रूप से फटने से फैलता है?",
+  "optsEn": [
+   "Maple",
+   "Peas",
+   "Coconut",
+   "Dandelion"
+  ],
+  "optsHi": [
+   "मेपल",
+   "मटर",
+   "नारियल",
+   "डेंडेलियन"
+  ],
+  "correct": 1,
+  "explainEn": "Pea pods dry up and burst open suddenly, scattering their seeds away from the parent plant.",
+  "sourceHint": "NCERT Class 5 Science (Super Senses / Seed dispersal)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:48:13Z"
+ },
+ {
+  "id": "q_e0408845ede28d50",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the name of India's national aquatic animal found in the river Ganga?",
+  "qHi": "गंगा नदी में पाए जाने वाले भारत के राष्ट्रीय जलीय जीव का क्या नाम है?",
+  "optsEn": [
+   "Blue Whale",
+   "Ganges River Dolphin",
+   "Saltwater Crocodile",
+   "Giant Otter"
+  ],
+  "optsHi": [
+   "ब्लू व्हेल",
+   "गंगा नदी डॉल्फिन",
+   "खारे पानी का मगरमच्छ",
+   "जायंट ऊद"
+  ],
+  "correct": 1,
+  "explainEn": "The Ganges River Dolphin (locally known as 'Susu') is the national aquatic animal of India.",
+  "sourceHint": "NCERT Class 6 Science / Ministry of Environment, Forest and Climate Change",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:48:13Z"
+ },
+ {
+  "id": "q_d378215bddfe96e2",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which layer of the Earth is located directly beneath the crust and is made of semi-molten rock?",
+  "qHi": "पृथ्वी की कौन सी परत भूपर्पटी के ठीक नीचे स्थित है और अर्ध-पिघली हुई चट्टानों से बनी है?",
+  "optsEn": [
+   "Inner core",
+   "Outer core",
+   "Mantle",
+   "Atmosphere"
+  ],
+  "optsHi": [
+   "आंतरिक कोर",
+   "बाहरी कोर",
+   "मैंटल",
+   "वायुमंडल"
+  ],
+  "correct": 2,
+  "explainEn": "The mantle lies between the Earth's crust and the core, consisting of thick silicate rock.",
+  "sourceHint": "NCERT Class 7 Geography Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:49:12Z"
+ },
+ {
+  "id": "q_b88d2a6eae7afad1",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Seed dispersal in the dandelion plant primarily takes place through the agency of:",
+  "qHi": "डैंडेलियन पौधे में बीजों का प्रकीर्णन मुख्य रूप से किसके माध्यम से होता है?",
+  "optsEn": [
+   "Water",
+   "Wind",
+   "Explosion",
+   "Animals"
+  ],
+  "optsHi": [
+   "पानी",
+   " हवा",
+   "विस्फोट",
+   "जानवर"
+  ],
+  "correct": 1,
+  "explainEn": "Dandelion seeds have feather-like structures that help them float away easily in the wind.",
+  "sourceHint": "NCERT Class 5 EVS Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-10T22:49:12Z"
  }
 ]
