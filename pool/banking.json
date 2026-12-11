@@ -50454,5 +50454,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-10T22:48:42Z"
+ },
+ {
+  "id": "q_23003df2c6ee2716",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following cards is issued directly by banks as a payment card that deducts money immediately from a checking or savings account?",
+  "qHi": "निम्नलिखित में से कौन सा कार्ड बैंकों द्वारा सीधे भुगतान कार्ड के रूप में जारी किया जाता है जो चालू या बचत खाते से तुरंत पैसे काट लेता है?",
+  "optsEn": [
+   "Debit Card",
+   "Credit Card",
+   "Kisan Credit Card",
+   "Forex Card"
+  ],
+  "optsHi": [
+   "डेबिट कार्ड",
+   "क्रेडिट कार्ड",
+   "किसान क्रेडिट कार्ड",
+   "फॉरेक्स कार्ड"
+  ],
+  "correct": 0,
+  "explainEn": "A debit card allows bank customers to spend money by drawing on funds in their account.",
+  "sourceHint": "NCERT Business Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-11T15:09:14Z"
+ },
+ {
+  "id": "q_4dd59cbe61e4da54",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which institution acts as the banker to the Central Government of India?",
+  "qHi": "भारत की केंद्र सरकार के बैंकर के रूप में कौन सी संस्था कार्य करती है?",
+  "optsEn": [
+   "State Bank of India",
+   "Reserve Bank of India",
+   "Ministry of Finance",
+   "NITI Aayog"
+  ],
+  "optsHi": [
+   "भारतीय स्टेट बैंक",
+   "भारतीय रिजर्व बैंक",
+   "वित्त मंत्रालय",
+   "नीति आयोग"
+  ],
+  "correct": 1,
+  "explainEn": "The Reserve Bank of India acts as the banker to the Central Government and State Governments in India.",
+  "sourceHint": "RBI Act 1934",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-11T15:09:14Z"
  }
 ]

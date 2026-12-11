@@ -46394,5 +46394,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-10T22:48:27Z"
+ },
+ {
+  "id": "q_09bae7f9a24fe1d9",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which vitamin deficiency causes scurvy in humans?",
+  "qHi": "किस विटामिन की कमी से मनुष्य में स्कर्वी रोग होता है?",
+  "optsEn": [
+   "Vitamin A",
+   "Vitamin B",
+   "Vitamin C",
+   "Vitamin D"
+  ],
+  "optsHi": [
+   "विटामिन ए",
+   "विटामिन बी",
+   "विटामिन सी",
+   "विटामिन डी"
+  ],
+  "correct": 2,
+  "explainEn": "Scurvy is caused by a deficiency of Vitamin C, which is found in citrus fruits and green vegetables.",
+  "sourceHint": "NCERT Class 12 Chemistry Chapter 14 Biomolecules",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-11T15:09:00Z"
  }
 ]
