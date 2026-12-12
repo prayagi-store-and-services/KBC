@@ -50510,5 +50510,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-11T15:09:14Z"
+ },
+ {
+  "id": "q_64c5cc8193cd6a23",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which institution regulates the capital markets and mutual funds in India?",
+  "qHi": "भारत में पूंजी बाजारों और म्यूचुअल फंड को कौन सी संस्था विनियमित करती है?",
+  "optsEn": [
+   "RBI",
+   "NABARD",
+   "SEBI",
+   "IRDAI"
+  ],
+  "optsHi": [
+   "आरबीआई (RBI)",
+   "नाबार्ड (NABARD)",
+   "सेबी (SEBI)",
+   "इरडाई (IRDAI)"
+  ],
+  "correct": 2,
+  "explainEn": "SEBI (Securities and Exchange Board of India) is the regulatory body for securities and capital markets in India.",
+  "sourceHint": "SEBI Act, 1992",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-12T09:37:59Z"
+ },
+ {
+  "id": "q_edc3f50ebaa20b0f",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which organization in India is responsible for regulating insurance companies?",
+  "qHi": "भारत में कौन सा संगठन बीमा कंपनियों को विनियमित करने के लिए जिम्मेदार है?",
+  "optsEn": [
+   "PFRDA",
+   "IRDAI",
+   "SIDBI",
+   "NABARD"
+  ],
+  "optsHi": [
+   "पीएफआरडीए (PFRDA)",
+   "इरडाई (IRDAI)",
+   "सिडबी (SIDBI)",
+   "नाबार्ड (NABARD)"
+  ],
+  "correct": 1,
+  "explainEn": "IRDAI (Insurance Regulatory and Development Authority of India) is the statutory body tasked with regulating and promoting the insurance industry in India.",
+  "sourceHint": "IRDAI Act, 1999",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-12T09:37:59Z"
  }
 ]
