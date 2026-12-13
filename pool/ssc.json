@@ -28474,5 +28474,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-10T22:48:37Z"
+ },
+ {
+  "id": "q_8d96f60dc7a35844",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "During the reign of which Gupta ruler did the Chinese pilgrim Faxian (Fa-Hien) visit India?",
+  "qHi": "किस गुप्त शासਕ के शासनकाल के दौरान चीनी यात्री फाह्यान भारत आया था?",
+  "optsEn": [
+   "Samudragupta",
+   "Chandragupta I",
+   "Chandragupta II",
+   "Skandagupta"
+  ],
+  "optsHi": [
+   "समुद्रगुप्त",
+   "चंद्रगुप्त प्रथम",
+   "चंद्रगुप्त द्वितीय",
+   "स्कंदगुप्त"
+  ],
+  "correct": 2,
+  "explainEn": "Faxian visited India during the reign of Chandragupta II (also known as Vikramaditya) between 399 CE and 412 CE.",
+  "sourceHint": "NCERT Class 12 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:28Z"
+ },
+ {
+  "id": "q_372f6c6fbacab044",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following soils is best suited for the cultivation of cotton in India?",
+  "qHi": "भारत में कपास की खेती के लिए निम्नलिखित में से कौन सी मिट्टी सबसे उपयुक्त है?",
+  "optsEn": [
+   "Laterite soil",
+   "Red soil",
+   "Black soil",
+   "Alluvial soil"
+  ],
+  "optsHi": [
+   "लैटेराइट मिट्टी",
+   "लाल मिट्टी",
+   "काली मिट्टी",
+   "जलोढ़ मिट्टी"
+  ],
+  "correct": 2,
+  "explainEn": "Black soil, also known as Regur soil, is ideal for growing cotton due to its high moisture-retention capacity and clayey texture.",
+  "sourceHint": "NCERT Class 10 Geography - Contemporary India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:28Z"
+ },
+ {
+  "id": "q_35dcb8431632d02f",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "The process of transfer of heat through actual movement of matter in fluids is called:",
+  "qHi": "तरल पदार्थों में पदार्थ की वास्तविक गति के माध्यम से ऊष्मा के स्थानांतरण की प्रक्रिया को क्या कहा जाता है?",
+  "optsEn": [
+   "Conduction",
+   "Convection",
+   "Radiation",
+   "Sublimation"
+  ],
+  "optsHi": [
+   "चालन",
+   "संवहन",
+   "विकिरण",
+   "ऊर्ध्वपातन"
+  ],
+  "correct": 1,
+  "explainEn": "Convection is the heat transfer method in liquids and gases where heat is transmitted through the actual physical movement of the fluid particles.",
+  "sourceHint": "NCERT Class 7 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:28Z"
  }
 ]

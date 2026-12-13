@@ -33962,5 +33962,257 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-10T22:49:17Z"
+ },
+ {
+  "id": "q_6b2e0c8ac7faa031",
+  "group": "class-8",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the name of the process of conversion of sugar into alcohol by yeast?",
+  "qHi": "यीस्ट द्वारा चीनी को अल्कोहल में बदलने की प्रक्रिया का क्या नाम है?",
+  "optsEn": [
+   "Nitrogen fixation",
+   "Fermentation",
+   "Photosynthesis",
+   "Distillation"
+  ],
+  "optsHi": [
+   "नाइट्रोजन स्थिरीकरण",
+   "किण्वन",
+   "प्रकाश संश्लेषण",
+   "आसवन"
+  ],
+  "correct": 1,
+  "explainEn": "Fermentation is the process in which yeast converts sugars into alcohol and carbon dioxide.",
+  "sourceHint": "NCERT Class 8 Science, Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:28:17Z"
+ },
+ {
+  "id": "q_4d92288cf8d9ef7b",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In which state is the Jim Corbett National Park situated?",
+  "qHi": "जिम कॉर्बेट राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+  "optsEn": [
+   "Madhya Pradesh",
+   "Uttarakhand",
+   "Assam",
+   "Gujarat"
+  ],
+  "optsHi": [
+   "मध्य प्रदेश",
+   "उत्तराखंड",
+   "असम",
+   "गुजरात"
+  ],
+  "correct": 1,
+  "explainEn": "Jim Corbett National Park is located in the Nainital district of Uttarakhand.",
+  "sourceHint": "NCERT Class 8 Geography, Chapter 4",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:08Z"
+ },
+ {
+  "id": "q_aaeec3275d745336",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What term is used to describe the large-scale cultivation of a single crop on a vast area?",
+  "qHi": "एक विशाल क्षेत्र पर एक ही फसल के बड़े पैमाने पर खेती को क्या कहा जाता है?",
+  "optsEn": [
+   "Plantation agriculture",
+   "Mixed farming",
+   "Nomadic herding",
+   "Subsistence farming"
+  ],
+  "optsHi": [
+   "रोपण कृषि",
+   "मिश्रित कृषि",
+   "घुमंतू पशुचारण",
+   "निर्वाह कृषि"
+  ],
+  "correct": 0,
+  "explainEn": "Plantation is a type of commercial farming where a single crop of tea, coffee, rubber, etc., is grown.",
+  "sourceHint": "NCERT Class 8 Geography, Chapter 4",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:08Z"
+ },
+ {
+  "id": "q_b241da7b31cca11a",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific layer of the Earth's atmosphere is responsible for the reflection of radio waves back to the Earth's surface?",
+  "qHi": "पृथ्वी के वायुमंडल की कौन सी विशिष्ट परत रेडियो तरंगों को वापस पृथ्वी की सतह पर परावर्तित करने के लिए जिम्मेदार है?",
+  "optsEn": [
+   "Troposphere",
+   "Stratosphere",
+   "Thermosphere",
+   "Exosphere"
+  ],
+  "optsHi": [
+   "क्षोभमंडल",
+   "समताप मंडल",
+   "तापमंडल",
+   "बाह्यमंडल"
+  ],
+  "correct": 2,
+  "explainEn": "The thermosphere contains the ionosphere layer, which has electrically charged particles that reflect radio waves back to Earth.",
+  "sourceHint": "NCERT Class 8 Geography, Chapter 4 - Air",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:47Z"
+ },
+ {
+  "id": "q_a77573ecd512c5a2",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which of the following cell organelles is commonly referred to as the 'powerhouse' of the cell due to its role in cellular respiration?",
+  "qHi": "कोशिका श्वसन में अपनी भूमिका के कारण निम्नलिखित में से किस कोशिका अंगक को आमतौर पर कोशिका का 'पावरहाउस' कहा जाता है?",
+  "optsEn": [
+   "Ribosome",
+   "Golgi apparatus",
+   "Mitochondria",
+   "Chloroplast"
+  ],
+  "optsHi": [
+   "राइबोसोम",
+   "गोलगी उपकरण",
+   "माइटोकॉन्ड्रिया",
+   "हरित लवक"
+  ],
+  "correct": 2,
+  "explainEn": "Mitochondria produce cellular energy in the form of ATP through cellular respiration, earning them the title of powerhouse of the cell.",
+  "sourceHint": "NCERT Class 8 Science, Chapter 8 - Cell - Structure and Functions",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:47Z"
+ },
+ {
+  "id": "q_d8fb5ae2da3ad8a4",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian parliamentary democracy, what is the maximum permissible gap allowed between two consecutive sessions of Parliament?",
+  "qHi": "भारतीय संसदीय लोकतंत्र के संदर्भ में, संसद के दो क्रमिक सत्रों के बीच अधिकतम स्वीकार्य अंतराल कितना होता है?",
+  "optsEn": [
+   "Three months",
+   "Four months",
+   "Six months",
+   "One year"
+  ],
+  "optsHi": [
+   "तीन महीने",
+   "चार महीने",
+   "छह महीने",
+   "एक वर्ष"
+  ],
+  "correct": 2,
+  "explainEn": "According to Article 85 of the Constitution of India, six months shall not intervene between its last sitting in one session and the date appointed for its first sitting in the next session.",
+  "sourceHint": "Constitution of India, Article 85 / NCERT Civics references",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:47Z"
+ },
+ {
+  "id": "q_c048e2d2eeabefb9",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific microorganism is responsible for converting milk into curd by multiplying in it?",
+  "qHi": "दूध में गुणन करके उसे दही में बदलने के लिए कौन सा विशिष्ट सूक्ष्मजीव जिम्मेदार है?",
+  "optsEn": [
+   "Rhizobium",
+   "Lactobacillus",
+   "Penicillium",
+   "Plasmodium"
+  ],
+  "optsHi": [
+   "राइजोबियम",
+   "लैक्टोबैसिलस",
+   "पेनिसिलियम",
+   "प्लाज्मोडियम"
+  ],
+  "correct": 1,
+  "explainEn": "The bacterium Lactobacillus multiplies in milk and converts it into curd by producing lactic acid.",
+  "sourceHint": "NCERT Class 8 Science, Chapter 2 - Microorganisms: Friend and Foe",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:47Z"
+ },
+ {
+  "id": "q_92dbd6fdba48a538",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In physics, if the area of contact over which a force is applied is doubled while keeping the force magnitude constant, what happens to the pressure?",
+  "qHi": "भौतिकी में, यदि बल के परिमाण को स्थिर रखते हुए वह संपर्क क्षेत्रफल जिस पर बल लगाया जाता है, दोगुना कर दिया जाए, तो दाब पर क्या प्रभाव पड़ेगा?",
+  "optsEn": [
+   "Pressure is doubled",
+   "Pressure remains unchanged",
+   "Pressure is halved",
+   "Pressure becomes zero"
+  ],
+  "optsHi": [
+   "दाब दोगुना हो जाता है",
+   "दाब अपरिवर्तित रहता है",
+   "दाब आधा हो जाता है",
+   "दाब शून्य हो जाता है"
+  ],
+  "correct": 2,
+  "explainEn": "Pressure is inversely proportional to the area (P = F/A). If the area is doubled, the pressure decreases to half of its original value.",
+  "sourceHint": "NCERT Class 8 Science, Chapter 11 - Force and Pressure",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:47Z"
+ },
+ {
+  "id": "q_07f4aa7c2b717a70",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which term describes a species of plants or animals that is found exclusively in a particular geographical area and nowhere else in the world?",
+  "qHi": "पौधों या जानवरों की उस प्रजाति को क्या कहा जाता है जो विशेष रूप से एक विशिष्ट भौगोलिक क्षेत्र में पाई जाती है और दुनिया में कहीं और नहीं?",
+  "optsEn": [
+   "Migratory species",
+   "Endemic species",
+   "Extinct species",
+   "Invasive species"
+  ],
+  "optsHi": [
+   "प्रवासी प्रजाति",
+   "स्थानिक प्रजाति",
+   "विलुप्त प्रजाति",
+   "आक्रामक प्रजाति"
+  ],
+  "correct": 1,
+  "explainEn": "Endemic species are plants and animals that exist only in one particular geographic region, such as the giant squirrel of the Pachmarhi Biosphere Reserve.",
+  "sourceHint": "NCERT Class 8 Science, Chapter 7 - Conservation of Plants and Animals",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:47Z"
  }
 ]

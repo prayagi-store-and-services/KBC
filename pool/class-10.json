@@ -39310,5 +39310,341 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-11T15:08:55Z"
+ },
+ {
+  "id": "q_ff9b674add31a5c0",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which process is used by green plants to prepare their own food?",
+  "qHi": "हरे पौधे अपना भोजन तैयार करने के लिए किस प्रक्रिया का उपयोग करते हैं?",
+  "optsEn": [
+   "Respiration",
+   "Photosynthesis",
+   "Transpiration",
+   "Germination"
+  ],
+  "optsHi": [
+   "श्वसन",
+   "प्रकाश संश्लेषण",
+   "वाष्पोत्सर्जन",
+   "अंकुरण"
+  ],
+  "correct": 1,
+  "explainEn": "Photosynthesis is the process by which green plants use sunlight, water, and carbon dioxide to create oxygen and energy in the form of sugar.",
+  "sourceHint": "NCERT Class 10 Science Chapter 6",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:28:21Z"
+ },
+ {
+  "id": "q_bf868fbe4a801f62",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the pH range of a neutral solution at 298 Kelvin according to standard chemistry?",
+  "qHi": "मानक रसायन विज्ञान के अनुसार 298 केल्विन पर एक उदासीन विलयन का पीएच (pH) परास क्या होता है?",
+  "optsEn": [
+   "Less than 7",
+   "Exactly 7",
+   "Greater than 7",
+   "0 to 14"
+  ],
+  "optsHi": [
+   "7 से कम",
+   "ठीक 7",
+   "7 से अधिक",
+   "0 से 14"
+  ],
+  "correct": 1,
+  "explainEn": "A neutral solution has a pH of exactly 7 at standard temperature.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:13Z"
+ },
+ {
+  "id": "q_ccb9781f87dd1ea7",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which endocrine gland secretes the hormone responsible for regulating the basal metabolic rate in the human body?",
+  "qHi": "मानव शरीर में आधारीय उपापचय दर को नियंत्रित करने वाले हार्मोन का स्रावण कौन सी अंतःस्रावी ग्रंथि करती है?",
+  "optsEn": [
+   "Pancreas",
+   "Adrenal",
+   "Thyroid",
+   "Pituitary"
+  ],
+  "optsHi": [
+   "अग्न्याशय",
+   "एड्रेनल",
+   "थायरॉइड",
+   "पीयूष ग्रंथि"
+  ],
+  "correct": 2,
+  "explainEn": "The thyroid gland secretes thyroxine, which regulates the metabolism of carbohydrates, fats, and proteins.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 7",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:13Z"
+ },
+ {
+  "id": "q_9e0fa1fdd3958ff5",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What happens to the resistance of a metallic conductor when its temperature increases?",
+  "qHi": "जब किसी धात्विक चालक का तापमान बढ़ता है, तो उसके प्रतिरोध पर क्या प्रभाव पड़ता है?",
+  "optsEn": [
+   "It decreases",
+   "It remains constant",
+   "It increases",
+   "It becomes zero"
+  ],
+  "optsHi": [
+   "यह घट जाता है",
+   "यह स्थिर रहता है",
+   "यह बढ़ जाता है",
+   "यह शून्य हो जाता है"
+  ],
+  "correct": 2,
+  "explainEn": "With an increase in temperature, the kinetic energy of electrons increases, leading to more frequent collisions and higher resistance in metallic conductors.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 12",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:13Z"
+ },
+ {
+  "id": "q_938bd37d2a55a8e0",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which level of the Indian government has the power to legislate on subjects included in the Concurrent List under normal circumstances?",
+  "qHi": "सामान्य परिस्थितियों में समवर्ती सूची में शामिल विषयों पर कानून बनाने की शक्ति भारत सरकार के किस स्तर के पास होती है?",
+  "optsEn": [
+   "Only the Union Government",
+   "Only the State Governments",
+   "Both Union and State Governments",
+   "Local Municipal Corporations"
+  ],
+  "optsHi": [
+   "केवल केंद्र सरकार",
+   "केवल राज्य सरकारें",
+   "केंद्र और राज्य दोनों सरकारें",
+   "स्थानीय नगर निगम"
+  ],
+  "correct": 2,
+  "explainEn": "Both the Parliament and state legislatures can make laws on subjects enumerated in the Concurrent List.",
+  "sourceHint": "NCERT Class 10 Civics, Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:13Z"
+ },
+ {
+  "id": "q_3e3c730342289975",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "During the process of extraction of zinc from zinc blende, which primary chemical operation is initially performed on the concentrated ore to convert it into zinc oxide?",
+  "qHi": "जिंक ब्लेंड से जस्ता निष्कर्षण की प्रक्रिया के दौरान, सांद्रित अयस्क को जिंक ऑक्साइड में बदलने के लिए प्रारंभ में कौन सी मुख्य रासायनिक क्रिया की जाती है?",
+  "optsEn": [
+   "Roasting",
+   "Calcination",
+   "Smelting",
+   "Refining"
+  ],
+  "optsHi": [
+   "भर्जन (Roasting)",
+   "निस्तापन (Calcination)",
+   "प्रकल्याण (Smelting)",
+   "शोधन (Refining)"
+  ],
+  "correct": 0,
+  "explainEn": "Roasting involves heating the sulfide ore (zinc blende) strongly in the presence of excess air to convert it into zinc oxide, releasing sulfur dioxide gas.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 3",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:53Z"
+ },
+ {
+  "id": "q_ca9d610a9fbd9d82",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the human nephron, maximum reabsorption of essential nutrients such as glucose, amino acids, and a major portion of water occurs in which specific segment?",
+  "qHi": "मानव नेफ्रॉन में, ग्लूकोज, अमीनो एसिड जैसे आवश्यक पोषक तत्वों और पानी के एक बड़े हिस्से का अधिकतम पुनravशोषण किस विशिष्ट खंड में होता है?",
+  "optsEn": [
+   "Proximal Convoluted Tubule",
+   "Distal Convoluted Tubule",
+   "Loop of Henle",
+   "Collecting Duct"
+  ],
+  "optsHi": [
+   "समीपस्थ संवलित नलिका (Proximal Convoluted Tubule)",
+   "दूरस्थ संवलित नलिका (Distal Convoluted Tubule)",
+   "हेनले का लूप (Loop of Henle)",
+   "संग्राहक नलिका (Collecting Duct)"
+  ],
+  "correct": 0,
+  "explainEn": "The Proximal Convoluted Tubule (PCT) is lined with brush border epithelium which increases surface area for reabsorption of almost all essential nutrients and 70-80% of electrolytes and water.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 6",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:53Z"
+ },
+ {
+  "id": "q_5dc904912a7c235c",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which carbon allotrope contains both pentagonal and hexagonal rings of carbon atoms arranged in a spherical or cage-like structure?",
+  "qHi": "कार्बन के किस अपरूप में कार्बन परमाणुओं के पंचकोणीय और षटकोणीय दोनों प्रकार के वलय एक गोलाकार या पिंजरे जैसी संरचना में व्यवस्थित होते हैं?",
+  "optsEn": [
+   "Fullerene",
+   "Diamond",
+   "Graphite",
+   "Graphene"
+  ],
+  "optsHi": [
+   "फुलरीन (Fullerene)",
+   "हीरा (Diamond)",
+   "ग्रेफाइट (Graphite)",
+   "ग्रेफीन (Graphene)"
+  ],
+  "correct": 0,
+  "explainEn": "Fullerenes are allotropes of carbon having a cage-like molecule, such as C-60, which consists of 20 hexagons and 12 pentagons.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 4",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:53Z"
+ },
+ {
+  "id": "q_d269ac9c0dd4afc9",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which treaty or agreement signed in 1987 is internationally recognized for successfully phasing out ozone-depleting substances like chlorofluorocarbons?",
+  "qHi": "क्लोरोफ्लोरोकार्बन जैसे ओजोन परत को नुकसान पहुँचाने वाले पदार्थों को सफलतापूर्वक समाप्त करने के लिए 1987 में हस्ताक्षरित कौन सी संधि अंतरराष्ट्रीय स्तर पर मान्यता प्राप्त है?",
+  "optsEn": [
+   "Montreal Protocol",
+   "Kyoto Protocol",
+   "Paris Agreement",
+   "Ramsar Convention"
+  ],
+  "optsHi": [
+   "मॉन्ट्रियल प्रोटोकॉल (Montreal Protocol)",
+   "क्योटो प्रोटोकॉल (Kyoto Protocol)",
+   "पेरिस समझौता (Paris Agreement)",
+   "रामसर कन्वेंशन (Ramsar Convention)"
+  ],
+  "correct": 0,
+  "explainEn": "The Montreal Protocol on Substances that Deplete the Ozone Layer is a landmark international agreement designed to protect the ozone layer by phasing out the production and consumption of ozone-depleting substances.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 15",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:53Z"
+ },
+ {
+  "id": "q_a24ce5c4dad4e5c2",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of the Indian currency, which authority holds the sole legal right to issue currency notes of denominations of one rupee and above?",
+  "qHi": "भारतीय मुद्रा के संदर्भ में, एक रुपये और उससे अधिक मूल्यवर्ग के करेंसी नोट जारी करने का एकमात्र कानूनी अधिकार किस प्राधिकरण के पास है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "Ministry of Finance",
+   "State Bank of India",
+   "Comptroller and Auditor General"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक (Reserve Bank of India)",
+   "वित्त मंत्रालय (Ministry of Finance)",
+   "भारतीय स्टेट बैंक (State Bank of India)",
+   "नियंत्रक और महालेखा परीक्षक (Comptroller and Auditor General)"
+  ],
+  "correct": 0,
+  "explainEn": "Under the Reserve Bank of India Act, the RBI has the sole right to issue currency notes in India, except one-rupee notes and coins which are issued by the Ministry of Finance.",
+  "sourceHint": "NCERT Class 10 Economics, Chapter 3",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:53Z"
+ },
+ {
+  "id": "q_33f47cedfcd8f6d5",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which plant hormone is primarily responsible for the phenomenon of phototropism, causing plant shoots to bend toward a unilateral light source?",
+  "qHi": "कौन सा पादप हार्मोन मुख्य रूप से प्रकाशानुवर्तन (phototropism) की घटना के लिए जिम्मेदार है, जिससे पौधों के प्ररोह एकतरफा प्रकाश स्रोत की ओर झुक जाते हैं?",
+  "optsEn": [
+   "Auxin",
+   "Gibberellin",
+   "Cytokinin",
+   "Abscisic acid"
+  ],
+  "optsHi": [
+   "ऑक्सिन (Auxin)",
+   "जिबरेलिन (Gibberellin)",
+   "साइटोकैकिनिन (Cytokinin)",
+   "एब्सिसिक अम्ल (Abscisic acid)"
+  ],
+  "correct": 0,
+  "explainEn": "Auxin is synthesized at the tip of the shoot and helps the cells grow longer. When light comes from one side, auxin diffuses toward the shady side, causing cells on that side to grow faster, making the shoot bend towards the light.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 7",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:53Z"
+ },
+ {
+  "id": "q_7cb23e35c08274a6",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "During which phase of the nationalist movement in India was the 'Inquilab Zindabad' slogan first popularized by Bhagat Singh and his associates?",
+  "qHi": "भारत में राष्ट्रवादी आंदोलन के किस चरण के दौरान भगत सिंह और उनके सहयोगियों द्वारा 'इंकलाब जिंदाबाद' नारा सबसे पहले लोकप्रिय बनाया गया था?",
+  "optsEn": [
+   "Revolutionary Socialist movement of the late 1920s",
+   "Non-Cooperation Movement of 1920",
+   "Civil Disobedience Movement of 1930",
+   "Quit India Movement of 1942"
+  ],
+  "optsHi": [
+   "1920 के दशक के उत्तरार्ध का क्रांतिकारी समाजवादी आंदोलन",
+   "1920 का असहयोग आंदोलन",
+   "1930 का सविनय अवज्ञा आंदोलन",
+   "1942 का भारत छोड़ो आंदोलन"
+  ],
+  "correct": 0,
+  "explainEn": "Originally coined by Mohani, the slogan 'Inquilab Zindabad' was popularized in the late 1920s by Bhagat Singh and the Hindustan Socialist Republican Association (HSRA).",
+  "sourceHint": "NCERT Class 10 History, Chapter 3",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:53Z"
  }
 ]

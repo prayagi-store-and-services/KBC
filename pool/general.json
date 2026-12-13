@@ -27970,5 +27970,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-10T22:49:08Z"
+ },
+ {
+  "id": "q_5033638223e991bb",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Constitution of India, who holds the power to promulgate ordinances when Parliament is not in session?",
+  "qHi": "भारत के संविधान के तहत, संसद सत्र में न होने पर अध्यादेश प्रख्यापित करने की शक्ति किसके पास है?",
+  "optsEn": [
+   "Prime Minister",
+   "Chief Justice of India",
+   "President of India",
+   "Speaker of the Lok Sabha"
+  ],
+  "optsHi": [
+   "प्रधान मंत्री",
+   "भारत के मुख्य न्यायाधीश",
+   "भारत के राष्ट्रपति",
+   "लोक सभा के अध्यक्ष"
+  ],
+  "correct": 2,
+  "explainEn": "Article 123 of the Constitution grants the President of India the power to promulgate ordinances during the recess of Parliament.",
+  "sourceHint": "Constitution of India, Article 123",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:37Z"
+ },
+ {
+  "id": "q_addf09cfbdef0242",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which wildlife sanctuary in Assam is globally renowned for hosting the largest population of the great Indian one-horned rhinoceros?",
+  "qHi": "असम का कौन सा वन्यजीव अभयारण्य महान भारतीय एक सींग वाले गैंडे की सबसे बड़ी आबादी की मेजबानी के लिए विश्व स्तर पर प्रसिद्ध है?",
+  "optsEn": [
+   "Kaziranga National Park",
+   "Manas National Park",
+   "Dibru-Saikhowa National Park",
+   "Nameri National Park"
+  ],
+  "optsHi": [
+   "काजीरंगा राष्ट्रीय उद्यान",
+   "मानस राष्ट्रीय उद्यान",
+   "डिब्रू-सैखोवा राष्ट्रीय उद्यान",
+   "नामेरी राष्ट्रीय उद्यान"
+  ],
+  "correct": 0,
+  "explainEn": "Kaziranga National Park in Assam is a UNESCO World Heritage Site that holds about two-thirds of the world's great one-horned rhinoceroses.",
+  "sourceHint": "UNESCO World Heritage Centre",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:37Z"
+ },
+ {
+  "id": "q_d387e7aadd497330",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which river is known as the Tsangpo in its upper reaches through Tibet before entering India?",
+  "qHi": "भारत में प्रवेश करने से पहले तिब्बत से बहने वाली किस नदी को उसके ऊपरी हिस्सों में त्संगपो के नाम से जाना जाता है?",
+  "optsEn": [
+   "Ganga",
+   "Indus",
+   "Brahmaputra",
+   "Yamuna"
+  ],
+  "optsHi": [
+   "गंगा",
+   "सिंधु",
+   "ब्रह्मपुत्र",
+   "यमुना"
+  ],
+  "correct": 2,
+  "explainEn": "The Brahmaputra river originates as the Yarlung Tsangpo in Tibet before flowing into Arunachal Pradesh in India.",
+  "sourceHint": "NCERT Geography Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:37Z"
+ },
+ {
+  "id": "q_3e2b8c2d4ead6478",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which nutrient deficiency causes the medical condition known as scurvy?",
+  "qHi": "किस पोषक तत्व की कमी के कारण स्कर्वी नामक चिकित्सीय स्थिति होती है?",
+  "optsEn": [
+   "Vitamin A",
+   "Vitamin B12",
+   "Vitamin C",
+   "Vitamin D"
+  ],
+  "optsHi": [
+   "विटामिन ए",
+   "विटामिन बी12",
+   "विटामिन सी",
+   "विटामिन डी"
+  ],
+  "correct": 2,
+  "explainEn": "Scurvy is caused by a severe and chronic lack of dietary Vitamin C (ascorbic acid).",
+  "sourceHint": "NCERT Science Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:37Z"
+ },
+ {
+  "id": "q_f45cd93c0bca64e6",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "The ancient cave temple complex of Ellora, famous for the monolithic Kailash temple, is located in which state?",
+  "qHi": "एलोरा का प्राचीन गुफा मंदिर परिसर, जो अखंड कैलाश मंदिर के लिए प्रसिद्ध है, किस राज्य में स्थित है?",
+  "optsEn": [
+   "Maharashtra",
+   "Madhya Pradesh",
+   "Karnataka",
+   "Odisha"
+  ],
+  "optsHi": [
+   "महाराष्ट्र",
+   "मध्य प्रदेश",
+   "कर्नाटक",
+   "ओडिशा"
+  ],
+  "correct": 0,
+  "explainEn": "The Ellora Caves, a UNESCO World Heritage Site featuring the rock-cut Kailash temple, are located in the Aurangabad district of Maharashtra.",
+  "sourceHint": "Archaeological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:37Z"
  }
 ]

@@ -50566,5 +50566,201 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-12T09:37:59Z"
+ },
+ {
+  "id": "q_9e6f2213cef3cff7",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which institution issues currency notes in India on behalf of the Central Government?",
+  "qHi": "केंद्र सरकार की ओर से भारत में करेंसी नोट कौन सा संस्थान जारी करता है?",
+  "optsEn": [
+   "State Bank of India",
+   "Reserve Bank of India",
+   "Ministry of Finance",
+   "NITI Aayog"
+  ],
+  "optsHi": [
+   "भारतीय स्टेट बैंक",
+   "भारतीय रिजर्व बैंक",
+   "वित्त मंत्रालय",
+   "नीति आयोग"
+  ],
+  "correct": 1,
+  "explainEn": "Under Section 22 of the Reserve Bank of India Act, the RBI has the sole right to issue bank notes in India.",
+  "sourceHint": "Reserve Bank of India Act 1934",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:28:37Z"
+ },
+ {
+  "id": "q_e0c27cb7e9e9edf8",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the letter 'C' stand for in the banking term 'CASA' account?",
+  "qHi": "बैंकिंग शब्द 'CASA' खाते में अक्षर 'C' का क्या अर्थ है?",
+  "optsEn": [
+   "Credit",
+   "Current",
+   "Capital",
+   "Collateral"
+  ],
+  "optsHi": [
+   "क्रेडिट",
+   "करेंट",
+   "कैपिटल",
+   "कोलैटरल"
+  ],
+  "correct": 1,
+  "explainEn": "CASA stands for Current Account Savings Account, which represents the bank deposits in current and savings accounts.",
+  "sourceHint": "RBI Glossary of Banking Terms",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:33Z"
+ },
+ {
+  "id": "q_ea5a1f07b848a83d",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following is the maximum limit for transfer of funds under the Immediate Payment Service (IMPS)?",
+  "qHi": "तत्काल भुगतान सेवा (IMPS) के तहत धन हस्तांतरण की अधिकतम सीमा निम्नलिखित में से कौन सी है?",
+  "optsEn": [
+   "1 Lakh rupees",
+   "2 Lakh rupees",
+   "5 Lakh rupees",
+   "No upper limit set by RBI"
+  ],
+  "optsHi": [
+   "1 लाख रुपये",
+   "2 लाख रुपये",
+   "5 लाख रुपये",
+   "RBI द्वारा कोई ऊपरी सीमा तय नहीं की गई है"
+  ],
+  "correct": 2,
+  "explainEn": "The maximum per transaction limit for IMPS is 5 Lakh rupees as mandated by NPCI.",
+  "sourceHint": "NPCI Guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:33Z"
+ },
+ {
+  "id": "q_17f092aa94fb9880",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which institutional arrangement provides refinancing facilities to Micro, Small and Medium Enterprises (MSMEs) in India?",
+  "qHi": "भारत में सूक्ष्म, लघु और मध्यम उद्यमों (MSMEs) को पुनर्वित्त सुविधाएं कौन सी संस्थागत व्यवस्था प्रदान करती है?",
+  "optsEn": [
+   "NABARD",
+   "SIDBI",
+   "EXIM Bank",
+   "NHB"
+  ],
+  "optsHi": [
+   "नाबार्ड",
+   "सिडबी",
+   "एक्जिम बैंक",
+   "एनएचबी"
+  ],
+  "correct": 1,
+  "explainEn": "Small Industries Development Bank of India (SIDBI) is the principal financial institution for the promotion, financing, and development of the MSME sector.",
+  "sourceHint": "SIDBI Act, 1989",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:33Z"
+ },
+ {
+  "id": "q_e4a5bcac057abd9e",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the repo rate in monetary policy?",
+  "qHi": "मौद्रिक नीति में रेपो दर क्या है?",
+  "optsEn": [
+   "The rate at which RBI borrows short-term funds from commercial banks",
+   "The rate at which commercial banks borrow short-term funds from RBI",
+   "The interest rate charged by commercial banks to retail borrowers",
+   "The rate of interest paid on long-term government bonds"
+  ],
+  "optsHi": [
+   "वह दर जिस पर RBI वाणिज्यिक बैंकों से अल्पकालिक धन उधार लेता है",
+   "वह दर जिस पर वाणिज्यिक बैंक RBI से अल्पकालिक धन उधार लेते हैं",
+   "वाणिज्यिक बैंकों द्वारा खुदरा उधारकर्ताओं से लिया जाने वाला ब्याज दर",
+   "दीर्घकालिक सरकारी बांडों पर भुगतान किया जाने वाला ब्याज दर"
+  ],
+  "correct": 1,
+  "explainEn": "Repo rate is the rate at which the central bank of a country lends money to commercial banks in the event of any shortfall of funds.",
+  "sourceHint": "RBI Monetary Policy Documentation",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:33Z"
+ },
+ {
+  "id": "q_338ae0baca60ba7c",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization operates the Unified Payments Interface (UPI) platform in India?",
+  "qHi": "भारत में यूनिफाइड पेमेंट इंटरफेस (UPI) प्लेटफॉर्म का संचालन कौन सा संगठन करता है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "National Payments Corporation of India",
+   "Indian Banks' Association",
+   "Ministry of Finance"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "भारतीय राष्ट्रीय भुगतान निगम",
+   "इंडियन बैंक एसोसिएशन",
+   "वित्त मंत्रालय"
+  ],
+  "correct": 1,
+  "explainEn": "NPCI is an umbrella organization for operating retail payments and settlement systems in India, including UPI, IMPS, and RuPay.",
+  "sourceHint": "Payment and Settlement Systems Act, 2007",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:33Z"
+ },
+ {
+  "id": "q_e5bd723776efefeb",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does 'S' stand for in the financial acronym 'SLR'?",
+  "qHi": "वित्तीय संक्षिप्त नाम 'SLR' में 'S' का क्या अर्थ है?",
+  "optsEn": [
+   "Savings",
+   "Statutory",
+   "Security",
+   "Solvency"
+  ],
+  "optsHi": [
+   "सेविंग्स",
+   "स्टैचुअरी",
+   "सिक्योरिटी",
+   "सोलवेंसी"
+  ],
+  "correct": 1,
+  "explainEn": "SLR stands for Statutory Liquidity Ratio, which is the minimum percentage of deposits that a commercial bank has to maintain in the form of liquid cash, gold, or other approved securities.",
+  "sourceHint": "Banking Regulation Act, 1949",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:33Z"
  }
 ]

@@ -46422,5 +46422,257 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-11T15:09:00Z"
+ },
+ {
+  "id": "q_24cee6853fce7a0a",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "In English literature, what is a poem of fourteen lines typically having a fixed rhyme scheme called?",
+  "qHi": "अंग्रेजी साहित्य में चौदह पंक्तियों की कविता, जिसकी एक निश्चित तुकबंदी योजना होती है, क्या कहलाती है?",
+  "optsEn": [
+   "Sonnet",
+   "Ballad",
+   "Ode",
+   "Epic"
+  ],
+  "optsHi": [
+   "सॉनेट",
+   "बलाड",
+   "ओड",
+   "महाकाव्य"
+  ],
+  "correct": 0,
+  "explainEn": "A sonnet is a poetic form that originated in Italy and consists of fourteen lines adhering to a specific rhyme scheme.",
+  "sourceHint": "NCERT Class 12 English",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:28:25Z"
+ },
+ {
+  "id": "q_afd5de5921a6846c",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the molecularity of an elementary reaction if its rate is found to be proportional to the square of the concentration of a single reactant?",
+  "qHi": "यदि किसी प्राथमिक अभिक्रिया की दर एक ही अभिकारक की सांद्रता के वर्ग के समानुपाती पाई जाती है, तो उसकी आणविकता क्या है?",
+  "optsEn": [
+   "Zero",
+   "First",
+   "Second",
+   "Third"
+  ],
+  "optsHi": [
+   "शून्य",
+   "प्रथम",
+   "द्वितीय",
+   "तृतीय"
+  ],
+  "correct": 2,
+  "explainEn": "For an elementary reaction, molecularity equals the sum of stoichiometric coefficients of reacting species, which in this case is two (second order/molecularity).",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 3",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:18Z"
+ },
+ {
+  "id": "q_6eca87e3d4412312",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which greenhouse gas has the highest relative contribution to total global radiative forcing among the major anthropogenic greenhouse gases?",
+  "qHi": "प्रमुख मानवजनित ग्रीनहाउस गैसों में से कुल वैश्विक विकिरण बल में किस ग्रीनहाउस गैस का सापेक्ष योगदान सबसे अधिक है?",
+  "optsEn": [
+   "Methane",
+   "Nitrous Oxide",
+   "Carbon Dioxide",
+   "CFCs"
+  ],
+  "optsHi": [
+   "मीथेन",
+   "नाइट्रस ऑक्साइड",
+   "कार्बन डाइऑक्साइड",
+   "सीएफसी"
+  ],
+  "correct": 2,
+  "explainEn": "Carbon dioxide accounts for the largest share of anthropogenic greenhouse gas radiative forcing.",
+  "sourceHint": "NCERT Class 12 Biology, Chapter 13 (Environmental Issues)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:18Z"
+ },
+ {
+  "id": "q_18a9418ce70db62e",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Who wrote the famous book 'Annihilation of Caste', which was originally prepared as a speech in 1936?",
+  "qHi": "प्रसिद्ध पुस्तक 'एनिहिलेशन ऑफ कास्ट' किसने लिखी, जिसे मूल रूप से 1936 में एक भाषण के रूप में तैयार किया गया था?",
+  "optsEn": [
+   "Mahatma Gandhi",
+   "B. R. Ambedkar",
+   "Jyotirao Phule",
+   "Periyar E. V. Ramasamy"
+  ],
+  "optsHi": [
+   "महात्मा गांधी",
+   "बी. आर. अंबेडकर",
+   "ज्योतिराव फुले",
+   "पेरियार ई. वी. रामासामी"
+  ],
+  "correct": 1,
+  "explainEn": "B. R. Ambedkar wrote 'Annihilation of Caste' for the 1936 annual conference of Jat-Pat-Todak Mandal.",
+  "sourceHint": "NCERT Class 12 History, Theme 14",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:18Z"
+ },
+ {
+  "id": "q_5552aec61e10d359",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which administrative division system was implemented by the British in the Bombay Presidency during the 19th century for land revenue settlement?",
+  "qHi": "भू-राजस्व बंदोबस्त के लिए 19वीं शताब्दी के दौरान बॉम्बे प्रेसीडेंसी में अंग्रेजों द्वारा कौन सी प्रशासनिक व्यवस्था लागू की गई थी?",
+  "optsEn": [
+   "Permanent Settlement",
+   "Ryotwari System",
+   "Mahalwari System",
+   "Zemindari System"
+  ],
+  "optsHi": [
+   "स्थाई बंदोबस्त",
+   "रैयतवाड़ी व्यवस्था",
+   "महलवाड़ी व्यवस्था",
+   "ज़मींदारी व्यवस्था"
+  ],
+  "correct": 1,
+  "explainEn": "The Ryotwari system was introduced in parts of the Madras and Bombay presidencies, where revenue was settled directly with the cultivator.",
+  "sourceHint": "NCERT Class 12 History, Theme 10",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:29:18Z"
+ },
+ {
+  "id": "q_dc0fdf9f5a06e406",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which organelle in a plant cell contains the photosynthetic pigments necessary for converting light energy into chemical energy?",
+  "qHi": "पादप कोशिका के किस अंगक में प्रकाश ऊर्जा को रासायनिक ऊर्जा में बदलने के लिए आवश्यक प्रकाश संश्लेषक वर्णक होते हैं?",
+  "optsEn": [
+   "Mitochondria",
+   "Ribosome",
+   "Chloroplast",
+   "Peroxisome"
+  ],
+  "optsHi": [
+   "माइटोकॉन्ड्रिया",
+   "राइबोसोम",
+   "क्लोरोप्लास्ट",
+   "परॉक्सिसोम"
+  ],
+  "correct": 2,
+  "explainEn": "Chloroplasts contain chlorophyll and are the sites of photosynthesis in plant cells.",
+  "sourceHint": "NCERT Class 11/12 Biology, Cell Structure and Functions",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:30:18Z"
+ },
+ {
+  "id": "q_331dfe029b10d7b2",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the kinetic theory of gases, what does the root mean square speed of gas molecules directly vary with?",
+  "qHi": "गैसों के गतिज सिद्धांत में, गैस अणुओं की वर्ग माध्य मूल चाल सीधे किसके साथ परिवर्तित होती है?",
+  "optsEn": [
+   "Absolute temperature",
+   "Square root of absolute temperature",
+   "Pressure of the gas",
+   "Molar mass of the gas"
+  ],
+  "optsHi": [
+   "निरपेक्ष तापमान",
+   "निरपेक्ष तापमान का वर्गमूल",
+   "गैस का दबाव",
+   "गैस का मोलर द्रव्यमान"
+  ],
+  "correct": 1,
+  "explainEn": "Root mean square speed is given by the formula v_rms = sqrt(3RT/M), showing it varies directly as the square root of absolute temperature T.",
+  "sourceHint": "NCERT Class 11 Physics, Kinetic Theory",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:30:18Z"
+ },
+ {
+  "id": "q_ad5bb0407b7535c3",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which haloalkane reaction mechanism involves the formation of a planar carbocation intermediate, leading to racemisation if the reactant is chiral?",
+  "qHi": "किस हैलोएल्केन अभिक्रिया तंत्र में एक समतलीय कार्बोग्धनायन मध्यवर्ती का निर्माण शामिल होता है, जिससे रेसमीकरण होता है यदि अभिकारक कायरल है?",
+  "optsEn": [
+   "SN1 mechanism",
+   "SN2 mechanism",
+   "E1cb mechanism",
+   "Free radical substitution"
+  ],
+  "optsHi": [
+   "SN1 तंत्र",
+   "SN2 तंत्र",
+   "E1cb तंत्र",
+   "मुक्त मूलक प्रतिस्थापन"
+  ],
+  "correct": 0,
+  "explainEn": "The SN1 mechanism proceeds via a carbocation intermediate which is sp2 hybridized and planar, allowing nucleophilic attack from both sides to give a racemic mixture.",
+  "sourceHint": "NCERT Class 12 Chemistry Part II, Chapter 10 Haloalkanes and Haloarenes",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:30:18Z"
+ },
+ {
+  "id": "q_d618a1109874436e",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of international relations theory during the Cold War, which approach emphasizes the primacy of state security, power maximization, and the anarchic nature of the international system?",
+  "qHi": "शीत युद्ध के दौरान अंतरराष्ट्रीय संबंध सिद्धांत के संदर्भ में, कौन सा दृष्टिकोण राज्य की सुरक्षा, शक्ति के अधिकतमकरण और अंतरराष्ट्रीय प्रणाली की अराजक प्रकृति को सर्वोपरि मानता है?",
+  "optsEn": [
+   "Liberalism",
+   "Marxism",
+   "Realism",
+   "Constructivism"
+  ],
+  "optsHi": [
+   "उदारवाद",
+   "मार्क्सवाद",
+   "यथार्थवाद",
+   "रचनावाद"
+  ],
+  "correct": 2,
+  "explainEn": "Realism focuses on state security, national power, and anarchy as the defining characteristic of international politics.",
+  "sourceHint": "NCERT Class 12 Political Science, Contemporary World Politics, Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T04:30:18Z"
  }
 ]
