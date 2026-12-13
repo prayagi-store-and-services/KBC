@@ -34214,5 +34214,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-13T04:29:47Z"
+ },
+ {
+  "id": "q_3b83fca223f5e4a6",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "During which historical period was the painting style known as 'Company Paintings' developed in India?",
+  "qHi": "भारत में 'कंपनी पेंटिंग्स' के रूप में जानी जाने वाली चित्रकला शैली किस ऐतिहासिक काल के दौरान विकसित हुई थी?",
+  "optsEn": [
+   "Mughal Period",
+   "British Rule",
+   "Gupta Empire",
+   "Mauryan Empire"
+  ],
+  "optsHi": [
+   "मुगल काल",
+   "ब्रिटिश शासन",
+   "गुप्त साम्राज्य",
+   "मौर्य साम्राज्य"
+  ],
+  "correct": 1,
+  "explainEn": "Company paintings were a hybrid Indo-European style developed under the patronage of the British East India Company.",
+  "sourceHint": "NCERT Class 8 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T21:41:10Z"
+ },
+ {
+  "id": "q_f631a9f8dcc89e5f",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which term refers to the large scale planting of trees on degraded or unforested lands to restore forests?",
+  "qHi": "वनों को बहाल करने के लिए क्षीण या वनरहित भूमि पर बड़े पैमाने पर पेड़ लगाने को क्या कहा जाता है?",
+  "optsEn": [
+   "Deforestation",
+   "Afforestation",
+   "Overgrazing",
+   "Urbanisation"
+  ],
+  "optsHi": [
+   "वनों की कटाई",
+   "वनीकरण",
+   "अतिचारण",
+   "शहरीकरण"
+  ],
+  "correct": 1,
+  "explainEn": "Afforestation is the process of planting trees on land that has not been forested recently to create a forest.",
+  "sourceHint": "NCERT Class 8 Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T21:41:10Z"
  }
 ]

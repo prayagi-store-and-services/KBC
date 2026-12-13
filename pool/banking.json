@@ -50762,5 +50762,369 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-13T04:29:33Z"
+ },
+ {
+  "id": "q_b70d1cfb4977c257",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "In the context of Indian banking, what does the letter 'A' stand for in the acronym 'ATM'?",
+  "qHi": "भारतीय बैंकिंग के संदर्भ में, संक्षिप्त नाम 'ATM' में अक्षर 'A' का क्या अर्थ है?",
+  "optsEn": [
+   "Automatic",
+   "Automated",
+   "Authorized",
+   "Accounting"
+  ],
+  "optsHi": [
+   "ऑटोमैटिक",
+   "ऑटोमेटेड",
+   "ऑथराइज्ड",
+   "अकाउंटिंग"
+  ],
+  "correct": 1,
+  "explainEn": "ATM stands for Automated Teller Machine, an electronic telecommunication device that enables customers to perform financial transactions.",
+  "sourceHint": "Banking terminology standards, Indian Institute of Banking and Finance",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T21:39:15Z"
+ },
+ {
+  "id": "q_86a1e410fa380d94",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following is NOT a function of commercial banks?",
+  "qHi": "निम्नलिखित में से कौन सा वाणिज्यिक बैंकों का कार्य नहीं है?",
+  "optsEn": [
+   "Accepting deposits",
+   "Granting loans and advances",
+   "Issuing currency notes",
+   "Providing locker facilities"
+  ],
+  "optsHi": [
+   "जमा स्वीकार करना",
+   "ऋण और अग्रिम प्रदान करना",
+   "करेंसी नोट जारी करना",
+   "लॉकर सुविधाएँ प्रदान करना"
+  ],
+  "correct": 2,
+  "explainEn": "Issuing currency notes is the sole monopoly of the central bank of the country (RBI in India), not commercial banks.",
+  "sourceHint": "NCERT Introductory Macroeconomics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T21:39:15Z"
+ },
+ {
+  "id": "q_2d17a4ad8eb01d97",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the full form of 'NEFT', a popular payment system in India?",
+  "qHi": "भारत में एक लोकप्रिय भुगतान प्रणाली 'NEFT' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "National Electronic Funds Transfer",
+   "National Economic Financial Transaction",
+   "New Electronic Fund Transfer",
+   "National Easy Funds Transmission"
+  ],
+  "optsHi": [
+   "नेशनल इलेक्ट्रॉनिक फंड्स ट्रांसफर",
+   "नेशनल इकोनॉमिक फाइनेंशियल ट्रांजैक्शन",
+   "न्यू इलेक्ट्रॉनिक फंड ट्रांसफर",
+   "नेशनल ईजी फंड्स ट्रांसमिशन"
+  ],
+  "correct": 0,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer, a nation-wide centralized payment system owned and operated by the RBI.",
+  "sourceHint": "Reserve Bank of India payment systems guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T21:39:15Z"
+ },
+ {
+  "id": "q_b27dd479aab59b1c",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the letter 'C' stand for in the context of the financial term 'CASA' account?",
+  "qHi": "वित्तीय शब्द 'CASA' खाते के संदर्भ में अक्षर 'C' का क्या अर्थ है?",
+  "optsEn": [
+   "Credit",
+   "Capital",
+   "Current",
+   "Collateral"
+  ],
+  "optsHi": [
+   "क्रेडिट",
+   "पूंजी",
+   "करेंट (चालू)",
+   "संपार्श्विक"
+  ],
+  "correct": 2,
+  "explainEn": "CASA stands for Current Account Savings Account, which represents a bank's deposits in current and savings accounts.",
+  "sourceHint": "Indian Institute of Banking and Finance (IIBF) study material",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T21:40:47Z"
+ },
+ {
+  "id": "q_4be03937fa425497",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following is considered primary capital for commercial banks under capital adequacy norms?",
+  "qHi": "पूंजी पर्याप्तता मानदंडों के तहत वाणिज्यिक बैंकों के लिए निम्नलिखित में से किसे प्राथमिक पूंजी माना जाता है?",
+  "optsEn": [
+   "Tier 2 capital",
+   "Subordinated debt",
+   "Tier 1 capital",
+   "General provisions"
+  ],
+  "optsHi": [
+   "टियर 2 पूंजी",
+   "अधीनस्थ ऋण",
+   "टियर 1 पूंजी",
+   "सामान्य प्रावधान"
+  ],
+  "correct": 2,
+  "explainEn": "Tier 1 capital is the core measure of a bank's financial strength from a regulatory perspective, consisting mainly of common stock and disclosed reserves.",
+  "sourceHint": "Basel III guidelines and RBI prudential norms",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T21:40:47Z"
+ },
+ {
+  "id": "q_36bf76961c3ab9a0",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the context of payment systems in India, what does 'IMPS' stand for?",
+  "qHi": "भारत में भुगतान प्रणालियों के संदर्भ में, 'IMPS' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Immediate Payment Service",
+   "Instant Money Processing System",
+   "Interbank Mobile Payment Solution",
+   "Integrated Monetary Payment Standard"
+  ],
+  "optsHi": [
+   "इमीडिएट पेमेंट सर्विस",
+   "इंस्टेंट मनी प्रोसेसिंग सिस्टम",
+   "इंटरबैंक मोबाइल पेमेंट सॉल्यूशन",
+   "इंटीग्रेटेड मॉनेटरी पेमेंट स्टैंडर्ड"
+  ],
+  "correct": 0,
+  "explainEn": "IMPS stands for Immediate Payment Service, an instant interbank electronic funds transfer system in India.",
+  "sourceHint": "National Payments Corporation of India (NPCI)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T21:40:47Z"
+ },
+ {
+  "id": "q_b600e001ab557634",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which financial market instrument is also known as a zero-coupon bond?",
+  "qHi": "किस वित्तीय बाजार साधन को शून्य-कूपन बांड के रूप में भी जाना जाता है?",
+  "optsEn": [
+   "Commercial Paper",
+   "Treasury Bill",
+   "Certificate of Deposit",
+   "Promissory Note"
+  ],
+  "optsHi": [
+   "कमर्शियल पेपर",
+   "Treasury Bill (राजकोषीय बिल)",
+   "सर्टिफिकेट ऑफ डिपॉजिट",
+   "वचन पत्र"
+  ],
+  "correct": 1,
+  "explainEn": "Treasury Bills (T-Bills) are issued at a discount and redeemed at par at maturity, earning them the classification of zero-coupon bonds.",
+  "sourceHint": "Reserve Bank of India learning center",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T21:40:47Z"
+ },
+ {
+  "id": "q_c731cdc6be51a7ea",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization in India regulates the mutual funds sector?",
+  "qHi": "भारत में म्यूचुअल फंड क्षेत्र को कौन सी संस्था नियंत्रित करती है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "Securities and Exchange Board of India",
+   "Insurance Regulatory and Development Authority",
+   "PFRDA"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "भारतीय प्रतिभूति और विनिमय बोर्ड",
+   "बीमा नियामक और विकास प्राधिकरण",
+   "पीएफआरडीए"
+  ],
+  "correct": 1,
+  "explainEn": "SEBI (Securities and Exchange Board of India) is the statutory regulator for the securities market and mutual funds in India.",
+  "sourceHint": "SEBI Act, 1992",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T21:40:47Z"
+ },
+ {
+  "id": "q_a2585a401d7c098f",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Prompt Corrective Action (PCA) framework for banks issued by the Reserve Bank of India, what is the mandatory threshold trigger for Common Equity Tier 1 (CET1) capital ratio that places a bank in Risk Threshold 3?",
+  "qHi": "भारतीय रिजर्व बैंक द्वारा जारी बैंकों के लिए त्वरित सुधार कार्रवाई (PCA) ढांचे के तहत, कॉमन इक्विटी टियर 1 (CET1) पूंजी अनुपात के लिए अनिवार्य सीमा ट्रिगर क्या है जो किसी बैंक को जोखिम सीमा 3 में रखती है?",
+  "optsEn": [
+   "Below 5.125 percent",
+   "Below 4.5 percent",
+   "Below 3.675 percent",
+   "Below 2.5 percent"
+  ],
+  "optsHi": [
+   "5.125 प्रतिशत से नीचे",
+   "4.5 प्रतिशत से नीचे",
+   "3.675 प्रतिशत से नीचे",
+   "2.5 प्रतिशत से नीचे"
+  ],
+  "correct": 2,
+  "explainEn": "As per RBI's PCA framework, Risk Threshold 3 is triggered when the CET1 capital ratio falls below 3.675 percent (or total capital ratio below a corresponding critical level).",
+  "sourceHint": "RBI Master Directions on PCA Framework",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T21:42:20Z"
+ },
+ {
+  "id": "q_89de0a1b9e63fc93",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of international trade finance, which Uniform Customs and Practice for Documentary Credits (UCPDC) publication number is currently standard for governing letters of credit worldwide?",
+  "qHi": "अंतर्राष्ट्रीय व्यापार वित्त के संदर्भ में, कौन सा यूनिफॉर्म कस्टम्स एंड प्रैक्टिस फॉर डॉक्यूमेंट्री क्रेडिट्स (UCPDC) प्रकाशन नंबर दुनिया भर में साख पत्र (letters of credit) को विनियमित करने के लिए वर्तमान में मानक है?",
+  "optsEn": [
+   "UCP 400",
+   "UCP 500",
+   "UCP 600",
+   "UCP 700"
+  ],
+  "optsHi": [
+   "UCP 400",
+   "UCP 500",
+   "UCP 600",
+   "UCP 700"
+  ],
+  "correct": 2,
+  "explainEn": "UCP 600 (International Chamber of Commerce Publication No. 600) is the current set of rules governing letters of credit globally.",
+  "sourceHint": "International Chamber of Commerce (ICC) Publications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T21:42:20Z"
+ },
+ {
+  "id": "q_ed1c73a80dbef8be",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, what is the maximum permissible imprisonment term that can be awarded for an offence under Section 138 relating to the dishonor of cheques for insufficiency of funds?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत, धन की अपर्याप्तता के लिए चेक के अनादर से संबंधित धारा 138 के तहत अपराध के लिए अधिकतम स्वीकार्य कारावास की अवधि क्या है?",
+  "optsEn": [
+   "One year",
+   "Two years",
+   "Three years",
+   "Five years"
+  ],
+  "optsHi": [
+   "एक वर्ष",
+   "दो वर्ष",
+   "तीन वर्ष",
+   "पाँच वर्ष"
+  ],
+  "correct": 1,
+  "explainEn": "Section 138 of the Negotiable Instruments Act, 1881 provides for imprisonment for a term which may extend to two years, or with fine which may extend to twice the amount of the cheque, or with both.",
+  "sourceHint": "Negotiable Instruments Act, 1881",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T21:42:20Z"
+ },
+ {
+  "id": "q_888c4947ea4f247a",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the maximum tenor permitted by the Reserve Bank of India for Foreign Currency Non-Resident (Bank) [FCNR(B)] deposits?",
+  "qHi": "भारतीय रिजर्व बैंक द्वारा विदेशी मुद्रा अनिवासी (बैंक) [FCNR(B)] जमा के लिए अनुमति दी गई अधिकतम अवधि (tenor) क्या है?",
+  "optsEn": [
+   "One year",
+   "Three years",
+   "Five years",
+   "Ten years"
+  ],
+  "optsHi": [
+   "एक वर्ष",
+   "तीन वर्ष",
+   "पाँच वर्ष",
+   "दस वर्ष"
+  ],
+  "correct": 2,
+  "explainEn": "FCNR(B) deposits can be accepted for a minimum tenor of one year and a maximum tenor of five years.",
+  "sourceHint": "RBI Master Directions on Remittance Facilities and Interest Rates on Deposits",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T21:42:20Z"
+ },
+ {
+  "id": "q_7083b76460033cbf",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which committee was constituted by the Reserve Bank of India to review the extant asset reconstruction companies (ARCs) working framework and recommend measures to improve their efficacy?",
+  "qHi": "भारतीय रिजर्व बैंक द्वारा मौजूदा परिसंपत्ति पुनर्निर्माण कंपनियों (ARCs) के कार्य ढांचे की समीक्षा करने और उनकी प्रभावशीलता में सुधार के लिए उपायों की सिफारिश करने हेतु कौन सी समिति का गठन किया गया था?",
+  "optsEn": [
+   "N. S. Vishwanathan Committee",
+   "Sudha Seshayyan Committee",
+   "K. V. Kamath Committee",
+   "Usha Thorat Committee"
+  ],
+  "optsHi": [
+   "एन. एस. विश्वनाथन समिति",
+   "सुधा शेषय्यन समिति",
+   "के. वी. कामथ समिति",
+   "उषा थोरात समिति"
+  ],
+  "correct": 0,
+  "explainEn": "The RBI constituted a committee under the chairmanship of former RBI Deputy Governor N.S. Vishwanathan to review the working of Asset Reconstruction Companies (ARCs).",
+  "sourceHint": "RBI Press Releases and Financial Stability Reports",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T21:42:20Z"
  }
 ]

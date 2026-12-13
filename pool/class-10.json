@@ -39646,5 +39646,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-13T04:29:53Z"
+ },
+ {
+  "id": "q_4b193f6fe37d4b1c",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What type of government is followed in India as per the Constitution?",
+  "qHi": "संविधान के अनुसार भारत में किस प्रकार की सरकार है?",
+  "optsEn": [
+   "Monarchy",
+   "Federal Parliamentary Democracy",
+   "Military Dictatorship",
+   "Direct Democracy"
+  ],
+  "optsHi": [
+   "राजतंत्र",
+   "संघीय संसदीय लोकतंत्र",
+   "सैन्य तानाशाही",
+   "प्रत्यक्ष लोकतंत्र"
+  ],
+  "correct": 1,
+  "explainEn": "India has a federal system with a parliamentary form of government at the center and states.",
+  "sourceHint": "NCERT Class 10 Civics, Chapter 2: Federalism",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T21:39:43Z"
+ },
+ {
+  "id": "q_ecb52b7fd4ec241e",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which element has the lowest melting point among the halogen group?",
+  "qHi": "ਹੈਲੋਜਨ ਸਮੂਹ ਵਿੱਚ ਕਿਸ ਤੱਤ ਦਾ ਪਿਘਲਣ ਦਰਜਾ ਸਭ ਤੋਂ ਘੱਟ ਹੈ?",
+  "optsEn": [
+   "Fluorine",
+   "Chlorine",
+   "Bromine",
+   "Iodine"
+  ],
+  "optsHi": [
+   "ਫਲੂਓਰੀਨ",
+   "ਕਲੋਰੀਨ",
+   "ਬ੍ਰੋਮੀਨ",
+   "ਆਇਓਡੀਨ"
+  ],
+  "correct": 0,
+  "explainEn": "Fluorine is a gas at room temperature and has the lowest melting point and boiling point among all halogens.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 5",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T21:41:43Z"
+ },
+ {
+  "id": "q_936f1adf42a1ce25",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which crop is known as a staple food crop in a majority of regions in India?",
+  "qHi": "ਭਾਰਤ ਦੇ ਬਹੁਤੇ ਖੇਤਰਾਂ ਵਿੱਚ ਕਿਹੜੀ ਫਸਲ ਨੂੰ ਮੁੱਖ ਭੋਜਨ ਫਸਲ ਵਜੋਂ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+  "optsEn": [
+   "Wheat",
+   "Rice",
+   "Maize",
+   "Millets"
+  ],
+  "optsHi": [
+   "ਕਣਕ",
+   "ਚਾਵਲ",
+   "ਮੱਕੀ",
+   "ਬਾਜਰਾ"
+  ],
+  "correct": 1,
+  "explainEn": "Rice is the staple food crop of a majority of the people in India, especially in the eastern and southern regions.",
+  "sourceHint": "NCERT Class 10 Social Science (Contemporary India II), Chapter 4",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T21:41:43Z"
+ },
+ {
+  "id": "q_728fa44e4a5bf9b0",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which tier of government in India is known as the local government?",
+  "qHi": "ਭਾਰਤ ਵਿੱਚ ਸਰਕਾਰ ਕਿਸ ਪੱਧਰ ਨੂੰ ਸਥਾਨਕ ਸਰਕਾਰ ਵਜੋਂ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+  "optsEn": [
+   "Central government",
+   "State government",
+   "Grassroots or third-tier government",
+   "Judiciary"
+  ],
+  "optsHi": [
+   "ਕੇਂਦਰੀ ਸਰਕਾਰ",
+   "ਰਾਜ ਸਰਕਾਰ",
+   "ਜ਼ਮੀਨੀ ਪੱਧਰ ਜਾਂ ਤੀਜੇ ਦਰਜੇ ਦੀ ਸਰਕਾਰ",
+   "ਨਿਆਂਪਾਲਿਕਾ"
+  ],
+  "correct": 2,
+  "explainEn": "Local government in India refers to the third tier of government, operating at the village and urban levels through Panchayats and Municipalities.",
+  "sourceHint": "NCERT Class 10 Social Science (Democratic Politics II), Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T21:41:43Z"
+ },
+ {
+  "id": "q_de5ffddbce283176",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the primary indicator used by the World Bank in its World Development Report to compare countries?",
+  "qHi": "ਵਿਸ਼ਵ ਬੈਂਕ ਦੁਆਰਾ ਆਪਣੀ ਵਿਸ਼ਵ ਵਿਕਾਸ ਰਿਪੋਡ ਵਿੱਚ ਦੇਸ਼ਾਂ ਦੀ ਤੁਲਨਾ ਕਰਨ ਲਈ ਕਿਹੜਾ ਮੁੱਖ ਸੂਚਕ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+  "optsEn": [
+   "Per capita income",
+   "Literacy rate",
+   "Infant mortality rate",
+   "Net attendance ratio"
+  ],
+  "optsHi": [
+   "ਪ੍ਰਤੀ ਵਿਅਕਤੀ ਆਮਦਨ",
+   "ਸਾਖਰਤਾ ਦਰ",
+   "ਬਾਲ ਮੌਤ ਦਰ",
+   "ਸ਼ੁੱਧ ਹਾਜ਼ਰੀ ਅਨੁਪਾਤ"
+  ],
+  "correct": 0,
+  "explainEn": "The World Bank uses per capita income as the primary criterion for comparing countries in its World Development Report.",
+  "sourceHint": "NCERT Class 10 Social Science (Understanding Economic Development), Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-13T21:41:43Z"
  }
 ]
