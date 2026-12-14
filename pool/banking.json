@@ -51126,5 +51126,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-13T21:42:20Z"
+ },
+ {
+  "id": "q_c78097a5df00868c",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following payment systems in India operates on a 24x7x365 basis for real-time fund transfers?",
+  "qHi": "भारत में निम्नलिखित में से कौन सी भुगतान प्रणाली वास्तविक समय में फंड ट्रांसफर के लिए 24x7x365 आधार पर काम करती है?",
+  "optsEn": [
+   "NEFT",
+   "RTGS",
+   "IMPS",
+   "Cheque Clearing"
+  ],
+  "optsHi": [
+   "एनईएफटी",
+   "आरटीजीएस",
+   "इम्प्स",
+   "चेक क्लियरिंग"
+  ],
+  "correct": 2,
+  "explainEn": "Immediate Payment Service (IMPS) provides robust instant interbank electronic fund transfer service that can be accessed 24x7x365.",
+  "sourceHint": "NPCI official portal",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-14T14:09:37Z"
  }
 ]
