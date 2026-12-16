@@ -28362,5 +28362,257 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-13T21:42:27Z"
+ },
+ {
+  "id": "q_d93a0387e4d178fe",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Who founded the Maurya Empire after defeating the Nanda Dynasty with the guidance of Chanakya?",
+  "qHi": "चाणक्य के मार्गदर्शन में नंद वंश को हराने के बाद मौर्य साम्राज्य की स्थापना किसने की थी?",
+  "optsEn": [
+   "Ashoka",
+   "Bindusara",
+   "Chandragupta Maurya",
+   "Dasharatha"
+  ],
+  "optsHi": [
+   "अशोक",
+   "बिंदुसार",
+   "चंद्रगुप्त मौर्य",
+   "दशरथ"
+  ],
+  "correct": 2,
+  "explainEn": "Chandragupta Maurya founded the Maurya Empire in 322 BCE with the help of Chanakya.",
+  "sourceHint": "NCERT History textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:37:30Z"
+ },
+ {
+  "id": "q_d43a1b2ae01b84d7",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which classical dance form originates from the state of Kerala and is known for its elaborate makeup and face masks?",
+  "qHi": "कौन सा शास्त्रीय नृत्य रूप केरल राज्य से उत्पन्न हुआ है और अपने विस्तृत मेकअप और चेहरे के मुखौटों के लिए जाना जाता है?",
+  "optsEn": [
+   "Bharatanatyam",
+   "Kathakali",
+   "Kuchipudi",
+   "Odissi"
+  ],
+  "optsHi": [
+   "भरतनाट्यम",
+   "कथकली",
+   "कुचिपुड़ी",
+   "ओडिसी"
+  ],
+  "correct": 1,
+  "explainEn": "Kathakali is a traditional dance-drama of Kerala distinguished by its vibrant character makeup and costumes.",
+  "sourceHint": "Centre for Cultural Resources and Training (CCRT)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:37:30Z"
+ },
+ {
+  "id": "q_6a8005109937c994",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the primary law-making body of the Indian Union consisting of the President and two Houses?",
+  "qHi": "राष्ट्रपति और दो सदनों से मिलकर बनने वाली भारतीय संघ की प्राथमिक कानून बनाने वाली संस्था कौन सी है?",
+  "optsEn": [
+   "Supreme Court",
+   "Cabinet Secretariat",
+   "Parliament",
+   "Election Commission"
+  ],
+  "optsHi": [
+   "उच्चतम न्यायालय",
+   "मंत्रिमंडल सचिवालय",
+   "संसद",
+   "चुनाव आयोग"
+  ],
+  "correct": 2,
+  "explainEn": "The Parliament of India is the supreme legislative body, consisting of the President and the two Houses (Lok Sabha and Rajya Sabha).",
+  "sourceHint": "Constitution of India, Article 79",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:37:30Z"
+ },
+ {
+  "id": "q_118aaffcbd160874",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In which Indian state is the Kaziranga National Park, a prominent habitat for the one-horned rhinoceros, located?",
+  "qHi": "एक सींग वाले गैंडे के लिए एक प्रमुख निवास स्थान, काजीरंगा राष्ट्रीय उद्यान किस भारतीय राज्य में स्थित है?",
+  "optsEn": [
+   "Assam",
+   "Uttarakhand",
+   "Gujarat",
+   "Karnataka"
+  ],
+  "optsHi": [
+   "असम",
+   "उत्तराखंड",
+   "गुजरात",
+   "कर्नाटक"
+  ],
+  "correct": 0,
+  "explainEn": "Kaziranga National Park is located in the Golaghat and Nagaon districts of Assam.",
+  "sourceHint": "Ministry of Environment, Forest and Climate Change",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:37:30Z"
+ },
+ {
+  "id": "q_47ca84703fe21be2",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which chemical element has the atomic number 1 and is the lightest element in the periodic table?",
+  "qHi": "किस रासायनिक तत्व का परमाणु क्रमांक 1 है और यह आवर्त सारणी का सबसे हल्का तत्व है?",
+  "optsEn": [
+   "Helium",
+   "Hydrogen",
+   "Lithium",
+   "Carbon"
+  ],
+  "optsHi": [
+   "हीलीयम",
+   "हाइड्रोजन",
+   "लिथियम",
+   "कार्बन"
+  ],
+  "correct": 1,
+  "explainEn": "Hydrogen has the chemical symbol H and atomic number 1.",
+  "sourceHint": "NCERT Chemistry textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:37:30Z"
+ },
+ {
+  "id": "q_cd019cb1b5d0dc1f",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In which year was Project Tiger launched in India?",
+  "qHi": "भारत में प्रोजेक्ट टाइगर की शुरुआत किस वर्ष की गई थी?",
+  "optsEn": [
+   "1970",
+   "1973",
+   "1978",
+   "1982"
+  ],
+  "optsHi": [
+   "1970",
+   "1973",
+   "1978",
+   "1982"
+  ],
+  "correct": 1,
+  "explainEn": "Project Tiger was launched by the Government of India on April 1, 1973, from Jim Corbett National Park.",
+  "sourceHint": "Ministry of Environment, Forest and Climate Change",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:39:41Z"
+ },
+ {
+  "id": "q_7269d323108560d7",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which classical dance form of India originates from the state of Andhra Pradesh?",
+  "qHi": "भारत का कौन सा शास्त्रीय नृत्य रूप आंध्र प्रदेश राज्य से उत्पन्न हुआ है?",
+  "optsEn": [
+   "Kathakali",
+   "Kuchipudi",
+   "Bharatanatyam",
+   "Mohiniyattam"
+  ],
+  "optsHi": [
+   "कथकली",
+   "कुचिपुड़ी",
+   "भरतनाट्यम",
+   "मोहिनीअट्टम"
+  ],
+  "correct": 1,
+  "explainEn": "Kuchipudi is a major Indian classical dance that originates from the village of Kuchelapuram in Andhra Pradesh.",
+  "sourceHint": "Ministry of Culture, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:39:41Z"
+ },
+ {
+  "id": "q_f71ea659fe140d25",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which planet in our solar system has the most confirmed natural satellites or moons as of recent astronomical data?",
+  "qHi": "हालिया खगोलीय डेटा के अनुसार हमारे सौरमंडल के किस ग्रह के पास सबसे अधिक पुष्ट प्राकृतिक उपग्रह या चंद्रमा हैं?",
+  "optsEn": [
+   "Jupiter",
+   "Saturn",
+   "Uranus",
+   "Neptune"
+  ],
+  "optsHi": [
+   "बृहस्पति",
+   "शनि",
+   "यूरेनस",
+   "नेपच्यून"
+  ],
+  "correct": 1,
+  "explainEn": "Saturn holds the record for the planet with the highest number of confirmed moons in the solar system.",
+  "sourceHint": "NASA Solar System Exploration",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:39:41Z"
+ },
+ {
+  "id": "q_6722a163117ae659",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In which Indian mountain range is the Siachen Glacier located?",
+  "qHi": "सियाचिन ग्लेशियर भारत की किस पर्वत श्रृंखला में स्थित है?",
+  "optsEn": [
+   "Zanskar",
+   "Pir Panjal",
+   "Karakoram",
+   "Ladakh Range"
+  ],
+  "optsHi": [
+   "जांसकर",
+   "पीर पंजाल",
+   "काराकोरम",
+   "लद्दाख श्रृंखला"
+  ],
+  "correct": 2,
+  "explainEn": "",
+  "sourceHint": "Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:39:41Z"
  }
 ]

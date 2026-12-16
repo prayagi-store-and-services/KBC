@@ -34270,5 +34270,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-13T21:41:10Z"
+ },
+ {
+  "id": "q_8b9cec6f386977f2",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Who among the following was the President of the Drafting Committee of the Indian Constitution?",
+  "qHi": "निम्नलिखित में से कौन भारतीय संविधान की प्रारूप समिति के अध्यक्ष थे?",
+  "optsEn": [
+   "Dr. Rajendra Prasad",
+   "Jawaharlal Nehru",
+   "Dr. B. R. Ambedkar",
+   "Sardar Vallabhbhai Patel"
+  ],
+  "optsHi": [
+   "डॉ. राजेंद्र प्रसाद",
+   "जवाहरलाल नेहरू",
+   "डॉ. बी. आर. अंबेडकर",
+   "सरदार वल्लभभाई पटेल"
+  ],
+  "correct": 2,
+  "explainEn": "Dr. B. R. Ambedkar chaired the Drafting Committee that shaped the Indian Constitution.",
+  "sourceHint": "NCERT Class 8 Civics, The Indian Constitution",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:38:13Z"
+ },
+ {
+  "id": "q_ae3a3a5db98219a5",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following resources is classified as a biotic resource?",
+  "qHi": "निम्नलिखित में से किस संसाधन को जैविक संसाधन के रूप में वर्गीकृत किया गया है?",
+  "optsEn": [
+   "Iron ore",
+   "Plants",
+   "Water",
+   "Solar energy"
+  ],
+  "optsHi": [
+   "लोह अयस्क",
+   "पौधे",
+   "जल",
+   "सौर ऊर्जा"
+  ],
+  "correct": 1,
+  "explainEn": "Plants are living organisms and hence categorized as biotic resources.",
+  "sourceHint": "NCERT Class 8 Geography, Resources",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:38:13Z"
  }
 ]

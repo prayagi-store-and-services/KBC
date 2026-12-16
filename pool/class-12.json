@@ -47010,5 +47010,229 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-13T21:41:56Z"
+ },
+ {
+  "id": "q_3daaa19d843211dc",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which dynasty constructed the Brihadeshwara Temple at Thanjavur?",
+  "qHi": "तंजावुर में वृहदेश्वर मंदिर का निर्माण किस राजवंश ने करवाया था?",
+  "optsEn": [
+   "Chola dynasty",
+   "Maurya dynasty",
+   "Gupta dynasty",
+   "Pallava dynasty"
+  ],
+  "optsHi": [
+   "चोल राजवंश",
+   "मौर्य राजवंश",
+   "गुप्त राजवंश",
+   "पल्लव राजवंश"
+  ],
+  "correct": 0,
+  "explainEn": "The Brihadeshwara Temple was built by Raja Raja Chola I during the Chola dynasty.",
+  "sourceHint": "NCERT Class 12 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:36:19Z"
+ },
+ {
+  "id": "q_ca4911996f7e1a4a",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the primary gas found in the troposphere of Earth's atmosphere?",
+  "qHi": "पृथ्वी के वायुमंडल की क्षोभमंडल परत में मुख्य रूप से कौन सी गैस पाई जाती है?",
+  "optsEn": [
+   "Oxygen",
+   "Nitrogen",
+   "Carbon dioxide",
+   "Hydrogen"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "नाइट्रोजन",
+   "कार्बन डाइऑक्साइड",
+   "हाइड्रोजन"
+  ],
+  "correct": 1,
+  "explainEn": "Nitrogen makes up about 78 percent of Earth's atmosphere.",
+  "sourceHint": "NCERT Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:36:19Z"
+ },
+ {
+  "id": "q_011735e5ab84a72a",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the molecularity of an elementary reaction if its rate is found to be directly proportional to the concentration of two different reacting species?",
+  "qHi": "यदि किसी प्राथमिक अभिक्रिया की दर दो अलग-अलग प्रतिक्रियाशील प्रजातियों की सांद्रता के सीधे समानुपाती पाई जाती है, तो उस अभिक्रिया की आणविकता क्या है?",
+  "optsEn": [
+   "Zero",
+   "Unimolecular",
+   "Bimolecular",
+   "Trimolecular"
+  ],
+  "optsHi": [
+   "शून्य",
+   "एक आणविक",
+   "द्विआणविक",
+   "त्रिआणविक"
+  ],
+  "correct": 2,
+  "explainEn": "Molecularity is the number of reacting species taking part in an elementary reaction. If two species are involved, it is bimolecular.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chemical Kinetics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:38:46Z"
+ },
+ {
+  "id": "q_6a6dd4430540117e",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which Article of the Indian Constitution provides the right to move the Supreme Court for the enforcement of Fundamental Rights?",
+  "qHi": "भारतीय संविधान का कौन सा अनुच्छेद मौलिक अधिकारों के प्रवर्तन के लिए सर्वोच्च न्यायालय जाने का अधिकार प्रदान करता है?",
+  "optsEn": [
+   "Article 14",
+   "Article 19",
+   "Article 21",
+   "Article 32"
+  ],
+  "optsHi": [
+   "अनुच्छेद 14",
+   "अनुच्छेद 19",
+   "अनुच्छेद 21",
+   "अनुच्छेद 32"
+  ],
+  "correct": 3,
+  "explainEn": "Article 32 provides the right to constitutional remedies, allowing citizens to approach the Supreme Court for enforcement of Fundamental Rights.",
+  "sourceHint": "Constitution of India, Part III",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:38:46Z"
+ },
+ {
+  "id": "q_0ead462ec383dee6",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In physics, what does the phenomenon of interference of light primarily demonstrate?",
+  "qHi": "भौतिकी में, प्रकाश के व्यतिकरण की परिघटना मुख्य रूप से क्या प्रदर्शित करती है?",
+  "optsEn": [
+   "Particle nature of light",
+   "Wave nature of light",
+   "Rectilinear propagation of light",
+   "Photoelectric effect"
+  ],
+  "optsHi": [
+   "प्रकाश की कण प्रकृति",
+   "प्रकाश की तरंग प्रकृति",
+   "प्रकाश का सीधी रेखा में संचरण",
+   "प्रकाश विद्युत प्रभाव"
+  ],
+  "correct": 1,
+  "explainEn": "Interference and diffraction phenomena demonstrate the wave nature of light.",
+  "sourceHint": "NCERT Class 12 Physics, Wave Optics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:38:46Z"
+ },
+ {
+  "id": "q_78c8f6790976a71b",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which macroeconomics aggregate represents the total market value of all final goods and services produced within the domestic territory of a country during a year?",
+  "qHi": "कौन सा समष्टि अर्थशास्त्र कुल योग किसी देश की घरेलू सीमा के भीतर एक वर्ष के दौरान उत्पादित सभी अंतिम वस्तुओं और सेवाओं के कुल बाजार मूल्य को दर्शाता है?",
+  "optsEn": [
+   "Gross National Product",
+   "Gross Domestic Product",
+   "Net National Product",
+   "National Income"
+  ],
+  "optsHi": [
+   " सकल राष्ट्रीय उत्पाद",
+   "सकल घरेलू उत्पाद",
+   "शुद्ध राष्ट्रीय उत्पाद",
+   "राष्ट्रीय आय"
+  ],
+  "correct": 1,
+  "explainEn": "Gross Domestic Product (GDP) is defined as the total market value of all final goods and services produced within the domestic territory of a country.",
+  "sourceHint": "NCERT Class 12 Economics, National Income Accounting",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:38:46Z"
+ },
+ {
+  "id": "q_0065f1d8fd2990e2",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which biogeochemical cycle has a sedimentary cycle rather than a gaseous cycle?",
+  "qHi": "किस जैव-भू-रासायनिक चक्र में गैसीय चक्र के बजाय एक अवसादी चक्र होता है?",
+  "optsEn": [
+   "Nitrogen cycle",
+   "Carbon cycle",
+   "Phosphorus cycle",
+   "Oxygen cycle"
+  ],
+  "optsHi": [
+   "नाइट्रोजन चक्र",
+   "कार्बन चक्र",
+   "फास्फोरस चक्र",
+   "ऑक्सीजन चक्र"
+  ],
+  "correct": 2,
+  "explainEn": "Phosphorus cycle is a sedimentary cycle because its reservoir pool is the Earth's crust, unlike carbon and nitrogen which have gaseous cycles.",
+  "sourceHint": "NCERT Class 12 Biology, Ecosystem",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:38:46Z"
+ },
+ {
+  "id": "q_7683115ac7792280",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which metal is extracted primarily through the self-reduction process of its sulfide ore in a reverberatory furnace?",
+  "qHi": "प्ररावर्तनी भट्टी में किस धातु के सल्फाइड अयस्क के स्वतः-अपचयन प्रक्रिया द्वारा मुख्य रूप से निष्कर्षण किया जाता है?",
+  "optsEn": [
+   "Iron",
+   "Copper",
+   "Zinc",
+   "Aluminium"
+  ],
+  "optsHi": [
+   "लोहा",
+   "तांबा",
+   "जस्ता",
+   "एल्यूमीनियम"
+  ],
+  "correct": 1,
+  "explainEn": "Copper is extracted by self-reduction where copper sulfide reacts with copper oxide to form copper metal and sulfur dioxide.",
+  "sourceHint": "NCERT Class 12 Chemistry, General Principles and Processes of Isolation of Elements",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:38:46Z"
  }
 ]

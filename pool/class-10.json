@@ -39786,5 +39786,257 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-13T21:41:43Z"
+ },
+ {
+  "id": "q_755a65bbaca1faa2",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which element is the primary component of diamond?",
+  "qHi": "हीरे का मुख्य घटक कौन सा तत्व है?",
+  "optsEn": [
+   "Carbon",
+   "Silicon",
+   "Gold",
+   "Iron"
+  ],
+  "optsHi": [
+   "कार्बन",
+   "सिलिकॉन",
+   "सोना",
+   "लोहा"
+  ],
+  "correct": 0,
+  "explainEn": "Diamond is an allotrope of pure carbon.",
+  "sourceHint": "NCERT Class 10 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:36:12Z"
+ },
+ {
+  "id": "q_bab2929f5b96fdf8",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What type of forest is Gir National Park most famous for protecting?",
+  "qHi": "गिर राष्ट्रीय उद्यान मुख्य रूप से किस प्रकार के वन और जीव के संरक्षण के लिए प्रसिद्ध है?",
+  "optsEn": [
+   "Tropical Rainforest",
+   "Mangrove Forest",
+   "Dry Deciduous Forest",
+   "Coniferous Forest"
+  ],
+  "optsHi": [
+   "उष्णकटिबंधीय वर्षा वन",
+   "मैंग्रोव वन",
+   "शुष्क पर्णपाती वन",
+   "शंकुधारी वन"
+  ],
+  "correct": 2,
+  "explainEn": "Gir National Park in Gujarat features dry deciduous vegetation and is famous for Asiatic lions.",
+  "sourceHint": "NCERT Class 10 Social Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:36:12Z"
+ },
+ {
+  "id": "q_9a7515f2b976a3a6",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which carbon compound is formed during the substitution reaction of methane with chlorine in the presence of sunlight?",
+  "qHi": "सूर्य के प्रकाश की उपस्थिति में मीथेन और क्लोरीन की प्रतिस्थापन अभिक्रिया के दौरान कौन सा कार्बन यौगिक बनता है?",
+  "optsEn": [
+   "Chloromethane",
+   "Methanol",
+   "Formaldehyde",
+   "Carbon dioxide"
+  ],
+  "optsHi": [
+   "क्लोरोमेथेन",
+   "मेथेनॉल",
+   "फॉर्मेल्डिहाइड",
+   "कार्बन डाइऑक्साइड"
+  ],
+  "correct": 0,
+  "explainEn": "Methane reacts with chlorine in sunlight via substitution to form chloromethane (methyl chloride) and hydrogen chloride.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 4 - Carbon and its Compounds",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:40:45Z"
+ },
+ {
+  "id": "q_76633e144c008c0e",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the human nephron, where does maximum reabsorption of useful substances such as glucose, amino acids, and water primarily take place?",
+  "qHi": "मानव वृक्काणु (नेफ्रॉन) में, ग्लूकोज, अमीनो एसिड और पानी जैसे उपयोगी पदार्थों का अधिकतम पुनर्अवशोषण मुख्य रूप से कहाँ होता है?",
+  "optsEn": [
+   "Proximal convoluted tubule",
+   "Bowman's capsule",
+   "Collecting duct",
+   "Distal convoluted tubule"
+  ],
+  "optsHi": [
+   "समीपस्थ संवलित नलिका",
+   "बोमेन संपूट",
+   "संग्राहक नली",
+   "दूरस्थ संवलित नलिका"
+  ],
+  "correct": 0,
+  "explainEn": "The proximal convoluted tubule (PCT) is specially lined for the selective reabsorption of most of the glucose, amino acids, salts, and water.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 6 - Life Processes",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:40:45Z"
+ },
+ {
+  "id": "q_469709c74a45989d",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which mirror is used by dentists to obtain a magnified and erect image of human teeth?",
+  "qHi": "दंत चिकित्सक मानव दातों का आवर्धित और सीधा प्रतिबिंब प्राप्त करने के लिए किस दर्पण का उपयोग करते हैं?",
+  "optsEn": [
+   "Concave mirror",
+   "Convex mirror",
+   "Plane mirror",
+   "Cylindrical mirror"
+  ],
+  "optsHi": [
+   "अवतल दर्पण",
+   "उत्तल दर्पण",
+   "समतल दर्पण",
+   "बेलनाकार दर्पण"
+  ],
+  "correct": 0,
+  "explainEn": "When a tooth is placed close to a concave mirror, it forms an enlarged (magnified) and erect virtual image.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 10 - Light: Reflection and Refraction",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:40:45Z"
+ },
+ {
+  "id": "q_239fb8f0784677ea",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the direction of the magnetic field inside a long straight current-carrying solenoid?",
+  "qHi": "एक लंबी सीधी धारावाही परिनालिका के भीतर चुंबकीय क्षेत्र की दिशा क्या होती है?",
+  "optsEn": [
+   "Parallel to the axis as uniform field lines",
+   "Concentric circles around the axis",
+   "Perpendicular to the axis radially outwards",
+   "Spiral along the inner walls"
+  ],
+  "optsHi": [
+   "एकसमान क्षेत्र रेखाओं के रूप में अक्ष के समानांतर",
+   "अक्ष के चारों ओर संकेंद्रित वृत्त",
+   "अक्ष के लंबवत बाहर की ओर",
+   "आंतरिक दीवारों के साथ सर्पिलाकार"
+  ],
+  "correct": 0,
+  "explainEn": "Inside the solenoid, the magnetic field lines are parallel to each other, indicating that the magnetic field is the same (uniform) at all points inside.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 13 - Magnetic Effects of Electric Current",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:40:45Z"
+ },
+ {
+  "id": "q_7df1d69029bd9b3c",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which soil type, formed from the weathering of lava rocks, is predominantly found in the Deccan Trap region and is ideal for growing cotton?",
+  "qHi": "लावा चट्टानों के अपक्षय से बनी कौन सी मिट्टी दक्कन ट्रैप क्षेत्र में प्रमुख रूप से पाई जाती है और कपास उगाने के लिए आदर्श है?",
+  "optsEn": [
+   "Black soil",
+   "Laterite soil",
+   "Red soil",
+   "Alluvial soil"
+  ],
+  "optsHi": [
+   "काली मिट्टी",
+   "लैटेराइट मिट्टी",
+   "लाल मिट्टी",
+   "जलोढ़ मिट्टी"
+  ],
+  "correct": 0,
+  "explainEn": "Black soils are made up of extremely fine clay material, well-known for their moisture-holding capacity, and are typical of the Deccan trap region.",
+  "sourceHint": "NCERT Class 10 Geography, Chapter 1 - Resources and Development",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:40:45Z"
+ },
+ {
+  "id": "q_65c252c36e24e8cf",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the power-sharing arrangements in Belgium, the central government must have an equal number of ministers belonging to which two linguistic groups?",
+  "qHi": "बेल्जियम में सत्ता की साझेदारी व्यवस्था के तहत, केंद्र सरकार में किन दो भाषाई समूहों के मंत्रियों की संख्या समान होनी चाहिए?",
+  "optsEn": [
+   "Dutch-speaking and French-speaking",
+   "German-speaking and Dutch-speaking",
+   "French-speaking and German-speaking",
+   "Flemish and Walloon minorities"
+  ],
+  "optsHi": [
+   "डच भाषी और फ्रेंच भाषी",
+   "जर्मन भाषी और डच भाषी",
+   "फ्रेंच भाषी और जर्मन भाषी",
+   "फ्लेमिश और वालून अल्पसंख्यक"
+  ],
+  "correct": 0,
+  "explainEn": "The constitution prescribes that the number of Dutch and French-speaking ministers shall be equal in the central government.",
+  "sourceHint": "NCERT Class 10 Political Science, Chapter 1 - Power Sharing",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:40:45Z"
+ },
+ {
+  "id": "q_490a20cb28fb1915",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which archaeological site in India provides evidence of a unique water management system involving a cascade of reservoirs and stormwater channels?",
+  "qHi": "भारत में कौन सा पुरातात्विक स्थल जलाशयों और वर्षा जल चैनलों की एक श्रृंखला से जुड़ी एक अनूठी जल प्रबंधन प्रणाली का प्रमाण प्रदान करता है?",
+  "optsEn": [
+   "Dholavira",
+   "Lothal",
+   "Kalibangan",
+   "Banawali"
+  ],
+  "optsHi": [
+   "धौलाविरा",
+   "लोथल",
+   "कालीबंगा",
+   "बनावाली"
+  ],
+  "correct": 0,
+  "explainEn": "Dholavira had an advanced water management system with massive stone reservoirs to store fresh water.",
+  "sourceHint": "NCERT Class 10 History / CBSE Curriculum on Harappan Civilization",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:40:45Z"
  }
 ]

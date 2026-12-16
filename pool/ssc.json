@@ -28866,5 +28866,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-13T21:42:12Z"
+ },
+ {
+  "id": "q_d088b462b98e090c",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which pass connects Srinagar and Leh?",
+  "qHi": "कौन सा दर्रा श्रीनगर और लेह को आपस में जोड़ता है?",
+  "optsEn": [
+   "Rohtang Pass",
+   "Zoji La",
+   "Nathu La",
+   "Shipki La"
+  ],
+  "optsHi": [
+   "रोहतांग दर्रा",
+   "जोजी ला",
+   "नाथू ला",
+   "शिपकी ला"
+  ],
+  "correct": 1,
+  "explainEn": "Zoji La is a high mountain pass in Ladakh, connecting the Kashmir Valley to its west with its northeast sections of Dras and Suru valleys.",
+  "sourceHint": "NCERT Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:36:46Z"
+ },
+ {
+  "id": "q_05469285eaa11feb",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which layer of the atmosphere contains the ozone layer responsible for absorbing harmful ultraviolet rays?",
+  "qHi": "वायुमंडल की किस परत में ओजोन परत पाई जाती है जो हानिकारक पराबैंगनी किरणों को अवशोषित करती है?",
+  "optsEn": [
+   "Troposphere",
+   "Stratosphere",
+   "Mesosphere",
+   "Thermosphere"
+  ],
+  "optsHi": [
+   "क्षوبमंडल",
+   "समताप मंडल",
+   "मध्यमंडल",
+   "तापमंडल"
+  ],
+  "correct": 1,
+  "explainEn": "The stratosphere contains the bulk of atmospheric ozone, which absorbs harmful UV radiation from the sun.",
+  "sourceHint": "NCERT Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:36:46Z"
+ },
+ {
+  "id": "q_0adc46109f1c1cea",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary function of the 'Coriolis force' on moving objects on Earth?",
+  "qHi": "पृथ्वी पर गतिमान वस्तुओं पर 'कोरिओलिस बल' का प्राथमिक कार्य क्या है?",
+  "optsEn": [
+   "Changes their speed",
+   "Deflects their direction",
+   "Increases their mass",
+   "Stops their motion completely"
+  ],
+  "optsHi": [
+   "उनकी गति बदलता है",
+   "उनकी दिशा को विक्षेपित करता है",
+   "उनका द्रव्यमान बढ़ाता है",
+   "उनकी गति को पूरी तरह रोकता है"
+  ],
+  "correct": 1,
+  "explainEn": "The Coriolis force deflects winds and ocean currents to the right in the Northern Hemisphere and to the left in the Southern Hemisphere, without affecting their speed.",
+  "sourceHint": "NCERT Class 11 Geography - Fundamentals of Physical Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:39:04Z"
+ },
+ {
+  "id": "q_442ef053c3c29f5c",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In economics, what does 'Phillips Curve' represent the inverse relationship between?",
+  "qHi": "अर्थशास्त्र में, 'फिलिप्स वक्र' किसके बीच के व्युत्क्रम संबंध का प्रतिनिधित्व करता है?",
+  "optsEn": [
+   "Inflation and unemployment",
+   "Interest rate and investment",
+   "Tax rate and government revenue",
+   "Exports and imports"
+  ],
+  "optsHi": [
+   "मुद्रास्फीति और बेरोजगारी",
+   "ब्याज दर और निवेश",
+   "कर दर और सरकारी राजस्व",
+   "निर्यात और आयात"
+  ],
+  "correct": 0,
+  "explainEn": "The Phillips Curve illustrates an inverse relationship between rates of inflation and rates of unemployment in an economy.",
+  "sourceHint": "NCERT Class 12 Economics - Introductory Macroeconomics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:39:04Z"
+ },
+ {
+  "id": "q_cf1498758ee35193",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which plant hormone is primarily responsible for cell division and delay of leaf senescence (aging)?",
+  "qHi": "कौन सा पादप हार्मोन मुख्य रूप से कोशिका विभाजन और पत्तियों की बुढ़ापा प्रक्रिया (जीर्णता) में देरी के लिए जिम्मेदार है?",
+  "optsEn": [
+   "Auxin",
+   "Gibberellin",
+   "Cytokinin",
+   "Ethylene"
+  ],
+  "optsHi": [
+   "ऑक्सीन",
+   "जिबरेलिन",
+   "साइटोकाइनिन",
+   "एथिलीन"
+  ],
+  "correct": 2,
+  "explainEn": "Cytokinins are plant growth regulators that promote cell division (cytokinesis) and are known to help delay leaf senescence.",
+  "sourceHint": "NCERT Class 11 Biology - Plant Physiology",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:39:04Z"
  }
 ]

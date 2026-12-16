@@ -51154,5 +51154,313 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-14T14:09:37Z"
+ },
+ {
+  "id": "q_90db1aafc2ef9a15",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the maximum deposit amount per account insured by DICGC in Indian scheduled commercial banks?",
+  "qHi": "भारतीय अनुसूचित वाणिज्यिक बैंकों में DICGC द्वारा बीमाकृत प्रति खाता अधिकतम जमा राशि क्या है?",
+  "optsEn": [
+   "Rupees One Lakh",
+   "Rupees Two Lakhs",
+   "Rupees Five Lakhs",
+   "Rupees Ten Lakhs"
+  ],
+  "optsHi": [
+   "एक लाख रुपये",
+   "दो लाख रुपये",
+   "पाँच लाख रुपये",
+   "दस लाख रुपये"
+  ],
+  "correct": 2,
+  "explainEn": "Deposit Insurance and Credit Guarantee Corporation (DICGC) insures bank deposits up to Rs 5,00,000 per depositor per bank.",
+  "sourceHint": "Deposit Insurance and Credit Guarantee Corporation Act",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:35:16Z"
+ },
+ {
+  "id": "q_4391d27d634cfb27",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "In the context of banking cards, what does the acronym ATM stand for?",
+  "qHi": "बैंकिंग कार्ड के संदर्भ में, संक्षिप्त नाम ATM का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Automated Teller Machine",
+   "Any Time Money",
+   "Automated Transaction Method",
+   "Account Transfer Machine"
+  ],
+  "optsHi": [
+   "ऑटोमेटेड टेलर मशीन",
+   "एनी टाइम मनी",
+   "ऑटोमेटेड ट्रांजेक्शन मेथड",
+   "अकाउंट ट्रांसफर मशीन"
+  ],
+  "correct": 0,
+  "explainEn": "ATM stands for Automated Teller Machine, an electronic telecommunication device that enables customers to perform financial transactions.",
+  "sourceHint": "Banking Terminology Dictionary",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:35:16Z"
+ },
+ {
+  "id": "q_eb087022465cd162",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the full form of 'KYC', a mandatory process for customer identification in financial institutions?",
+  "qHi": "वित्तीय संस्थानों में ग्राहक पहचान के लिए अनिवार्य प्रक्रिया 'KYC' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Know Your Customer",
+   "Keep Your Capital",
+   "Key Yield Calculation",
+   "Knowledge Yield Certificate"
+  ],
+  "optsHi": [
+   "नो योर कस्टमर",
+   "कीप योर कैपिटल",
+   "की यील्ड कैलकुलेशन",
+   "नॉलेज यील्ड सर्टिफिकेट"
+  ],
+  "correct": 0,
+  "explainEn": "KYC stands for Know Your Customer, a mandatory compliance process used by banks to verify the identity of their clients.",
+  "sourceHint": "RBI Master Directions on KYC",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:35:16Z"
+ },
+ {
+  "id": "q_40dd3946271e1031",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which type of bank account in India generally does not offer any interest to the account holder?",
+  "qHi": "भारत में किस प्रकार का बैंक खाता आमतौर पर खाता धारक को कोई ब्याज नहीं देता है?",
+  "optsEn": [
+   "Savings Account",
+   "Current Account",
+   "Fixed Deposit Account",
+   "Recurring Deposit Account"
+  ],
+  "optsHi": [
+   "बचत खाता",
+   "चालू खाता",
+   "सावधि जमा खाता",
+   "आवर्ती जमा खाता"
+  ],
+  "correct": 1,
+  "explainEn": "Current accounts are meant for businesses and commercial transactions, and they typically do not provide any interest on the deposits.",
+  "sourceHint": "Indian Banking Association",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:35:16Z"
+ },
+ {
+  "id": "q_773c1c8ecc8b4284",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which article of the Indian Constitution deals with the Annual Financial Statement (Union Budget)?",
+  "qHi": "भारतीय संविधान का कौन सा अनुच्छेद वार्षिक वित्तीय विवरण (केंद्रीय बजट) से संबंधित है?",
+  "optsEn": [
+   "Article 110",
+   "Article 112",
+   "Article 280",
+   "Article 360"
+  ],
+  "optsHi": [
+   "अनुच्छेद 110",
+   "अनुच्छेद 112",
+   "अनुच्छेद 280",
+   "अनुच्छेद 360"
+  ],
+  "correct": 1,
+  "explainEn": "Article 112 of the Constitution of India requires the government to place before both Houses of Parliament an Annual Financial Statement, commonly referred to as the Budget.",
+  "sourceHint": "Constitution of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:37:18Z"
+ },
+ {
+  "id": "q_49dd61f17c562c7d",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is a 'Certificate of Deposit' (CD) in the Indian financial market?",
+  "qHi": "भारतीय वित्तीय बाजार में 'प्रमाण पत्र जमा' (Certificate of Deposit - CD) क्या है?",
+  "optsEn": [
+   "A long-term equity share issued by a company",
+   "A negotiable money market instrument issued in demat form or as a usance promissory note",
+   "A government bond with maturity exceeding ten years",
+   "A type of insurance policy for bank depositors"
+  ],
+  "optsHi": [
+   "किसी कंपनी द्वारा जारी किया गया दीर्घकालिक इक्विटी शेयर",
+   "डीमैट रूप में या उपयोगिता promissory नोट के रूप में जारी एक परक्राम्य मुद्रा बाजार साधन",
+   "दस वर्ष से अधिक परिपक्वता वाला सरकारी बॉन्ड",
+   "बैंक जमाकर्ताओं के लिए एक प्रकार की बीमा पॉलिसी"
+  ],
+  "correct": 1,
+  "explainEn": "A Certificate of Deposit is a negotiable money market instrument and is issued in demat form or as a usance promissory note, for funds deposited at a bank for a specified period.",
+  "sourceHint": "RBI guidelines on Money Market Instruments",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:37:18Z"
+ },
+ {
+  "id": "q_183dc404b4b03d01",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Prompt Corrective Action (PCA) framework for commercial banks issued by the Reserve Bank of India, which of the following is designated as a mandatory threshold parameter?",
+  "qHi": "भारतीय रिजर्व बैंक द्वारा जारी वाणिज्यिक बैंकों के लिए त्वरित सुधार कार्रवाई (PCA) ढांचा के तहत, निम्नलिखित में से किसे एक अनिवार्य सीमा पैरामीटर के रूप में नामित किया गया है?",
+  "optsEn": [
+   "Return on Assets",
+   "Cost to Income Ratio",
+   "Common Equity Tier 1 Ratio",
+   "Credit-Deposit Ratio"
+  ],
+  "optsHi": [
+   "परिसंपत्तियों पर रिटर्न",
+   "लागत से आय अनुपात",
+   "कॉमन इक्विटी टियर 1 अनुपात",
+   "ऋण-जमा अनुपात"
+  ],
+  "correct": 2,
+  "explainEn": "The PCA framework uses Capital (CRAR/CET1), Asset Quality (NPA ratio), and Leverage as threshold parameters, with Common Equity Tier 1 (CET1) being a critical mandatory metric.",
+  "sourceHint": "RBI Master Direction on Prompt Corrective Action",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:39:35Z"
+ },
+ {
+  "id": "q_3490ec3bd40c3d80",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific committee was appointed by the Reserve Bank of India to review the governance of boards of banks in India and submitted its report in 2014?",
+  "qHi": "भारत में बैंकों के बोर्डों की शासन व्यवस्था की समीक्षा के लिए भारतीय रिजर्व बैंक द्वारा किस विशिष्ट समिति को नियुक्त किया गया था जिसने 2014 में अपनी रिपोर्ट प्रस्तुत की थी?",
+  "optsEn": [
+   "P. J. Nayak Committee",
+   "Urjit Patel Committee",
+   "Nandan Nilekani Committee",
+   "Nachiket Mor Committee"
+  ],
+  "optsHi": [
+   "पी. जे. नायक समिति",
+   "उर्जित पटेल समिति",
+   "नंदन नीलेकणि समिति",
+   "नचिकेत मोर समिति"
+  ],
+  "correct": 0,
+  "explainEn": "The P. J. Nayak Committee (Committee to Review Governance of Boards of Banks in India) submitted its report to the RBI in May 2014.",
+  "sourceHint": "RBI Official Publications and Committee Reports",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:39:35Z"
+ },
+ {
+  "id": "q_6c78b353e9ed7778",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which financial institution in India is statutorily mandated to maintain the National Industrial Credit (Long Term Operations) Fund?",
+  "qHi": "भारत में किस वित्तीय संस्थान को राष्ट्रीय औद्योगिक ऋण (दीर्घकालीन संचालन) कोष बनाए रखने के लिए वैधानिक रूप से अनिवार्य किया गया है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "National Bank for Agriculture and Rural Development",
+   "Small Industries Development Bank of India",
+   "Industrial Development Bank of India"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "राष्ट्रीय कृषि और ग्रामीण विकास बैंक",
+   "भारतीय लघु उद्योग विकास बैंक",
+   "भारतीय औद्योगिक विकास बैंक"
+  ],
+  "correct": 0,
+  "explainEn": "Under Section 46C of the Reserve Bank of India Act, 1934, the RBI is required to establish and maintain the National Industrial Credit (Long Term Operations) Fund.",
+  "sourceHint": "Reserve Bank of India Act, 1934",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:39:35Z"
+ },
+ {
+  "id": "q_3572cf2524b66668",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, what does 'Crossing' specifically apply to among negotiable instruments?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत, 'रेखांकन' (Crossing) विशेष रूप से किन परक्राम्य लिखतों पर लागू होता है?",
+  "optsEn": [
+   "Promissory Notes",
+   "Bills of Exchange",
+   "Cheques",
+   "Letters of Credit"
+  ],
+  "optsHi": [
+   "वचन पत्र (Promissory Notes)",
+   "विनिमय पत्र (Bills of Exchange)",
+   "चेक",
+   "साख पत्र (Letters of Credit)"
+  ],
+  "correct": 2,
+  "explainEn": "Crossing is a direction given to the drawee bank not to pay the cheque across the counter, and it applies exclusively to cheques under Sections 123 to 131 of the Negotiable Instruments Act, 1881.",
+  "sourceHint": "Negotiable Instruments Act, 1881 (Chapter XVII)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:39:35Z"
+ },
+ {
+  "id": "q_11a6fe06b40dd545",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of international trade finance, what does the acronym 'UCP 600' strictly refer to?",
+  "qHi": "अंतर्राष्ट्रीय व्यापार वित्त के संदर्भ में, संक्षिप्त नाम 'UCP 600' का कड़ाई से तात्पर्य किससे है?",
+  "optsEn": [
+   "Uniform Customs and Practice for Documentary Credits",
+   "Universal Currency Policy for Central Banks",
+   "Union of Clearing Protocols for Six Hundred Banks",
+   "United Commercial Procedures for Trade"
+  ],
+  "optsHi": [
+   "डॉक्यूमेंट्री क्रेडिट के लिए एकरूप सीमा शुल्क और प्रथाएं",
+   "केंद्रीय बैंकों के लिए सार्वभौमिक मुद्रा नीति",
+   "छह सौ बैंकों के लिए समाशोधन प्रोटोकॉल का संघ",
+   "व्यापार के लिए संयुक्त वाणिज्यिक प्रक्रियाएं"
+  ],
+  "correct": 0,
+  "explainEn": "UCP 600 stands for Uniform Customs and Practice for Documentary Credits, published by the International Chamber of Commerce (ICC), governing Letters of Credit globally.",
+  "sourceHint": "International Chamber of Commerce (ICC) Publications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T08:39:35Z"
  }
 ]
