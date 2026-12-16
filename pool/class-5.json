@@ -39338,5 +39338,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-16T08:40:11Z"
+ },
+ {
+  "id": "q_d1dc7dfd5f365fcb",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What type of agricultural implement is used to turn the soil before sowing seeds?",
+  "qHi": "बीज बोने से पहले मिट्टी को उलटने-पलटने के लिए किस कृषि उपकरण का उपयोग किया जाता है?",
+  "optsEn": [
+   "Sickle",
+   "Plough",
+   "Trowel",
+   "Sieving machine"
+  ],
+  "optsHi": [
+   "हिया (हंसिया)",
+   "हल",
+   "खुरपी",
+   "छानने की मशीन"
+  ],
+  "correct": 1,
+  "explainEn": "A plough is used by farmers to till and turn the soil to prepare it for planting seeds.",
+  "sourceHint": "NCERT Class 5 Environmental Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T21:05:52Z"
+ },
+ {
+  "id": "q_b750c3a8bd8423aa",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which gas is used by green plants to make their food?",
+  "qHi": "हरे पौधे अपना भोजन बनाने के लिए किस गैस का उपयोग करते हैं?",
+  "optsEn": [
+   "Oxygen",
+   "Carbon dioxide",
+   "Nitrogen",
+   "Hydrogen"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "कार्बन डाइऑक्साइड",
+   "नाइट्रोजन",
+   "हाइड्रोजन"
+  ],
+  "correct": 1,
+  "explainEn": "Plants take in carbon dioxide from the air during photosynthesis to produce food.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T21:08:28Z"
+ },
+ {
+  "id": "q_0f927cc12a758b5d",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the instrument used to measure earthquakes called?",
+  "qHi": "भूकंप मापने के यंत्र को क्या कहा जाता है?",
+  "optsEn": [
+   "Thermometer",
+   "Barometer",
+   "Seismograph",
+   "Anemometer"
+  ],
+  "optsHi": [
+   "थर्मामीटर",
+   "बैरोमीटर",
+   "सीस्मोग्राफ",
+   "एनीमोमीटर"
+  ],
+  "correct": 2,
+  "explainEn": "A seismograph is an instrument that detects and measures earthquakes.",
+  "sourceHint": "NCERT Class 5 Environmental Studies, Chapter 15",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T21:08:28Z"
  }
 ]

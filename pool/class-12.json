@@ -47234,5 +47234,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-16T08:38:46Z"
+ },
+ {
+  "id": "q_25226e374675c6e6",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the main economic sector that includes agriculture, forestry, and fishing called?",
+  "qHi": "कृषि, वानिकी और मत्स्य पालन को शामिल करने वाले मुख्य आर्थिक क्षेत्र को क्या कहा जाता है?",
+  "optsEn": [
+   "Primary sector",
+   "Secondary sector",
+   "Tertiary sector",
+   "Quaternary sector"
+  ],
+  "optsHi": [
+   "प्राथमिक क्षेत्र",
+   "द्वितीयक क्षेत्र",
+   "तृतीयक क्षेत्र",
+   "चतुर्हक क्षेत्र"
+  ],
+  "correct": 0,
+  "explainEn": "The primary sector of the economy extracts or harvests products from the earth, including agriculture, forestry, and fishing.",
+  "sourceHint": "NCERT Class 12 Economics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T21:07:19Z"
+ },
+ {
+  "id": "q_58e4657c4675244d",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which battle, fought in 1526, marked the beginning of the Mughal Empire in India?",
+  "qHi": "1526 में लड़ी गई किस लड़ाई ने भारत में मुगल साम्राज्य की शुरुआत को चिह्नित किया?",
+  "optsEn": [
+   "First Battle of Panipat",
+   "Battle of Khanwa",
+   "Battle of Chausa",
+   "Battle of Talikota"
+  ],
+  "optsHi": [
+   "पानीपत का प्रथम युद्ध",
+   "खानवा का युद्ध",
+   "चौसा का युद्ध",
+   "तालीकोट का युद्ध"
+  ],
+  "correct": 0,
+  "explainEn": "Babur defeated Ibrahim Lodi in the First Battle of Panipat in 1526, laying the foundation for the Mughal Empire.",
+  "sourceHint": "NCERT Class 12 History (Themes in Indian History Part II), Chapter 9",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T21:08:45Z"
+ },
+ {
+  "id": "q_8e234169e217892d",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following is an example of an ex situ conservation strategy?",
+  "qHi": "निम्नलिखित में से कौन सी बाह्य स्थाने (एक्स सीटू) संरक्षण रणनीति का एक उदाहरण है?",
+  "optsEn": [
+   "National Park",
+   "Biosphere Reserve",
+   "Wildlife Sanctuary",
+   "Botanical Garden"
+  ],
+  "optsHi": [
+   "राष्ट्रीय उद्यान",
+   "बायोस्फीयर रिजर्व",
+   "वन्यजीव अभयारण्य",
+   "वनस्पति उद्यान"
+  ],
+  "correct": 3,
+  "explainEn": "Botanical gardens and zoos are ex situ conservation methods where threatened plants and animals are taken out of their natural habitat and cared for.",
+  "sourceHint": "NCERT Class 12 Biology, Chapter 15",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T21:08:45Z"
+ },
+ {
+  "id": "q_992ddce31202341f",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which network topology requires a central controller or hub for all devices to communicate?",
+  "qHi": "सभी उपकरणों को संचार करने के लिए किस नेटवर्क टोपोलॉजी में केंद्रीय नियंत्रक या हब की आवश्यकता होती है?",
+  "optsEn": [
+   "Bus topology",
+   "Star topology",
+   "Ring topology",
+   "Mesh topology"
+  ],
+  "optsHi": [
+   "बस टोपोलॉजी",
+   "स्टार टोपोलॉजी",
+   "रिंग टोपोलॉजी",
+   "मेश टोपोलॉजी"
+  ],
+  "correct": 1,
+  "explainEn": "In a star topology, each device is connected to a central controller, commonly known as a hub or switch.",
+  "sourceHint": "NCERT Class 12 Computer Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T21:08:45Z"
  }
 ]

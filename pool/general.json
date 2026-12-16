@@ -28614,5 +28614,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-16T08:39:41Z"
+ },
+ {
+  "id": "q_5b042afe9fc1797e",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which vitamin is predominantly obtained by the human body through exposure to sunlight?",
+  "qHi": "मानव शरीर को मुख्य रूप से किस विटामिन की प्राप्ति धूप के संपर्क में आने से होती है?",
+  "optsEn": [
+   "Vitamin A",
+   "Vitamin B",
+   "Vitamin C",
+   "Vitamin D"
+  ],
+  "optsHi": [
+   "विटामिन ए",
+   "विटामिन बी",
+   "विटामिन सी",
+   "विटामिन डी"
+  ],
+  "correct": 3,
+  "explainEn": "Sunlight prompts the human body to synthesize Vitamin D in the skin.",
+  "sourceHint": "NCERT Science Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T21:05:25Z"
  }
 ]

@@ -29006,5 +29006,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-16T08:39:04Z"
+ },
+ {
+  "id": "q_f76943a75c616c62",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which river is known as the Tsangpo in its upper course in Tibet before entering India?",
+  "qHi": "भारत में प्रवेश करने से पहले तिब्बत में अपने ऊपरी मार्ग में किस नदी को त्संगपो के नाम से जाना जाता है?",
+  "optsEn": [
+   "Ganga",
+   "Brahmaputra",
+   "Indus",
+   "Mekong"
+  ],
+  "optsHi": [
+   "गंगा",
+   "ब्रह्मपुत्र",
+   "सिंधु",
+   "मेकांग"
+  ],
+  "correct": 1,
+  "explainEn": "The Brahmaputra originates in Tibet, where it is known as the Yarlung Tsangpo, before flowing into Arunachal Pradesh in India.",
+  "sourceHint": "NCERT Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T21:09:01Z"
+ },
+ {
+  "id": "q_e8870d5d52f5697f",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which historical monument was built by Muhammad Quli Qutb Shah in 1591 to commemorate the eradication of a plague?",
+  "qHi": "प्लेग के उन्मूलन की स्मृति में 1591 में मुहम्मद कुली कुतुब शाह द्वारा किस ऐतिहासिक स्मारक का निर्माण किया गया था?",
+  "optsEn": [
+   "Charminar",
+   "Gol Gumbaz",
+   "Qutub Minar",
+   "Buland Darwaza"
+  ],
+  "optsHi": [
+   "चारमीनार",
+   "गोल गुंबद",
+   "कुतुब मीनार",
+   "बुलंद दरवाजा"
+  ],
+  "correct": 0,
+  "explainEn": "Charminar is a monument and mosque located in Hyderabad, Telangana, built by Muhammad Quli Qutb Shah in 1591.",
+  "sourceHint": "NCERT History / Archaeological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T21:09:01Z"
+ },
+ {
+  "id": "q_364434619b33dea2",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the primary law-making body at the national level in the parliamentary system of India?",
+  "qHi": "भारत की संसदीय प्रणाली में राष्ट्रीय स्तर पर प्राथमिक कानून बनाने वाली संस्था कौन सी है?",
+  "optsEn": [
+   "Supreme Court",
+   "Union Cabinet",
+   "Parliament",
+   "NITI Aayog"
+  ],
+  "optsHi": [
+   "उच्चतम न्यायालय",
+   "केंद्रीय मंत्रिमंडल",
+   "संसद",
+   "नीति आयोग"
+  ],
+  "correct": 2,
+  "explainEn": "The Parliament of India, consisting of the President, Lok Sabha, and Rajya Sabha, is the supreme legislative body of the country.",
+  "sourceHint": "Constitution of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T21:09:01Z"
  }
 ]

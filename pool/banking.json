@@ -51462,5 +51462,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-16T08:39:35Z"
+ },
+ {
+  "id": "q_158f5cf2c0ac6776",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the letter 'P' stand for in the abbreviation 'PAN', which is used for tax purposes in India?",
+  "qHi": "भारत में कर उद्देश्यों के लिए उपयोग किए जाने वाले संक्षिप्त नाम 'PAN' में 'P' अक्षर का क्या अर्थ है?",
+  "optsEn": [
+   "Permanent",
+   "Personal",
+   "Primary",
+   "Public"
+  ],
+  "optsHi": [
+   "Permanent",
+   "Personal",
+   "Primary",
+   "Public"
+  ],
+  "correct": 0,
+  "explainEn": "PAN stands for Permanent Account Number, issued by the Income Tax Department of India.",
+  "sourceHint": "Income Tax Department of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T21:07:55Z"
+ },
+ {
+  "id": "q_ec8e057a9cfa5ea2",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which institution regulates the microfinance sector and commercial banks in India?",
+  "qHi": "भारत में सूक्ष्म वित्त क्षेत्र और वाणिज्यिक बैंकों को कौन सी संस्था विनियमित करती है?",
+  "optsEn": [
+   "Securities and Exchange Board of India",
+   "Reserve Bank of India",
+   "State Bank of India",
+   "Insurance Regulatory and Development Authority"
+  ],
+  "optsHi": [
+   "Securities and Exchange Board of India",
+   "Reserve Bank of India",
+   "State Bank of India",
+   "Insurance Regulatory and Development Authority"
+  ],
+  "correct": 1,
+  "explainEn": "The Reserve Bank of India (RBI) is the central bank and regulatory body for all commercial banks and microfinance institutions in India.",
+  "sourceHint": "Reserve Bank of India Act, 1934",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T21:07:55Z"
  }
 ]

@@ -40038,5 +40038,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-16T08:40:45Z"
+ },
+ {
+  "id": "q_3ad38a54359c6595",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which crop is known as a staple food crop of India's northern and north-western parts?",
+  "qHi": "भारत के उत्तरी और उत्तर-पश्चिमी भागों की मुख्य खाद्य फसल किसे माना जाता है?",
+  "optsEn": [
+   "Rice",
+   "Wheat",
+   "Maize",
+   "Bajra"
+  ],
+  "optsHi": [
+   "चावल",
+   "गेहूं",
+   "मक्का",
+   "बाजरा"
+  ],
+  "correct": 1,
+  "explainEn": "Wheat is the second most important cereal crop in India and the main food crop in the north and north-west.",
+  "sourceHint": "NCERT Class 10 Social Science (Geography), Chapter 4: Agriculture",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T21:07:09Z"
+ },
+ {
+  "id": "q_594839c783568892",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What type of power is shared when power is taken away from central and state governments and given to local government?",
+  "qHi": "जब केंद्र और राज्य सरकारों से सत्ता लेकर स्थानीय सरकार को दी जाती है, तो किस प्रकार की सत्ता की साझेदारी होती है?",
+  "optsEn": [
+   "Horizontal distribution",
+   "Vertical division",
+   "Community government",
+   "Coalition government"
+  ],
+  "optsHi": [
+   "क्षैतिज वितरण",
+   "ऊर्ध्वाधर वितरण",
+   "सामुदायिक सरकार",
+   "गठबंधन सरकार"
+  ],
+  "correct": 1,
+  "explainEn": "Power sharing among governments at different levels (central, state, local) is called vertical division of power.",
+  "sourceHint": "NCERT Class 10 Social Science (Political Science), Chapter 1: Power Sharing",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T21:07:09Z"
+ },
+ {
+  "id": "q_0aef21aaec57ced0",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the direction of the magnetic field inside a long straight solenoid-carrying current?",
+  "qHi": "धारा प्रवाहित करने वाली एक लंबी सीधी सोलनॉइड (परिनालिका) के भीतर चुंबकीय क्षेत्र की दिशा क्या होती है?",
+  "optsEn": [
+   "Perpendicular to the axis of the solenoid",
+   "Circular and concentric around the axis",
+   "Parallel to the axis as uniform field lines",
+   "Radiating outwards from the center"
+  ],
+  "optsHi": [
+   "सोलनॉइड की धुरी के लंबवत",
+   "धुरी के चारों ओर गोलाकार और संकेंद्रित",
+   "समान क्षेत्र रेखाओं के रूप में धुरी के समानांतर",
+   "केंद्र से बाहर की ओर विकीर्ण"
+  ],
+  "correct": 2,
+  "explainEn": "Inside a solenoid, the magnetic field lines are parallel straight lines, indicating a uniform magnetic field.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 13",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T21:08:41Z"
+ },
+ {
+  "id": "q_edffe62dc895a6fb",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which plant hormone is primarily responsible for the cell elongation and bending of a shoot towards light?",
+  "qHi": "कौन सा पादप हार्मोन मुख्य रूप से कोशिका दीर्घीकरण और प्रकाश की ओर तने के झुकने के लिए उत्तरदायी है?",
+  "optsEn": [
+   "Auxin",
+   "Gibberellin",
+   "Cytokinin",
+   "Abscisic acid"
+  ],
+  "optsHi": [
+   "ऑक्सिन",
+   "जिबरेलिन",
+   "साइटोकिनिन",
+   "एब्सिसिक एसिड"
+  ],
+  "correct": 0,
+  "explainEn": "Auxin promotes cell growth and accumulates on the shaded side of the plant, causing it to bend towards light.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 7",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T21:08:41Z"
+ },
+ {
+  "id": "q_04963a38e3c2a802",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which soil type, formed by the deposition of river silt, covers the northern plains of India?",
+  "qHi": "नदियों की गाद के निक्षेपण से बनी कौन सी मिट्टी भारत के उत्तरी मैदानों को आच्छादित करती है?",
+  "optsEn": [
+   "Black soil",
+   "Laterite soil",
+   "Alluvial soil",
+   "Arid soil"
+  ],
+  "optsHi": [
+   "काली मिट्टी",
+   "लैटेराइट मिट्टी",
+   "जलोढ़ मिट्टी",
+   "मरुस्थलीय मिट्टी"
+  ],
+  "correct": 2,
+  "explainEn": "Alluvial soil is deposited by river systems and forms the fertile northern plains of India.",
+  "sourceHint": "NCERT Class 10 Geography, Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-16T21:08:41Z"
  }
 ]
