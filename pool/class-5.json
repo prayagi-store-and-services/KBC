@@ -39422,5 +39422,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-16T21:08:28Z"
+ },
+ {
+  "id": "q_78c5462efd237146",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the primary gas that plants take in from the air for photosynthesis?",
+  "qHi": "प्रकाश संश्लेषण के लिए पौधे हवा से मुख्य रूप से कौन सी गैस लेते हैं?",
+  "optsEn": [
+   "Oxygen",
+   "Carbon dioxide",
+   "Nitrogen",
+   "Hydrogen"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "कार्बन डाइऑक्साइड",
+   "नाइट्रोजन",
+   "हाइड्रोजन"
+  ],
+  "correct": 1,
+  "explainEn": "Plants absorb carbon dioxide from the air to make their food using sunlight.",
+  "sourceHint": "NCERT Science textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T05:53:59Z"
+ },
+ {
+  "id": "q_412c1d648c6d07c5",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of these animals is known as an insect?",
+  "qHi": "इनमें से किस जानवर को कीड़ा (कीट) माना जाता है?",
+  "optsEn": [
+   "Housefly",
+   "Frog",
+   "Snake",
+   "Fish"
+  ],
+  "optsHi": [
+   "घरेलू मक्खी",
+   "मेंढक",
+   "सांप",
+   "मछली"
+  ],
+  "correct": 0,
+  "explainEn": "Housefly belongs to the insect group, having a body divided into three parts and six legs.",
+  "sourceHint": "NCERT Science textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T05:53:59Z"
  }
 ]

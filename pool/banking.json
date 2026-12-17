@@ -51518,5 +51518,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-16T21:07:55Z"
+ },
+ {
+  "id": "q_804018684aefb271",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which institution regulates the microfinance institutions in India?",
+  "qHi": "भारत में सूक्ष्म वित्त संस्थानों को कौन सी संस्था विनियमित करती है?",
+  "optsEn": [
+   "Securities and Exchange Board of India",
+   "Reserve Bank of India",
+   "Insurance Regulatory and Development Authority",
+   "Ministry of Finance"
+  ],
+  "optsHi": [
+   "Securities and Exchange Board of India",
+   "Reserve Bank of India",
+   "Insurance Regulatory and Development Authority",
+   "Ministry of Finance"
+  ],
+  "correct": 1,
+  "explainEn": "The Reserve Bank of India (RBI) is the central banking institution which regulates the banking sector, including microfinance institutions, in India.",
+  "sourceHint": "Reserve Bank of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T05:54:45Z"
+ },
+ {
+  "id": "q_15a6a031699e8ae9",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the full form of 'NEFT' in the context of Indian banking payments?",
+  "qHi": "भारतीय बैंकिंग भुगतान के संदर्भ में 'NEFT' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "National Electronic Funds Transfer",
+   "National Equity Finance Terminal",
+   "Net Economic Fund Transfer",
+   "New Electronic Finance Transaction"
+  ],
+  "optsHi": [
+   "National Electronic Funds Transfer",
+   "National Equity Finance Terminal",
+   "Net Economic Fund Transfer",
+   "New Electronic Finance Transaction"
+  ],
+  "correct": 0,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer, an online system for transferring funds between banks.",
+  "sourceHint": "Reserve Bank of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T05:54:45Z"
+ },
+ {
+  "id": "q_2f8789cb74bbab03",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "In which city is the headquarters of the Securities and Exchange Board of India (SEBI) located?",
+  "qHi": "भारतीय प्रतिभूति and विनिमय बोर्ड (SEBI) का मुख्यालय किस शहर में स्थित है?",
+  "optsEn": [
+   "New Delhi",
+   "Mumbai",
+   "Kolkata",
+   "Bengaluru"
+  ],
+  "optsHi": [
+   "New Delhi",
+   "Mumbai",
+   "Kolkata",
+   "Bengaluru"
+  ],
+  "correct": 1,
+  "explainEn": "SEBI's headquarters are located in Mumbai, Maharashtra.",
+  "sourceHint": "SEBI Official Website",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T05:54:45Z"
+ },
+ {
+  "id": "q_2ecf9bc547d98f24",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does 'CASA' stand for in banking terminology?",
+  "qHi": "बैंकिंग शब्दावली में 'CASA' का क्या अर्थ है?",
+  "optsEn": [
+   "Current Account Savings Account",
+   "Credit Asset and Savings Account",
+   "Central Accounting and Settlement Agency",
+   "Cash Assets and Saving Authority"
+  ],
+  "optsHi": [
+   "Current Account Savings Account",
+   "Credit Asset and Savings Account",
+   "Central Accounting and Settlement Agency",
+   "Cash Assets and Saving Authority"
+  ],
+  "correct": 0,
+  "explainEn": "CASA stands for Current Account Savings Account, which refers to bank accounts that combine current and savings account features.",
+  "sourceHint": "Indian Institute of Banking and Finance",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T05:54:45Z"
+ },
+ {
+  "id": "q_dbc43b3bd3dae7de",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Who is authorized to issue currency notes in India under the Reserve Bank of India Act, 1934?",
+  "qHi": "भारतीय रिजर्व बैंक अधिनियम, 1934 के तहत भारत में मुद्रा नोट जारी करने के लिए कौन अधिकृत है?",
+  "optsEn": [
+   "Ministry of Finance",
+   "State Bank of India",
+   "Reserve Bank of India",
+   "Comptroller and Auditor General of India"
+  ],
+  "optsHi": [
+   "Ministry of Finance",
+   "State Bank of India",
+   "Reserve Bank of India",
+   "Comptroller and Auditor General of India"
+  ],
+  "correct": 2,
+  "explainEn": "Under Section 22 of the Reserve Bank of India Act, 1934, the RBI has the sole right to issue bank notes in India.",
+  "sourceHint": "Reserve Bank of India Act, 1934",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T05:54:45Z"
  }
 ]

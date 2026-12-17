@@ -29090,5 +29090,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-16T21:09:01Z"
+ },
+ {
+  "id": "q_91684b302257bb75",
+  "group": "ssc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which river is known as the longest river originating within India?",
+  "qHi": "भारत के भीतर उत्पन्न होने वाली सबसे लंबी नदी कौन सी मानी जाती है?",
+  "optsEn": [
+   "Yamuna",
+   "Godavari",
+   "Ganga",
+   "Narmada"
+  ],
+  "optsHi": [
+   "यमुना",
+   "गोदावरी",
+   "गंगा",
+   "नर्मदा"
+  ],
+  "correct": 2,
+  "explainEn": "The Ganga is the longest river originating within India.",
+  "sourceHint": "NCERT Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T05:54:40Z"
  }
 ]
