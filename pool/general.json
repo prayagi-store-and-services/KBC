@@ -28642,5 +28642,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-16T21:05:25Z"
+ },
+ {
+  "id": "q_b14167fdfe0a3fd4",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "National Science Day in India is celebrated to commemorate the discovery of which phenomenon?",
+  "qHi": "भारत में राष्ट्रीय विज्ञान दिवस किस घटना की खोज की याद में मनाया जाता है?",
+  "optsEn": [
+   "Raman Effect",
+   "Photosynthesis",
+   "Theory of Relativity",
+   "Law of Gravitation"
+  ],
+  "optsHi": [
+   "रमन प्रभाव",
+   "प्रकाश संश्लेषण",
+   "सापेक्षता का सिद्धांत",
+   "गुरुत्वाकर्षण का नियम"
+  ],
+  "correct": 0,
+  "explainEn": "National Science Day is celebrated on February 28 each year to mark the discovery of the Raman Effect by Sir C. V. Raman.",
+  "sourceHint": "Department of Science and Technology, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T13:10:09Z"
  }
 ]

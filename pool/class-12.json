@@ -47458,5 +47458,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-17T05:54:31Z"
+ },
+ {
+  "id": "q_87a3632fd6c8026c",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which Mughal emperor ordered the construction of the Taj Mahal in Agra?",
+  "qHi": "किस मुगल सम्राट ने आगरा में ताजमहल के निर्माण का आदेश दिया था?",
+  "optsEn": [
+   "Akbar",
+   "Jahangir",
+   "Shah Jahan",
+   "Aurangzeb"
+  ],
+  "optsHi": [
+   "अकबर",
+   "जहांगीर",
+   "शाहजहाँ",
+   "औरंगजेब"
+  ],
+  "correct": 2,
+  "explainEn": "Shah Jahan commissioned the construction of the Taj Mahal as a mausoleum for his wife Mumtaz Mahal.",
+  "sourceHint": "NCERT Class 12 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T13:09:13Z"
+ },
+ {
+  "id": "q_9e06d085d8a33105",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the main chemical component of natural gas?",
+  "qHi": "प्राकृतिक गैस का मुख्य रासायनिक घटक क्या है?",
+  "optsEn": [
+   "Methane",
+   "Propane",
+   "Butane",
+   "Ethane"
+  ],
+  "optsHi": [
+   "मीथेन",
+   "प्रोपेन",
+   "ब्यूटेन",
+   "इथेन"
+  ],
+  "correct": 0,
+  "explainEn": "Natural gas is primarily composed of methane, typically making up 70 to 90 percent of the volume.",
+  "sourceHint": "NCERT Class 12 Chemistry",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T13:09:13Z"
  }
 ]

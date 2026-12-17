@@ -51658,5 +51658,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-17T05:54:45Z"
+ },
+ {
+  "id": "q_d6f53fafb1319fa7",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "In the context of Indian currency, what denomination is the highest value currency note currently printed and in circulation by the RBI?",
+  "qHi": "भारतीय मुद्रा के संदर्भ में, वर्तमान में आरबीआई द्वारा मुद्रित और प्रचलन में सबसे अधिक मूल्य का मुद्रा नोट कौन सा है?",
+  "optsEn": [
+   "Rs. 500",
+   "Rs. 1000",
+   "Rs. 2000",
+   "Rs. 100"
+  ],
+  "optsHi": [
+   "रु. 500",
+   "रु. 1000",
+   "रु. 2000",
+   "रु. 100"
+  ],
+  "correct": 0,
+  "explainEn": "Following the withdrawal of Rs. 2000 banknotes from circulation, the Rs. 500 banknote is currently the highest denomination note in active circulation.",
+  "sourceHint": "RBI Press Release on Mahatma Gandhi (New) Series banknotes",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T13:09:59Z"
+ },
+ {
+  "id": "q_1917e8a4a47767af",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the primary objective of NABARD in India?",
+  "qHi": "भारत में नाबार्ड (NABARD) का प्राथमिक उद्देश्य क्या है?",
+  "optsEn": [
+   "Regulating stock markets",
+   "Promoting agriculture and rural development",
+   "Managing foreign exchange reserves",
+   "Providing retail housing loans"
+  ],
+  "optsHi": [
+   "शेयर बाजार को विनियमित करना",
+   "कृषि और ग्रामीण विकास को बढ़ावा देना",
+   "विदेशी मुद्रा भंडार का प्रबंधन करना",
+   "खुदरा आवास ऋण प्रदान करना"
+  ],
+  "correct": 1,
+  "explainEn": "NABARD (National Bank for Agriculture and Rural Development) is an apex regulatory body for overall regulation of regional rural banks and apex cooperative banks in India, focusing on agriculture and rural development.",
+  "sourceHint": "NABARD Act, 1981",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T13:09:59Z"
+ },
+ {
+  "id": "q_2495c9b416f787ff",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following terms is used to describe a bank account held by two or more individuals?",
+  "qHi": "निम्नलिखित में से किस शब्द का उपयोग दो या दो से अधिक व्यक्तियों द्वारा रखे जाने वाले बैंक खाते का वर्णन करने के लिए किया जाता है?",
+  "optsEn": [
+   "Current Account",
+   "Joint Account",
+   "Fixed Account",
+   "Basic Account"
+  ],
+  "optsHi": [
+   "चालू खाता",
+   "संयुक्त खाता",
+   "सावधि खाता",
+   "मूल खाता"
+  ],
+  "correct": 1,
+  "explainEn": "A joint account is a bank account shared by two or more individuals, giving all account holders equal access and rights to the funds.",
+  "sourceHint": "NCERT Business Studies / Basic Banking Concepts",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T13:09:59Z"
+ },
+ {
+  "id": "q_73864894d29c10cf",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the letter 'P' stand for in the abbreviation PAN, issued by the Income Tax Department of India?",
+  "qHi": "भारत के आयकर विभाग द्वारा जारी किए जाने वाले संक्षिप्त नाम PAN में अक्षर 'P' का क्या अर्थ है?",
+  "optsEn": [
+   "Personal",
+   "Permanent",
+   "Primary",
+   "Public"
+  ],
+  "optsHi": [
+   "व्यक्तिगत",
+   "स्थाई",
+   "प्राथमिक",
+   "सार्वजनिक"
+  ],
+  "correct": 1,
+  "explainEn": "PAN stands for Permanent Account Number, a ten-digit alphanumeric identifier issued by the Income Tax Department.",
+  "sourceHint": "Income Tax Department of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T13:09:59Z"
+ },
+ {
+  "id": "q_cf161caefe9b9f4e",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which organization in India issues the 1 Rupee currency note?",
+  "qHi": "भारत में 1 रुपये का करेंसी नोट कौन सा संगठन जारी करता है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "Ministry of Finance",
+   "State Bank of India",
+   "Controller of Currency"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "वित्त मंत्रालय",
+   "भारतीय स्टेट बैंक",
+   "मुद्रा नियंत्रक"
+  ],
+  "correct": 1,
+  "explainEn": "Under the Indian Coinage Act and RBI Act, one-rupee notes and coins are issued by the Ministry of Finance, Government of India, and bear the signature of the Finance Secretary.",
+  "sourceHint": "Reserve Bank of India FAQ",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T13:09:59Z"
  }
 ]

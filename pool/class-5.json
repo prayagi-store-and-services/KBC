@@ -39478,5 +39478,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-17T05:53:59Z"
+ },
+ {
+  "id": "q_434a09cb6bcf3a5a",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "How many stripes are there in the Ashoka Chakra on the Indian national flag?",
+  "qHi": "भारत के राष्ट्रीय ध्वज पर बने अशोक चक्र में कितनी तीलियाँ होती हैं?",
+  "optsEn": [
+   "20",
+   "22",
+   "24",
+   "26"
+  ],
+  "optsHi": [
+   "20",
+   "22",
+   "24",
+   "26"
+  ],
+  "correct": 2,
+  "explainEn": "The Ashoka Chakra in the center of the Indian tricolor flag has 24 spokes representing 24 hours of the day.",
+  "sourceHint": "NCERT Civics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T13:10:25Z"
+ },
+ {
+  "id": "q_db9a6675c1995c52",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which vitamin do we primarily get from direct exposure to sunlight?",
+  "qHi": "धूप के सीधे संपर्क में आने से हमें मुख्य रूप से कौन सा विटामिन मिलता है?",
+  "optsEn": [
+   "Vitamin A",
+   "Vitamin B",
+   "Vitamin C",
+   "Vitamin D"
+  ],
+  "optsHi": [
+   "विटामिन ए",
+   "विटामिन बी",
+   "विटामिन सी",
+   "विटामिन डी"
+  ],
+  "correct": 3,
+  "explainEn": "Vitamin D is produced in the skin when it is exposed to ultraviolet rays from sunlight.",
+  "sourceHint": "NCERT Class 6 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T13:10:25Z"
  }
 ]
