@@ -51798,5 +51798,313 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-17T13:09:59Z"
+ },
+ {
+  "id": "q_d2d916f8d70a6366",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which organization insures bank deposits in India up to a specific limit per depositor?",
+  "qHi": "कौन सा संगठन भारत में बैंक जमाओं को प्रति जमाकर्ता एक निश्चित सीमा तक बीमा प्रदान करता है?",
+  "optsEn": [
+   "SIDBI",
+   "NABARD",
+   "DICGC",
+   "EXIM Bank"
+  ],
+  "optsHi": [
+   "सिडबी",
+   "नाबार्ड",
+   "डिसिजिएफसी (DICGC)",
+   "एक्जिम बैंक"
+  ],
+  "correct": 2,
+  "explainEn": "Deposit Insurance and Credit Guarantee Corporation (DICGC), a wholly owned subsidiary of RBI, insures all bank deposits.",
+  "sourceHint": "DICGC official website",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T22:07:32Z"
+ },
+ {
+  "id": "q_92f9184729ae87f7",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the primary objective of monetary policy formulated by the Reserve Bank of India?",
+  "qHi": "भारतीय रिजर्व बैंक द्वारा तैयार की गई मौद्रिक नीति का प्राथमिक उद्देश्य क्या है?",
+  "optsEn": [
+   "Price stability while keeping in mind growth",
+   "Managing municipal elections",
+   "Collecting direct income taxes",
+   "Regulating stock market trading"
+  ],
+  "optsHi": [
+   "विकास को ध्यान में रखते हुए मूल्य स्थिरता",
+   "नगर निकाय चुनाव का प्रबंधन",
+   "प्रत्यक्ष आयकर एकत्र करना",
+   "शेयर बाजार के कारोबार को विनियमित करना"
+  ],
+  "correct": 0,
+  "explainEn": "The primary objective of the monetary policy is maintaining price stability while keeping in mind the objective of growth.",
+  "sourceHint": "Reserve Bank of India Act, 1934",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T22:07:32Z"
+ },
+ {
+  "id": "q_acbbece74dba4928",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the term 'Basel III' primarily relate to in the context of the Indian banking sector?",
+  "qHi": "भारतीय बैंकिंग क्षेत्र के संदर्भ में 'बेसल III' शब्द मुख्य रूप से किससे संबंधित है?",
+  "optsEn": [
+   "Cyber security protocols",
+   "Capital adequacy norms",
+   "Agricultural credit targets",
+   "Digital payment standards"
+  ],
+  "optsHi": [
+   "साइबर सुरक्षा प्रोटोकॉल",
+   "पूंजी पर्याप्तता मानदंड",
+   "कृषि ऋण लक्ष्य",
+   "डिजिटल भुगतान मानक"
+  ],
+  "correct": 1,
+  "explainEn": "Basel III is an internationally agreed set of measures developed by the Basel Committee on Banking Supervision to strengthen the regulation, supervision, and risk management of the banking sector, primarily focusing on capital adequacy.",
+  "sourceHint": "RBI Master Circular on Basel III Capital Regulations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T22:08:47Z"
+ },
+ {
+  "id": "q_38e1aa393745b40a",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization in India regulates and supervises the microfinance institutions (MFIs) organized as Non-Banking Financial Companies (NBFC-MFIs)?",
+  "qHi": "भारत में गैर-बैंकिंग वित्तीय कंपनियों (NBFC-MFIs) के रूप में संगठित सूक्ष्म वित्त संस्थानों (MFIs) को कौन सा संगठन विनियमित और पर्यवेक्षण करता है?",
+  "optsEn": [
+   "Securities and Exchange Board of India",
+   "National Bank for Agriculture and Rural Development",
+   "Reserve Bank of India",
+   "Small Industries Development Bank of India"
+  ],
+  "optsHi": [
+   "भारतीय प्रतिभूति और विनिमय बोर्ड",
+   "राष्ट्रीय कृषि और ग्रामीण विकास बैंक",
+   "भारतीय रिजर्व बैंक",
+   "भारतीय लघु उद्योग विकास बैंक"
+  ],
+  "correct": 2,
+  "explainEn": "The Reserve Bank of India regulates and supervises all NBFCs, including Non-Banking Financial Company-Micro Finance Institutions (NBFC-MFIs) in India.",
+  "sourceHint": "RBI Guidelines on Regulation of NBFC-MFIs",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T22:08:47Z"
+ },
+ {
+  "id": "q_b380fcee8ce4b239",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which type of inflation is characterized by a general rise in prices resulting from an increase in the cost of wages and raw materials?",
+  "qHi": "किस प्रकार की मुद्रास्फीति की विशेषता मजदूरी और कच्चे माल की लागत में वृद्धि के परिणामस्वरूप कीमतों में सामान्य वृद्धि है?",
+  "optsEn": [
+   "Demand-pull inflation",
+   "Cost-push inflation",
+   "Stagflation",
+   "Hyperinflation"
+  ],
+  "optsHi": [
+   "मांग-जनित मुद्रास्फीति",
+   "लागत-प्रेरित मुद्रास्फीति",
+   "स्टैगफ्लेशन",
+   "अतिमुद्रास्फीति"
+  ],
+  "correct": 1,
+  "explainEn": "Cost-push inflation occurs when overall prices increase (inflation) due to increases in the cost of wages and raw materials.",
+  "sourceHint": "NCERT Introductory Macroeconomics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T22:08:47Z"
+ },
+ {
+  "id": "q_000b92410164a605",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the letter 'C' stand for in the financial acronym 'CASA' deposit?",
+  "qHi": "वित्तीय संक्षिप्त नाम 'CASA' जमा में अक्षर 'C' का क्या अर्थ है?",
+  "optsEn": [
+   "Current",
+   "Capital",
+   "Call",
+   "Credit"
+  ],
+  "optsHi": [
+   "करेंट",
+   "कैपिटल",
+   "कॉल",
+   "क्रेडिट"
+  ],
+  "correct": 0,
+  "explainEn": "CASA stands for Current Account Savings Account. It refers to bank deposits in current and savings accounts, which typically offer lower interest rates to banks.",
+  "sourceHint": "Indian Institute of Banking and Finance (IIBF) Study Material",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T22:08:47Z"
+ },
+ {
+  "id": "q_5c9bdc4d8f278c4d",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, a cheque that does not bear any date on it is treated as which of the following?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत, एक चेक जिस पर कोई तारीख नहीं है, उसे निम्नलिखित में से क्या माना जाता है?",
+  "optsEn": [
+   "A valid cheque",
+   "An inchoate instrument",
+   "An invalid or stale cheque",
+   "A post-dated cheque"
+  ],
+  "optsHi": [
+   "एक वैध चेक",
+   "एक अपूर्ण लिखत",
+   "एक अमान्य या पुराना चेक",
+   "एक उत्तर-दिनांकित चेक"
+  ],
+  "correct": 2,
+  "explainEn": "A cheque bearing no date is considered incomplete and invalid for payment by a bank, making it an invalid or stale cheque under banking practices.",
+  "sourceHint": "Negotiable Instruments Act, 1881 / IIBF Banking Law",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T22:08:47Z"
+ },
+ {
+  "id": "q_ccd2c107b54aa6fe",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the maximum permissible tenor for Commercial Paper (CP) issued by corporate entities in the Indian money market as per RBI guidelines?",
+  "qHi": "RBI के दिशानिर्देशों के अनुसार भारतीय मुद्रा बाजार में कॉर्पोरेट संस्थाओं द्वारा जारी वाणिज्यिक पत्र (CP) के लिए अधिकतम स्वीकार्य अवधि (tenor) क्या है?",
+  "optsEn": [
+   "90 days",
+   "180 days",
+   "364 days",
+   "3 years"
+  ],
+  "optsHi": [
+   "90 दिन",
+   "180 दिन",
+   "364 दिन",
+   "3 वर्ष"
+  ],
+  "correct": 2,
+  "explainEn": "Commercial Paper can be issued for maturities between a minimum of 7 days and a maximum of up to one year (364 days) from the date of issue.",
+  "sourceHint": "RBI Guidelines on Commercial Paper",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T22:10:11Z"
+ },
+ {
+  "id": "q_fa524d8ea703b4bb",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of the Indian banking system, what does the 'Prompt Corrective Action' (PCA) framework primarily seek to monitor?",
+  "qHi": "भारतीय बैंकिंग प्रणाली के संदर्भ में, 'प्रॉम्प्ट करेक्टिव एक्शन' (PCA) ढांचा मुख्य रूप से किसकी निगरानी करना चाहता है?",
+  "optsEn": [
+   "Customer grievance redressal speed",
+   "Capital, asset quality, and profitability",
+   "Foreign exchange reserves compliance",
+   "Agricultural credit disbursement targets"
+  ],
+  "optsHi": [
+   "ग्राहक शिकायत निवारण गति",
+   "पूंजी, संपत्ति की गुणवत्ता और लाभप्रदता",
+   "विदेशी मुद्रा भंडार अनुपालन",
+   "कृषि ऋण वितरण लक्ष्य"
+  ],
+  "correct": 1,
+  "explainEn": "The PCA framework is a supervisory tool used by RBI to monitor banks based on three key parameters: capital, asset quality (NPAs), and profitability.",
+  "sourceHint": "RBI PCA Framework Guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T22:10:11Z"
+ },
+ {
+  "id": "q_28be46149fc34602",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which institution in India acts as the primary regulator for housing finance companies (HFCs) since the amendment of the National Housing Bank Act in 2019?",
+  "qHi": "2019 में राष्ट्रीय आवास बैंक अधिनियम के संशोधन के बाद से भारत में आवास वित्त कंपनियों (HFCs) के लिए प्राथमिक नियामक के रूप में कौन सी संस्था कार्य करती है?",
+  "optsEn": [
+   "National Housing Bank",
+   "Reserve Bank of India",
+   "Securities and Exchange Board of India",
+   "Insurance Regulatory and Development Authority"
+  ],
+  "optsHi": [
+   "राष्ट्रीय आवास बैंक",
+   "भारतीय रिजर्व बैंक",
+   "भारतीय प्रतिभूति और विनिमय बोर्ड",
+   "बीमा विनियामक और विकास प्राधिकरण"
+  ],
+  "correct": 1,
+  "explainEn": "Regulation and supervision of Housing Finance Companies (HFCs) was transferred from the National Housing Bank (NHB) to the Reserve Bank of India in 2019.",
+  "sourceHint": "RBI / NHB Act Amendment",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T22:10:11Z"
+ },
+ {
+  "id": "q_5dec43f431628d9f",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the minimum maturity period for External Commercial Borrowings (ECBs) under the automatic route for general corporate purposes in India?",
+  "qHi": "भारत में सामान्य कॉर्पोरेट उद्देश्यों के लिए स्वचालित मार्ग के तहत बाहरी वाणिज्यिक उधार (ECB) के लिए न्यूनतम परिपक्वता अवधि क्या है?",
+  "optsEn": [
+   "1 year",
+   "3 years",
+   "5 years",
+   "7 years"
+  ],
+  "optsHi": [
+   "1 वर्ष",
+   "3 वर्ष",
+   "5 वर्ष",
+   "7 वर्ष"
+  ],
+  "correct": 1,
+  "explainEn": "The minimum average maturity period for ECBs under the automatic route for general corporate purposes is prescribed as 3 years by the RBI.",
+  "sourceHint": "RBI FEMA Guidelines on ECB",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T22:10:11Z"
  }
 ]

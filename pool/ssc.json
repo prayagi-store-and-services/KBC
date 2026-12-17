@@ -29118,5 +29118,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-17T05:54:40Z"
+ },
+ {
+  "id": "q_08aacd5fb400abfc",
+  "group": "ssc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which imaginary line at 0 degrees longitude passes through Greenwich, London?",
+  "qHi": "0 degrees देशांतर पर कौन सी काल्पनिक रेखा लंदन के ग्रीनविच से गुजरती है?",
+  "optsEn": [
+   "Equator",
+   "Prime Meridian",
+   "Tropic of Cancer",
+   "International Date Line"
+  ],
+  "optsHi": [
+   "भूमध्य रेखा",
+   "प्रधान मध्याह्न रेखा",
+   "कर्क रेखा",
+   "अंतर्राष्ट्रीय तिथि रेखा"
+  ],
+  "correct": 1,
+  "explainEn": "The Prime Meridian is the arbitrary 0° longitude line passing through Greenwich, England.",
+  "sourceHint": "NCERT Geography Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T22:07:27Z"
+ },
+ {
+  "id": "q_e2ca05b93e65251b",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the name of India's first lunar probe launched by ISRO in 2008?",
+  "qHi": "2008 में इसरो द्वारा लॉन्च किए गए भारत के पहले चंद्र अन्वेषण का क्या नाम है?",
+  "optsEn": [
+   "Chandrayaan-1",
+   "Chandrayaan-2",
+   "Mangalyaan",
+   "Aditya-L1"
+  ],
+  "optsHi": [
+   "चंद्रयान-1",
+   "चंद्रयान-2",
+   "मंगलयान",
+   "आदित्य-एल1"
+  ],
+  "correct": 0,
+  "explainEn": "Chandrayaan-1 was India's first lunar probe, launched successfully by the Indian Space Research Organisation (ISRO) in October 2008.",
+  "sourceHint": "ISRO Official Archives",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T22:08:37Z"
+ },
+ {
+  "id": "q_3645d935b4af630c",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which amendment of the Constitution of India added Fundamental Duties as enshrined in Article 51A?",
+  "qHi": "भारतीय संविधान के किस संशोधन द्वारा अनुच्छेद 51ए में मौलिक कर्तव्यों को जोड़ा गया था?",
+  "optsEn": [
+   "42nd Amendment Act",
+   "44th Amendment Act",
+   "86th Amendment Act",
+   "73rd Amendment Act"
+  ],
+  "optsHi": [
+   "42वां संविधान संशोधन अधिनियम",
+   "44वां संविधान संशोधन अधिनियम",
+   "86वां संविधान संशोधन अधिनियम",
+   "73वां संविधान संशोधन अधिनियम"
+  ],
+  "correct": 0,
+  "explainEn": "The 42nd Constitutional Amendment Act of 1976 added Part IV-A and Article 51A to the Constitution, introducing Fundamental Duties upon the recommendation of the Swaran Singh Committee.",
+  "sourceHint": "Indian Polity by M. Laxmikanth",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T22:10:00Z"
+ },
+ {
+  "id": "q_f18b78b19b3e8ce0",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian monetary policy, which entity is statutorily mandated to determine the policy rate required to achieve the inflation target?",
+  "qHi": "भारतीय मौद्रिक नीति के संदर्भ में, मुद्रास्फीति के लक्ष्य को प्राप्त करने के लिए आवश्यक नीतिगत दर निर्धारित करने का वैधानिक अधिकार किस निकाय को प्राप्त है?",
+  "optsEn": [
+   "Central Board of Direct Taxes",
+   "Monetary Policy Committee",
+   "Securities and Exchange Board of India",
+   "NITI Aayog"
+  ],
+  "optsHi": [
+   "केंद्रीय प्रत्यक्ष कर बोर्ड",
+   "मौद्रिक नीति समिति",
+   "भारतीय प्रतिभूति और विनिमय बोर्ड",
+   "नीति आयोग"
+  ],
+  "correct": 1,
+  "explainEn": "Under Section 45ZB of the Reserve Bank of India Act, 1934, the Central Government is empowered to constitute a six-member Monetary Policy Committee (MPC) to determine the policy interest rate.",
+  "sourceHint": "RBI Act, 1934 / Economic Survey",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T22:10:00Z"
  }
 ]

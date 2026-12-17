@@ -28670,5 +28670,173 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-17T13:10:09Z"
+ },
+ {
+  "id": "q_c8247a55df711244",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which city is home to the historical monument Gateway of India?",
+  "qHi": "ऐतिहासिक स्मारक गेटवे ऑफ़ इंडिया किस शहर में स्थित है?",
+  "optsEn": [
+   "New Delhi",
+   "Kolkata",
+   "Mumbai",
+   "Chennai"
+  ],
+  "optsHi": [
+   "नई दिल्ली",
+   "कोलकाता",
+   "मुंबई",
+   "चेन्नई"
+  ],
+  "correct": 2,
+  "explainEn": "The Gateway of India is located on the waterfront in Mumbai, built during the 20th century.",
+  "sourceHint": "Archaeological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T22:07:43Z"
+ },
+ {
+  "id": "q_c446107b7a1b0836",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Who wrote the famous ancient Indian epic Meghaduta?",
+  "qHi": "प्रसिद्ध प्राचीन भारतीय महाकाव्य मेघदूत किसने लिखा था?",
+  "optsEn": [
+   "Kalidasa",
+   "Tulsidas",
+   "Valmiki",
+   "Vedavyasa"
+  ],
+  "optsHi": [
+   "कालिदास",
+   "तुलसीदास",
+   "वाल्मीकि",
+   "वेद व्यास"
+  ],
+  "correct": 0,
+  "explainEn": "Meghaduta is a lyric poem written by Classical Sanskrit writer Kalidasa.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T22:07:43Z"
+ },
+ {
+  "id": "q_102f53e5ec73cfa7",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which Indian state has the highest total forest cover in terms of absolute area according to the India State of Forest Report?",
+  "qHi": "भारतीय वन स्थिति रिपोर्ट के अनुसार किस भारतीय राज्य में कुल वन आवरण सबसे अधिक है?",
+  "optsEn": [
+   "Madhya Pradesh",
+   "Arunachal Pradesh",
+   "Chhattisgarh",
+   "Odisha"
+  ],
+  "optsHi": [
+   "मध्य प्रदेश",
+   "अरुणाचल प्रदेश",
+   "छत्तीसगढ़",
+   "ओडिशा"
+  ],
+  "correct": 0,
+  "explainEn": "Madhya Pradesh has the largest forest cover in the country in terms of area, followed by Arunachal Pradesh.",
+  "sourceHint": "India State of Forest Report (ISFR)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T22:08:58Z"
+ },
+ {
+  "id": "q_ebb2dbdaa6280185",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "The famous rock-cut Kailash Temple at Ellora caves was built under the patronage of which dynasty?",
+  "qHi": "एलोरा गुफाओं में प्रसिद्ध रॉक-कट कैलाश मंदिर का निर्माण किस राजवंश के संरक्षण में किया गया था?",
+  "optsEn": [
+   "Rashtrakuta dynasty",
+   "Gupta dynasty",
+   "Maurya dynasty",
+   "Chola dynasty"
+  ],
+  "optsHi": [
+   "राष्ट्रकूट वंश",
+   "गुप्त वंश",
+   "मौर्य वंश",
+   "चोल वंश"
+  ],
+  "correct": 0,
+  "explainEn": "The Kailash Temple at Ellora was commissioned by the Rashtrakuta king Krishna I in the eighth century.",
+  "sourceHint": "NCERT History textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T22:08:58Z"
+ },
+ {
+  "id": "q_7e3ea1b033d50110",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which chemical element is the primary component of natural gas?",
+  "qHi": "प्राकृतिक गैस का मुख्य घटक कौन सा रासायनिक तत्व है?",
+  "optsEn": [
+   "Propane",
+   "Methane",
+   "Butane",
+   "Ethane"
+  ],
+  "optsHi": [
+   "प्रोपेन",
+   "मीथेन",
+   "ब्यूटेन",
+   "इथेन"
+  ],
+  "correct": 1,
+  "explainEn": "Methane is the predominant hydrocarbon component of natural gas.",
+  "sourceHint": "NCERT Science textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T22:08:58Z"
+ },
+ {
+  "id": "q_58400a55fddc2e14",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which river basin is associated with the Bhakra Nangal Dam project in India?",
+  "qHi": "भारत में भाखड़ा नांगल बांध परियोजना किस नदी बेसिन से जुड़ी है?",
+  "optsEn": [
+   "Ganga",
+   "Sutlej",
+   "Brahmaputra",
+   "Godavari"
+  ],
+  "optsHi": [
+   "गंगा",
+   "सतलुज",
+   "ब्रह्मपुत्र",
+   "गोदावरी"
+  ],
+  "correct": 1,
+  "explainEn": "The Bhakra Nangal Dam is built on the Sutlej River in Himachal Pradesh.",
+  "sourceHint": "Central Water Commission, India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-17T22:08:58Z"
  }
 ]
