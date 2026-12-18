@@ -47738,5 +47738,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-17T22:09:36Z"
+ },
+ {
+  "id": "q_bcaee2ca9afb07bc",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Who wrote the historical play 'Arthashastra' or rather the treatise on statecraft?",
+  "qHi": "राजनीति शास्त्र पर प्रसिद्ध ग्रंथ 'अर्थशास्त्र' की रचना किसने की थी?",
+  "optsEn": [
+   "Kalidasa",
+   "Kautilya",
+   "Banabhatta",
+   "Panini"
+  ],
+  "optsHi": [
+   "कालिदास",
+   "कौटिल्य",
+   "बाणभट्ट",
+   "पाणिनी"
+  ],
+  "correct": 1,
+  "explainEn": "Arthashastra is an ancient Indian Sanskrit treatise on statecraft, economic policy, and military strategy written by Kautilya, also known as Chanakya.",
+  "sourceHint": "NCERT Class 12 History, Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:25:34Z"
+ },
+ {
+  "id": "q_c435e748f1cfb703",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What type of chemical reaction involves the gain of electrons?",
+  "qHi": "किस रासायनिक अभिक्रिया में इलेक्ट्रॉनों का लाभ होता है?",
+  "optsEn": [
+   "Reduction",
+   "Oxidation",
+   "Neutralization",
+   "Sublimation"
+  ],
+  "optsHi": [
+   "अपचयन (रिडक्शन)",
+   "ऑक्सीकरण",
+   "उदासीनीकरण",
+   "ऊर्ध्वपातन"
+  ],
+  "correct": 0,
+  "explainEn": "Reduction is defined as the gain of electrons or a decrease in oxidation state by a molecule, atom, or ion.",
+  "sourceHint": "NCERT Class 11 Chemistry, Chapter 8",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:25:34Z"
+ },
+ {
+  "id": "q_a3019b5ab72a9b72",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "During the colonial period in India, the permanent settlement system was introduced by which Governor-General?",
+  "qHi": "भारत में औपनिवेशिक काल के दौरान, स्थायी बंदोबस्त प्रणाली किस गवर्नर-जनरल द्वारा शुरू की गई थी?",
+  "optsEn": [
+   "Lord Cornwallis",
+   "Lord Dalhousie",
+   "Warren Hastings",
+   "Lord Wellesley"
+  ],
+  "optsHi": [
+   "लॉर्ड कॉर्नवॉलिस",
+   "लॉर्ड डलहौजी",
+   "वारेन हेस्टिंग्स",
+   "लॉर्ड वेलेजली"
+  ],
+  "correct": 0,
+  "explainEn": "Lord Cornwallis introduced the Permanent Settlement in Bengal in 1793.",
+  "sourceHint": "NCERT Class 12 History, Themes in Indian History Part III",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:27:06Z"
+ },
+ {
+  "id": "q_ec9465ee8010fcbc",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which molecular process involves the synthesis of messenger RNA from a DNA template strand?",
+  "qHi": "किस आणविक प्रक्रिया में डीएनए टेम्पलेट स्ट्रैंड से मैसेंजर आरएनए का संश्लेषण शामिल है?",
+  "optsEn": [
+   "Replication",
+   "Transcription",
+   "Translation",
+   "Mutation"
+  ],
+  "optsHi": [
+   "प्रतिकृति (रेप्लिकेशन)",
+   "प्रतिलेखन (ट्रांसक्रिप्शन)",
+   "अनुवाद (ट्रांसलेशन)",
+   "उत्परिवर्तन (म्यूटेशन)"
+  ],
+  "correct": 1,
+  "explainEn": "Transcription is the process of copying genetic information from one strand of the DNA into RNA.",
+  "sourceHint": "NCERT Class 12 Biology, Molecular Basis of Inheritance",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:27:06Z"
+ },
+ {
+  "id": "q_a77a26995ba56326",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which specialized tissue in vascular plants is primarily responsible for the transport of water and minerals?",
+  "qHi": "संवहनी पौधों में कौन सा विशिष्ट ऊतक मुख्य रूप से जल और खनिजों के परिवहन के लिए जिम्मेदार है?",
+  "optsEn": [
+   "Xylem",
+   "Phloem",
+   "Cortex",
+   "Pith"
+  ],
+  "optsHi": [
+   "जाइलम",
+   "फ्लोएम",
+   "कॉर्टेक्स",
+   "पिथ"
+  ],
+  "correct": 0,
+  "explainEn": "Xylem is the plant vascular tissue that transports water and dissolved minerals from the roots to the rest of the plant.",
+  "sourceHint": "NCERT Class 11 Biology, Anatomy of Flowering Plants",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:27:06Z"
  }
 ]

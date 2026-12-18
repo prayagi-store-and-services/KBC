@@ -28838,5 +28838,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-17T22:08:58Z"
+ },
+ {
+  "id": "q_46326e154a9a3315",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the name of India's first lunar probe, launched by ISRO in October 2008?",
+  "qHi": "अक्टूबर 2008 में इसरो द्वारा लॉन्च किए गए भारत के पहले चंद्र जांच अभियान का क्या नाम है?",
+  "optsEn": [
+   "Chandrayaan-1",
+   "Mangalyaan",
+   "Aryabhata",
+   "Astrosat"
+  ],
+  "optsHi": [
+   "चंद्रयान-1",
+   "मंगलयान",
+   "आर्यभट्ट",
+   "एस्ट्रोसैट"
+  ],
+  "correct": 0,
+  "explainEn": "Chandrayaan-1 was India's first lunar exploration mission under the Indian Space Research Organisation's Chandrayaan program.",
+  "sourceHint": "ISRO official website",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:26:32Z"
+ },
+ {
+  "id": "q_a47e436499c123eb",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Harappan site is known for its unique dockyard?",
+  "qHi": "कौन सा हड़प्पा स्थल अपने अनूठे गोदीबाड़ा (डॉकयार्ड) के लिए जाना जाता है?",
+  "optsEn": [
+   "Harappa",
+   "Mohenjo-daro",
+   "Lothal",
+   "Kalibangan"
+  ],
+  "optsHi": [
+   "हड़प्पा",
+   "मोहनजोदड़ो",
+   "लोथल",
+   "कालीबंगा"
+  ],
+  "correct": 2,
+  "explainEn": "Lothal features a massive tidal dockyard, which archaeologists believe was used for maritime trade.",
+  "sourceHint": "NCERT Class 12 History Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:27:25Z"
+ },
+ {
+  "id": "q_5c3ea4d9a41f021f",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which element is the primary semiconductor material used in the microchip industry?",
+  "qHi": "माइक्रोचिप उद्योग में प्रयुक्त होने वाला प्राथमिक अर्धचालक (सेमीकंडक्टर) पदार्थ कौन सा है?",
+  "optsEn": [
+   "Germanium",
+   "Silicon",
+   "Gallium",
+   "Cadmium"
+  ],
+  "optsHi": [
+   "जर्मेनियम",
+   "सिलिकॉन",
+   "गैलियम",
+   "कैडमियम"
+  ],
+  "correct": 1,
+  "explainEn": "Silicon is the fundamental material used to manufacture computer chips and semiconductors due to its electrical properties.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:27:25Z"
+ },
+ {
+  "id": "q_3e0f1bee076ae126",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Who wrote the famous Sanskrit play 'Abhijnanasakuntalam'?",
+  "qHi": "प्रसिद्ध संस्कृत नाटक 'अभियानशाकुंतलम' (अभिज्ञानशाकुंतलम) किसने लिखा था?",
+  "optsEn": [
+   "Bhasa",
+   "Kalidasa",
+   "Shudraka",
+   "Bhavabhuti"
+  ],
+  "optsHi": [
+   "भास",
+   "कालिदास",
+   "शूद्रक",
+   "भवभूति"
+  ],
+  "correct": 1,
+  "explainEn": "Abhijnanasakuntalam is a celebrated Sanskrit play written by the classical poet Kalidasa.",
+  "sourceHint": "NCERT Class 11 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:27:25Z"
  }
 ]

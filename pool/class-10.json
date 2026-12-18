@@ -40374,5 +40374,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-17T22:09:26Z"
+ },
+ {
+  "id": "q_60a3987ee64a5f02",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Who chairs the meetings of the Lok Sabha in the Parliament of India?",
+  "qHi": "भारत की संसद में लोकसभा की बैठकों की अध्यक्षता कौन करता है?",
+  "optsEn": [
+   "President of India",
+   "Prime Minister",
+   "Speaker of the Lok Sabha",
+   "Vice President of India"
+  ],
+  "optsHi": [
+   "भारत के राष्ट्रपति",
+   "प्रधान मंत्री",
+   "लोकसभा अध्यक्ष",
+   "भारत के उपराष्ट्रपति"
+  ],
+  "correct": 2,
+  "explainEn": "The Speaker is the presiding officer of the Lok Sabha.",
+  "sourceHint": "NCERT Class 9 and 10 Political Science (Democratic Politics)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:25:31Z"
+ },
+ {
+  "id": "q_3dc11e920c3199db",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which country is an example of a 'coming together' federation?",
+  "qHi": "कौन सा देश 'साथ आकर संघ बनाने' (कमिंग टूगेदर फेडरेशन) का उदाहरण है?",
+  "optsEn": [
+   "India",
+   "Belgium",
+   "USA",
+   "Spain"
+  ],
+  "optsHi": [
+   "भारत",
+   "बेल्जियम",
+   "संयुक्त राज्य अमेरिका",
+   "स्पेन"
+  ],
+  "correct": 2,
+  "explainEn": "In a 'coming together' federation, independent states come together to form a bigger unit, as seen in the USA.",
+  "sourceHint": "NCERT Class 10 Social Science Civics Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:26:42Z"
+ },
+ {
+  "id": "q_f230b83fb036c4b8",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What type of unemployment is generally found in the agricultural sector of developing countries like India?",
+  "qHi": "भारत जैसे विकासशील देशों के कृषि क्षेत्र में सामान्यतः किस प्रकार की बेरोजगारी पाई जाती है?",
+  "optsEn": [
+   "Disguised unemployment",
+   "Educated unemployment",
+   "Frictional unemployment",
+   "Cyclical unemployment"
+  ],
+  "optsHi": [
+   "प्रच्छन्न बेरोजगारी",
+   "शिक्षित बेरोजगारी",
+   "घर्षणात्मक बेरोजगारी",
+   "चक्रीय बेरोजगारी"
+  ],
+  "correct": 0,
+  "explainEn": "Disguised unemployment occurs when more people are engaged in an activity than required, often seen in agriculture.",
+  "sourceHint": "NCERT Class 10 Social Science Economics Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:26:42Z"
+ },
+ {
+  "id": "q_566e81f40e647522",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What was the main aim of the Non-Cooperation Movement launched in India?",
+  "qHi": "भारत में शुरू किए गए असहयोग आंदोलन का मुख्य उद्देश्य क्या था?",
+  "optsEn": [
+   "Immediate granting of complete independence",
+   "Protest against the Rowlatt Act and Khalsa demands",
+   "Swaraj in fulfillment of grievances including the Khilafat",
+   "Establishment of a military government"
+  ],
+  "optsHi": [
+   "पूर्ण स्वतंत्रता की तत्काल प्राप्ति",
+   "रॉलेट एक्ट और खालसा मांगों के खिलाफ विरोध",
+   "खिलाफत सहित विभिन्न शिकायतों के निवारण के साथ स्वराज",
+   "एक सैन्य सरकार की स्थापना"
+  ],
+  "correct": 2,
+  "explainEn": "Mahatma Gandhi combined the Khilafat issue with Swaraj to launch the Non-Cooperation Movement.",
+  "sourceHint": "NCERT Class 10 Social Science History Chapter 3",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:26:42Z"
  }
 ]

@@ -52106,5 +52106,341 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-17T22:10:11Z"
+ },
+ {
+  "id": "q_00fff79bb1be8e5c",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "In the context of banking cards, what do the letters 'CVV' stand for?",
+  "qHi": "बैंकिंग कार्ड के संदर्भ में, 'CVV' अक्षरों का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Card Verification Value",
+   "Customer Validation Voucher",
+   "Credit Verification Variable",
+   "Cash Verification Visa"
+  ],
+  "optsHi": [
+   "कार्ड वेरिफिकेशन वैल्यू",
+   "कस्टमर वैलिडेशन वाउचर",
+   "क्रेडिट वेरिफिकेशन वेरिएबल",
+   "कैश वेरिफिकेशन वीजा"
+  ],
+  "correct": 0,
+  "explainEn": "CVV stands for Card Verification Value, a security feature for debit and credit card transactions.",
+  "sourceHint": "RBI Banking Glossary",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:25:18Z"
+ },
+ {
+  "id": "q_5cee5c74ae11fa9e",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which currency is issued by the central bank of the United States?",
+  "qHi": "संयुक्त राज्य अमेरिका के केंद्रीय बैंक द्वारा कौन सी मुद्रा जारी की जाती है?",
+  "optsEn": [
+   "Euro",
+   "Pound Sterling",
+   "US Dollar",
+   "Yen"
+  ],
+  "optsHi": [
+   "यूरो",
+   "पाउंड स्टर्लिंग",
+   "यूएस डॉलर",
+   "येन"
+  ],
+  "correct": 2,
+  "explainEn": "The US Dollar is the official currency of the United States, issued by the Federal Reserve.",
+  "sourceHint": "Federal Reserve System",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:25:18Z"
+ },
+ {
+  "id": "q_3513ebdea778d3d2",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What type of account is generally used by businesses for frequent and large number of daily transactions?",
+  "qHi": "व्यवसायों द्वारा लगातार और बड़ी संख्या में दैनिक लेनदेन के लिए आमतौर पर किस प्रकार के खाते का उपयोग किया جاتا ਹੈ?",
+  "optsEn": [
+   "Savings Account",
+   "Current Account",
+   "Fixed Deposit Account",
+   "Recurring Deposit Account"
+  ],
+  "optsHi": [
+   "बचत खाता",
+   "चालू खाता",
+   "सावधि जमा खाता",
+   "आवर्ती जमा खाता"
+  ],
+  "correct": 1,
+  "explainEn": "Current accounts are designed for businesses and firms to facilitate frequent financial transactions without limits on the number of transactions per day.",
+  "sourceHint": "Indian Institute of Banking and Finance (IIBF)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:25:18Z"
+ },
+ {
+  "id": "q_86c04bf97412c2cc",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the maximum limit of deposit insurance provided by DICGC per depositor per bank?",
+  "qHi": "DICGC द्वारा प्रति जमाकर्ता प्रति बैंक प्रदान किए जाने वाले जमा बीमा की अधिकतम सीमा क्या है?",
+  "optsEn": [
+   "One Lakh Rupees",
+   "Two Lakh Rupees",
+   "Four Lakh Rupees",
+   "Five Lakh Rupees"
+  ],
+  "optsHi": [
+   "एक लाख रुपये",
+   "दो लाख रुपये",
+   "चार लाख रुपये",
+   "पाँच लाख रुपये"
+  ],
+  "correct": 3,
+  "explainEn": "Deposit Insurance and Credit Guarantee Corporation (DICGC) provides insurance up to Rs. 5,00,000 per depositor per bank.",
+  "sourceHint": "DICGC Official Website",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:26:28Z"
+ },
+ {
+  "id": "q_8baec5d988df23d8",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which institution releases the 'Financial Stability Report' in India semi-annually?",
+  "qHi": "भारत में अर्ध-वार्षिक रूप से 'वित्तीय स्थिरता रिपोर्ट' कौन सी संस्था जारी करती है?",
+  "optsEn": [
+   "NITI Aayog",
+   "Reserve Bank of India",
+   "Ministry of Finance",
+   "State Bank of India"
+  ],
+  "optsHi": [
+   "नीति आयोग",
+   "भारतीय रिजर्व बैंक",
+   "वित्त मंत्रालय",
+   "भारतीय स्टेट बैंक"
+  ],
+  "correct": 1,
+  "explainEn": "The Financial Stability Report is published by the Reserve Bank of India, reflecting the assessment of the Sub-Committee of the Financial Stability and Development Council on risks to financial stability.",
+  "sourceHint": "Reserve Bank of India Publications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:26:28Z"
+ },
+ {
+  "id": "q_8b7f001c924ebc6e",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the context of priority sector lending in India, what does 'MSME' stand for?",
+  "qHi": "भारत में प्राथमिकता प्राप्त क्षेत्र को ऋण देने के संदर्भ में, 'MSME' का क्या अर्थ है?",
+  "optsEn": [
+   "Medium Scale Manufacturing Enterprises",
+   "Micro, Small and Medium Enterprises",
+   "Macro and Small Monetary Enterprises",
+   "Micro Sector Monetary Economy"
+  ],
+  "optsHi": [
+   "मध्यम पैमाने के विनिर्माण उद्यम",
+   "सूक्ष्म, लघु और मध्यम उद्यम",
+   "मैक्रो और लघु मौद्रिक उद्यम",
+   "सूक्ष्म क्षेत्र मौद्रिक अर्थव्यवस्था"
+  ],
+  "correct": 1,
+  "explainEn": "MSME stands for Micro, Small and Medium Enterprises, which form a crucial part of the priority sector lending targets for commercial banks.",
+  "sourceHint": "Ministry of Micro, Small and Medium Enterprises",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:26:28Z"
+ },
+ {
+  "id": "q_8c3ca9728b2115d5",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Basel III guidelines implemented in Indian banks, what is the minimum Capital Conservation Buffer (CCB) requirement composed of Common Equity Tier 1 capital?",
+  "qHi": "भारतीय बैंकों में लागू बेसल III दिशानिर्देशों के तहत, कॉमन इक्विटी टियर 1 पूंजी से बने न्यूनतम पूंजी संरक्षण बफर (CCB) की आवश्यकता क्या है?",
+  "optsEn": [
+   "1.0 percent",
+   "2.5 percent",
+   "3.5 percent",
+   "4.5 percent"
+  ],
+  "optsHi": [
+   "1.0 प्रतिशत",
+   "2.5 प्रतिशत",
+   "3.5 प्रतिशत",
+   "4.5 प्रतिशत"
+  ],
+  "correct": 1,
+  "explainEn": "The Basel III capital regulations require banks to maintain a Capital Conservation Buffer of 2.5% in the form of Common Equity Tier 1 capital.",
+  "sourceHint": "RBI Master Circular on Basel III capital regulations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:27:21Z"
+ },
+ {
+  "id": "q_a180a89a93c82781",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the maximum permissible tenor for Commercial Papers (CPs) issued by corporate entities in India as per RBI guidelines?",
+  "qHi": "RBI दिशानिर्देशों के अनुसार भारत में कॉर्पोरेट संस्थाओं द्वारा जारी वाणिज्यिक पत्रों (CPs) के लिए अधिकतम स्वीकार्य अवधि क्या है?",
+  "optsEn": [
+   "90 days",
+   "182 days",
+   "364 days",
+   "3 years"
+  ],
+  "optsHi": [
+   "90 दिन",
+   "182 दिन",
+   "364 दिन",
+   "3 वर्ष"
+  ],
+  "correct": 2,
+  "explainEn": "Commercial Papers can be issued for maturities between a minimum of 7 days and a maximum of up to one year (364 days) from the date of issue.",
+  "sourceHint": "RBI Guidelines on Commercial Paper",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:27:21Z"
+ },
+ {
+  "id": "q_5e8067b48d6976c1",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of government securities in India, what does the acronym 'STRIPS' stand for?",
+  "qHi": "भारत में सरकारी प्रतिभूतियों के संदर्भ में, संक्षिप्त नाम 'STRIPS' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Separate Trading of Registered Interest and Principal Securities",
+   "Short Term Reserve Investment and Payment System",
+   "Securitized Tranche Return Interest Payment System",
+   "Systematic Tracking of Repo Interest and Principal Segments"
+  ],
+  "optsHi": [
+   "Separate Trading of Registered Interest and Principal Securities",
+   "Short Term Reserve Investment and Payment System",
+   "Securitized Tranche Return Interest Payment System",
+   "Systematic Tracking of Repo Interest and Principal Segments"
+  ],
+  "correct": 0,
+  "explainEn": "STRIPS stands for Separate Trading of Registered Interest and Principal of Securities, enabling separate trading of interest and principal components of eligible government securities.",
+  "sourceHint": "Reserve Bank of India FAQ on Government Securities",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:27:21Z"
+ },
+ {
+  "id": "q_9590c02603f72463",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "As per the provisions of the Negotiable Instruments Act, 1881, a cheque is defined under which specific section?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 (Negotiable Instruments Act) के प्रावधानों के अनुसार, चेक को किस विशिष्ट धारा के तहत परिभाषित किया गया है?",
+  "optsEn": [
+   "Section 5",
+   "Section 6",
+   "Section 13",
+   "Section 25"
+  ],
+  "optsHi": [
+   "धारा 5",
+   "धारा 6",
+   "धारा 13",
+   "धारा 25"
+  ],
+  "correct": 1,
+  "explainEn": "Section 6 of the Negotiable Instruments Act, 1881 defines a cheque as a bill of exchange drawn on a specified banker and not expressed to be payable otherwise than on demand.",
+  "sourceHint": "Negotiable Instruments Act 1881",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:27:21Z"
+ },
+ {
+  "id": "q_b930f0f52fb892f9",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which entity regulates the credit rating agencies operating in India?",
+  "qHi": "भारत में काम करने वाली क्रेडिट रेटिंग एजेंसियों को कौन सी संस्था विनियमित करती है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "Securities and Exchange Board of India",
+   "Ministry of Corporate Affairs",
+   "Insurance Regulatory and Development Authority"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "भारतीय प्रतिभूति और विनिमय बोर्ड",
+   "कॉर्पोरेट मामलों के मंत्रालय",
+   "बीमा विनियामक और विकास प्राधिकरण"
+  ],
+  "correct": 1,
+  "explainEn": "Credit rating agencies in India are regulated by SEBI under the SEBI (Credit Rating Agencies) Regulations, 1999.",
+  "sourceHint": "SEBI Act 1992 and SEBI Regulations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:27:21Z"
+ },
+ {
+  "id": "q_5b4f83c7f428d0da",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the minimum net owned fund (NOF) requirement prescribed by the RBI for setting up a Non-Banking Financial Company (NBFC-ICC)?",
+  "qHi": "गैर-बैंकिंग वित्तीय कंपनी (NBFC-ICC) स्थापित करने के लिए RBI द्वारा निर्धारित न्यूनतम शुद्ध स्वायत्त कोष (NOF) आवश्यकता क्या है?",
+  "optsEn": [
+   "2 crore rupees",
+   "5 crore rupees",
+   "10 crore rupees",
+   "100 crore rupees"
+  ],
+  "optsHi": [
+   "2 करोड़ रुपये",
+   "5 करोड़ रुपये",
+   "10 करोड़ रुपये",
+   "100 करोड़ रुपये"
+  ],
+  "correct": 2,
+  "explainEn": "As per RBI regulations, the minimum Net Owned Fund (NOF) required for undertaking Investment and Credit Company (NBFC-ICC) business is 10 crore rupees.",
+  "sourceHint": "RBI Master Directions on NBFCs",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:27:21Z"
  }
 ]

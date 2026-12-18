@@ -39702,5 +39702,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-17T22:09:06Z"
+ },
+ {
+  "id": "q_816319c15fb8e18b",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What gas do plants take in from the atmosphere during photosynthesis?",
+  "qHi": "प्रकाश संश्लेषण के दौरान पौधे वायुमंडल से कौन सी गैस लेते हैं?",
+  "optsEn": [
+   "Oxygen",
+   "Nitrogen",
+   "Carbon dioxide",
+   "Hydrogen"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "नाइट्रोजन",
+   "कार्बन डाइऑक्साइड",
+   "हाइड्रोजन"
+  ],
+  "correct": 2,
+  "explainEn": "Plants absorb carbon dioxide from the air to make their food using sunlight.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:25:24Z"
+ },
+ {
+  "id": "q_f85dd9e7d722afc6",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the name of the national aquatic animal of India?",
+  "qHi": "भारत के राष्ट्रीय जलीय जीव का क्या नाम है?",
+  "optsEn": [
+   "Blue Whale",
+   "Ganges River Dolphin",
+   "Saltwater Crocodile",
+   "Great White Shark"
+  ],
+  "optsHi": [
+   "नीली व्हेल",
+   "गंगा की डॉल्फ़िन",
+   "खारे पानी का मगरमच्छ",
+   "ग्रेट व्हाइट शार्क"
+  ],
+  "correct": 1,
+  "explainEn": "The Ganges River Dolphin is recognized as the national aquatic animal of India.",
+  "sourceHint": "NCERT Class 5 Environmental Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T05:26:35Z"
  }
 ]
