@@ -52806,5 +52806,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-18T12:50:30Z"
+ },
+ {
+  "id": "q_16c17ef851b47dc2",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which term is used to describe a check that has a date earlier than the day of presentation?",
+  "qHi": "उस चेक का वर्णन करने के लिए किस शब्द का उपयोग किया जाता है जिस पर प्रस्तुतीकरण के दिन से पहले की तारीख अंकित होती है?",
+  "optsEn": [
+   "Stale check",
+   "Post-dated check",
+   "Antedated check",
+   "Mutilated check"
+  ],
+  "optsHi": [
+   "बासी चेक",
+   "उत्तर-दिनांकित चेक",
+   "पूर्व-दिनांकित चेक",
+   "क्षतिग्रस्त चेक"
+  ],
+  "correct": 2,
+  "explainEn": "An antedated check bears a date earlier than the actual date on which it is written and presented to the bank.",
+  "sourceHint": "Negotiable Instruments Act, 1881",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:01:32Z"
+ },
+ {
+  "id": "q_8c6a03bda393bffa",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does 'C' stand for in the banking term 'CASA' account?",
+  "qHi": "बैंकिंग शब्द 'CASA' खाते में 'C' का क्या अर्थ है?",
+  "optsEn": [
+   "Current",
+   "Credit",
+   "Capital",
+   "Commercial"
+  ],
+  "optsHi": [
+   "करेंट",
+   "क्रेडिट",
+   "कैपिटल",
+   "कमर्शियल"
+  ],
+  "correct": 0,
+  "explainEn": "CASA stands for Current Account Savings Account, referring to bank accounts that combine current and savings account features.",
+  "sourceHint": "Banking terminology guide, IIBF",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:01:32Z"
+ },
+ {
+  "id": "q_da1babb77f40964f",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization in India calculates and releases the Index of Industrial Production (IIP)?",
+  "qHi": "भारत में औद्योगिक उत्पादन सूचकांक (IIP) की गणना और प्रकाशन कौन सा संगठन करता है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "National Statistical Office",
+   "NITI Aayog",
+   "Securities and Exchange Board of India"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "राष्ट्रीय सांख्यिकी कार्यालय",
+   "नीति आयोग",
+   "भारतीय प्रतिभूति और विनिमय बोर्ड"
+  ],
+  "correct": 1,
+  "explainEn": "The Index of Industrial Production (IIP) is compiled and published monthly by the National Statistical Office (NSO) under the Ministry of Statistics and Programme Implementation.",
+  "sourceHint": "Ministry of Statistics and Programme Implementation (MoSPI)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:03:55Z"
+ },
+ {
+  "id": "q_7f54fc586dd4eebc",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the context of banking technology, what does the letter 'F' stand for in 'NEFT'?",
+  "qHi": "बैंकिंग प्रौद्योगिकी के संदर्भ में, 'NEFT' में अक्षर 'F' का क्या अर्थ है?",
+  "optsEn": [
+   "Funds",
+   "Finance",
+   "Facility",
+   "Foreign"
+  ],
+  "optsHi": [
+   "फंड्स (Funds)",
+   "फाइनेंस",
+   "फैसिलिटी",
+   "फॉरेन"
+  ],
+  "correct": 0,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer, an electronic funds transfer system operated by the Reserve Bank of India.",
+  "sourceHint": "RBI Payment Systems documentation",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:03:55Z"
  }
 ]

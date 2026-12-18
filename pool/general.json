@@ -29062,5 +29062,201 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-18T12:50:35Z"
+ },
+ {
+  "id": "q_c51b65ed5cf9c4dc",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "How many players are there on the field in a standard team during a game of cricket?",
+  "qHi": "क्रिकेट के खेल के दौरान एक मानक टीम में मैदान पर कितने खिलाड़ी होते हैं?",
+  "optsEn": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "optsHi": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "correct": 2,
+  "explainEn": "A standard cricket team consists of 11 players on the field at a time.",
+  "sourceHint": "Laws of Cricket by Marylebone Cricket Club",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T21:59:50Z"
+ },
+ {
+  "id": "q_d8ff3769a799bbeb",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Constitution of India, which article abolishes the practice of untouchability?",
+  "qHi": "भारत के संविधान के तहत, कौन सा अनुच्छेद अस्पृश्यता की प्रथा को समाप्त करता है?",
+  "optsEn": [
+   "Article 14",
+   "Article 17",
+   "Article 21",
+   "Article 32"
+  ],
+  "optsHi": [
+   "अनुच्छेद 14",
+   "अनुच्छेद 17",
+   "अनुच्छेद 21",
+   "अनुच्छेद 32"
+  ],
+  "correct": 1,
+  "explainEn": "Article 17 of the Indian Constitution abolishes 'untouchability' and forbids its practice in any form.",
+  "sourceHint": "Constitution of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:02:17Z"
+ },
+ {
+  "id": "q_4c18b160a6464f79",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which wildlife sanctuary in India is famous as the last natural refuge of the Asiatic lion?",
+  "qHi": "भारत में कौन सा वन्यजीव अभयारण्य एशियाई शेर के अंतिम प्राकृतिक आश्रय के रूप में प्रसिद्ध है?",
+  "optsEn": [
+   "Jim Corbett National Park",
+   "Gir National Park",
+   "Kaziranga National Park",
+   "Sundarbans National Park"
+  ],
+  "optsHi": [
+   "जिम कॉर्बेट राष्ट्रीय उद्यान",
+   "गीर राष्ट्रीय उद्यान",
+   "काजीरंगा राष्ट्रीय उद्यान",
+   "सुंदरबन राष्ट्रीय उद्यान"
+  ],
+  "correct": 1,
+  "explainEn": "Gir National Park and Wildlife Sanctuary in Gujarat is the only place in the wild where the Asiatic lion is found.",
+  "sourceHint": "Ministry of Environment, Forest and Climate Change, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:02:17Z"
+ },
+ {
+  "id": "q_58e25ea7f99a0d2c",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary chemical compound found in the mineral corundum that gives rubies their red color?",
+  "qHi": "खनिज कोरंडम में पाया जाने वाला वह मुख्य रासायनिक यौगिक कौन सा है जो माणिक (रूबी) को उसका लाल रंग देता है?",
+  "optsEn": [
+   "Chromium",
+   "Titanium",
+   "Iron",
+   "Copper"
+  ],
+  "optsHi": [
+   "क्रोमियम",
+   "टाइटेनियम",
+   "लोहा",
+   "तांबा"
+  ],
+  "correct": 0,
+  "explainEn": "Trace amounts of the element chromium substitute for aluminum in the corundum crystal lattice, creating the red color of ruby.",
+  "sourceHint": "Encyclopædia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:05:07Z"
+ },
+ {
+  "id": "q_5bf8190ea5667cf3",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Who wrote the Sanskrit treatise on statecraft titled 'Arthashastra'?",
+  "qHi": "राजनीति पर संस्कृत ग्रंथ 'अर्थशास्त्र' किसने लिखा था?",
+  "optsEn": [
+   "Kalidasa",
+   "Banabhatta",
+   "Kautilya",
+   "Patanjali"
+  ],
+  "optsHi": [
+   "कालिदास",
+   "बाणभट्ट",
+   "कौटिल्य",
+   "पतंजलि"
+  ],
+  "correct": 2,
+  "explainEn": "Arthashastra was written by Kautilya, also known as Chanakya or Vishnugupta, who was a mentor to Emperor Chandragupta Maurya.",
+  "sourceHint": "NCERT History Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:05:07Z"
+ },
+ {
+  "id": "q_89d1da66dba491f3",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Indian mathematician's birth anniversary is celebrated on December 22 as National Mathematics Day?",
+  "qHi": "किस भारतीय गणितज्ञ की जयंती को 22 दिसंबर को राष्ट्रीय गणित दिवस के रूप में मनाया जाता है?",
+  "optsEn": [
+   "Aryabhata",
+   "C. R. Rao",
+   "Srinivasa Ramanujan",
+   "P. C. Mahalanobis"
+  ],
+  "optsHi": [
+   "आर्यभट्ट",
+   "सी. आर. राव",
+   "श्रीनिवास रामानुजन",
+   "पी. सी. महालनोबिस"
+  ],
+  "correct": 2,
+  "explainEn": "National Mathematics Day is celebrated annually on December 22 to honor the birth anniversary of Srinivasa Ramanujan.",
+  "sourceHint": "Department of Science and Technology, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:05:07Z"
+ },
+ {
+  "id": "q_2a7887592f727b2b",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian monetary policy, what does the abbreviation 'REPO' stand for?",
+  "qHi": "भारतीय मौद्रिक नीति के संदर्भ में, संक्षिप्त नाम 'REPO' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Repurchase Option",
+   "Reverse Economic Policy Order",
+   "Rate of Economic Price Output",
+   "Reserve Equity Portfolio Operation"
+  ],
+  "optsHi": [
+   "रीपर्चेस ऑप्शन (Repurchase Option)",
+   "रिवर्स इकोनॉमिक पॉलिसी ऑर्डर",
+   "रेट ऑफ इकोनॉमिक प्राइस आउटपुट",
+   "रिजर्व इक्विटी पोर्टफोलियो ऑपरेशन"
+  ],
+  "correct": 0,
+  "explainEn": "REPO stands for Repurchase Agreement or Repurchase Option, representing the rate at which the central bank lends money to commercial banks.",
+  "sourceHint": "Reserve Bank of India (RBI) Publications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:05:07Z"
  }
 ]

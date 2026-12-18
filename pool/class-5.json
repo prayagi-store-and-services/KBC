@@ -40066,5 +40066,257 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-18T12:50:41Z"
+ },
+ {
+  "id": "q_12d68401f1cbb7cb",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which direction does the needle of a magnetic compass normally point?",
+  "qHi": "चुंबकीय compass की सुई सामान्यतः किस दिशा की ओर इशारा करती है?",
+  "optsEn": [
+   "East and West",
+   "North and South",
+   "Up and Down",
+   "Left and Right"
+  ],
+  "optsHi": [
+   "पूर्व और पश्चिम",
+   "उत्तर और दक्षिण",
+   "ऊपर और नीचे",
+   "बाएं और दाएं"
+  ],
+  "correct": 1,
+  "explainEn": "A magnetic compass needle aligns with the magnetic field of the Earth, pointing towards North and South.",
+  "sourceHint": "NCERT Science textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:00:02Z"
+ },
+ {
+  "id": "q_2c6c2a23f082c244",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following is an example of an amphibian?",
+  "qHi": "निम्नलिखित में से कौन सा एक उभयचर (एम्फिबियन) का उदाहरण है?",
+  "optsEn": [
+   "Frog",
+   "Crow",
+   "Cow",
+   "Shark"
+  ],
+  "optsHi": [
+   "मेंढक",
+   "कौवा",
+   "गाय",
+   "शार्क"
+  ],
+  "correct": 0,
+  "explainEn": "Frogs are amphibians because they can live both in water and on land.",
+  "sourceHint": "NCERT Science curriculum",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:00:02Z"
+ },
+ {
+  "id": "q_3d0c267d31adda27",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the solid form of water called?",
+  "qHi": "पानी के ठोस रूप को क्या कहा जाता है?",
+  "optsEn": [
+   "Steam",
+   "Vapor",
+   "Ice",
+   "Rain"
+  ],
+  "optsHi": [
+   "भाप",
+   "वाष्प",
+   "बर्फ",
+   "बारिश"
+  ],
+  "correct": 2,
+  "explainEn": "Ice is the solid state of water formed at freezing temperatures.",
+  "sourceHint": "NCERT Science textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:00:02Z"
+ },
+ {
+  "id": "q_220e44cbea04b4f4",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What type of map shows natural features like mountains, rivers, and plateaus?",
+  "qHi": "किस प्रकार का नक्शा पहाड़, नदियाँ और पठार जैसी प्राकृतिक विशेषताएँ दिखाता है?",
+  "optsEn": [
+   "Political map",
+   "Physical map",
+   "Road map",
+   "Climate map"
+  ],
+  "optsHi": [
+   "राजनीतिक नक्शा",
+   "भौतिक नक्शा",
+   "सड़क नक्शा",
+   "जलवायु नक्शा"
+  ],
+  "correct": 1,
+  "explainEn": "Physical maps show natural landforms such as mountains, rivers, and plains.",
+  "sourceHint": "NCERT Class 5 Social Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:02:22Z"
+ },
+ {
+  "id": "q_687f1e7ccafd9941",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which vitamin is primarily obtained by the human body from sunlight exposure?",
+  "qHi": "मानव शरीर को धूप के संपर्क में आने से मुख्य रूप से कौन सा विटामिन मिलता है?",
+  "optsEn": [
+   "Vitamin A",
+   "Vitamin B",
+   "Vitamin C",
+   "Vitamin D"
+  ],
+  "optsHi": [
+   "विटामिन ए",
+   "विटामिन बी",
+   "विटामिन सी",
+   "विटामिन डी"
+  ],
+  "correct": 3,
+  "explainEn": "The skin produces Vitamin D when exposed to ultraviolet rays from sunlight.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:02:22Z"
+ },
+ {
+  "id": "q_2945d7095c017e81",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What type of map representation specifically shows physical features such as mountains, plateaus, and rivers?",
+  "qHi": "किस प्रकार का मानचित्र प्रतिनिधित्व विशेष रूप से पहाड़ों, पठारों और नदियों जैसी भौतिक विशेषताओं को दर्शाता है?",
+  "optsEn": [
+   "Political map",
+   "Physical map",
+   "Thematic map",
+   "Road map"
+  ],
+  "optsHi": [
+   "राजनीतिक मानचित्र",
+   "भौतिक मानचित्र",
+   "विषयगत मानचित्र",
+   "सड़क मानचित्र"
+  ],
+  "correct": 1,
+  "explainEn": "Physical maps show natural features of the Earth like mountains, plateaus, plains, rivers, and oceans.",
+  "sourceHint": "NCERT Class 6 Social Science (Foundational Geography)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:05:13Z"
+ },
+ {
+  "id": "q_d5fead23719d9800",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which celestial body is at the center of our solar system?",
+  "qHi": "हमारे सौरमंडल के केंद्र में कौन सा खगोलीय पिंड है?",
+  "optsEn": [
+   "Earth",
+   "Moon",
+   "Sun",
+   "Mars"
+  ],
+  "optsHi": [
+   "पृथ्वी",
+   "चंद्रमा",
+   "सूर्य",
+   "मंगल"
+  ],
+  "correct": 2,
+  "explainEn": "The Sun is the star at the very center of our solar system, around which all planets orbit.",
+  "sourceHint": "NCERT Class 6 Social Science Chapter The Earth in the Solar System",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:05:13Z"
+ },
+ {
+  "id": "q_a8f73ebf46ef366f",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which sense organ helps animals like dogs track scents over long distances due to a high density of receptors?",
+  "qHi": "कौन सा ज्ञानेंद्रिय अंग कुत्तों जैसे जानवरों को रिसेप्टर्स के उच्च घनत्व के कारण लंबी दूरी तक गंध का पता लगाने में मदद करता है?",
+  "optsEn": [
+   "Eyes",
+   "Ears",
+   "Nose",
+   "Skin"
+  ],
+  "optsHi": [
+   "आंखें",
+   "कान",
+   "नाक",
+   "त्वचा"
+  ],
+  "correct": 2,
+  "explainEn": "Dogs have a highly developed sense of smell using their nose, equipped with millions of scent receptors.",
+  "sourceHint": "NCERT Class 5 EVS Chapter Super Senses",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:05:13Z"
+ },
+ {
+  "id": "q_27cac8234bc820aa",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which process describes the changing of water from a liquid state into water vapor due to heat?",
+  "qHi": "कौन सी प्रक्रिया गर्मी के कारण पानी के तरल अवस्था से जल वाष्प में बदलने का वर्णन करती है?",
+  "optsEn": [
+   "Condensation",
+   "Evaporation",
+   "Precipitation",
+   "Melting"
+  ],
+  "optsHi": [
+   "संघनन",
+   "वाष्पीकरण",
+   "वर्षण",
+   "पिघलना"
+  ],
+  "correct": 1,
+  "explainEn": "Evaporation is the process by which water changes from liquid to gas or vapor.",
+  "sourceHint": "NCERT Class 5 EVS Chapter Water O Water",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:05:13Z"
  }
 ]

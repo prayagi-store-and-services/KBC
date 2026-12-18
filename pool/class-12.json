@@ -48046,5 +48046,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-18T12:50:05Z"
+ },
+ {
+  "id": "q_64d6af0b6b1a6a26",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following elements exhibits the highest electronegativity in the periodic table?",
+  "qHi": "आवर्त सारणी में निम्नलिखित में से कौन सा तत्व सबसे अधिक विद्युत् ऋणात्मकता प्रदर्शित करता है?",
+  "optsEn": [
+   "Oxygen",
+   "Fluorine",
+   "Chlorine",
+   "Nitrogen"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "फ्लोरिन",
+   "क्लोरिन",
+   "नाइट्रोजन"
+  ],
+  "correct": 1,
+  "explainEn": "Fluorine is located at the top right of the p-block (excluding noble gases) and has the highest Pauling electronegativity value.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 7",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:03:07Z"
+ },
+ {
+  "id": "q_eac3b050d62e7af0",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In physics, what does the phenomenon of optical interference primarily demonstrate about light?",
+  "qHi": "भौतिकी में, प्रकाश का व्यतिकरण परिघटना मुख्य रूप से प्रकाश के बारे में क्या प्रदर्शित करती है?",
+  "optsEn": [
+   "Particle nature only",
+   "Wave nature",
+   "Mass of photons",
+   "Rectilinear propagation"
+  ],
+  "optsHi": [
+   "केवल कण प्रकृति",
+   "तरंग प्रकृति",
+   "फोटॉनों का द्रव्यमान",
+   "सरल रेखीय संचरण"
+  ],
+  "correct": 1,
+  "explainEn": "Interference is a classic wave phenomenon resulting from the superposition of two or more light waves.",
+  "sourceHint": "NCERT Class 12 Physics, Chapter 10",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:03:07Z"
+ },
+ {
+  "id": "q_911489cbad404a23",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In a p-type semiconductor, what are the majority and minority charge carriers?",
+  "qHi": "एक p-प्रकार के अर्धचालक में, बहुसंख्यक और अल्पसंख्यक आवेश वाहक क्या होते हैं?",
+  "optsEn": [
+   "Electrons and holes respectively",
+   "Holes and electrons respectively",
+   "Protons and electrons respectively",
+   "Electrons and protons respectively"
+  ],
+  "optsHi": [
+   "क्रमशः इलेक्ट्रॉन और कोटर",
+   "क्रमशः कोटर और इलेक्ट्रॉन",
+   "क्रमशः प्रोटॉन और इलेक्ट्रॉन",
+   "क्रमशः इलेक्ट्रॉन और प्रोटॉन"
+  ],
+  "correct": 1,
+  "explainEn": "Doping intrinsic semiconductors with trivalent impurities creates holes as majority carriers and electrons as minority carriers.",
+  "sourceHint": "NCERT Class 12 Physics, Chapter 14: Semiconductor Electronics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:05:35Z"
+ },
+ {
+  "id": "q_c8e16421773ee06e",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which functional group is formed when an acyl chloride reacts with a secondary amine?",
+  "qHi": "जब एक एसाइल क्लोराइड की अभिक्रिया द्वितीयक ऐमीन से कराई जाती है, तो कौन सा क्रियात्मक समूह बनता है?",
+  "optsEn": [
+   "Primary amide",
+   "Secondary amide",
+   "Tertiary amine",
+   "Nitrile"
+  ],
+  "optsHi": [
+   "प्राथमिक एमाइड",
+   "द्वितीयक एमाइड",
+   "तृतीयक ऐमीन",
+   "नाइट्राइल"
+  ],
+  "correct": 1,
+  "explainEn": "Acyl chlorides react with secondary amines to form secondary amides via nucleophilic acyl substitution.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 13: Amines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:05:35Z"
+ },
+ {
+  "id": "q_5150bb8832920286",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What type of ecological pyramid is always upright in all ecosystems?",
+  "qHi": "किस प्रकार का पारिस्थितिक पिरामिड सभी पारिस्थितिकी तंत्रों में सदैव सीधा होता है?",
+  "optsEn": [
+   "Pyramid of number",
+   "Pyramid of biomass",
+   "Pyramid of energy",
+   "Pyramid of dry weight"
+  ],
+  "optsHi": [
+   "संख्या का पिरामिड",
+   "बायोमास का पिरामिड",
+   "ऊर्जा का पिरामिड",
+   "शुष्क भार का पिरामिड"
+  ],
+  "correct": 2,
+  "explainEn": "According to the 10 percent law, energy decreases at each successive trophic level, making the energy pyramid always upright.",
+  "sourceHint": "NCERT Class 12 Biology, Chapter 14: Ecosystem",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T22:05:35Z"
  }
 ]
