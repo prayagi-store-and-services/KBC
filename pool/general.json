@@ -28950,5 +28950,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-18T05:27:25Z"
+ },
+ {
+  "id": "q_99ca10987dfed8d6",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which classical dance form originated in the state of Kerala and is known for its elaborate makeup and costumes?",
+  "qHi": "कौन सा शास्त्रीय नृत्य रूप केरल राज्य में उत्पन्न हुआ और अपनी विस्तृत वेशभूषा और मेकअप के लिए जाना जाता है?",
+  "optsEn": [
+   "Kathakali",
+   "Bharatanatyam",
+   "Odissi",
+   "Kuchipudi"
+  ],
+  "optsHi": [
+   "कथकली",
+   "भरतनाट्यम",
+   "ओडिसी",
+   "कुचिपुड़ी"
+  ],
+  "correct": 0,
+  "explainEn": "Kathakali is a traditional classical dance-drama originating from Kerala.",
+  "sourceHint": "Ministry of Culture, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:48:45Z"
+ },
+ {
+  "id": "q_21782de66605bf25",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which national park in India is famous for being the last refuge of the endangered One-horned Rhinoceros?",
+  "qHi": "भारत का कौन सा राष्ट्रीय उद्यान लुप्तप्राय एक सींग वाले गैंडे के अंतिम आश्रय के रूप में प्रसिद्ध है?",
+  "optsEn": [
+   "Jim Corbett National Park",
+   "Kaziranga National Park",
+   "Gir National Park",
+   "Sundarbans National Park"
+  ],
+  "optsHi": [
+   "जिम कार्बेट राष्ट्रीय उद्यान",
+   "काजीरंगा राष्ट्रीय उद्यान",
+   "गिर राष्ट्रीय उद्यान",
+   "सुंदरबन राष्ट्रीय उद्यान"
+  ],
+  "correct": 1,
+  "explainEn": "Kaziranga National Park in Assam hosts two-thirds of the world's great Indian one-horned rhinoceroses.",
+  "sourceHint": "UNESCO World Heritage Centre",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:48:45Z"
+ },
+ {
+  "id": "q_5bcfcb62e05d235b",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Indian scientist is credited with developing the theory of statistical mechanics known as Bose-Einstein statistics?",
+  "qHi": "किस भारतीय वैज्ञानिक को बोस-आइंस्टीन सांख्यिकी के रूप में जानी जाने वाली सांख्यिकीय यांत्रिकी के सिद्धांत को विकसित करने का श्रेय दिया जाता है?",
+  "optsEn": [
+   "Meghnad Saha",
+   "Homi J. Bhabha",
+   "Satyendra Nath Bose",
+   "C. V. Raman"
+  ],
+  "optsHi": [
+   "मेघनाद साहा",
+   "होमी जे. भाभा",
+   "सत्येन्द्र नाथ बोस",
+   "सी. वी. रमन"
+  ],
+  "correct": 2,
+  "explainEn": "Satyendra Nath Bose formulated the quantum statistics for bosons, which Albert Einstein later generalized.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:50:35Z"
+ },
+ {
+  "id": "q_9dd065bc96664c74",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which UNESCO World Heritage Site in India consists of a group of monuments built by the Rashtrakuta dynasty?",
+  "qHi": "भारत में कौन सा यूनेस्को विश्व धरोहर स्थल राष्ट्रकूट वंश द्वारा निर्मित स्मारकों का एक समूह है?",
+  "optsEn": [
+   "Khajuraho temples",
+   "Ellora caves",
+   "Mahabalipuram monuments",
+   "Hampi ruins"
+  ],
+  "optsHi": [
+   "खजुराहो मंदिर",
+   "एलोरा गुफाएं",
+   "महाबलीपुरम स्मारक",
+   "हम्पी के खंडहर"
+  ],
+  "correct": 1,
+  "explainEn": "The Ellora Caves in Maharashtra include rock-cut temples, notably Kailash temple, patronized by the Rashtrakuta dynasty.",
+  "sourceHint": "Archaeological Survey of India / UNESCO",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:50:35Z"
  }
 ]

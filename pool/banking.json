@@ -52442,5 +52442,369 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-18T05:27:21Z"
+ },
+ {
+  "id": "q_220a0eae220729c2",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the letter 'A' represent in the financial term PAN, issued by the Income Tax Department of India?",
+  "qHi": "भारत के आयकर विभाग द्वारा जारी वित्तीय शब्द PAN में अक्षर 'A' क्या दर्शाता है?",
+  "optsEn": [
+   "Account",
+   "Authority",
+   "Audit",
+   "Asset"
+  ],
+  "optsHi": [
+   "अकाउंट",
+   "अथॉरिटी",
+   "ऑडिट",
+   "एसेट"
+  ],
+  "correct": 0,
+  "explainEn": "PAN stands for Permanent Account Number, which is a ten-digit alphanumeric identifier issued by the Income Tax Department.",
+  "sourceHint": "Income Tax Department of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:47:59Z"
+ },
+ {
+  "id": "q_7d23117e410b94c1",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Under which ministry does the Ministry of Finance fall in the Government of India?",
+  "qHi": "भारत सरकार में वित्त मंत्रालय किस श्रेणी के अंतर्गत आता है?",
+  "optsEn": [
+   "It is a cabinet ministry of the Union Government",
+   "It is an autonomous regulatory body",
+   "It is a public sector undertaking",
+   "It is a department under the Reserve Bank of India"
+  ],
+  "optsHi": [
+   "यह केंद्र सरकार का एक कैबिनेट मंत्रालय है",
+   "यह एक स्वायत्त नियामक निकाय है",
+   "यह एक सार्वजनिक क्षेत्र का उपक्रम है",
+   "यह भारतीय रिजर्व बैंक के तहत एक विभाग है"
+  ],
+  "correct": 0,
+  "explainEn": "The Ministry of Finance is a crucial ministry within the Government of India, operating as a cabinet-level ministry.",
+  "sourceHint": "Cabinet Secretariat, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:47:59Z"
+ },
+ {
+  "id": "q_b212b667d2d651e4",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the primary function of a Commercial Bank in a modern economy?",
+  "qHi": "आधुनिक अर्थव्यवस्था में वाणिज्यिक बैंक का प्राथमिक कार्य क्या है?",
+  "optsEn": [
+   "Issuing currency notes and coins",
+   "Formulating monetary policy",
+   "Accepting deposits and granting loans",
+   "Regulating the stock exchanges"
+  ],
+  "optsHi": [
+   "करेंसी नोट और सिक्के जारी करना",
+   "मौद्रिक नीति तैयार करना",
+   "जमा स्वीकार करना और ऋण देना",
+   "स्टॉक एक्सचेंजों को विनियमित करना"
+  ],
+  "correct": 2,
+  "explainEn": "The core banking activities of commercial banks include accepting deposits from the general public and providing loans and advances.",
+  "sourceHint": "Banking Regulation Act, 1949",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:47:59Z"
+ },
+ {
+  "id": "q_1f1a0de622b72feb",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following is NOT a component of the money supply measured as M1 in India?",
+  "qHi": "निम्नलिखित में से कौन सा भारत में M1 के रूप में मापी जाने वाली मुद्रा आपूर्ति का घटक नहीं है?",
+  "optsEn": [
+   "Currency with the public",
+   "Demand deposits with banks",
+   "Other deposits with RBI",
+   "Time deposits with banks"
+  ],
+  "optsHi": [
+   "जनता के पास करेंसी",
+   "बैंकों के पास मांग जमा",
+   "RBI के पास अन्य जमा",
+   "बैंकों के पास सावधि जमा"
+  ],
+  "correct": 3,
+  "explainEn": "M1 money supply consists of currency with the public, demand deposits with banks, and other deposits with RBI. Time deposits with banks are a component of M3, not M1.",
+  "sourceHint": "Reserve Bank of India Bulletin",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:47:59Z"
+ },
+ {
+  "id": "q_44065e12a9bd7b81",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following terms is used to describe the total value of goods and services produced within the domestic territory of a country in a year?",
+  "qHi": "एक वर्ष में देश के घरेलू क्षेत्र के भीतर उत्पादित वस्तुओं और सेवाओं के कुल मूल्य को वर्णित करने के लिए निम्नलिखित में से किस शब्द का उपयोग किया जाता है?",
+  "optsEn": [
+   "Gross National Product",
+   "Gross Domestic Product",
+   "Net National Product",
+   "Per Capita Income"
+  ],
+  "optsHi": [
+   " सकल राष्ट्रीय उत्पाद",
+   "सकल घरेलू उत्पाद",
+   "शुद्ध राष्ट्रीय उत्पाद",
+   "प्रति व्यक्ति आय"
+  ],
+  "correct": 1,
+  "explainEn": "Gross Domestic Product (GDP) measures the monetary value of final goods and services produced within a country's borders in a specific time period.",
+  "sourceHint": "NCERT Macroeconomics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:48:41Z"
+ },
+ {
+  "id": "q_74dcf5e1dfd6592b",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the full form of 'NEFT' in the context of banking payment systems in India?",
+  "qHi": "भारत में बैंकिंग भुगतान प्रणाली के संदर्भ में 'NEFT' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "National Electronic Fund Transfer",
+   "National Equity Finance Trust",
+   "Net Economic Funds Transfer",
+   "New Electronic Financial Technology"
+  ],
+  "optsHi": [
+   "नेशनल इलेक्ट्रॉनिक फंड ट्रांसफर",
+   "नेशनल इक्विटी फाइनेंस ट्रस्ट",
+   "नेट इकोनॉमिक फंड्स ट्रांसफर",
+   "न्यू इलेक्ट्रॉनिक फाइनेंशियल टेक्नोलॉजी"
+  ],
+  "correct": 0,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer, which is a nationwide centralized payment system owned and operated by the Reserve Bank of India.",
+  "sourceHint": "RBI payment systems documentation",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:48:41Z"
+ },
+ {
+  "id": "q_a36ee7c400c324e0",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization in India regulates the mutual funds and stock exchanges?",
+  "qHi": "भारत में म्यूचुअल फंड और स्टॉक एक्सचेंजों को कौन सा संगठन विनियमित करता है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "Securities and Exchange Board of India",
+   "Insurance Regulatory and Development Authority",
+   "Ministry of Finance"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "भारतीय प्रतिभूति और विनिमय बोर्ड",
+   "बीमा नियामक और विकास प्राधिकरण",
+   "वित्त मंत्रालय"
+  ],
+  "correct": 1,
+  "explainEn": "SEBI was established in 1992 under the SEBI Act to protect the interests of investors in securities and to promote the development of the securities market.",
+  "sourceHint": "SEBI official mandate and Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:48:41Z"
+ },
+ {
+  "id": "q_6ba9261d7d470f54",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does 'CASA' stand for in the context of commercial bank deposits?",
+  "qHi": "वाणिज्यिक बैंक जमा के संदर्भ में 'CASA' का क्या अर्थ है?",
+  "optsEn": [
+   "Current Account Savings Account",
+   "Capital Asset Savings Allocation",
+   "Credit Allocation and Savings Act",
+   "Central Accounting and Settlement Agency"
+  ],
+  "optsHi": [
+   "करंट अकाउंट सेविंग्स अकाउंट",
+   "कैपिटल एसेट सेविंग्स एलोकेशन",
+   "क्रेडिट एलोकेशन एंड सेविंग्स एक्ट",
+   "सेंट्रल अकाउंटिंग एंड सेटलमेंट एजेंसी"
+  ],
+  "correct": 0,
+  "explainEn": "CASA ratio refers to the ratio of deposits in current and savings accounts to the total deposits of a bank, representing low-cost funds.",
+  "sourceHint": "Banking awareness literature and Indian Institute of Banking and Finance (IIBF)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:48:41Z"
+ },
+ {
+  "id": "q_1da02d20d5161c27",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following institutions is the apex organization for financing agricultural and rural development in India?",
+  "qHi": "भारत में कृषि और ग्रामीण विकास के वित्तपोषण के लिए निम्नलिखित में से कौन सा संस्थान शीर्ष संगठन है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "Small Industries Development Bank of India",
+   "National Bank for Agriculture and Rural Development",
+   "State Bank of India"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "भारतीय लघु उद्योग विकास बैंक",
+   "राष्ट्रीय कृषि और ग्रामीण विकास बैंक",
+   "भारतीय स्टेट बैंक"
+  ],
+  "correct": 2,
+  "explainEn": "NABARD was established in 1982 on the recommendation of the B. Sivaraman Committee to promote sustainable agriculture and rural prosperity.",
+  "sourceHint": "NABARD official mandate and NCERT Economics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:48:41Z"
+ },
+ {
+  "id": "q_08ef408760db4769",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian money markets, what is the maximum maturity period of a Certificate of Deposit (CD) issued by a scheduled commercial bank?",
+  "qHi": "भारतीय मुद्रा बाजार के संदर्भ में, एक अनुसूचित वाणिज्यिक बैंक द्वारा जारी किए गए प्रमाण पत्र ऑफ डिपॉजिट (CD) की अधिकतम परिपक्वता अवधि क्या है?",
+  "optsEn": [
+   "91 days",
+   "182 days",
+   "1 year",
+   "3 years"
+  ],
+  "optsHi": [
+   "91 दिन",
+   "182 दिन",
+   "1 वर्ष",
+   "3 वर्ष"
+  ],
+  "correct": 3,
+  "explainEn": "According to RBI guidelines, Certificates of Deposit (CDs) can be issued by scheduled commercial banks with a minimum maturity period of 7 days and a maximum maturity period of up to one year, whereas for All India Financial Institutions, the maximum is 3 years. Since the question asks about a scheduled commercial bank, the correct maximum is 1 year.",
+  "sourceHint": "RBI Master Directions on Money Market Instruments",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:50:30Z"
+ },
+ {
+  "id": "q_24b77e4703f23046",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Basel III norms implemented in Indian banking, what minimum Common Equity Tier 1 (CET1) capital ratio must banks maintain as a percentage of Risk-Weighted Assets, excluding the Capital Conservation Buffer?",
+  "qHi": "भारतीय बैंकिंग में लागू बासेल III मानदंडों के तहत, बैंकों को जोखिम-भारित परिसंपत्तियों के प्रतिशत के रूप में न्यूनतम कॉमन इक्विटी टियर 1 (CET1) पूंजी अनुपात क्या बनाए रखना चाहिए, जिसमें पूंजी संरक्षण बफर शामिल नहीं है?",
+  "optsEn": [
+   "5.5%",
+   "8.0%",
+   "9.0%",
+   "11.5%"
+  ],
+  "optsHi": [
+   "5.5%",
+   "8.0%",
+   "9.0%",
+   "11.5%"
+  ],
+  "correct": 0,
+  "explainEn": "Under RBI's implementation of Basel III guidelines, banks are required to maintain a minimum CET1 capital ratio of 5.5% of Risk-Weighted Assets (RWAs) exclusive of the Capital Conservation Buffer (CCB) of 2.5%.",
+  "sourceHint": "RBI Master Circular - Basel III Capital Regulations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:50:30Z"
+ },
+ {
+  "id": "q_50b8bb1030d57e6f",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which organization in India is statutorily empowered to regulate and supervise the credit rating agencies operating within the country?",
+  "qHi": "भारत में कौन सा संगठन देश के भीतर काम करने वाली क्रेडिट रेटिंग एजेंसियों को विनियमित और पर्यवेक्षण करने के लिए वैधानिक रूप से अधिकृत है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "Securities and Exchange Board of India",
+   "Ministry of Finance",
+   "Competition Commission of India"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "भारतीय प्रतिभूति और विनिमय बोर्ड",
+   "वित्त मंत्रालय",
+   "भारतीय प्रतिस्पर्धा आयोग"
+  ],
+  "correct": 1,
+  "explainEn": "Credit Rating Agencies (CRAs) in India are regulated by the Securities and Exchange Board of India (SEBI) under the SEBI (Credit Rating Agencies) Regulations, 1999.",
+  "sourceHint": "SEBI Act, 1992 and SEBI Regulations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:50:30Z"
+ },
+ {
+  "id": "q_ec6221015f3b7996",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which entity acts as the central counterparty for all Tri-party Repo (Treps) trades conducted in the Indian money market?",
+  "qHi": "भारतीय मुद्रा बाजार में आयोजित सभी ट्रिपार्टी रेपो (Treps) ट्रेडों के लिए केंद्रीय प्रतिपक्ष के रूप में कौन सी संस्था कार्य करती है?",
+  "optsEn": [
+   "Clearing Corporation of India Limited",
+   "National Stock Exchange of India",
+   "Reserve Bank of India",
+   "Stock Holding Corporation of India"
+  ],
+  "optsHi": [
+   "क्लियरिंग कॉरपोरेशन ऑफ इंडिया लिमिटेड",
+   "नेशनल स्टॉक एक्सचेंज ऑफ इंडिया",
+   "भारतीय रिजर्व बैंक",
+   "स्टॉक होल्डिंग कॉरपोरेशन ऑफ इंडिया"
+  ],
+  "correct": 0,
+  "explainEn": "The Clearing Corporation of India Limited (CCIL) acts as the central counterparty and handles the settlement and management of Tri-party Repo (TREPS) transactions in India.",
+  "sourceHint": "CCIL Official Website and RBI Money Market Guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:50:30Z"
  }
 ]

@@ -34550,5 +34550,285 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-18T05:26:39Z"
+ },
+ {
+  "id": "q_b1736c64c70d4f20",
+  "group": "class-8",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the minimum age requirement for a person to vote in elections in India?",
+  "qHi": "भारत में चुनावों में मतदान करने के लिए किसी व्यक्ति की न्यूनतम आयु क्या है?",
+  "optsEn": [
+   "18 years",
+   "21 years",
+   "25 years",
+   "35 years"
+  ],
+  "optsHi": [
+   "18 वर्ष",
+   "21 वर्ष",
+   "25 वर्ष",
+   "35 वर्ष"
+  ],
+  "correct": 0,
+  "explainEn": "According to the Indian Constitution, every citizen who is 18 years of age or older is eligible to vote.",
+  "sourceHint": "NCERT Class 8 Civics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:48:15Z"
+ },
+ {
+  "id": "q_a085da9648a69190",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In which state of India is the Kaziranga National Park situated?",
+  "qHi": "काजीरंगा राष्ट्रीय उद्यान भारत के किस राज्य में स्थित है?",
+  "optsEn": [
+   "Uttarakhand",
+   "Gujarat",
+   "Assam",
+   "Rajasthan"
+  ],
+  "optsHi": [
+   "उत्तराखंड",
+   "गुजरात",
+   "असम",
+   "राजस्थान"
+  ],
+  "correct": 2,
+  "explainEn": "Kaziranga National Park is located in the State of Assam and is famous for the one-horned rhinoceros.",
+  "sourceHint": "NCERT Class 8 Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:49:22Z"
+ },
+ {
+  "id": "q_4aba3414b8bbd26d",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which non-metal is essential for our life and is inhaled by all living beings during respiration?",
+  "qHi": "कौन सा अधातु हमारे जीवन के लिए आवश्यक है और श्वसन के दौरान सभी जीवित प्राणियों द्वारा अंदर लिया जाता है?",
+  "optsEn": [
+   "Carbon dioxide",
+   "Oxygen",
+   "Nitrogen",
+   "Chlorine"
+  ],
+  "optsHi": [
+   "कार्बन डाइऑक्साइड",
+   "ऑक्सीजन",
+   "नाइट्रोजन",
+   "क्लोरिन"
+  ],
+  "correct": 1,
+  "explainEn": "Oxygen is an essential non-metal required by living organisms for respiration.",
+  "sourceHint": "NCERT Class 8 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:49:22Z"
+ },
+ {
+  "id": "q_8738e57bfcc38acc",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In which type of crop cultivation is the water requirement very high, leading to the practice of standing water in the fields throughout the growing period?",
+  "qHi": "किस प्रकार की फसल की खेती में पानी की आवश्यकता बहुत अधिक होती है, जिससे पूरी वृद्धि अवधि के दौरान खेतों में पानी भरा रहता है?",
+  "optsEn": [
+   "Wheat",
+   "Maize",
+   "Paddy",
+   "Millets"
+  ],
+  "optsHi": [
+   "गेहूँ",
+   "मक्का",
+   "धान",
+   "बाजरा"
+  ],
+  "correct": 2,
+  "explainEn": "Paddy (rice) is a kharif crop that requires standing water for proper growth and development.",
+  "sourceHint": "NCERT Class 8 Agriculture Chapter",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:50:46Z"
+ },
+ {
+  "id": "q_43ad5ceaf4d5d5d7",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which micro-organism is primarily responsible for converting milk into curd by multiplying in it?",
+  "qHi": "दूध को दही में बदलने के लिए कौन सा सूक्ष्मजीव मुख्य रूप से जिम्मेदार है जो उसमें गुणन करता है?",
+  "optsEn": [
+   "Rhizobium",
+   "Lactobacillus",
+   "Penicillium",
+   "Amoeba"
+  ],
+  "optsHi": [
+   "राइजोबियम",
+   "लैक्टोबैसिलस",
+   "पेनिसिलियम",
+   "अमीबा"
+  ],
+  "correct": 1,
+  "explainEn": "Lactobacillus bacterium multiplies in milk and converts it into curd.",
+  "sourceHint": "NCERT Class 8 Science Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:50:46Z"
+ },
+ {
+  "id": "q_d2cbbe68b3e700c9",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under which article of the Indian Constitution is the practice of untouchability abolished and its practice in any form forbidden?",
+  "qHi": "भारतीय संविधान के किस अनुच्छेद के तहत अस्पृश्यता का अंत किया गया है और किसी भी रूप में इसका आचरण वर्जित किया गया है?",
+  "optsEn": [
+   "Article 14",
+   "Article 17",
+   "Article 21",
+   "Article 32"
+  ],
+  "optsHi": [
+   "अनुच्छेद 14",
+   "अनुच्छेद 17",
+   "अनुच्छेद 21",
+   "अनुच्छेद 32"
+  ],
+  "correct": 1,
+  "explainEn": "Article 17 of the Indian Constitution abolishes untouchability and makes its practice a punishable offense.",
+  "sourceHint": "NCERT Class 8 Civics Chapter on Judiciary and Fundamental Rights",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:50:46Z"
+ },
+ {
+  "id": "q_88d70706d2ebca84",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which non-metal is stored in water to prevent its spontaneous ignition in air due to its very low ignition temperature?",
+  "qHi": "किस अधातु को हवा में इसके बहुत कम ज्वलन तापमान के कारण स्वतः प्रज्वलन से बचाने के लिए पानी में रखा जाता है?",
+  "optsEn": [
+   "Sulphur",
+   "Phosphorus",
+   "Carbon",
+   "Silicon"
+  ],
+  "optsHi": [
+   "सल्फर",
+   "फास्फोरस",
+   "कार्बन",
+   "सिलिकॉन"
+  ],
+  "correct": 1,
+  "explainEn": "White phosphorus is extremely reactive and catches fire spontaneously in air, so it is stored under water.",
+  "sourceHint": "NCERT Class 8 Science Chapter 4",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:50:46Z"
+ },
+ {
+  "id": "q_1d2579ccfbcfd121",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the term used to describe the species of plants and animals that are found exclusively in a particular area and are not naturally found anywhere else?",
+  "qHi": "पौודों और जंतुओं की उन जातियों का वर्णन करने के लिए किस शब्द का उपयोग किया जाता है जो विशेष रूप से किसी क्षेत्र में पाई जाती हैं और प्राकृतिक रूप से अन्यत्र कहीं नहीं पाई जाती हैं?",
+  "optsEn": [
+   "Migratory species",
+   "Endemic species",
+   "Extinct species",
+   "Exotic species"
+  ],
+  "optsHi": [
+   "प्रवासी प्रजातियाँ",
+   "स्थानिक प्रजातियाँ",
+   "विलुप्त प्रजातियाँ",
+   "विदेशी प्रजातियाँ"
+  ],
+  "correct": 1,
+  "explainEn": "Endemic species are plants and animals that are strictly confined to a specific geographical zone.",
+  "sourceHint": "NCERT Class 8 Science Chapter 7",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:50:46Z"
+ },
+ {
+  "id": "q_122b6c57adb7d98e",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which physical quantity is defined as the force acting per unit surface area of an object?",
+  "qHi": "किस भौतिक राशि को किसी वस्तु के प्रति इकाई क्षेत्रफल पर लगने वाले बल के रूप में परिभाषित किया जाता है?",
+  "optsEn": [
+   "Pressure",
+   "Friction",
+   "Energy",
+   "Momentum"
+  ],
+  "optsHi": [
+   "दाब",
+   "घर्षण",
+   "ऊर्जा",
+   "संवेग"
+  ],
+  "correct": 0,
+  "explainEn": "Pressure is defined as force divided by the area on which it acts.",
+  "sourceHint": "NCERT Class 8 Science Chapter 11",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:50:46Z"
+ },
+ {
+  "id": "q_01aa21242deb913c",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "During the British colonial period in India, which land revenue system introduced in the Madras and Bombay presidencies involved direct settlement with the cultivators?",
+  "qHi": "भारत में ब्रिटिश औपनिवेशिक काल के दौरान, मद्रास और बंबई प्रेसीडेंसी में शुरू की गई किस भू-राजस्व प्रणाली में किसानों के साथ सीधा समझौता शामिल था?",
+  "optsEn": [
+   "Permanent Settlement",
+   "Ryotwari Settlement",
+   "Mahalwari Settlement",
+   "Zamindari Settlement"
+  ],
+  "optsHi": [
+   "स्थाई बंदोबस्त",
+   "रैयतवाड़ी व्यवस्था",
+   "महलवाड़ी व्यवस्था",
+   "ज़मींदारी व्यवस्था"
+  ],
+  "correct": 1,
+  "explainEn": "The Ryotwari system involved direct collection of revenue from the ryots (cultivators).",
+  "sourceHint": "NCERT Class 8 History Chapter 3",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:50:46Z"
  }
 ]

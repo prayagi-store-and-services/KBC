@@ -29426,5 +29426,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-18T05:27:16Z"
+ },
+ {
+  "id": "q_4cbed1df7e1cd0c1",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which wind system is primarily responsible for the rainfall along the Malabar Coast during summer?",
+  "qHi": "ग्रीष्म ऋतु के दौरान मालाबार तट पर वर्षा के लिए मुख्य रूप से कौन सी पवन प्रणाली उत्तरदायी है?",
+  "optsEn": [
+   "North-East Monsoon",
+   "South-West Monsoon",
+   "Western Disturbances",
+   "Retreating Monsoon"
+  ],
+  "optsHi": [
+   "उत्तर-पूर्वी मानसून",
+   "दक्षिण-पश्चिमी मानसून",
+   "पश्चिमी विक्षوب",
+   "लौटता हुआ मानसून"
+  ],
+  "correct": 1,
+  "explainEn": "The South-West Monsoon brings heavy rainfall to the western coast of India, including the Malabar Coast, starting around June.",
+  "sourceHint": "NCERT Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:50:21Z"
+ },
+ {
+  "id": "q_d3b34f8c64fca436",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "The Khajuraho group of monuments was built by the rulers of which dynasty?",
+  "qHi": "खजुराहो के स्मारकों का समूह किस राजवंश के शासकों द्वारा बनवाया गया था?",
+  "optsEn": [
+   "Cholas",
+   "Chandellas",
+   "Pallavas",
+   "Parmaras"
+  ],
+  "optsHi": [
+   "चोल",
+   "चंदेल",
+   "पल्लव",
+   "परमार"
+  ],
+  "correct": 1,
+  "explainEn": "The temples at Khajuraho were built during the rule of the Chandella dynasty between the 10th and 12th centuries.",
+  "sourceHint": "NCERT Art and Culture",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:50:21Z"
  }
 ]

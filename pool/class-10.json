@@ -40486,5 +40486,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-18T05:26:42Z"
+ },
+ {
+  "id": "q_de7b7f131de5baf5",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which gas turns lime water milky when passed through it?",
+  "qHi": "कौन सी गैस चूने के पानी को दूधिया कर देती है जब उससे गुजारा जाता है?",
+  "optsEn": [
+   "Oxygen",
+   "Hydrogen",
+   "Carbon dioxide",
+   "Nitrogen"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "हाइड्रोजन",
+   "कार्बन डाइऑक्साइड",
+   "नाइट्रोजन"
+  ],
+  "correct": 2,
+  "explainEn": "Carbon dioxide reacts with lime water to form an insoluble white precipitate of calcium carbonate, turning it milky.",
+  "sourceHint": "NCERT Class 10 Science Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:48:22Z"
+ },
+ {
+  "id": "q_f7d7513605c38317",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "During the Non-Cooperation Movement, which incident led Mahatma Gandhi to abruptly call off the nationwide agitation in February 1922?",
+  "qHi": "असहयोग आंदोलन के दौरान, किस घटना के कारण महात्मा गांधी को फरवरी 1922 में देशव्यापी आंदोलन को अचानक रोकना पड़ा?",
+  "optsEn": [
+   "Jallianwala Bagh massacre",
+   "Chauri Chaura violence",
+   "Kakori conspiracy",
+   "Rowlatt Act implementation"
+  ],
+  "optsHi": [
+   "जलियांवाला बाग हत्याकांड",
+   "चौरी चौरा हिंसा",
+   "काकोरी षड्यंत्र",
+   "रॉलेट एक्ट का कार्यान्वयन"
+  ],
+  "correct": 1,
+  "explainEn": "The violent clash at Chauri Chaura in Gorakhpur district, where a police station was set on fire, prompted Gandhi to suspend the Non-Cooperation Movement.",
+  "sourceHint": "NCERT Class 10 History Chapter 3",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:51:11Z"
+ },
+ {
+  "id": "q_fba2a0415886588e",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In an electric circuit, what is the primary function of a fuse wire having a low melting point?",
+  "qHi": "एक विद्युत परिपथ में, कम गलनांक वाले फ्यूज तार का प्राथमिक कार्य क्या है?",
+  "optsEn": [
+   "To increase the voltage of the circuit",
+   "To protect circuits and appliances by stopping heavy current",
+   "To store electrical energy for emergency use",
+   "To convert alternating current into direct current"
+  ],
+  "optsHi": [
+   "परिपथ के वोल्टेज को बढ़ाना",
+   "भारी धारा को रोककर सर्किट और उपकरणों की रक्षा करना",
+   "आपातकालीन उपयोग के लिए विद्युत ऊर्जा का भंडारण करना",
+   "प्रत्यावर्ती धारा को दिष्ट धारा में बदलना"
+  ],
+  "correct": 1,
+  "explainEn": "A fuse has a low melting point and melts to break the circuit when a heavy current flows through it, protecting appliances from damage.",
+  "sourceHint": "NCERT Class 10 Science Chapter 13",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:51:11Z"
  }
 ]

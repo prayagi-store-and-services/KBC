@@ -47878,5 +47878,173 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-18T05:27:06Z"
+ },
+ {
+  "id": "q_d28d45e92886d2f2",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which Indian state has the highest literacy rate according to the 2011 Census?",
+  "qHi": "2011 की जनगणना के अनुसार किस भारतीय राज्य में साक्षरता दर सबसे अधिक है?",
+  "optsEn": [
+   "Tamil Nadu",
+   "Kerala",
+   "Maharashtra",
+   "Gujarat"
+  ],
+  "optsHi": [
+   "तमिलनाडु",
+   "केरल",
+   "महाराष्ट्र",
+   "गुजरात"
+  ],
+  "correct": 1,
+  "explainEn": "According to the Census of India 2011, Kerala recorded the highest literacy rate among all states.",
+  "sourceHint": "Census of India 2011 / NCERT Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:48:26Z"
+ },
+ {
+  "id": "q_d16990ebe40471c0",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "In which historical period did the Harappan Civilization flourish?",
+  "qHi": "हप्पा सभ्यता किस ऐतिहासिक काल में फली-फूल?",
+  "optsEn": [
+   "Paleolithic Age",
+   "Bronze Age",
+   "Iron Age",
+   "Neolithic Age"
+  ],
+  "optsHi": [
+   "पुरापाषाण काल",
+   "कांस्य युग",
+   "लोह युग",
+   "नवपाषाण काल"
+  ],
+  "correct": 1,
+  "explainEn": "The Indus Valley Civilization, also known as the Harappan Civilization, belongs to the Bronze Age.",
+  "sourceHint": "NCERT Class 12 History, Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:48:26Z"
+ },
+ {
+  "id": "q_b73b8b8c6bc115b7",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which functional group isomerism pair is possible between an aldehyde and which other organic compound family?",
+  "qHi": "एल्डिहाइड और किस अन्य कार्बनिक यौगिक परिवार के बीच क्रियात्मक समूह समावयवता (functional group isomerism) संभव है?",
+  "optsEn": [
+   "Alcohol",
+   "Ketone",
+   "Ether",
+   "Carboxylic acid"
+  ],
+  "optsHi": [
+   "अल्कोहल",
+   "कीटोन",
+   "ईथर",
+   "कार्बोक्जिलिक एसिड"
+  ],
+  "correct": 1,
+  "explainEn": "Aldehydes and ketones share the same general formula CnH2nO, making them functional group isomers of each other.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 12",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:50:05Z"
+ },
+ {
+  "id": "q_02d9f6ba5a1fb2a9",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which process of soil nutrient loss involves the downward movement of water-soluble nutrients through the soil horizon?",
+  "qHi": "मृदा पोषक तत्वों की हानि की किस प्रक्रिया में पानी में घुलनशील पोषक तत्व मृदा संस्तर (soil horizon) के माध्यम से नीचे की ओर गति करते हैं?",
+  "optsEn": [
+   "Weathering",
+   "Leaching",
+   "Nitrification",
+   "Denitrification"
+  ],
+  "optsHi": [
+   "अपक्षय (Weathering)",
+   "निक्षालन (Leaching)",
+   "नाइट्रीकरण",
+   "डिनिट्रीकरण"
+  ],
+  "correct": 1,
+  "explainEn": "Leaching is the loss of water-soluble plant nutrients from the soil due to rain and irrigation water draining through the soil.",
+  "sourceHint": "NCERT Class 12 Geography, Fundamentals of Human Geography / Human Ecology",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:50:05Z"
+ },
+ {
+  "id": "q_04cbe32db1929343",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In a DBMS, which key uniquely identifies each record in a relational database table?",
+  "qHi": "DBMS में, कौन सी कुंजी रिलेशनल डेटाबेस तालिका में प्रत्येक रिकॉर्ड की विशिष्ट पहचान करती है?",
+  "optsEn": [
+   "Foreign key",
+   "Primary key",
+   "Candidate key",
+   "Secondary key"
+  ],
+  "optsHi": [
+   "फॉरेन की",
+   "प्राइमरी की",
+   "कैंडिडेट की",
+   "सेकेंडरी की"
+  ],
+  "correct": 1,
+  "explainEn": "A primary key is a specific relational database table column (or combination of columns) designated to uniquely identify each table record.",
+  "sourceHint": "NCERT Class 12 Computer Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:50:05Z"
+ },
+ {
+  "id": "q_26a4bacc8ccf819e",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which type of natural selection favours individuals at both extremes of a distribution curve over intermediate variants?",
+  "qHi": "प्राकृतिक चयन का कौन सा प्रकार मध्यवर्ती रूपों (variants) की तुलना में वितरण वक्र के दोनों सिरों (extremes) के व्यक्तियों के पक्ष में होता है?",
+  "optsEn": [
+   "Stabilising selection",
+   "Directional selection",
+   "Disruptive selection",
+   "Artificial selection"
+  ],
+  "optsHi": [
+   "स्थिरकारी चयन (Stabilising selection)",
+   "दिशात्मक चयन (Directional selection)",
+   "विघटनकारी चयन (Disruptive selection)",
+   "कृत्रिम चयन"
+  ],
+  "correct": 2,
+  "explainEn": "Disruptive selection favours individuals at both extremes of the trait spectrum, resulting in two peaks in the distribution.",
+  "sourceHint": "NCERT Class 12 Biology, Chapter 7 (Evolution)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-18T12:50:05Z"
  }
 ]
