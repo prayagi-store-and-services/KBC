@@ -30126,5 +30126,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-19T17:10:04Z"
+ },
+ {
+  "id": "q_973bbbd976947583",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which Mughal Emperor abolished the Jizya tax during his reign?",
+  "qHi": "किस मुगल सम्राट نے اپنے शासनकाल میں جزیہ کر کو سماپت کیا تھا? (किस मुगल सम्राट ने अपने शासनकाल में जजिया कर समाप्त किया था?)",
+  "optsEn": [
+   "Babur",
+   "Akbar",
+   "Jahangir",
+   "Shah Jahan"
+  ],
+  "optsHi": [
+   "बाबर",
+   "अकबर",
+   "जहाँगीर",
+   "शाहजहाँ"
+  ],
+  "correct": 1,
+  "explainEn": "Emperor Akbar abolished the Jizya tax on non-Muslim subjects in the year 1564.",
+  "sourceHint": "NCERT History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T21:21:15Z"
  }
 ]

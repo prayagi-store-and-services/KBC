@@ -53646,5 +53646,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-19T17:10:10Z"
+ },
+ {
+  "id": "q_fd370dbd98035715",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which organisation issues currency notes in India under the guidance of the Central Government?",
+  "qHi": "केंद्र सरकार के मार्गदर्शन में भारत में करेंसी नोट कौन सा संगठन जारी करता है?",
+  "optsEn": [
+   "State Bank of India",
+   "Ministry of Finance",
+   "Reserve Bank of India",
+   "NITI Aayog"
+  ],
+  "optsHi": [
+   "भारतीय स्टेट बैंक",
+   "वित्त मंत्रालय",
+   "भारतीय रिजर्व बैंक",
+   "नीति आयोग"
+  ],
+  "correct": 2,
+  "explainEn": "Under Section 22 of the Reserve Bank of India Act, 1934, the RBI has the sole right to issue bank notes in India.",
+  "sourceHint": "Reserve Bank of India Act, 1934",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T21:20:07Z"
+ },
+ {
+  "id": "q_05ccfeffa4519d41",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the letter 'S' represent in the financial term 'ASBA', used during Initial Public Offerings (IPOs)?",
+  "qHi": "आईपीओ (IPO) के दौरान उपयोग किए जाने वाले वित्तीय शब्द 'ASBA' में अक्षर 'S' क्या दर्शाता है?",
+  "optsEn": [
+   "Securities",
+   "Supported",
+   "Savings",
+   "System"
+  ],
+  "optsHi": [
+   "सिक्योरिटीज",
+   "सपोर्टेड",
+   "सेविंग्स",
+   "सिस्टम"
+  ],
+  "correct": 1,
+  "explainEn": "ASBA stands for Application Supported by Blocked Amount, which is an application for subscribing to an issue, containing an authorisation to block the application money in a bank account.",
+  "sourceHint": "SEBI guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T21:20:07Z"
+ },
+ {
+  "id": "q_14ddc57cd187c0e7",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the full form of NEFT in the context of Indian banking systems?",
+  "qHi": "भारतीय बैंकिंग प्रणाली के संदर्भ में NEFT का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "National Electronic Funds Transfer",
+   "National Equity Finance Transfer",
+   "New Electronic Fund Transaction",
+   "National Economic Fund Transfer"
+  ],
+  "optsHi": [
+   "नेशनल इलेक्ट्रॉनिक फंड्स ट्रांसफर",
+   "नेशनल इक्विटी फाइनेंस ट्रांसफर",
+   "न्यू इलेक्ट्रॉनिक फंड ट्रांजैक्शन",
+   "नेशनल इकोनॉमिक फंड ट्रांसफर"
+  ],
+  "correct": 0,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer, a nationwide centralized payment system owned and operated by the Reserve Bank of India.",
+  "sourceHint": "RBI payment systems documentation",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T21:20:07Z"
  }
 ]

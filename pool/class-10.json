@@ -41522,5 +41522,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-19T17:08:00Z"
+ },
+ {
+  "id": "q_a8f580696620aef9",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which chemical is released into our muscles during vigorous physical exercise, causing cramps?",
+  "qHi": "कठोर शारीरिक व्यायाम के दौरान हमारी मांसपेशियों में कौन सा रसायन बनता है, जिससे ऐंठन होती है?",
+  "optsEn": [
+   "Ethanol",
+   "Lactic acid",
+   "Acetic acid",
+   "Citric acid"
+  ],
+  "optsHi": [
+   "एथेनॉल",
+   "लैक्टिक अम्ल",
+   "एसिटिक अम्ल",
+   "साइट्रिक अम्ल"
+  ],
+  "correct": 1,
+  "explainEn": "During intense exercise, lack of oxygen in muscle cells leads to the conversion of pyruvate into lactic acid, causing cramps.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 6: Life Processes",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T21:20:21Z"
  }
 ]

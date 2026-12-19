@@ -40906,5 +40906,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-19T17:09:14Z"
+ },
+ {
+  "id": "q_d13b344998b7654d",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which part of a plant usually grows under the ground?",
+  "qHi": "पौधे का कौन सा भाग आमतौर पर जमीन के नीचे उगता है?",
+  "optsEn": [
+   "Root",
+   "Leaf",
+   "Flower",
+   "Stem"
+  ],
+  "optsHi": [
+   "जड़",
+   "पत्ती",
+   "फूल",
+   "तना"
+  ],
+  "correct": 0,
+  "explainEn": "Roots grow underground to absorb water and minerals for the plant.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T21:20:14Z"
+ },
+ {
+  "id": "q_24656a1249a52482",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of these animals is known as the national animal of India?",
+  "qHi": "इनमें से किस जानवर को भारत का राष्ट्रीय पशु कहा जाता है?",
+  "optsEn": [
+   "Lion",
+   "Tiger",
+   "Elephant",
+   "Leopard"
+  ],
+  "optsHi": [
+   "शेर",
+   "बाघ",
+   "हाथी",
+   "तेंदुआ"
+  ],
+  "correct": 1,
+  "explainEn": "The Royal Bengal Tiger is the national animal of India.",
+  "sourceHint": "NCERT textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T21:20:14Z"
+ },
+ {
+  "id": "q_276a46d3298b1991",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "How many colors are there in the national flag of India (excluding the wheel)?",
+  "qHi": "भारत के राष्ट्रीय ध्वज में (चक्र को छोड़कर) कितने रंग होते हैं?",
+  "optsEn": [
+   "Two",
+   "Three",
+   "Four",
+   "Five"
+  ],
+  "optsHi": [
+   "दो",
+   "तीन",
+   "चार",
+   "पाँच"
+  ],
+  "correct": 1,
+  "explainEn": "The Indian flag has three main color bands: saffron, white, and green.",
+  "sourceHint": "NCERT Civic studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T21:20:14Z"
+ },
+ {
+  "id": "q_c9c946f10f7d9e77",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which gas do human beings mostly breathe out?",
+  "qHi": "मनुष्य सांस छोड़ते समय मुख्य रूप से कौन सी गैस बाहर निकालते हैं?",
+  "optsEn": [
+   "Oxygen",
+   "Carbon dioxide",
+   "Nitrogen",
+   "Helium"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "कार्बन डाइऑक्साइड",
+   "नाइट्रोजन",
+   "हीलीयम"
+  ],
+  "correct": 1,
+  "explainEn": "Humans take in oxygen and exhale carbon dioxide.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T21:20:14Z"
  }
 ]

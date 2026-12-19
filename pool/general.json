@@ -29398,5 +29398,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-19T17:07:27Z"
+ },
+ {
+  "id": "q_0e37348933113319",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which sport is played with a bat, ball, and wickets on a pitch?",
+  "qHi": "कौन सा खेल एक पिच पर बल्ले, गेंद और विकेट के साथ खेला जाता है?",
+  "optsEn": [
+   "Football",
+   "Hockey",
+   "Cricket",
+   "Tennis"
+  ],
+  "optsHi": [
+   "फुटबॉल",
+   "हॉकी",
+   "क्रिकेट",
+   "टेनिस"
+  ],
+  "correct": 2,
+  "explainEn": "Cricket is a bat-and-ball game played between two teams on a field at the center of which is a 22-yard pitch with wickets.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T21:20:10Z"
  }
 ]
