@@ -40766,5 +40766,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-19T12:11:59Z"
+ },
+ {
+  "id": "q_6ea2644af9456bce",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the standard state of water at room temperature?",
+  "qHi": "कमरे के तापमान पर पानी की सामान्य अवस्था क्या होती है?",
+  "optsEn": [
+   "Solid",
+   "Liquid",
+   "Gas",
+   "Plasma"
+  ],
+  "optsHi": [
+   "ठोस",
+   "तरल",
+   "गैस",
+   "प्लाज्मा"
+  ],
+  "correct": 1,
+  "explainEn": "Water exists as a liquid at standard room temperature.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:07:30Z"
+ },
+ {
+  "id": "q_4e50bc82cfe7dbcf",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which layer of the atmosphere contains the ozone layer that absorbs harmful ultraviolet rays from the Sun?",
+  "qHi": "वायुमंडल की किस परत में ओजोन परत होती है जो सूर्य की हानिकारक पराबैंगनी किरणों को सोख लेती है?",
+  "optsEn": [
+   "Troposphere",
+   "Stratosphere",
+   "Mesosphere",
+   "Thermosphere"
+  ],
+  "optsHi": [
+   "क्षोभमंडल",
+   "समताप मंडल",
+   "मध्यमंडल",
+   "तापमंडल"
+  ],
+  "correct": 1,
+  "explainEn": "The stratosphere contains a high concentration of ozone, which absorbs most of the Sun's ultraviolet radiation.",
+  "sourceHint": "NCERT Class 7 Geography / General Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:09:14Z"
+ },
+ {
+  "id": "q_e92021ba07ff2f74",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which seed disperses mainly through the mechanism of bursting or exploding when ripe?",
+  "qHi": "पपकने पर कौन सा बीज मुख्य रूप से फटने की क्रिया द्वारा फैलता है?",
+  "optsEn": [
+   "Mango",
+   "Coconut",
+   "Soyabean",
+   "Maple"
+  ],
+  "optsHi": [
+   "आम",
+   "नारियल",
+   "सोयाबीन",
+   "मैपल्"
+  ],
+  "correct": 2,
+  "explainEn": "Soyabean pods burst open with a sudden jerk when ripe, scattering their seeds away from the parent plant.",
+  "sourceHint": "NCERT Class 5 EVS Chapter - Seeds and Seeds",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:09:14Z"
+ },
+ {
+  "id": "q_ec1f68386553b852",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the process called when liquid water changes into water vapor due to heat from the Sun?",
+  "qHi": "सूरज की गर्मी के कारण तरल पानी का जल वाष्प में बदलने की प्रक्रिया को क्या कहते हैं?",
+  "optsEn": [
+   "Condensation",
+   "Evaporation",
+   "Precipitation",
+   "Transpiration"
+  ],
+  "optsHi": [
+   "संघनन",
+   "वाष्पीकरण",
+   "वर्षा",
+   "वाष्पोत्सर्जन"
+  ],
+  "correct": 1,
+  "explainEn": "Evaporation is the process by which water changes from a liquid to a gas or vapor using heat energy.",
+  "sourceHint": "NCERT Class 5 EVS Chapter - Experiments with Water",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:09:14Z"
+ },
+ {
+  "id": "q_2009c284077463a6",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which wild animal is known to live in social groups called prides?",
+  "qHi": "किस जंगली जानवर को 'प्राइड' नामक सामाजिक समूहों में रहने के लिए जाना जाता है?",
+  "optsEn": [
+   "Tiger",
+   "Lion",
+   "Leopard",
+   "Cheetah"
+  ],
+  "optsHi": [
+   "बाघ",
+   "शेर",
+   "तेंदुआ",
+   "चीता"
+  ],
+  "correct": 1,
+  "explainEn": "Lions are unique among cats for living in family groups or social units called prides.",
+  "sourceHint": "NCERT Class 5 EVS Chapter - Super Sense",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:09:14Z"
  }
 ]

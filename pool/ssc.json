@@ -29846,5 +29846,285 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-19T12:12:49Z"
+ },
+ {
+  "id": "q_a6b2d134aef2f65c",
+  "group": "ssc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which vitamin is produced in the human body with the help of sunlight?",
+  "qHi": "सूर्य के प्रकाश की सहायता से मानव शरीर में कौन सा विटामिन उत्पन्न होता है?",
+  "optsEn": [
+   "Vitamin A",
+   "Vitamin B",
+   "Vitamin C",
+   "Vitamin D"
+  ],
+  "optsHi": [
+   "विटामिन ए",
+   "विटामिन बी",
+   "विटामिन सी",
+   "विटामिन डी"
+  ],
+  "correct": 3,
+  "explainEn": "Vitamin D is synthesized in the skin when it is exposed to ultraviolet B (UVB) rays from sunlight.",
+  "sourceHint": "NCERT Biology",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:07:18Z"
+ },
+ {
+  "id": "q_c0f4ca28ac09c935",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which plate boundary interaction is responsible for the formation of the Himalayan mountain range?",
+  "qHi": "हिमालय पर्वत श्रृंखला के निर्माण के लिए कौन सी प्लेट सीमा अन्योन्यक्रिया जिम्मेदार है?",
+  "optsEn": [
+   "Divergent boundary",
+   "Convergent continent-continent boundary",
+   "Transform boundary",
+   "Oceanic-oceanic divergent boundary"
+  ],
+  "optsHi": [
+   "अपसारी सीमा",
+   "अभिसारी महाद्वीप-महाद्वीप सीमा",
+   "रूपांतरित सीमा",
+   "महासागरीय-महासागरीय अपसारी सीमा"
+  ],
+  "correct": 1,
+  "explainEn": "The Himalayas were formed due to the continent-continent convergence (collision) between the Indian Plate and the Eurasian Plate.",
+  "sourceHint": "NCERT Class 11 Geography - Fundamentals of Physical Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:08:37Z"
+ },
+ {
+  "id": "q_c9b9debebbaf201a",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "The Tropic of Cancer passes through which group of Indian states?",
+  "qHi": "कर्क रेखा भारत के किन राज्यों के समूह से होकर गुजरती है?",
+  "optsEn": [
+   "Gujarat, Madhya Pradesh, Chhattisgarh, Jharkhand",
+   "Maharashtra, Odisha, West Bengal, Tripura",
+   "Rajasthan, Punjab, Himachal Pradesh, Mizoram",
+   "Bihar, Uttar Pradesh, Assam, Meghalaya"
+  ],
+  "optsHi": [
+   "गुजरात, मध्य प्रदेश, छत्तीसगढ़, झारखंड",
+   "महाराष्ट्र, ओडिशा, पश्चिम बंगाल, त्रिपुरा",
+   "राजस्थान, पंजाब, हिमाचल प्रदेश, मिजोरम",
+   "बिहार, उत्तर प्रदेश, असम, मेघालय"
+  ],
+  "correct": 0,
+  "explainEn": "The Tropic of Cancer passes through eight Indian states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram.",
+  "sourceHint": "NCERT Class 9 Geography - Contemporary India I",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:08:37Z"
+ },
+ {
+  "id": "q_668b8edcb6ef34de",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In which Vedic text is the reference to the four Varnas found for the first time?",
+  "qHi": "चार वर्णों का उल्लेख पहली बार किस वैदिक ग्रंथ में मिलता है?",
+  "optsEn": [
+   "Rigveda",
+   "Samaveda",
+   "Yajurveda",
+   "Atharvaveda"
+  ],
+  "optsHi": [
+   "ऋग्वेद",
+   "सामवेद",
+   "यजुर्वेद",
+   "अथर्ववेद"
+  ],
+  "correct": 0,
+  "explainEn": "The Purusha Sukta of the 10th Mandala of the Rigveda contains the first historical reference to the four Varnas.",
+  "sourceHint": "NCERT Class 6 History - Our Pasts I",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:08:37Z"
+ },
+ {
+  "id": "q_6ddc3372758d9d28",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which constitutional amendment Act lowered the voting age of elections from 21 years to 18 years?",
+  "qHi": "किस संविधान संशोधन अधिनियम ने चुनावों में मतदान की आयु 21 वर्ष से घटाकर 18 वर्ष कर दी थी?",
+  "optsEn": [
+   "42nd Amendment Act",
+   "44th Amendment Act",
+   "61st Amendment Act",
+   "86th Amendment Act"
+  ],
+  "optsHi": [
+   "42वां संशोधन अधिनियम",
+   "44वां संशोधन अधिनियम",
+   "61वां संशोधन अधिनियम",
+   "86वां संशोधन अधिनियम"
+  ],
+  "correct": 2,
+  "explainEn": "The 61st Constitutional Amendment Act of 1988 lowered the voting age for the Lok Sabha and Legislative Assembly elections from 21 years to 18 years.",
+  "sourceHint": "Indian Polity by M. Laxmikanth - Amendment of the Constitution",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:08:37Z"
+ },
+ {
+  "id": "q_a58619c9a67de11e",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which constitutional amendment introduced the provision for the establishment of a common High Court for two or more States?",
+  "qHi": "किस संवैधानिक संशोधन के द्वारा दो या दो से अधिक राज्यों के लिए एक ही उच्च न्यायालय की स्थापना का प्रावधान किया गया?",
+  "optsEn": [
+   "3rd Constitutional Amendment Act, 1954",
+   "7th Constitutional Amendment Act, 1956",
+   "10th Constitutional Amendment Act, 1961",
+   "12th Constitutional Amendment Act, 1962"
+  ],
+  "optsHi": [
+   "तीसरा संवैधानिक संशोधन अधिनियम, 1954",
+   "सातवां संवैधानिक संशोधन अधिनियम, 1956",
+   "दसवां संवैधानिक संशोधन अधिनियम, 1961",
+   "बारहवां संवैधानिक संशोधन अधिनियम, 1962"
+  ],
+  "correct": 1,
+  "explainEn": "The 7th Constitutional Amendment Act of 1956 reorganized Indian states on linguistic lines and amended Article 231 to empower Parliament to establish a common High Court for two or more states.",
+  "sourceHint": "Indian Polity by M. Laxmikanth / Constitution of India Article 231",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:10:04Z"
+ },
+ {
+  "id": "q_936543f1c30697af",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of ancient Indian history, what was the primary function of the officers known as 'Mahamattras' during the Mauryan period?",
+  "qHi": "प्राचीन भारतीय इतिहास के संदर्भ में, मौर्य काल के दौरान 'महामात्र' के रूप में जाने जाने वाले अधिकारियों का प्राथमिक कार्य क्या था?",
+  "optsEn": [
+   "Commanding the naval fleet",
+   "Managing royal treasury and mint",
+   "High-ranking administrative officials and special commissioners",
+   "Overseeing foreign trade tariffs and customs"
+  ],
+  "optsHi": [
+   "नौसेना बेड़े की कमान संभालना",
+   "शाही खजाने और टकसाल का प्रबंधन करना",
+   "उच्च-श्रेणी के प्रशासनिक अधिकारी और विशेष आयुक्त",
+   "विदेशी व्यापार शुल्क और सीमा शुल्क की देखरेख करना"
+  ],
+  "correct": 2,
+  "explainEn": "In the Mauryan administration, Mahamattras were high-ranking officials and special commissioners deployed by Ashoka for various duties, including the propagation of Dhamma and provincial administration.",
+  "sourceHint": "NCERT Class 12 History - Themes in Indian History Part I",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:10:04Z"
+ },
+ {
+  "id": "q_4f7ab3cd09ff10bc",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which among the following oceanic trenches is located in the Indian Ocean?",
+  "qHi": "निम्नलिखित में से कौन सा महासागरीय गर्त हिंद महासागर में स्थित है?",
+  "optsEn": [
+   "Puerto Rico Trench",
+   "Sunda Trench",
+   "Aleutian Trench",
+   "Kermadec Trench"
+  ],
+  "optsHi": [
+   "प्यूर्टो रिको गर्त",
+   "सुंडा गर्त",
+   "अलेउतियन गर्त",
+   "केरमाडेक गर्त"
+  ],
+  "correct": 1,
+  "explainEn": "The Sunda Trench, formerly known as the Java Trench, is located in the northeastern Indian Ocean near Sumatra and Java.",
+  "sourceHint": "Certificate Physical and Human Geography by Goh Cheng Leong",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:10:04Z"
+ },
+ {
+  "id": "q_12867404ed966f11",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In Indian macroeconomics, which measure is most appropriately used to estimate broad money supply?",
+  "qHi": "भारतीय समष्टि अर्थशास्त्र में, व्यापक मुद्रा आपूर्ति (ब्रॉड मनी) का अनुमान लगाने के लिए किस माप का सबसे अधिक उपयोग किया जाता है?",
+  "optsEn": [
+   "M1",
+   "M2",
+   "M3",
+   "M0"
+  ],
+  "optsHi": [
+   "M1",
+   "M2",
+   "M3",
+   "M0"
+  ],
+  "correct": 2,
+  "explainEn": "In RBI monetary aggregates, M3 is designated as broad money because it includes currency with the public, demand deposits with banks, time deposits with banks, and other deposits with the RBI.",
+  "sourceHint": "RBI Official Publications / NCERT Class 12 Macroeconomics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:10:04Z"
+ },
+ {
+  "id": "q_045515d99869f665",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which of the following atmospheric layers is characterized by a constant or decreasing temperature with increasing altitude and is devoid of clouds and weather phenomena?",
+  "qHi": "निम्नलिखित में से किस वायुमंडलीय परत की विशेषता ऊँचाई बढ़ने के साथ तापमान का स्थिर या कम होना है और यह बादलों तथा मौसम संबंधी घटनाओं से मुक्त होती है?",
+  "optsEn": [
+   "Troposphere",
+   "Stratosphere",
+   "Mesosphere",
+   "Thermosphere"
+  ],
+  "optsHi": [
+   "क्षोभमंडल",
+   "समताप मंडल",
+   "मध्यमंडल",
+   "तापमंडल"
+  ],
+  "correct": 1,
+  "explainEn": "The lower portion of the stratosphere contains the ozone layer and features stable conditions with little weather disturbance, making it ideal for jet aircraft flight.",
+  "sourceHint": "Certificate Physical and Human Geography by Goh Cheng Leong / NCERT Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:10:04Z"
  }
 ]

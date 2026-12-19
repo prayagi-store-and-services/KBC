@@ -29342,5 +29342,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-19T12:11:55Z"
+ },
+ {
+  "id": "q_9b974658159a97eb",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which Indian state has Jaipur as its capital city?",
+  "qHi": "किस भारतीय राज्य की राजधानी जयपुर है?",
+  "optsEn": [
+   "Rajasthan",
+   "Gujarat",
+   "Punjab",
+   "Maharashtra"
+  ],
+  "optsHi": [
+   "राजस्थान",
+   "गुजरात",
+   "पंजाब",
+   "महाराष्ट्र"
+  ],
+  "correct": 0,
+  "explainEn": "Jaipur, famously known as the Pink City, is the capital of Rajasthan.",
+  "sourceHint": "NCERT Geography Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:07:27Z"
+ },
+ {
+  "id": "q_8c0f4f033350015e",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the primary ingredient used to make traditional idli in South Indian cuisine?",
+  "qHi": "दक्षिण भारतीय व्यंजनों में पारंपरिक इडली बनाने के लिए उपयोग किया जाने वाला मुख्य घटक क्या है?",
+  "optsEn": [
+   "Wheat flour",
+   "Rice and lentil batter",
+   "Cornmeal",
+   "Semolina only"
+  ],
+  "optsHi": [
+   "गेहूं का आटा",
+   "चावल और दाल का बैटर",
+   "मक्के का आटा",
+   "केवल सूजी"
+  ],
+  "correct": 1,
+  "explainEn": "Traditional idli is made from a fermented batter of de-husked black lentils and rice.",
+  "sourceHint": "Culinary traditions documented by national food portals",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:07:27Z"
  }
 ]

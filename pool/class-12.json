@@ -48746,5 +48746,313 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-19T12:12:16Z"
+ },
+ {
+  "id": "q_a2ca0f08d364b769",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the process of conversion of a solid directly into a gas called?",
+  "qHi": "किसी ठोस के सीधे गैस में परिवर्तन की प्रक्रिया को क्या कहते हैं?",
+  "optsEn": [
+   "Evaporation",
+   "Condensation",
+   "Sublimation",
+   "Melting"
+  ],
+  "optsHi": [
+   "वाष्पीकरण",
+   "संघनन",
+   "ऊर्ध्वपातन",
+   "पिघलना"
+  ],
+  "correct": 2,
+  "explainEn": "Sublimation is the transition of a substance directly from the solid to the gas state, without passing through the liquid state.",
+  "sourceHint": "NCERT Class 9 Science, Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:07:10Z"
+ },
+ {
+  "id": "q_b5a37c1a168154fe",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In macroeconomics, which of the following is considered a stock variable?",
+  "qHi": "समष्टि अर्थशास्त्र में, निम्नलिखित में से किसे स्टॉक चर माना जाता है?",
+  "optsEn": [
+   "Income",
+   "Investment",
+   "Wealth",
+   "Consumption"
+  ],
+  "optsHi": [
+   "आय",
+   "निवेश",
+   "धन या संपत्ति",
+   "उपभोग"
+  ],
+  "correct": 2,
+  "explainEn": "A stock variable is measured at a particular point in time, such as wealth, whereas income and investment are flow variables measured over a period.",
+  "sourceHint": "NCERT Class 12 Macroeconomics, Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:08:25Z"
+ },
+ {
+  "id": "q_546ed32c5ad17a86",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which Harappan site is known for its unique water reservoir system and is divided into three parts?",
+  "qHi": "कौन सा हड़प्पा स्थल अपने अनूठी जल जलाशय प्रणाली के लिए जाना जाता है और तीन भागों में विभाजित है?",
+  "optsEn": [
+   "Harappa",
+   "Mohenjo-daro",
+   "Dholavira",
+   "Lothal"
+  ],
+  "optsHi": [
+   "हड़प्पा",
+   "मोहनजोदड़ो",
+   "धोलावीरा",
+   "लोथल"
+  ],
+  "correct": 2,
+  "explainEn": "Dholavira, located in Gujarat, is unique among Harappan cities as it was divided into three parts and had an elaborate water management system.",
+  "sourceHint": "NCERT Class 12 History, Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:08:25Z"
+ },
+ {
+  "id": "q_8b44d3c830585138",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the primary product formed during the light-dependent reaction of photosynthesis that acts as an electron donor for photosystem II?",
+  "qHi": "प्रकाश संश्लेषण की प्रकाश-निर्भर प्रतिक्रिया के दौरान बनने वाला प्राथमिक उत्पाद कौन सा है जो फोटोसिस्टम II के लिए इलेक्ट्रॉन दाता के रूप में कार्य करता है?",
+  "optsEn": [
+   "Carbon dioxide",
+   "Water",
+   "Glucose",
+   "Oxygen"
+  ],
+  "optsHi": [
+   "कार्बन डाइऑक्साइड",
+   "पानी",
+   "ग्लाकोज",
+   "ऑक्सीजन"
+  ],
+  "correct": 1,
+  "explainEn": "Photolysis of water provides electrons to photosystem II, releasing oxygen as a byproduct during the light reaction.",
+  "sourceHint": "NCERT Class 11 Biology, Chapter 13",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:08:25Z"
+ },
+ {
+  "id": "q_21fef2c129f5846c",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which vector matrix equation represents a rotation of points in a 2D Cartesian coordinate system?",
+  "qHi": "कौन सा सदिश मैट्रिक्स समीकरण 2D कार्टेशियन समन्वय प्रणाली में बिंदुओं के घूर्णन का प्रतिनिधित्व करता है?",
+  "optsEn": [
+   "[cos θ, -sin θ; sin θ, cos θ]",
+   "[sin θ, cos θ; -cos θ, sin θ]",
+   "[1, 0; 0, 1]",
+   "[0, 1; 1, 0]"
+  ],
+  "optsHi": [
+   "[cos θ, -sin θ; sin θ, cos θ]",
+   "[sin θ, cos θ; -cos θ, sin θ]",
+   "[1, 0; 0, 1]",
+   "[0, 1; 1, 0]"
+  ],
+  "correct": 0,
+  "explainEn": "The standard rotation matrix for rotating points in the XY plane counterclockwise by an angle theta is given by [[cos θ, -sin θ], [sin θ, cos θ]].",
+  "sourceHint": "NCERT Class 12 Mathematics, Chapter 4",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:08:25Z"
+ },
+ {
+  "id": "q_2fbcef17835a70f2",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of the Indian Parliament, which article of the Constitution provides for the creation of an All India Service common to both the Union and the States?",
+  "qHi": "भारतीय संसद के संदर्भ में, संविधान का कौन सा अनुच्छेद संघ और राज्यों दोनों के लिए एक सामान्य अखिल भारतीय सेवा के सृजन का प्रावधान करता है?",
+  "optsEn": [
+   "Article 312",
+   "Article 356",
+   "Article 249",
+   "Article 324"
+  ],
+  "optsHi": [
+   "अनुच्छेद 312",
+   "अनुच्छेद 356",
+   "अनुच्छेद 249",
+   "अनुच्छेद 324"
+  ],
+  "correct": 0,
+  "explainEn": "Article 312 empowers the Rajya Sabha to pass a resolution supporting the creation of one or more All India Services common to the Union and the States.",
+  "sourceHint": "Constitution of India, Part XIV",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:09:51Z"
+ },
+ {
+  "id": "q_f34b275170bbd592",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which macroeconomic identity represents the aggregate demand in an open economy with government intervention?",
+  "qHi": "सरकारी हस्तक्षेप वाली एक खुली अर्थव्यवस्था में समग्र मांग (aggregate demand) को कौन सी व्यापक आर्थिक पहचान दर्शाती है?",
+  "optsEn": [
+   "AD = C + I + G",
+   "AD = C + I + G + (X - M)",
+   "AD = C + S + T",
+   "AD = C + I + (X - M)"
+  ],
+  "optsHi": [
+   "AD = C + I + G",
+   "AD = C + I + G + (X - M)",
+   "AD = C + S + T",
+   "AD = C + I + (X - M)"
+  ],
+  "correct": 1,
+  "explainEn": "In an open economy, aggregate demand consists of Consumption (C), Investment (I), Government spending (G), and Net Exports (X - M).",
+  "sourceHint": "NCERT Class 12 Introductory Macroeconomics, Chapter 6",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:09:51Z"
+ },
+ {
+  "id": "q_a0cf767deee06fbd",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific cell organelles are primarily responsible for photorespiration in C3 plants?",
+  "qHi": "C3 पौधों में प्रकाश श्वसन (photorespiration) के लिए मुख्य रूप से कौन से विशिष्ट कोशिका अंगक जिम्मेदार हैं?",
+  "optsEn": [
+   "Chloroplast only",
+   "Chloroplast, Peroxisome, and Mitochondria",
+   "Mitochondria and Endoplasmic Reticulum",
+   "Peroxisome and Lysosome"
+  ],
+  "optsHi": [
+   "केवल क्लोरोप्लास्ट",
+   "क्लोरोप्लास्ट, पेरोक्सिसोम और माइटोकॉन्ड्रिया",
+   "माइटोकॉन्ड्रिया और एंडोप्लाज्मिक रेटिकुलम",
+   "पेरोक्सिसोम और लाइसोसोम"
+  ],
+  "correct": 1,
+  "explainEn": "Photorespiration is a complex metabolic pathway involving interactions among three organelles: the chloroplast, the peroxisome, and the mitochondria.",
+  "sourceHint": "NCERT Class 12 Biology, Chapter 13: Photosynthesis in Higher Plants",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:09:51Z"
+ },
+ {
+  "id": "q_3382d15e8e45b06c",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which type of crystal defect introduces a foreign atom into the interstitial site of a crystal lattice without altering the stoichiometry?",
+  "qHi": "किस प्रकार का क्रिस्टल दोष स्टोइकोमेट्री को बदले बिना क्रिस्टल जालक के अंतरालीय स्थान (interstitial site) में एक विदेशी परमाणु को पेश करता है?",
+  "optsEn": [
+   "Schottky defect",
+   "Frenkel defect",
+   "Interstitial defect",
+   "Metal excess defect"
+  ],
+  "optsHi": [
+   "शॉट्की दोष",
+   "फ्रेकेल दोष",
+   "अंतरालीय दोष",
+   "धातु आधिक्य दोष"
+  ],
+  "correct": 2,
+  "explainEn": "An interstitial defect occurs when constituent particles occupy interstitial sites, which are normally vacant, without changing the chemical formula.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 1: The Solid State",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:09:51Z"
+ },
+ {
+  "id": "q_2a225e3241cd5823",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In British colonial history in India, the Permanent Settlement of Bengal was introduced by which Governor-General?",
+  "qHi": "भारत में ब्रिटिश औपनिवेशिक इतिहास में, बंगाल का स्थायी बंदोबस्त (Permanent Settlement) किस गवर्नर-जनरल द्वारा शुरू किया गया था?",
+  "optsEn": [
+   "Warren Hastings",
+   "Lord Cornwallis",
+   "Lord Wellesley",
+   "Lord Dalhousie"
+  ],
+  "optsHi": [
+   "वारेन हेस्टिंग्स",
+   "लॉर्ड कॉर्नवालिस",
+   "लॉर्ड वेलेजली",
+   "लॉर्ड डलहौजी"
+  ],
+  "correct": 1,
+  "explainEn": "Lord Cornwallis introduced the Permanent Settlement in Bengal in 1793 through the Permanent Settlement Act to fix the land revenue demand.",
+  "sourceHint": "NCERT Class 12 History, Themes in Indian History Part III, Chapter 10",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:09:51Z"
+ },
+ {
+  "id": "q_451d34010e7a8d0e",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which region of the electromagnetic spectrum is utilized in nuclear magnetic resonance (NMR) spectroscopy to probe molecular structures?",
+  "qHi": "आणविक संरचनाओं की जांच के लिए परमाणु चुंबकीय अनुनाद (NMR) स्पेक्ट्रोस्कोपी में विद्युत चुम्बकीय स्पेक्ट्रम के किस क्षेत्र का उपयोग किया जाता है?",
+  "optsEn": [
+   "Ultraviolet region",
+   "Infrared region",
+   "Radio frequency region",
+   "X-ray region"
+  ],
+  "optsHi": [
+   "पराबैंगनी क्षेत्र",
+   "अवरक्त क्षेत्र",
+   "रेडियो आवृत्ति क्षेत्र",
+   "एक्स-रे क्षेत्र"
+  ],
+  "correct": 2,
+  "explainEn": "NMR spectroscopy relies on the absorption of electromagnetic radiation in the radio frequency region by atomic nuclei with nonzero spin in a magnetic field.",
+  "sourceHint": "Encyclopædia Britannica - Nuclear magnetic resonance spectroscopy",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:09:51Z"
  }
 ]

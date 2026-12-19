@@ -53338,5 +53338,313 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-19T12:12:55Z"
+ },
+ {
+  "id": "q_65ddf5d92b104ef3",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following is a statutory body established for the regulation and development of agriculture and rural areas in India?",
+  "qHi": "भारत में कृषि और ग्रामीण क्षेत्रों के विनियमन और विकास के लिए स्थापित निम्नलिखित में से कौन सा एक सांविधिक निकाय है?",
+  "optsEn": [
+   "NABARD",
+   "SIDBI",
+   "SEBI",
+   "IRDAI"
+  ],
+  "optsHi": [
+   "NABARD",
+   "SIDBI",
+   "SEBI",
+   "IRDAI"
+  ],
+  "correct": 0,
+  "explainEn": "NABARD (National Bank for Agriculture and Rural Development) was established by an Act of Parliament in 1982.",
+  "sourceHint": "NABARD official website",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:07:23Z"
+ },
+ {
+  "id": "q_1ddb01df4f926213",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following entities issues currency notes of the denomination of one rupee in India?",
+  "qHi": "भारत में निम्नलिखित में से कौन सी संस्था एक रुपये के मूल्यवर्ग के करेंसी नोट जारी करती है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "State Bank of India",
+   "Ministry of Finance",
+   "NITI Aayog"
+  ],
+  "optsHi": [
+   "Reserve Bank of India",
+   "State Bank of India",
+   "Ministry of Finance",
+   "NITI Aayog"
+  ],
+  "correct": 2,
+  "explainEn": "One rupee notes and coins are issued by the Ministry of Finance, Government of India.",
+  "sourceHint": "RBI FAQs",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:07:23Z"
+ },
+ {
+  "id": "q_e6262ee5892bbb65",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the full form of 'NEFT', a prominent electronic funds transfer system in India?",
+  "qHi": "भारत में एक प्रमुख इलेक्ट्रॉनिक फंड ट्रांसफर सिस्टम 'NEFT' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "National Electronic Funds Transfer",
+   "New Electronic Finance Transfer",
+   "National Economic Funds Transaction",
+   "Net Electronic Fund Technology"
+  ],
+  "optsHi": [
+   "National Electronic Funds Transfer",
+   "New Electronic Finance Transfer",
+   "National Economic Funds Transaction",
+   "Net Electronic Fund Technology"
+  ],
+  "correct": 0,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer, operated by the Reserve Bank of India.",
+  "sourceHint": "RBI official website",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:07:23Z"
+ },
+ {
+  "id": "q_935b3f3fe9f53099",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "In the context of bank loans, what does the letter 'C' stand for in the term 'CASA' account?",
+  "qHi": "बैंक ऋण के संदर्भ में, 'CASA' खाते में अक्षर 'C' का क्या अर्थ है?",
+  "optsEn": [
+   "Credit",
+   "Current",
+   "Capital",
+   "Collateral"
+  ],
+  "optsHi": [
+   "Credit",
+   "Current",
+   "Capital",
+   "Collateral"
+  ],
+  "correct": 1,
+  "explainEn": "CASA stands for Current Account Savings Account, referring to bank deposits that offer low or no interest.",
+  "sourceHint": "Indian Institute of Banking and Finance (IIBF)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:07:23Z"
+ },
+ {
+  "id": "q_073fee4703073d41",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which financial instrument is used by the government to raise short-term debt with maturities of less than one year?",
+  "qHi": "एक वर्ष से कम परिपक्वता वाले अल्पकालिक ऋण को जुटाने के लिए सरकार द्वारा किस वित्तीय साधन का उपयोग किया जाता है?",
+  "optsEn": [
+   "Treasury Bills",
+   "Dated Government Securities",
+   "Municipal Bonds",
+   "Zero Coupon Infrastructure Bonds"
+  ],
+  "optsHi": [
+   "राजकोषीय हुंडी (ट्रेजरी बिल)",
+   "दिनांकित सरकारी प्रतिभूतियां",
+   "नगर निगम बांड",
+   "शून्य कूपन बुनियादी ढांचा बांड"
+  ],
+  "correct": 0,
+  "explainEn": "Treasury bills are money market instruments used by the Government of India to raise short-term funds up to 364 days.",
+  "sourceHint": "RBI Publications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:09:05Z"
+ },
+ {
+  "id": "q_f6adbf29ba0a3134",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which type of account allows funds to be deposited and withdrawn any number of times without any restriction on the number of transactions?",
+  "qHi": "किस प्रकार के खाते में लेनदेन की संख्या पर बिना किसी प्रतिबंध के किसी भी, बार धन जमा और निकाला जा सकता है?",
+  "optsEn": [
+   "Fixed Deposit Account",
+   "Recurring Deposit Account",
+   "Current Account",
+   "Public Provident Fund Account"
+  ],
+  "optsHi": [
+   "सावधि जमा खाता",
+   "आवर्ती जमा खाता",
+   "चालू खाता",
+   "लोक भविष्य निधि खाता"
+  ],
+  "correct": 2,
+  "explainEn": "Current accounts are meant for businesses and allow frequent transactions with no restrictions on the number of deposits and withdrawals.",
+  "sourceHint": "Indian Institute of Banking and Finance (IIBF) textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:09:05Z"
+ },
+ {
+  "id": "q_6f0e7ef5edb65e7b",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the primary objective of introducing the Statutory Liquidity Ratio (SLR) by the Reserve Bank of India?",
+  "qHi": "भारतीय रिजर्व बैंक द्वारा वैधानिक तरलता अनुपात (SLR) शुरू करने का प्राथमिक उद्देश्य क्या है?",
+  "optsEn": [
+   "To control money supply and ensure commercial banks maintain liquid assets",
+   "To provide direct loans to farmers during drought seasons",
+   "To fix the exchange rate of the Indian Rupee against the US Dollar",
+   "To audit the annual balance sheets of cooperative banks"
+  ],
+  "optsHi": [
+   "धन की आपूर्ति को नियंत्रित करना और यह सुनिश्चित करना कि वाणिज्यिक बैंक तरल संपत्तियां बनाए रखें",
+   "सूखे के मौसम में किसानों को सीधे ऋण प्रदान करना",
+   "अमेरिकी डॉलर के मुकाबले भारतीय रुपये की विनिमय दर तय करना",
+   "सहकारी बैंकों की वार्षिक बैलेंस शीट का ऑडिट करना"
+  ],
+  "correct": 0,
+  "explainEn": "SLR requires commercial banks to maintain a specified percentage of their net demand and time liabilities in liquid assets like cash, gold, or approved securities.",
+  "sourceHint": "RBI Functions and Operations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:09:05Z"
+ },
+ {
+  "id": "q_656231ea401e1449",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Prompt Corrective Action (PCA) framework for banks, what is the mandatory threshold for Net Non-Performing Assets (NNPA) that places a bank into Risk Threshold 3?",
+  "qHi": "बैंकों के लिए त्वरित सुधार कार्रवाई (पीसीए) ढांचे के तहत, शुद्ध एनपीए (NNPA) की वह अनिवार्य सीमा क्या है जो किसी बैंक को जोखिम सीमा 3 में रखती है?",
+  "optsEn": [
+   "Exceeding 6%",
+   "Exceeding 9%",
+   "Exceeding 12%",
+   "Exceeding 15%"
+  ],
+  "optsHi": [
+   "6% से अधिक",
+   "9% से अधिक",
+   "12% से अधिक",
+   "15% से अधिक"
+  ],
+  "correct": 2,
+  "explainEn": "As per RBI's revised PCA framework, Net NPA exceeding 12% triggers Risk Threshold 3.",
+  "sourceHint": "RBI Master Directions on PCA Framework",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:10:10Z"
+ },
+ {
+  "id": "q_6dc644c0460362d7",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific money market instrument is defined as a usance promissory note negotiable by endorsement and delivery, typically used in trade finance?",
+  "qHi": "किस विशिष्ट मुद्रा बाजार साधन को पृष्ठांकन और सुपुर्दगी द्वारा परक्राम्य उपयोग प्रॉमिसरी नोट के रूप में परिभाषित किया गया है, जिसका उपयोग आमतौर पर व्यापार वित्त में किया जाता है?",
+  "optsEn": [
+   "Commercial Paper",
+   "Treasury Bill",
+   "Bill of Exchange",
+   "Certificate of Deposit"
+  ],
+  "optsHi": [
+   "वाणिज्यिक पत्र",
+   "राजकोषीय विपत्र",
+   "विनिमय विपत्र",
+   "जमा प्रमाणपत्र"
+  ],
+  "correct": 2,
+  "explainEn": "A Bill of Exchange (specifically a trade bill) is a usance promissory note drawn on a specific person, requiring the person to pay a certain sum of money on demand or at a fixed future time.",
+  "sourceHint": "Indian Negotiable Instruments Act and RBI financial glossary",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:10:10Z"
+ },
+ {
+  "id": "q_1c5c04371365e798",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which institution in India acts as the manager of the Sovereign Gold Bond (SGB) scheme on behalf of the Government of India?",
+  "qHi": "भारत में कौन सी संस्था भारत सरकार की ओर से सॉवरेन गोल्ड बॉन्ड (SGB) योजना के प्रबंधक के रूप में कार्य करती है?",
+  "optsEn": [
+   "Securities and Exchange Board of India",
+   "Reserve Bank of India",
+   "State Bank of India",
+   "Stock Holding Corporation of India"
+  ],
+  "optsHi": [
+   "भारतीय प्रतिभूति और विनिमय बोर्ड",
+   "भारतीय रिजर्व बैंक",
+   "भारतीय स्टेट बैंक",
+   "स्टॉक होल्डिंग कॉर्पोरेशन ऑफ इंडिया"
+  ],
+  "correct": 1,
+  "explainEn": "Sovereign Gold Bonds are issued by the Reserve Bank on behalf of the Government of India.",
+  "sourceHint": "RBI Notifications on Sovereign Gold Bonds",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:10:10Z"
+ },
+ {
+  "id": "q_aa1512b2313e7f34",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the provisions of the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest (SARFAESI) Act, 2002, what minimum percentage of secured creditors must agree to enforce security interest?",
+  "qHi": "वित्तीय परिसंपत्तियों का प्रतिभूतिकरण और पुनर्निर्माण और सुरक्षा हित का प्रवर्तन (SARFAESI) अधिनियम, 2002 के प्रावधानों के तहत, सुरक्षा हित को लागू करने के लिए सुरक्षित लेनदारों का न्यूनतम कितना प्रतिशत सहमत होना चाहिए?",
+  "optsEn": [
+   "Not less than 50 percent",
+   "Not less than 60 percent",
+   "Not less than 75 percent",
+   "Not less than 90 percent"
+  ],
+  "optsHi": [
+   "50 प्रतिशत से कम नहीं",
+   "60 प्रतिशत से कम नहीं",
+   "75 प्रतिशत से कम नहीं",
+   "90 प्रतिशत से कम नहीं"
+  ],
+  "correct": 1,
+  "explainEn": "According to the SARFAESI Act, secured creditors representing not less than 60 percent of the value of the amount outstanding can exercise enforcement rights.",
+  "sourceHint": "SARFAESI Act 2002",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T17:10:10Z"
  }
 ]
