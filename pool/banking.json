@@ -53086,5 +53086,257 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-19T05:17:04Z"
+ },
+ {
+  "id": "q_eff4c1a3cb47244c",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the letter 'L' stand for in the liquidity-related regulatory term 'LAF' used by the RBI?",
+  "qHi": "आरबीआई द्वारा प्रयुक्त तरलता-संबंधित विनियामक शब्द 'एलएएफ' (LAF) में अक्षर 'L' का क्या अर्थ है?",
+  "optsEn": [
+   "Liability",
+   "Liquidity",
+   "Leverage",
+   "Ledger"
+  ],
+  "optsHi": [
+   "देयता (Liability)",
+   "तरलता (Liquidity)",
+   "उत्तोलन (Leverage)",
+   "बही-खाता (Ledger)"
+  ],
+  "correct": 1,
+  "explainEn": "LAF stands for Liquidity Adjustment Facility, which is a monetary policy tool used by the RBI.",
+  "sourceHint": "RBI Glossary of Banking Terms",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T12:11:51Z"
+ },
+ {
+  "id": "q_88213130db2cb8f8",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which financial instrument represents ownership in a company and claims on part of the profits and assets?",
+  "qHi": "कौन सा वित्तीय साधन किसी कंपनी में स्वामित्व और मुनाफे तथा परिसंपत्तियों के एक हिस्से पर दावे का प्रतिनिधित्व करता है?",
+  "optsEn": [
+   "Debenture",
+   "Bond",
+   "Equity Share",
+   "Treasury Bill"
+  ],
+  "optsHi": [
+   "डिबेंचर",
+   "बॉन्ड",
+   "इक्विटी शेयर",
+   "राजकोषीय बिल"
+  ],
+  "correct": 2,
+  "explainEn": "An equity share represents ownership in a corporation, entitling the holder to a claim on a share of the company's assets and earnings.",
+  "sourceHint": "NCERT Accountancy Class 12",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T12:11:51Z"
+ },
+ {
+  "id": "q_ea2de92d7881a976",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the context of banking technology in India, what does the letter 'S' stand for in 'NEFT'?",
+  "qHi": "भारत में बैंकिंग प्रौद्योगिकी के संदर्भ में, 'NEFT' में अक्षर 'S' का क्या अर्थ है?",
+  "optsEn": [
+   "System",
+   "Settlement",
+   "Securities",
+   "Savings"
+  ],
+  "optsHi": [
+   "सिस्टम (System)",
+   "सेटिलमेंट (Settlement)",
+   "सिक्योरिटीज (Securities)",
+   "सेविंग्स (Savings)"
+  ],
+  "correct": 0,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer.",
+  "sourceHint": "RBI Payment Systems Overview",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T12:11:51Z"
+ },
+ {
+  "id": "q_8bb22d5918088fe0",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian monetary policy, what is the maximum permissible limit for the Marginal Standing Facility (MSF) as a percentage of a bank's Net Demand and Time Liabilities (NDTL)?",
+  "qHi": "भारतीय मौद्रिक नीति के संदर्भ में, बैंक की शुद्ध मांग और समय देयताओं (NDTL) के प्रतिशत के रूप में सीमांत स्थायी सुविधा (MSF) की अधिकतम स्वीकार्य सीमा क्या है?",
+  "optsEn": [
+   "1.0 percent",
+   "2.0 percent",
+   "3.0 percent",
+   "5.0 percent"
+  ],
+  "optsHi": [
+   "1.0 प्रतिशत",
+   "2.0 प्रतिशत",
+   "3.0 प्रतिशत",
+   "5.0 प्रतिशत"
+  ],
+  "correct": 2,
+  "explainEn": "Banks can borrow up to 3 percent of their respective NDTL under the Marginal Standing Facility (MSF) scheme.",
+  "sourceHint": "Reserve Bank of India Master Circular",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T12:12:55Z"
+ },
+ {
+  "id": "q_9b181797ef4fd8a4",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, which section defines a 'Cheque' specifically as a bill of exchange drawn on a specified banker and not expressed to be payable otherwise than on demand?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत, कौन सी धारा 'चेक' को विशेष रूप से एक विशिष्ट बैंकर पर खींची गई विनिमय हुंडी के रूप में परिभाषित करती है और मांग पर भुगतान के अलावा अन्य भुगतान के रूप में व्यक्त नहीं की जाती है?",
+  "optsEn": [
+   "Section 5",
+   "Section 6",
+   "Section 13",
+   "Section 25"
+  ],
+  "optsHi": [
+   "धारा 5",
+   "धारा 6",
+   "धारा 13",
+   "धारा 25"
+  ],
+  "correct": 1,
+  "explainEn": "Section 6 of the Negotiable Instruments Act, 1881 defines a cheque as a bill of exchange drawn on a specified banker and payable on demand.",
+  "sourceHint": "Negotiable Instruments Act, 1881",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T12:12:55Z"
+ },
+ {
+  "id": "q_0bec8bfb97a75ed0",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Basel III capital ratio measures a bank's Tier 1 capital against its total unweighted risk exposures, serving as a backstop measure?",
+  "qHi": "कौन सा बा Basel III पूंजी अनुपात कुल भार रहित जोखिम एक्सपोजर के मुकाबले बैंक की टियर 1 पूंजी को मापता है, जो एक बैकस्टॉप उपाय के रूप में कार्य करता है?",
+  "optsEn": [
+   "Capital Conservation Buffer",
+   "Leverage Ratio",
+   "Liquidity Coverage Ratio",
+   "Net Stable Funding Ratio"
+  ],
+  "optsHi": [
+   "पूंजी संरक्षण बफर",
+   "लिवरेज अनुपात",
+   "तरलता कवरेज अनुपात",
+   "शुद्ध स्थिर वित्तपोषण अनुपात"
+  ],
+  "correct": 1,
+  "explainEn": "The Basel III leverage ratio is defined as the capital measure (Tier 1 capital) divided by the exposure measure (total unweighted risk exposures).",
+  "sourceHint": "Basel Committee on Banking Supervision guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T12:12:55Z"
+ },
+ {
+  "id": "q_5fb5b0f46f0fbb1d",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which financial market instrument issued by the Government of India does not carry any coupon rate and is sold at a discount to its face value?",
+  "qHi": "भारत सरकार द्वारा जारी किया जाने वाला कौन सा वित्तीय बाजार साधन कोई कूपन दर नहीं रखता है और इसके अंकित मूल्य पर छूट पर बेचा जाता है?",
+  "optsEn": [
+   "Dated Government Security",
+   "Treasury Bill",
+   "Cash Management Bill",
+   "Sovereign Gold Bond"
+  ],
+  "optsHi": [
+   "दिनांकित सरकारी प्रतिभूति",
+   "राजकोषीय विपत्र (ट्रेजरी बिल)",
+   "नकद प्रबंधन विपत्र",
+   "सार्वभौम स्वर्ण बॉंड"
+  ],
+  "correct": 1,
+  "explainEn": "Treasury bills are zero-coupon instruments and are issued at a discount and redeemed at face value at maturity.",
+  "sourceHint": "RBI Public Debt Office",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T12:12:55Z"
+ },
+ {
+  "id": "q_4179496a6f39603b",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "As per the Indian Stamp Act, 1899, who is primarily liable to pay the stamp duty on a bill of exchange payable otherwise than on demand, unless otherwise agreed?",
+  "qHi": "भारतीय स्टांप अधिनियम, 1899 के अनुसार, मांग के अलावा अन्य देय विनिमय विपत्र पर स्टांप शुल्क का भुगतान करने के लिए मुख्य रूप से कौन उत्तरदायी है, जब तक कि अन्यथा सहमति न हो?",
+  "optsEn": [
+   "The drawee",
+   "The drawer",
+   "The payee",
+   "The collecting banker"
+  ],
+  "optsHi": [
+   "ड्राई (भुगतानकर्ता)",
+   "ड्रॉअर (हस्ताक्षरकर्ता)",
+   "पेई (प्राप्तकर्ता)",
+   "संग्रहण बैंकर"
+  ],
+  "correct": 1,
+  "explainEn": "Section 29(a) of the Indian Stamp Act states that in the absence of an agreement to the contrary, the stamp duty on a bill of exchange is paid by the drawer.",
+  "sourceHint": "Indian Stamp Act, 1899",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T12:12:55Z"
+ },
+ {
+  "id": "q_cab05b3cedb3fb9c",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Priority Sector Lending (PSL) guidelines for domestic commercial banks in India, what is the overall target percentage for lending to the priority sector as a percentage of Adjusted Net Bank Credit (ANBC) or Credit Equivalent Amount of Off-Balance Sheet Exposure, whichever is higher?",
+  "qHi": "भारत में घरेलू वाणिज्यिक बैंकों के लिए प्राथमिकता प्राप्त क्षेत्र ऋण (PSL) दिशानिर्देशों के संदर्भ में, समायोजित शुद्ध बैंक ऋण (ANBC) या ऑफ-बैलेंस शीट एक्सपोजर के क्रेडिट समतुल्य राशि, जो भी अधिक हो, के प्रतिशत के रूप में प्राथमिकता वाले क्षेत्र को ऋण देने का समग्र लक्ष्य प्रतिशत क्या है?",
+  "optsEn": [
+   "32 percent",
+   "40 percent",
+   "75 percent",
+   "18 percent"
+  ],
+  "optsHi": [
+   "32 प्रतिशत",
+   "40 प्रतिशत",
+   "75 प्रतिशत",
+   "18 प्रतिशत"
+  ],
+  "correct": 1,
+  "explainEn": "Domestic commercial banks and foreign banks with 20 branches and above are required to meet an overall Priority Sector Lending target of 40 percent of ANBC.",
+  "sourceHint": "RBI Master Directions on Priority Sector Lending",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T12:12:55Z"
  }
 ]

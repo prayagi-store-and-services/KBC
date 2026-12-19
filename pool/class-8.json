@@ -35222,5 +35222,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-19T05:16:20Z"
+ },
+ {
+  "id": "q_b623b7e159a24b0f",
+  "group": "class-8",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which Mughal Emperor introduced the Zabt system of land revenue?",
+  "qHi": "किस मुगल सम्राट ने भू-राजस्व की ज़ब्त प्रणाली शुरू की थी?",
+  "optsEn": [
+   "Babur",
+   "Humayun",
+   "Akbar",
+   "Aurangzeb"
+  ],
+  "optsHi": [
+   "बाबर",
+   "हुमायूं",
+   "अकबर",
+   "औरंगजेब"
+  ],
+  "correct": 2,
+  "explainEn": "Akbar's revenue minister, Todar Mal, carried out a careful survey of crop yields and prices, known as Zabt.",
+  "sourceHint": "NCERT Class 8 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T12:11:07Z"
+ },
+ {
+  "id": "q_845b770e6a917827",
+  "group": "class-8",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the minimum age requirement for a person to vote in Lok Sabha elections in India?",
+  "qHi": "भारत में लोकसभा चुनाव में मतदान करने के लिए किसी व्यक्ति की न्यूनतम आयु क्या है?",
+  "optsEn": [
+   "18 years",
+   "21 years",
+   "25 years",
+   "35 years"
+  ],
+  "optsHi": [
+   "18 वर्ष",
+   "21 वर्ष",
+   "25 वर्ष",
+   "35 वर्ष"
+  ],
+  "correct": 0,
+  "explainEn": "Article 326 of the Constitution of India grants voting rights to all citizens aged 18 and above.",
+  "sourceHint": "Constitution of India Article 326",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T12:11:07Z"
+ },
+ {
+  "id": "q_13e574123e6f1651",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which crop is classified as a Kharif crop, usually sown in the rainy season in India?",
+  "qHi": "किस फसल को खरीफ फसल के रूप में वर्गीकृत किया गया है, जिसे आमतौर पर भारत में वर्षा ऋतु में बोया जाता है?",
+  "optsEn": [
+   "Wheat",
+   "Gram",
+   "Paddy",
+   "Peas"
+  ],
+  "optsHi": [
+   "गेहूं",
+   "चना",
+   "धान",
+   "मटर"
+  ],
+  "correct": 2,
+  "explainEn": "Paddy (rice) requires a lot of water and is sown during the rainy season, making it a Kharif crop.",
+  "sourceHint": "NCERT Class 8 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T12:12:04Z"
+ },
+ {
+  "id": "q_8dac23eccc43df22",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In which state of India is the Kaziranga National Park situated, known for housing the one-horned rhinoceros?",
+  "qHi": "भारत के किस राज्य में काजीरंगा राष्ट्रीय उद्यान स्थित है, जो एक सींग वाले गैंडे के लिए जाना जाता है?",
+  "optsEn": [
+   "Uttarakhand",
+   "Assam",
+   "Gujarat",
+   "Madhya Pradesh"
+  ],
+  "optsHi": [
+   "उत्तराखंड",
+   "असम",
+   "गुजरात",
+   "मध्य प्रदेश"
+  ],
+  "correct": 1,
+  "explainEn": "Kaziranga National Park is located in the state of Assam.",
+  "sourceHint": "NCERT Class 8 Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T12:12:04Z"
  }
 ]

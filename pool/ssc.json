@@ -29706,5 +29706,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-19T05:18:01Z"
+ },
+ {
+  "id": "q_96b3193f184de640",
+  "group": "ssc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which historical monument was built by Emperor Shah Jahan in memory of his wife Mumtaz Mahal?",
+  "qHi": "सम्राट शाहजहाँ ने अपनी पत्नी मुमताज महल की याद में कौन सा ऐतिहासिक स्मारक बनवाया था?",
+  "optsEn": [
+   "Qutub Minar",
+   "Red Fort",
+   "Taj Mahal",
+   "Humauns Tomb"
+  ],
+  "optsHi": [
+   "कुतुब मीनार",
+   "लाल किला",
+   "ताजमहल",
+   "हुमायूं का मकबरा"
+  ],
+  "correct": 2,
+  "explainEn": "The Taj Mahal is a white marble mausoleum built by Shah Jahan in Agra.",
+  "sourceHint": "NCERT History Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T12:10:52Z"
+ },
+ {
+  "id": "q_be5118c04d3008a0",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "During the Gupta period, what was the term used to refer to the royal charter or document that recorded land grants?",
+  "qHi": "गुप्त काल के दौरान, भूमि अनुदान दर्ज करने वाले शाही घोषणा पत्र या दस्तावेज को संदर्भित करने के लिए किस शब्द का उपयोग किया जाता था?",
+  "optsEn": [
+   "Shasana",
+   "Vishti",
+   "Bali",
+   "Uparika"
+  ],
+  "optsHi": [
+   "शासन",
+   "विष्टि",
+   "बलि",
+   "उपरिक"
+  ],
+  "correct": 0,
+  "explainEn": "In ancient and early medieval India, particularly during the Gupta and post-Gupta periods, land grants were recorded on copper plates or stone pillars known as Shasanas.",
+  "sourceHint": "NCERT Class 12 History - Themes in Indian History Part I",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T12:12:49Z"
+ },
+ {
+  "id": "q_e736bd5463e4b52f",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specialized agency of the United Nations adopted the Convention concerning the Protection of the World Cultural and Natural Heritage in 1972?",
+  "qHi": "संयुक्त राष्ट्र की किस विशिष्ट एजेंसी ने 1972 में विश्व सांस्कृतिक और प्राकृतिक विरासत के संरक्षण से संबंधित कन्वेंशन को अपनाया था?",
+  "optsEn": [
+   "UNESCO",
+   "UNICEF",
+   "UNEP",
+   "ILO"
+  ],
+  "optsHi": [
+   "यूनेस्को",
+   "यूनिसेफ",
+   "यूएनईपी",
+   "अंतर्राष्ट्रीय श्रम संगठन"
+  ],
+  "correct": 0,
+  "explainEn": "The General Conference of UNESCO adopted the World Heritage Convention during its seventeenth session in Paris in November 1972.",
+  "sourceHint": "UNESCO official documentation / General Knowledge manuals",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T12:12:49Z"
+ },
+ {
+  "id": "q_7591f118171d2ab7",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian monetary policy, what does the term 'Sterilization' refer to by the Reserve Bank of India?",
+  "qHi": "भारतीय मौद्रिक नीति के संदर्भ में, भारतीय रिजर्व बैंक द्वारा 'स्टराइजेशन' (निष्क्रियकरण) शब्द से क्या तात्पर्य है?",
+  "optsEn": [
+   "Actions taken by the central bank to neutralize the impact of foreign exchange flows on domestic money supply",
+   "The process of withdrawing soiled currency notes from circulation and destroying them",
+   "Setting the statutory liquidity ratio to zero during deflationary periods",
+   "Writing off non-performing assets of commercial banks from balance sheets"
+  ],
+  "optsHi": [
+   "घरेलू मुद्रा आपूर्ति पर विदेशी मुद्रा प्रवाह के प्रभाव को बेअसर करने के लिए केंद्रीय बैंक द्वारा की गई कार्रवाई",
+   "संचलन से गंदे करेंसी नोटों को वापस लेने और उन्हें नष्ट करने की प्रक्रिया",
+   "अपस्फीति के दौर में वैधानिक तरलता अनुपात को शून्य पर निर्धारित करना",
+   "बैलेंस शीट से वाणिज्यिक बैंकों की गैर-निष्पादित संपत्तियों को बट्टे खाते में डालना"
+  ],
+  "correct": 0,
+  "explainEn": "Sterilization is a monetary policy action where a central bank seeks to neutralize the domestic money supply impact of foreign exchange interventions, often through open market operations.",
+  "sourceHint": "RBI Publications / Indian Economy by Ramesh Singh",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T12:12:49Z"
+ },
+ {
+  "id": "q_7dad4ff71ca1a39b",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which rock system in India is famously known for storing more than 90 percent of the country's coal reserves?",
+  "qHi": "भारत में कौन सी चट्टान प्रणाली देश के 90 प्रतिशत से अधिक कोयला भंडार को संचित करने के लिए प्रसिद्ध रूप से जानी जाती है?",
+  "optsEn": [
+   "Gondwana rock system",
+   "Vindhyan rock system",
+   "Cuddapah rock system",
+   "Dharwar rock system"
+  ],
+  "optsHi": [
+   "गोंडवाना चट्टान प्रणाली",
+   "विंध्यन चट्टान प्रणाली",
+   "कडप्पा चट्टान प्रणाली",
+   "धारवाड़ चट्टान प्रणाली"
+  ],
+  "correct": 0,
+  "explainEn": "Gondwana rocks contain the major coal deposits of India, accounting for nearly 98 percent of the total coal reserves found primarily in river valleys like Damodar, Mahanadi, and Godavari.",
+  "sourceHint": "NCERT Class 11 Geography - India: Physical Environment",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T12:12:49Z"
  }
 ]
