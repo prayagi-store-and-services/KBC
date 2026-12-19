@@ -29510,5 +29510,201 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-18T22:03:44Z"
+ },
+ {
+  "id": "q_6654d76d51e2e6c2",
+  "group": "ssc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Who founded the Maurya Empire in ancient India?",
+  "qHi": "प्राचीन भारत में मौर्य साम्राज्य की स्थापना किसने की थी?",
+  "optsEn": [
+   "Ashoka",
+   "Bindusara",
+   "Chandragupta Maurya",
+   "Samudragupta"
+  ],
+  "optsHi": [
+   "अशोक",
+   "बिन्दुसार",
+   "चंद्रगुप्त मौर्य",
+   "समुद्रगुप्त"
+  ],
+  "correct": 2,
+  "explainEn": "Chandragupta Maurya founded the Maurya Empire with the help of Chanakya in 322 BCE.",
+  "sourceHint": "NCERT History Class 6",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T05:15:05Z"
+ },
+ {
+  "id": "q_8e56333f4a8e1416",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which physical quantity has the unit 'Weber'?",
+  "qHi": "किस भौतिक राशि का मात्रक 'वेबर' है?",
+  "optsEn": [
+   "Magnetic flux",
+   "Electric capacitance",
+   "Magnetic induction",
+   "Inductance"
+  ],
+  "optsHi": [
+   "चुंबकीय फ्लक्स",
+   "विद्युत धारिता",
+   "चुंबकीय प्रेरण",
+   "प्रेरकत्व"
+  ],
+  "correct": 0,
+  "explainEn": "Weber (Wb) is the SI unit of magnetic flux.",
+  "sourceHint": "NCERT Physics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T05:16:38Z"
+ },
+ {
+  "id": "q_2f6f7524b9f45d96",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Who founded the Arya Samaj in 1875?",
+  "qHi": "1875 में आर्य समाज की स्थापना किसने की थी?",
+  "optsEn": [
+   "Dayanand Saraswati",
+   "Raja Ram Mohan Roy",
+   "Swami Vivekananda",
+   "Atmaram Pandurang"
+  ],
+  "optsHi": [
+   "दयानंद सरस्वती",
+   "राजा राम मोहन राय",
+   "स्वामी विवेकानंद",
+   "आत्माराम पांडुरंग"
+  ],
+  "correct": 0,
+  "explainEn": "Arya Samaj was founded by Swami Dayanand Saraswati on 7 April 1875 in Bombay.",
+  "sourceHint": "NCERT History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T05:16:38Z"
+ },
+ {
+  "id": "q_66d941a0a100daab",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "At which of the following Harappan sites has a dockyard been discovered?",
+  "qHi": "निम्नलिखित में से किस हड़प्पा स्थल से गोदीवाड़ा (डॉकयार्ड) की खोज की गई थी?",
+  "optsEn": [
+   "Harappa",
+   "Mohenjo-daro",
+   "Lothal",
+   "Kalibangan"
+  ],
+  "optsHi": [
+   "हड़प्पा",
+   "मोहनजोदड़ो",
+   "लोथल",
+   "कालीबंगा"
+  ],
+  "correct": 2,
+  "explainEn": "Lothal in Gujarat is famous for the discovery of a massive brick basin identified as a dockyard, indicating maritime trade activity in the Indus Valley Civilization.",
+  "sourceHint": "NCERT Class XII History Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T05:18:01Z"
+ },
+ {
+  "id": "q_fc73f2e4d75af123",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "The 'Purna Swaraj' resolution was adopted at which annual session of the Indian National Congress?",
+  "qHi": "भारतीय राष्ट्रीय कांग्रेस के किस वार्षिक अधिवेशन में 'पूर्ण स्वराज' का प्रस्ताव पारित किया गया था?",
+  "optsEn": [
+   "Calcutta Session of 1928",
+   "Lahore Session of 1929",
+   "Karachi Session of 1931",
+   "Tripuri Session of 1939"
+  ],
+  "optsHi": [
+   "कलकत्ता अधिवेशन 1928",
+   "लाहौर अधिवेशन 1929",
+   "कराची अधिवेशन 1931",
+   "त्रिपुरी अधिवेशन 1939"
+  ],
+  "correct": 1,
+  "explainEn": "The historic Lahore session of Congress in December 1929, presided over by Jawaharlal Nehru, passed the Poorna Swaraj (complete independence) resolution.",
+  "sourceHint": "NCERT Class X History Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T05:18:01Z"
+ },
+ {
+  "id": "q_c90ed1cab5ed9b45",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which amendment of the Constitution of India added the fundamental duty relating to providing opportunities for education to a child between the age of six and fourteen years?",
+  "qHi": "भारत के संविधान के किस संशोधन द्वारा छह से चौदह वर्ष की आयु के बीच के बच्चे को शिक्षा के अवसर प्रदान करने से संबंधित मौलिक कर्तव्य जोड़ा गया था?",
+  "optsEn": [
+   "42nd Amendment Act",
+   "44th Amendment Act",
+   "86th Amendment Act",
+   "91st Amendment Act"
+  ],
+  "optsHi": [
+   "42वां संविधान संशोधन अधिनियम",
+   "44वां संविधान संशोधन अधिनियम",
+   "86वां संविधान संशोधन अधिनियम",
+   "91वां संविधान संशोधन अधिनियम"
+  ],
+  "correct": 2,
+  "explainEn": "The 86th Constitutional Amendment Act, 2002 added Article 21A and also introduced the 11th Fundamental Duty under Article 51A(k).",
+  "sourceHint": "Indian Polity by M. Laxmikanth",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T05:18:01Z"
+ },
+ {
+  "id": "q_984f96b287d736fe",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian economic history, the 'Mahalanobis Model' was adopted from which Five-Year Plan onwards?",
+  "qHi": "भारतीय आर्थिक इतिहास के संदर्भ में, 'महलनोबिस मॉडल' को किस पंचवर्षीय योजना से अपनाया गया था?",
+  "optsEn": [
+   "First Five-Year Plan",
+   "Second Five-Year Plan",
+   "Third Five-Year Plan",
+   "Fourth Five-Year Plan"
+  ],
+  "optsHi": [
+   "प्रथम पंचवर्षीय योजना",
+   "द्वितीय पंचवर्षीय योजना",
+   "तीसरी पंचवर्षीय योजना",
+   "चौथी पंचवर्षीय योजना"
+  ],
+  "correct": 1,
+  "explainEn": "The Second Five-Year Plan (1956–1961), focused on rapid industrialization, was based on the economic development model designed by Prasanta Chandra Mahalanobis.",
+  "sourceHint": "NCERT Class XI Economics Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T05:18:01Z"
  }
 ]

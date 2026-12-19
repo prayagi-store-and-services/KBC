@@ -52918,5 +52918,173 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-18T22:03:55Z"
+ },
+ {
+  "id": "q_5f8f6a6fababfba6",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which day is celebrated as 'National Consumer Rights Day' in India?",
+  "qHi": "भारत में 'राष्ट्रीय उपभोक्ता अधिकार दिवस' किस दिन मनाया जाता है?",
+  "optsEn": [
+   "December 24",
+   "January 15",
+   "March 12",
+   "October 2"
+  ],
+  "optsHi": [
+   "24 दिसंबर",
+   "15 जनवरी",
+   "12 मार्च",
+   "2 अक्टूबर"
+  ],
+  "correct": 0,
+  "explainEn": "National Consumer Rights Day is celebrated on December 24 every year in India, as the Consumer Protection Act received assent on this day in 1986.",
+  "sourceHint": "Ministry of Consumer Affairs, Food and Public Distribution",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T05:15:09Z"
+ },
+ {
+  "id": "q_6d7c134ce29786ed",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What type of account is generally used by businesses for frequent transactions?",
+  "qHi": "व्यवसायों द्वारा लगातार लेन-देन के लिए आमतौर पर किस प्रकार के खाते का उपयोग किया जाता है?",
+  "optsEn": [
+   "Current Account",
+   "Savings Account",
+   "Fixed Deposit Account",
+   "Recurring Deposit Account"
+  ],
+  "optsHi": [
+   "चालू खाता (करेंट अकाउंट)",
+   "बचत खाता (सेविंग्स अकाउंट)",
+   "सावधि जमा खाता",
+   "आवर्ती जमा खाता"
+  ],
+  "correct": 0,
+  "explainEn": "Current accounts are designed for businesses and commercial entities to facilitate high volumes of regular financial transactions.",
+  "sourceHint": "NCERT Business Studies and Banking Basics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T05:15:09Z"
+ },
+ {
+  "id": "q_82a445320cc306ad",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under Basel III norms, what does the term 'Tier 1 Capital' primarily represent for a commercial bank?",
+  "qHi": "बेसल III मानदंडों के तहत, किसी व्यावसायिक बैंक के लिए 'टीयर 1 पूंजी' शब्द मुख्य रूप से क्या दर्शाता है?",
+  "optsEn": [
+   "Supplementary capital including subordinated debt",
+   "Core capital including equity and disclosed reserves",
+   "Total loan loss provisions",
+   "Short-term borrowings from the central bank"
+  ],
+  "optsHi": [
+   "अधीनस्थ ऋण सहित पूरक पूंजी",
+   "इक्विटी और प्रकट आरक्षित निधि सहित मूल पूंजी",
+   "कुल ऋण हानि प्रावधान",
+   "केंद्रीय बैंक से अल्पकालिक उधार"
+  ],
+  "correct": 1,
+  "explainEn": "Tier 1 capital is a bank's core measure of financial strength from a regulatory perspective, consisting mainly of common stock and disclosed reserves.",
+  "sourceHint": "Basel Committee on Banking Supervision (BCBS) Framework",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T05:17:04Z"
+ },
+ {
+  "id": "q_ad866cb2ae11e263",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following entities regulates the Mutual Funds operating in the Indian financial market?",
+  "qHi": "भारतीय वित्तीय बाजार में काम करने वाली म्यूचुअल फंड का विनियमन निम्नलिखित में से कौन सी संस्था करती है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "Securities and Exchange Board of India",
+   "Insurance Regulatory and Development Authority",
+   "Pension Fund Regulatory and Development Authority"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "भारतीय प्रतिभूति और विनिमय बोर्ड",
+   "बीमा विनियामक और विकास प्राधिकरण",
+   "पेंशन फंड नियामक और विकास प्राधिकरण"
+  ],
+  "correct": 1,
+  "explainEn": "SEBI regulates all mutual funds in India to protect the interests of investors and promote the development of the securities market.",
+  "sourceHint": "SEBI Act, 1992",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T05:17:04Z"
+ },
+ {
+  "id": "q_58e617b88d360b32",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which financial market segment deals with short-term debt instruments such as Treasury Bills, Commercial Papers, and Certificates of Deposit?",
+  "qHi": "वित्तीय बाजार का कौन सा खंड ट्रेजरी बिल, कमर्शियल पेपर और सर्टिफिकेट ऑफ डिपॉजिट जैसे अल्पकालिक ऋण उपकरणों से संबंधित है?",
+  "optsEn": [
+   "Capital Market",
+   "Money Market",
+   "Foreign Exchange Market",
+   "Derivatives Market"
+  ],
+  "optsHi": [
+   "पूंजी बाजार",
+   "मुद्रा बाजार",
+   "विदेशी मुद्रा बाजार",
+   "व्युत्पन्न बाजार"
+  ],
+  "correct": 1,
+  "explainEn": "The money market is the financial market in which highly liquid and short-term financial instruments are traded.",
+  "sourceHint": "NCERT Economics and Indian Financial System Texts",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T05:17:04Z"
+ },
+ {
+  "id": "q_c85f516cb8f22635",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which term describes a market condition where securities prices are generally rising, instilling investor optimism?",
+  "qHi": "उस बाजार की स्थिति को क्या कहते हैं जिसमें प्रतिभूतियों की कीमतें आम तौर पर बढ़ रही होती हैं, जिससे निवेशकों में आशावाद पैदा होता है?",
+  "optsEn": [
+   "Bear Market",
+   "Bull Market",
+   "Flat Market",
+   "Volatile Market"
+  ],
+  "optsHi": [
+   "मंदा बाजार",
+   "तेजी बाजार",
+   "सपाट बाजार",
+   "अस्थिर बाजार"
+  ],
+  "correct": 1,
+  "explainEn": "A bull market is characterized by rising asset prices and widespread investor optimism.",
+  "sourceHint": "Encyclopaedia Britannica and Financial Lexicon",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-19T05:17:04Z"
  }
 ]
