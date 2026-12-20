@@ -54178,5 +54178,369 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-20T05:05:24Z"
+ },
+ {
+  "id": "q_0c53819cfb98a5d8",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which institution regulates the capital market and mutual funds in India?",
+  "qHi": "भारत में पूंजी बाजार और म्यूचुअल फंड को कौन सी संस्था विनियमित करती है?",
+  "optsEn": [
+   "SEBI",
+   "IRDAI",
+   "NABARD",
+   "SIDBI"
+  ],
+  "optsHi": [
+   "सेबी",
+   "इरडाई",
+   "नाबार्ड",
+   "सिडबी"
+  ],
+  "correct": 0,
+  "explainEn": "The Securities and Exchange Board of India (SEBI) is the regulatory body for securities and capital markets in India.",
+  "sourceHint": "SEBI Act, 1992",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:19:29Z"
+ },
+ {
+  "id": "q_ed07a5776e6deb99",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which organization in India is responsible for the regulation and supervision of micro, small and medium enterprises financing through specialized institutions like SIDBI?",
+  "qHi": "सिडबी जैसे विशिष्ट संस्थानों के माध्यम से सूक्ष्म, लघु और मध्यम उद्यमों के वित्तपोषण के विनियमन और पर्यवेक्षण के लिए भारत में कौन सा संगठन जिम्मेदार है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "Ministry of Finance",
+   "NITI Aayog",
+   "Competition Commission of India"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "वित्त मंत्रालय",
+   "नीति आयोग",
+   "भारतीय प्रतिस्पर्धा आयोग"
+  ],
+  "correct": 0,
+  "explainEn": "SIDBI is regulated and supervised by the Reserve Bank of India as an All India Financial Institution.",
+  "sourceHint": "Reserve Bank of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:19:29Z"
+ },
+ {
+  "id": "q_65ac777062c11f9e",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which day is observed annually as 'National Consumers Day' in India?",
+  "qHi": "भारत में प्रतिवर्ष 'राष्ट्रीय उपभोक्ता दिवस' किस दिन मनाया जाता है?",
+  "optsEn": [
+   "24 December",
+   "15 March",
+   "12 August",
+   "2 October"
+  ],
+  "optsHi": [
+   "24 दिसंबर",
+   "15 मार्च",
+   "12 अगस्त",
+   "2 अक्टूबर"
+  ],
+  "correct": 0,
+  "explainEn": "National Consumers Day is celebrated on 24 December in India, as the Consumer Protection Act received assent on this day in 1986.",
+  "sourceHint": "Ministry of Consumer Affairs, Food and Public Distribution",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:19:29Z"
+ },
+ {
+  "id": "q_6a474d9ab0cec7bb",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, a cheque becomes stale after the expiry of how many months from its date of issue, as per standard RBI guidelines?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत, मानक आरबीआई दिशानिर्देशों के अनुसार, जारी होने की तारीख से कितने महीने बीत जाने के बाद एक चेक पुराना (stale) हो जाता है?",
+  "optsEn": [
+   "1 month",
+   "3 months",
+   "6 months",
+   "12 months"
+  ],
+  "optsHi": [
+   "1 महीना",
+   "3 महीने",
+   "6 महीने",
+   "12 महीने"
+  ],
+  "correct": 1,
+  "explainEn": "The Reserve Bank of India directed commercial banks to treat cheques as invalid after 3 months from the date of issuance.",
+  "sourceHint": "RBI Circular / Negotiable Instruments Act",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:20:42Z"
+ },
+ {
+  "id": "q_ac051a7900f7212e",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which term is used to describe a situation where a bank borrows short-term funds from other banks in the inter-bank market to meet sudden cash reserve shortages?",
+  "qHi": "अचानक नकद आरक्षित कमी को पूरा करने के लिए अंतर-बैंक बाजार में अन्य बैंकों से अल्पकालिक धन उधार लेने वाले बैंक की स्थिति का वर्णन करने के लिए किस शब्द का उपयोग किया जाता है?",
+  "optsEn": [
+   "Call money",
+   "Term money",
+   "Notice money",
+   "Treasury bill"
+  ],
+  "optsHi": [
+   "कॉल मनी (Call money)",
+   "टर्म मनी (Term money)",
+   "नोटिस मनी (Notice money)",
+   "ट्रेजरी बिल (Treasury bill)"
+  ],
+  "correct": 0,
+  "explainEn": "Call money is the borrowing or lending of funds on an overnight basis (1 day).",
+  "sourceHint": "RBI Handbook of Statistics on Indian Economy",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:20:42Z"
+ },
+ {
+  "id": "q_9c6ccd3f2a5d2407",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which market instrument represents unsecured promissory notes issued by highly rated corporate entities to meet short-term funding requirements?",
+  "qHi": "अल्पकालिक वित्त पोषण आवश्यकताओं को पूरा करने के लिए अत्यधिक मूल्यांकित कॉर्पोरेट संस्थाओं द्वारा जारी किए गए असुरक्षित promissory notes को कौन सा बाजार साधन दर्शाता है?",
+  "optsEn": [
+   "Certificate of Deposit",
+   "Commercial Paper",
+   "Municipal Bond",
+   "Dated Government Security"
+  ],
+  "optsHi": [
+   "प्रमाण पत्र (Certificate of Deposit)",
+   "वाणिज्यिक पत्र (Commercial Paper)",
+   "नगरपालिका बांड (Municipal Bond)",
+   "दिनांकित सरकारी प्रतिभूति (Dated Government Security)"
+  ],
+  "correct": 1,
+  "explainEn": "Commercial Paper (CP) is an unsecured money market instrument issued in the form of a promissory note.",
+  "sourceHint": "RBI Guidelines on Commercial Paper",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:20:42Z"
+ },
+ {
+  "id": "q_8d354498c9cba33a",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the acronym 'RTGS' stand for in the Indian banking payment systems?",
+  "qHi": "भारतीय बैंकिंग भुगतान प्रणालियों में 'RTGS' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Real Time Gross Settlement",
+   "Rapid Transfer Global System",
+   "Reserve Transfer Gross System",
+   "Regular Time General Settlement"
+  ],
+  "optsHi": [
+   "रियल टाइम ग्रॉस सेटलमेंट (Real Time Gross Settlement)",
+   "रैपिड ट्रांसफर ग्लोबल सिस्टम (Rapid Transfer Global System)",
+   "रिजर्व ट्रांसफर ग्रॉस सिस्टम (Reserve Transfer Gross System)",
+   "रेगुलर टाइम जनरल सेटलमेंट (Regular Time General Settlement)"
+  ],
+  "correct": 0,
+  "explainEn": "RTGS stands for Real Time Gross Settlement, which is a funds transfer system where transfer of money takes place from one bank to another on a real-time basis.",
+  "sourceHint": "RBI Payment Systems Overview",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:20:42Z"
+ },
+ {
+  "id": "q_486ba8b9f71c3119",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which section of the Banking Regulation Act, 1949 restricts a banking company from engaging in trading activities or undertaking any trading risk directly?",
+  "qHi": "बैंकिंग विनियमन अधिनियम, 1949 की कौन सी धारा बैंकिंग कंपनी को सीधे तौर पर व्यापार गतिविधियों में संलग्न होने या व्यापार जोखिम उठाने से प्रतिबंधित करती है?",
+  "optsEn": [
+   "Section 6",
+   "Section 8",
+   "Section 10",
+   "Section 12"
+  ],
+  "optsHi": [
+   "धारा 6",
+   "धारा 8",
+   "धारा 10",
+   "धारा 12"
+  ],
+  "correct": 1,
+  "explainEn": "Section 8 of the Banking Regulation Act, 1949 prohibits a banking company from directly or indirectly dealing in the buying or selling of goods or engaging in trade, except as permitted under the Act.",
+  "sourceHint": "Banking Regulation Act, 1949 text",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:22:03Z"
+ },
+ {
+  "id": "q_c2f4506f2a9cb424",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian financial markets, what does the term 'Base Rate' refer to, which was introduced by RBI in 2010?",
+  "qHi": "भारतीय वित्तीय बाजारों के संदर्भ में, 'बेस रेट' शब्द का क्या अर्थ है जिसे आरबीआई द्वारा 2010 में पेश किया गया था?",
+  "optsEn": [
+   "The minimum interest rate below which banks are not permitted to lend to their customers",
+   "The benchmark interest rate at which RBI lends short-term funds to commercial banks",
+   "The interest rate paid by commercial banks on savings bank accounts",
+   "The rate at which government securities are auctioned in the primary market"
+  ],
+  "optsHi": [
+   "वह न्यूनतम ब्याज दर जिसके नीचे बैंक अपने ग्राहकों को ऋण देने के लिए अधिकृत नहीं हैं",
+   "वह बेंचमार्क ब्याज दर जिस पर आरबीआई वाणिज्यिक बैंकों को अल्पावधि ऋण देता है",
+   "बचत बैंक खातों पर वाणिज्यिक बैंकों द्वारा भुगतान की जाने वाली ब्याज दर",
+   "प्राथमिक बाजार में सरकारी प्रतिभूतियों की नीलामी की दर"
+  ],
+  "correct": 0,
+  "explainEn": "Base Rate is the minimum interest rate of a bank below which it cannot lend, applicable to all categories of loans except those specifically exempted by RBI.",
+  "sourceHint": "RBI guidelines on Base Rate system",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:22:03Z"
+ },
+ {
+  "id": "q_bc0d25cf697b6e48",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which organization in India regulates the credit rating agencies operating within the domestic financial market?",
+  "qHi": "भारत में घरेलू वित्तीय बाजार में काम करने वाली क्रेडिट रेटिंग एजेंसियों को कौन सा संगठन विनियमित करता है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "Securities and Exchange Board of India",
+   "Insurance Regulatory and Development Authority of India",
+   "Ministry of Corporate Affairs"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "भारतीय प्रतिभूति और विनिमय बोर्ड",
+   "भारतीय बीमा विनियामक और विकास प्राधिकरण",
+   "कॉर्पोरेट मामलों के मंत्रालय"
+  ],
+  "correct": 1,
+  "explainEn": "SEBI regulates credit rating agencies in India under the SEBI (Credit Rating Agencies) Regulations, 1999.",
+  "sourceHint": "SEBI Act, 1992 and SEBI Regulations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:22:03Z"
+ },
+ {
+  "id": "q_a76e809afb70ac81",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, what does 'Crossing' specifically apply to?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत, 'क्रॉसिंग' विशेष रूप से किस पर लागू होती है?",
+  "optsEn": [
+   "Promissory Note",
+   "Bill of Exchange",
+   "Cheque",
+   "Letter of Credit"
+  ],
+  "optsHi": [
+   "वचन पत्र",
+   "विनिमय पत्र",
+   "चेक",
+   "साख पत्र"
+  ],
+  "correct": 2,
+  "explainEn": "Crossing is a direction given to the banker paying the cheque not to pay it across the counter, but to pay it only through a banker. It is exclusively applicable to cheques.",
+  "sourceHint": "Negotiable Instruments Act, 1881",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:22:03Z"
+ },
+ {
+  "id": "q_da30c36b71752bf5",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific money market instrument in India has a maturity period ranging from a minimum of 1 day (overnight) to a maximum of 14 days?",
+  "qHi": "भारत में किस विशिष्ट मुद्रा बाजार साधन की परिपक्वता अवधि न्यूनतम 1 दिन (रात्रिकालीन) से अधिकतम 14 दिन तक होती है?",
+  "optsEn": [
+   "Certificate of Deposit",
+   "Commercial Paper",
+   "Call and Notice Money",
+   "Treasury Bill"
+  ],
+  "optsHi": [
+   "डिपाजिट प्रमाण पत्र",
+   "वाणिज्यिक पत्र",
+   "कॉल और नोटिस मनी",
+   "राजकोषीय विपत्र"
+  ],
+  "correct": 2,
+  "explainEn": "Call money is borrowing/lending for 1 day, and Notice money is for 2 to 14 days. These are key segments of the inter-bank money market.",
+  "sourceHint": "RBI Financial Markets Report",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:22:03Z"
+ },
+ {
+  "id": "q_133be48b08089a35",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the maximum permissible deposit amount in a single Basic Savings Bank Deposit Account (BSBDA) as per regulatory guidelines?",
+  "qHi": "नियामक दिशानिर्देशों के अनुसार एकल बुनियादी बचत बैंक जमा खाते (BSBDA) में अधिकतम स्वीकार्य जमा राशि क्या है?",
+  "optsEn": [
+   "One lakh rupees",
+   "Five lakh rupees",
+   "Ten lakh rupees",
+   "There is no upper ceiling on the deposit amount, though other limits apply"
+  ],
+  "optsHi": [
+   "एक लाख रुपये",
+   "पाँच लाख रुपये",
+   "दस लाख रुपये",
+   "जमा राशि पर कोई ऊपरी सीमा नहीं है, हालांकि अन्य सीमाएं लागू होती हैं"
+  ],
+  "correct": 3,
+  "explainEn": "As per RBI instructions on BSBDA, there is no upper limit on the balance that can be maintained in a BSBDA, though banks may apply specific conditions if total deposits exceed certain thresholds for KYC/AML purposes.",
+  "sourceHint": "RBI Master Directions on BSBDA",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:22:03Z"
  }
 ]

@@ -29594,5 +29594,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-20T05:05:29Z"
+ },
+ {
+  "id": "q_95da13e6ab5ce2fc",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which classical dance form originated in Kerala?",
+  "qHi": "कौन सा शास्त्रीय नृत्य रूप केरल में उत्पन्न हुआ?",
+  "optsEn": [
+   "Bharatanatyam",
+   "Kathakali",
+   "Kuchipudi",
+   "Odissi"
+  ],
+  "optsHi": [
+   "भरतनाट्यम",
+   "कथकली",
+   "कुचिपुड़ी",
+   "ओडिसी"
+  ],
+  "correct": 1,
+  "explainEn": "Kathakali is a major form of classical Indian dance that originated in Kerala.",
+  "sourceHint": "Ministry of Culture, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:19:35Z"
+ },
+ {
+  "id": "q_722cbe947601615f",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "How many players are on the field for a standard team in a game of cricket?",
+  "qHi": "क्रिकेट के खेल में एक मानक टीम के कितने खिलाड़ी मैदान पर होते हैं?",
+  "optsEn": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "optsHi": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "correct": 2,
+  "explainEn": "A standard cricket team consists of 11 players on the field during a match.",
+  "sourceHint": "ICC Official Rules",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:19:35Z"
+ },
+ {
+  "id": "q_ab6e39d127ecec4b",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In which state is the ancient port city of Lothal, associated with the Indus Valley Civilization, located?",
+  "qHi": "सिंधु घाटी सभ्यता से जुड़ा प्राचीन बंदरगाह शहर लोथल किस राज्य में स्थित है?",
+  "optsEn": [
+   "Maharashtra",
+   "Rajasthan",
+   "Gujarat",
+   "Haryana"
+  ],
+  "optsHi": [
+   "महाराष्ट्र",
+   "राजस्थान",
+   "गुजरात",
+   "हरियाणा"
+  ],
+  "correct": 2,
+  "explainEn": "Lothal is situated in the Bhal region of the modern state of Gujarat and features what is claimed to be the world's earliest known dock.",
+  "sourceHint": "NCERT History Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:22:10Z"
+ },
+ {
+  "id": "q_0d5e104f20d70075",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which chemical element, essential for thyroid function, has the atomic number 53?",
+  "qHi": "थायराइड कार्य के लिए आवश्यक किस रासायनिक तत्व की परमाणु संख्या 53 है?",
+  "optsEn": [
+   "Iron",
+   "Zinc",
+   "Iodine",
+   "Copper"
+  ],
+  "optsHi": [
+   "आयरन",
+   "जिंक",
+   "आयोडीन",
+   "कॉपर"
+  ],
+  "correct": 2,
+  "explainEn": "Iodine is a chemical element with symbol I and atomic number 53, crucial for the synthesis of thyroid hormones.",
+  "sourceHint": "NCERT Science Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:22:10Z"
+ },
+ {
+  "id": "q_ac3fbb0f4f5f51e8",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In monetary economics, what does the statutory liquidity ratio (SLR) refer to?",
+  "qHi": "मौद्रिक अर्थशास्त्र में, वैधानिक तरलता अनुपात (SLR) से क्या तात्पर्य है?",
+  "optsEn": [
+   "Cash reserves kept by banks with the central bank",
+   "Liquid assets that commercial banks must maintain before lending to customers",
+   "Interest rate charged on overnight loans between commercial banks",
+   "Foreign exchange reserves held by the central bank"
+  ],
+  "optsHi": [
+   "केंद्रीय बैंक के पास बैंकों द्वारा रखी गई नकदी",
+   "तरल संपत्ति जो वाणिज्यिक बैंकों को ग्राहकों को ऋण देने से पहले बनाए रखनी होती है",
+   "वाणिज्यिक बैंकों के बीच रात्रिकालीन ऋणों पर लिया जाने वाला ब्याज",
+   "केंद्रीय बैंक के पास रखे विदेशी मुद्रा भंडार"
+  ],
+  "correct": 1,
+  "explainEn": "SLR is the minimum percentage of deposits that a commercial bank must maintain in the form of liquid cash, gold, or approved securities before providing credit.",
+  "sourceHint": "Reserve Bank of India publications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:22:10Z"
  }
 ]

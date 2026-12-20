@@ -41242,5 +41242,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-20T05:05:54Z"
+ },
+ {
+  "id": "q_f02831d2be3ea436",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following is a National Festival of India?",
+  "qHi": "निम्नलिखित में से कौन सा भारत का राष्ट्रीय त्यौहार है?",
+  "optsEn": [
+   "Diwali",
+   "Eid",
+   "Independence Day",
+   "Christmas"
+  ],
+  "optsHi": [
+   "दिवाली",
+   "ईद",
+   "स्वतंत्रता दिवस",
+   "क्रिसमस"
+  ],
+  "correct": 2,
+  "explainEn": "Independence Day is one of the national festivals of India, celebrated on August 15.",
+  "sourceHint": "NCERT Class 5 Social Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:19:40Z"
+ },
+ {
+  "id": "q_6d2af730379ae065",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organ system is primarily responsible for pumping blood throughout the human body?",
+  "qHi": "मानव शरीर में रक्त पंप करने के लिए मुख्य रूप से कौन सा अंग तंत्र जिम्मेदार है?",
+  "optsEn": [
+   "Respiratory system",
+   "Circulatory system",
+   "Digestive system",
+   "Nervous system"
+  ],
+  "optsHi": [
+   "श्वसन तंत्र",
+   "परिसंचरण तंत्र",
+   "पाचन तंत्र",
+   "तंत्रिका तंत्र"
+  ],
+  "correct": 1,
+  "explainEn": "The circulatory system, which includes the heart and blood vessels, pumps blood through the body.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:20:53Z"
+ },
+ {
+  "id": "q_7bc4d2addf4f7560",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the process of gathering and collecting rainwater for future use called?",
+  "qHi": "भविष्य में उपयोग के लिए वर्षा के पानी को इकट्ठा करने की प्रक्रिया को क्या कहा जाता है?",
+  "optsEn": [
+   "Water pollution",
+   "Rainwater harvesting",
+   "Evaporation",
+   "Condensation"
+  ],
+  "optsHi": [
+   "जल प्रदूषण",
+   "वर्षा जल संचयन",
+   "वाष्पीकरण",
+   "संघनन"
+  ],
+  "correct": 1,
+  "explainEn": "Rainwater harvesting is the collection and storage of rain, rather than allowing it to run off.",
+  "sourceHint": "NCERT Class 5 EVS",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:20:53Z"
+ },
+ {
+  "id": "q_0a2c08521c8c9a8e",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which traditional Indian grain, often cultivated in wetlands, requires large amounts of standing water during its growth period?",
+  "qHi": "पारंपरिक भारतीय अनाज कौन सा है, जिसकी खेती अक्सर नम भूमि में की जाती है और जिसे बढ़ने के लिए बड़ी मात्रा में खड़े पानी की आवश्यकता होती है?",
+  "optsEn": [
+   "Wheat",
+   "Millets",
+   "Rice",
+   "Barley"
+  ],
+  "optsHi": [
+   "गेहूँ",
+   "बाजरा",
+   "चावल (धान)",
+   "जौ"
+  ],
+  "correct": 2,
+  "explainEn": "Rice is a Kharif crop that typically requires flooded fields or high water availability for optimal growth.",
+  "sourceHint": "NCERT Class 5 Environmental Studies (EVS)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:22:18Z"
+ },
+ {
+  "id": "q_609ce61c35e36ba2",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In which climatic zone do regions experience hot summers and very cold winters with distinct seasonal changes?",
+  "qHi": "किस जलवायु क्षेत्र के अंतर्गत आने वाले क्षेत्रों में गर्म ग्रीष्मकाल और बहुत ठंडी सर्दियाँ होती हैं तथा स्पष्ट मौसमी बदलाव देखे जाते हैं?",
+  "optsEn": [
+   "Torrid zone",
+   "Temperate zone",
+   "Frigid zone",
+   "Equatorial zone"
+  ],
+  "optsHi": [
+   "उष्ण कटिबंध (टोरिड जोन)",
+   "शीतोष्ण कटिबंध (टेम्परेट जोन)",
+   "शीत कटिबंध (फ्रिजिड जोन)",
+   "भूमध्यरेखीय क्षेत्र"
+  ],
+  "correct": 1,
+  "explainEn": "The temperate zones lie between the torrid and frigid zones and experience moderate temperatures with distinct seasons.",
+  "sourceHint": "NCERT Class 6 Geography Chapter 2 (Globe: Latitudes and Longitudes)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:22:18Z"
  }
 ]

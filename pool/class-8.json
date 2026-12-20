@@ -35670,5 +35670,257 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-20T05:06:20Z"
+ },
+ {
+  "id": "q_f3ab1798c76e51ab",
+  "group": "class-8",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which battle in 1757 marked the beginning of British power in India?",
+  "qHi": "1757 का कौन सा युद्ध भारत में ब्रिटिश सत्ता की शुरुआत का प्रतीक था?",
+  "optsEn": [
+   "Battle of Buxar",
+   "Battle of Plassey",
+   "Third Battle of Panipat",
+   "Battle of Haldighati"
+  ],
+  "optsHi": [
+   "बक्सर का युद्ध",
+   "प्लासी का युद्ध",
+   "पानीपत का तीसरा युद्ध",
+   "हल्दीघाटी का युद्ध"
+  ],
+  "correct": 1,
+  "explainEn": "The Battle of Plassey in 1757 established Company rule in Bengal, paving the way for British dominance in India.",
+  "sourceHint": "NCERT Class 8 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:19:46Z"
+ },
+ {
+  "id": "q_dd91b6d6d4d45565",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which gland in the human body is often referred to as the master gland because it controls the other endocrine glands?",
+  "qHi": "मानव शरीर की किस ग्रंथि को अक्सर मास्टर ग्रंथि कहा जाता है क्योंकि यह अन्य अंतःस्रावी ग्रंथियों को नियंत्रित करती है?",
+  "optsEn": [
+   "Thyroid gland",
+   "Adrenal gland",
+   "Pituitary gland",
+   "Pancreas"
+  ],
+  "optsHi": [
+   "थायराइड ग्रंथि (Thyroid gland)",
+   "एड्रेनल ग्रंथि (Adrenal gland)",
+   "पीयूष ग्रंथि (Pituitary gland)",
+   "अग्न्याशय (Pancreas)"
+  ],
+  "correct": 2,
+  "explainEn": "The pituitary gland secretes hormones that regulate several other endocrine glands.",
+  "sourceHint": "NCERT Class 8 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:21:00Z"
+ },
+ {
+  "id": "q_fe7989ed643d130d",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following is an example of an exhaustible natural resource?",
+  "qHi": "निम्नलिखित में से कौन सा समाप्त होने वाला प्राकृतिक संसाधन का एक उदाहरण है?",
+  "optsEn": [
+   "Solar energy",
+   "Air",
+   "Coal",
+   "Water"
+  ],
+  "optsHi": [
+   "सौर ऊर्जा (Solar energy)",
+   "वायु (Air)",
+   "कोयला (Coal)",
+   "जल (Water)"
+  ],
+  "correct": 2,
+  "explainEn": "Coal is an exhaustible natural resource formed over millions of years from dead vegetation.",
+  "sourceHint": "NCERT Class 8 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:21:00Z"
+ },
+ {
+  "id": "q_fc4bc95a3c2ac41f",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian textiles during the colonial period, what was the term 'Chintz' originally derived from?",
+  "qHi": "औपनिवेशिक काल के दौरान भारतीय वस्त्रों के संदर्भ में, 'चिंत' (Chintz) शब्द मूल रूप से किससे लिया गया था?",
+  "optsEn": [
+   "A Persian word for royal garments",
+   "A Hindi-derived word referring to cloth with small colorful floral designs",
+   "A British trading company name in Surat",
+   "A type of silk woven exclusively in Bengal"
+  ],
+  "optsHi": [
+   "शाही कपड़ों के लिए एक फारसी शब्द",
+   "छोटे रंगीन फूलों के डिजाइन वाले कपड़े को संदर्भित करने वाला हिंदी व्युत्पन्न शब्द",
+   "सूरत में एक ब्रिटिश व्यापारिक कंपनी का नाम",
+   "विशेष रूप से बंगाल में बुनी गई रेशम की एक किस्म"
+  ],
+  "correct": 1,
+  "explainEn": "Chintz is derived from the Hindi word chhint, a cloth with small and colorful floral designs.",
+  "sourceHint": "NCERT Class 8 History Chapter 6",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:22:27Z"
+ },
+ {
+  "id": "q_d9e350ef9779a713",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which micro-organism is primarily responsible for converting plant waste into manure through the process of composting?",
+  "qHi": "कंपोस्टिंग प्रक्रिया के माध्यम से वनस्पति कचरे को खाद में बदलने के लिए मुख्य रूप से कौन सा सूक्ष्म जीव जिम्मेदार है?",
+  "optsEn": [
+   "Rhizobium bacteria",
+   "Lactobacillus bacteria",
+   "Saprophytic fungi and bacteria",
+   "Plasmodium parasites"
+  ],
+  "optsHi": [
+   "राइबोज़ियम बैक्टीरिया",
+   "लैक्टोबैसिलस बैक्टीरिया",
+   "मृतोपजीवी कवक और बैक्टीरिया",
+   "प्लास्मोडियम परजीवी"
+  ],
+  "correct": 2,
+  "explainEn": "Saprophytic fungi and bacteria break down dead organic matter and plant waste into nutrient-rich manure.",
+  "sourceHint": "NCERT Class 8 Science Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:22:27Z"
+ },
+ {
+  "id": "q_4025f3c6e54aa985",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "During the British colonial administration in India, the 'Mahalwari settlement' system was primarily devised by which official?",
+  "qHi": "भारत में ब्रिटिश औपनिवेशिक प्रशासन के दौरान, 'महाल्वाड़ी बंदोबस्त' प्रणाली मुख्य रूप से किस अधिकारी द्वारा तैयार की गई थी?",
+  "optsEn": [
+   "Lord Cornwallis",
+   "Thomas Munro",
+   "Holt Mackenzie",
+   "John Shore"
+  ],
+  "optsHi": [
+   "लॉर्ड कॉर्नवालिस",
+   "थॉमस मुनरो",
+   "होल्ट मैकेंजी",
+   "जॉन शोर"
+  ],
+  "correct": 2,
+  "explainEn": "Holt Mackenzie devised the Mahalwari settlement system which came into effect in 1822 in the north-western provinces of the Bengal Presidency.",
+  "sourceHint": "NCERT Class 8 History Chapter 3",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:22:27Z"
+ },
+ {
+  "id": "q_c45595bb583d9e41",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which of the following non-metals is stored under water to prevent its contact with air, as it catches fire spontaneously?",
+  "qHi": "निम्नलिखित में से किस अधातु को हवा के संपर्क में आने से बचाने के लिए पानी के नीचे संग्रहित किया जाता है, क्योंकि यह स्वतः आग पकड़ लेता है?",
+  "optsEn": [
+   "Red phosphorus",
+   "White phosphorus",
+   "Sulphur",
+   "Carbon"
+  ],
+  "optsHi": [
+   "लाल फास्फोरस",
+   "सफेद फास्फोरस",
+   "सल्फर",
+   "कार्बन"
+  ],
+  "correct": 1,
+  "explainEn": "White phosphorus is a very reactive non-metal that catches fire if exposed to air, so it is stored under water.",
+  "sourceHint": "NCERT Class 8 Science Chapter 4",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:22:27Z"
+ },
+ {
+  "id": "q_82e7c387e1f99f46",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the process of petroleum refining, which fraction is obtained at the highest temperature range at the bottom of the fractional distillation column?",
+  "qHi": "पेट्रोलियम शोधन की प्रक्रिया में, आंशिक आसवन स्तंभ के सबसे निचले हिस्से में सबसे अधिक तापमान सीमा पर कौन सा अंश प्राप्त होता है?",
+  "optsEn": [
+   "Petrol",
+   "Diesel",
+   "Lubricating oil",
+   "Bitumen"
+  ],
+  "optsHi": [
+   "पेट्रोल",
+   "डीजल",
+   "चिकनाई वाला तेल",
+   "बिटुमिन"
+  ],
+  "correct": 3,
+  "explainEn": "Bitumen (asphalt) is the heaviest fraction with the highest boiling point, collected at the bottom of the fractional distillation column during petroleum refining.",
+  "sourceHint": "NCERT Class 8 Science Chapter 5",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:22:27Z"
+ },
+ {
+  "id": "q_46d5daf6e9cc04f3",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In which physiographic division of India is the 'Bhangar' soil system predominantly found, characterized by older alluvial deposits and kankar nodules?",
+  "qHi": "भारत के किस भौतिक विभाग में 'भांगड़' मृदा प्रणाली प्रमुख रूप से पाई जाती है, जो पुराने जलोढ़ निक्षेपों और कंकड़ की गांठों से caratterized होती है?",
+  "optsEn": [
+   "The Northern Plains",
+   "The Thar Desert",
+   "The Deccan Plateau",
+   "The Coastal Plains"
+  ],
+  "optsHi": [
+   "उत्तरी मैदान",
+   "थार मरुस्थल",
+   "दक्कन का पठार",
+   "तटीय मैदान"
+  ],
+  "correct": 0,
+  "explainEn": "Bhangar represents the older alluvial deposits of the Northern Plains of India, often containing kankar nodules.",
+  "sourceHint": "NCERT Class 9 Geography Chapter 2 (Reinforces Class 8 soil studies)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T12:22:27Z"
  }
 ]
