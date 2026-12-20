@@ -30490,5 +30490,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-20T12:21:55Z"
+ },
+ {
+  "id": "q_185beafd05cbe92a",
+  "group": "ssc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the standard unit of measurement for electric current in the International System of Units?",
+  "qHi": "अंतर्राष्ट्रीय इकाई प्रणाली में विद्युत धारा की माप की मानक इकाई क्या है?",
+  "optsEn": [
+   "Volt",
+   "Watt",
+   "Ampere",
+   "Ohm"
+  ],
+  "optsHi": [
+   "वولت",
+   "वाट",
+   "एम्पियर",
+   "ओम"
+  ],
+  "correct": 2,
+  "explainEn": "The ampere is the SI base unit of electric current.",
+  "sourceHint": "NCERT Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:38:46Z"
+ },
+ {
+  "id": "q_8e66967f932fddfd",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Gupta empire, the term 'Vishti' referred to which of the following?",
+  "qHi": "गुप्त साम्राज्य के अंतर्गत, 'विष्टि' शब्द का तात्पर्य निम्नलिखित में से किससे था?",
+  "optsEn": [
+   "Forced labor",
+   "A gold coin",
+   "Land revenue tax",
+   "Military commander"
+  ],
+  "optsHi": [
+   "बेगार या जबरन श्रम",
+   "एक स्वर्ण सिक्का",
+   "भू-राजस्व कर",
+   "सैन्य कमांडर"
+  ],
+  "correct": 0,
+  "explainEn": "In the Gupta period, 'Vishti' was a form of forced labor (corvee) exacted by the state without payment.",
+  "sourceHint": "NCERT Class 12 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:40:01Z"
+ },
+ {
+  "id": "q_13f9a25b19f3e096",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following rivers flows into the Arabian Sea?",
+  "qHi": "निम्नलिखित में से कौन सी नदी अरब सागर में गिरती है?",
+  "optsEn": [
+   "Narmada",
+   "Mahanadi",
+   "Godavari",
+   "Kaveri"
+  ],
+  "optsHi": [
+   "नर्मदा",
+   "महानदी",
+   "गोदावरी",
+   "कावेरी"
+  ],
+  "correct": 0,
+  "explainEn": "Narmada and Tapti are major west-flowing rivers that drain into the Arabian Sea, whereas Mahanadi, Godavari, and Kaveri flow eastwards into the Bay of Bengal.",
+  "sourceHint": "NCERT Class 9 Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:40:01Z"
  }
 ]

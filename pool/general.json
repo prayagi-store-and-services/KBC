@@ -29734,5 +29734,201 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-20T12:22:10Z"
+ },
+ {
+  "id": "q_bf9c9d5336d958d1",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Who wrote the famous play Abhijnanashakuntalam in Sanskrit?",
+  "qHi": "संस्कृत में प्रसिद्ध नाटक 'अभिज्ञानशाकुन्तलम' किसने लिखा था?",
+  "optsEn": [
+   "Kalidasa",
+   "Bhasa",
+   "Bhavabhuti",
+   "Shudraka"
+  ],
+  "optsHi": [
+   "कालिदास",
+   "भास",
+   "भविभूति",
+   "शूद्रक"
+  ],
+  "correct": 0,
+  "explainEn": "Abhijnanashakuntalam is a renowned Sanskrit play written by the ancient classical writer Kalidasa.",
+  "sourceHint": "NCERT History textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:39:17Z"
+ },
+ {
+  "id": "q_5dcde7ad480b7d6f",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In which year did India launch its first lunar mission, Chandrayaan-1?",
+  "qHi": "भारत ने अपने पहले चंद्र मिशन, चंद्रयान-1 को किस वर्ष लॉन्च किया था?",
+  "optsEn": [
+   "2005",
+   "2008",
+   "2011",
+   "2014"
+  ],
+  "optsHi": [
+   "2005",
+   "2008",
+   "2011",
+   "2014"
+  ],
+  "correct": 1,
+  "explainEn": "Chandrayaan-1 was successfully launched on October 22, 2008, by ISRO from Satish Dhawan Space Centre.",
+  "sourceHint": "ISRO official records",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:39:17Z"
+ },
+ {
+  "id": "q_00a265c23b6163c2",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Who designed the current Indian national flag featuring the Ashoka Chakra?",
+  "qHi": "अशोक चक्र वाले वर्तमान भारतीय राष्ट्रीय ध्वज का डिज़ाइन किसने तैयार किया था?",
+  "optsEn": [
+   "Pingali Venkayya",
+   "Bankim Chandra Chatterjee",
+   "Rabindranath Tagore",
+   "Sarojini Naidu"
+  ],
+  "optsHi": [
+   "पिंगल वेंकैया",
+   "बंकिम चंद्र चटर्जी",
+   "रवींद्रनाथ टैगोर",
+   "सरोजिनी नायडू"
+  ],
+  "correct": 0,
+  "explainEn": "Pingali Venkayya designed the flag on which the Indian national flag is based.",
+  "sourceHint": "Flag Code of India / PIB",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:39:17Z"
+ },
+ {
+  "id": "q_bb1f138d0156dd2c",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In which year was the Reserve Bank of India formally established under the RBI Act?",
+  "qHi": "भारतीय रिजर्व बैंक (RBI) की स्थापना औपचारिक रूप से RBI अधिनियम के तहत किस वर्ष हुई थी?",
+  "optsEn": [
+   "1921",
+   "1935",
+   "1947",
+   "1950"
+  ],
+  "optsHi": [
+   "1921",
+   "1935",
+   "1947",
+   "1950"
+  ],
+  "correct": 1,
+  "explainEn": "The Reserve Bank of India was established on April 1, 1935, in accordance with the provisions of the Reserve Bank of India Act, 1934.",
+  "sourceHint": "Reserve Bank of India Official History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:40:12Z"
+ },
+ {
+  "id": "q_e68cac3f1327b0dd",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which classical dance form originates from the state of Kerala and is traditionally characterized by elaborate makeup and facial masks?",
+  "qHi": "कौन सा शास्त्रीय नृत्य रूप केरल राज्य से उत्पन्न हुआ है और पारंपरिक रूप से विस्तृत मेकअप और चेहरे के मुखौटों के लिए जाना जाता है?",
+  "optsEn": [
+   "Kathakali",
+   "Bharatanatyam",
+   "Odissi",
+   "Kuchipudi"
+  ],
+  "optsHi": [
+   "कथकली",
+   "भरतनाट्यम",
+   "ओडिसी",
+   "कुचिपुड़ी"
+  ],
+  "correct": 0,
+  "explainEn": "Kathakali is a major form of classical Indian dance from Kerala, renowned for its vibrant storytelling, heavy make-up, and distinctive costumes.",
+  "sourceHint": "Ministry of Culture, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:40:12Z"
+ },
+ {
+  "id": "q_83180e4701aea14b",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which planet in our solar system was imaged by the Indian Space Research Organisation's Mars Orbiter Mission (Mangalyaan)?",
+  "qHi": "भारतीय अंतरिक्ष अनुसंधान संगठन के मंगलयान (मार्स ऑर्बिटर मिशन) द्वारा हमारे सौरमंडल के किस ग्रह की तस्वीरें ली गईं थीं?",
+  "optsEn": [
+   "Venus",
+   "Mars",
+   "Jupiter",
+   "Saturn"
+  ],
+  "optsHi": [
+   "शुक्र",
+   "मंगल",
+   "बृहस्पति",
+   "शनि"
+  ],
+  "correct": 1,
+  "explainEn": "Mangalyaan was India's first interplanetary mission targeted specifically at Mars.",
+  "sourceHint": "ISRO official records",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:40:12Z"
+ },
+ {
+  "id": "q_532351ff68fa1e45",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Who was elected as the first President of independent India?",
+  "qHi": "स्वतंत्र भारत के प्रथम राष्ट्रपति के रूप में किसे चुना गया था?",
+  "optsEn": [
+   "Dr. Rajendra Prasad",
+   "Dr. S. Radhakrishnan",
+   "C. Rajagopalachari",
+   "Jawaharlal Nehru"
+  ],
+  "optsHi": [
+   "डॉ. राजेंद्र प्रसाद",
+   "डॉ. एस. राधाकृष्णन",
+   "सी. राजगोपालाचारी",
+   "जवाहरलाल नेहरू"
+  ],
+  "correct": 0,
+  "explainEn": "Dr. Rajendra Prasad took office as the first President of India in 1950 after the adoption of the Constitution.",
+  "sourceHint": "Lok Sabha Secretariat Archives",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:40:12Z"
  }
 ]

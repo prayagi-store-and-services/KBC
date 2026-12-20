@@ -54542,5 +54542,201 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-20T12:22:03Z"
+ },
+ {
+  "id": "q_3df5a28b0480f618",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the letter 'I' stand for in the acronym 'IFSC' used in banking?",
+  "qHi": "बैंकिंग में प्रयुक्त संक्षिप्त नाम 'IFSC' में अक्षर 'I' का अर्थ क्या है?",
+  "optsEn": [
+   "Indian",
+   "International",
+   "Interbank",
+   "Investment"
+  ],
+  "optsHi": [
+   "इंडियन",
+   "इंटरनेशनल",
+   "इंटरबैंक",
+   "इन्वेस्टमेंट"
+  ],
+  "correct": 0,
+  "explainEn": "IFSC stands for Indian Financial System Code, an alphanumeric code that facilitates electronic funds transfer in India.",
+  "sourceHint": "Reserve Bank of India Guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:38:52Z"
+ },
+ {
+  "id": "q_d5de3645e97b3353",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the letter 'L' stand for in the abbreviation 'LAF', a tool used by the Reserve Bank of India in monetary policy implementation?",
+  "qHi": "भारतीय रिजर्व बैंक द्वारा मौद्रिक नीति कार्यान्वयन में प्रयुक्त उपकरण 'LAF' संक्षिप्ताक्षर में अक्षर 'L' का क्या अर्थ है?",
+  "optsEn": [
+   "Liquidity",
+   "Liability",
+   "Leverage",
+   "Loan"
+  ],
+  "optsHi": [
+   "लिक्विडिटी (तरलता)",
+   "लायबिलिटी (देयता)",
+   "लीवेज (उत्प्रेरक)",
+   "लोन (ऋण)"
+  ],
+  "correct": 0,
+  "explainEn": "LAF stands for Liquidity Adjustment Facility, which is used to aid banks in adjusting their daily liquidity mismatches.",
+  "sourceHint": "RBI monetary policy framework documentation",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:40:07Z"
+ },
+ {
+  "id": "q_706f8e421aa2d096",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, a cheque becomes stale and invalid for payment after the expiration of how many months from the date of its issue, as per current RBI guidelines?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत, वर्तमान आरबीआई दिशानिर्देशों के अनुसार, जारी होने की तारीख से कितने महीने बीत जाने के बाद एक चेक पुराना और भुगतान के लिए अमान्य हो जाता है?",
+  "optsEn": [
+   "3 months",
+   "6 months",
+   "12 months",
+   "1 month"
+  ],
+  "optsHi": [
+   "3 महीने",
+   "6 महीने",
+   "12 महीने",
+   "1 महीना"
+  ],
+  "correct": 0,
+  "explainEn": "RBI directed that the validity period of cheques, demand drafts, pay orders, and banker's cheques was reduced from 6 months to 3 months from the date of issue.",
+  "sourceHint": "RBI circulars on Negotiable Instruments Act",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:40:07Z"
+ },
+ {
+  "id": "q_35e299bafddbd4e1",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization in India regulates and supervises the microfinance institutions and regional rural banks alongside agricultural credit?",
+  "qHi": "भारत में कौन सा संगठन कृषि ऋण के साथ-साथ सूक्ष्म वित्त संस्थानों और क्षेत्रीय ग्रामीण बैंकों को विनियमित और पर्यवेक्षित करता है?",
+  "optsEn": [
+   "NABARD",
+   "SEBI",
+   "IRDAI",
+   "SIDBI"
+  ],
+  "optsHi": [
+   "नाबार्ड (NABARD)",
+   "सेबी (SEBI)",
+   "इर्डा (IRDAI)",
+   "सिडबी (SIDBI)"
+  ],
+  "correct": 0,
+  "explainEn": "National Bank for Agriculture and Rural Development (NABARD) is the apex regulatory body for overall regulation of regional rural banks and apex cooperative banks in India.",
+  "sourceHint": "NABARD statutory mandate and RBI publications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:40:07Z"
+ },
+ {
+  "id": "q_7559a916da4e42cb",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which financial market instrument is a short-term unsecured promissory note issued by corporations and financial institutions in India?",
+  "qHi": "कौन सा वित्तीय बाजार साधन भारत में निगमों और वित्तीय संस्थानों द्वारा जारी किया जाने वाला एक अल्पकालिक असुरक्षित वचन पत्र है?",
+  "optsEn": [
+   "Commercial Paper",
+   "Treasury Bill",
+   "Certificate of Deposit",
+   "Government Security"
+  ],
+  "optsHi": [
+   "कमर्शियल पेपर (वाणिज्यिक पत्र)",
+   "Treasury Bill (राजकोषीय विपत्र)",
+   "Certificate of Deposit (जमा प्रमाणपत्र)",
+   "Government Security (सरकारी प्रतिभूति)"
+  ],
+  "correct": 0,
+  "explainEn": "Commercial Paper (CP) is an unsecured money market instrument issued in the form of a promissory note, introduced in India in 1990.",
+  "sourceHint": "Reserve Bank of India money market guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:40:07Z"
+ },
+ {
+  "id": "q_af302eeb9f83e154",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the context of core banking solutions and payment systems in India, what does 'IFSC' stand for?",
+  "qHi": "भारत में कोर बैंकिंग समाधान और भुगतान प्रणालियों के संदर्भ में, 'IFSC' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Indian Financial System Code",
+   "International Fund Settlement Corporation",
+   "Indian Fund Security Check",
+   "Interbank Financial System Credit"
+  ],
+  "optsHi": [
+   "इंडियन फाइनेंशियल सिस्टम कोड",
+   "इंटरनेशनल फंड सेटलमेंट कॉरपोरेशन",
+   "इंडियन फंड सिक्योरिटी चेक",
+   "इंटरबैंक फाइनेंशियल सिस्टम क्रेडिट"
+  ],
+  "correct": 0,
+  "explainEn": "IFSC is an 11-character alphanumeric code that uniquely identifies a bank branch participating in the NEFT system in India.",
+  "sourceHint": "RBI payment systems documentation",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:40:07Z"
+ },
+ {
+  "id": "q_14c24f06494173ef",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following institutions is the primary regulator of the capital markets and stock exchanges in India?",
+  "qHi": "निम्नलिखित में से कौन सा संस्थान भारत में पूंजी बाजारों और स्टॉक एक्सचेंजों का प्राथमिक नियामक है?",
+  "optsEn": [
+   "SEBI",
+   "RBI",
+   "PFRDA",
+   "BSE"
+  ],
+  "optsHi": [
+   "सेबी (SEBI)",
+   "आरबीआई (RBI)",
+   "पीएफआरडीए (PFRDA)",
+   "बीएसई (BSE)"
+  ],
+  "correct": 0,
+  "explainEn": "Securities and Exchange Board of India (SEBI) is the regulatory body for securities and capital market in India established under the SEBI Act, 1992.",
+  "sourceHint": "SEBI statutory establishment overview",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:40:07Z"
  }
 ]

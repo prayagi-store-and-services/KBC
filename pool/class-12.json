@@ -49502,5 +49502,369 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-20T12:21:36Z"
+ },
+ {
+  "id": "q_78bdf0aebf4ee402",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which sector is primarily associated with agriculture, forestry, and fishing?",
+  "qHi": "कौन सा क्षेत्र मुख्य रूप से कृषि, वानिकी और मत्स्य पालन से जुड़ा है?",
+  "optsEn": [
+   "Primary sector",
+   "Secondary sector",
+   "Tertiary sector",
+   "Quaternary sector"
+  ],
+  "optsHi": [
+   "प्राथमिक क्षेत्र",
+   "द्वितीयक क्षेत्र",
+   "तृतीयक क्षेत्र",
+   "चतुर्धातुक क्षेत्र"
+  ],
+  "correct": 0,
+  "explainEn": "The primary sector includes industries that extract or harvest products from the earth, such as agriculture.",
+  "sourceHint": "NCERT Class 12 Economics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:38:30Z"
+ },
+ {
+  "id": "q_7f06b3b0eedc7be9",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which protocol is primarily used for secure communication over a computer network, utilizing encryption such as TLS?",
+  "qHi": "कम्प्यूटर नेटवर्क पर सुरक्षित संचार के लिए मुख्य रूप से किस प्रोटोकॉल का उपयोग किया जाता है, जो TLS जैसे एन्क्रिप्शन का उपयोग करता है?",
+  "optsEn": [
+   "HTTP",
+   "FTP",
+   "HTTPS",
+   "SMTP"
+  ],
+  "optsHi": [
+   "एचटीटीपी (HTTP)",
+   "एफ़टीपी (FTP)",
+   "एचटीटीपीएस (HTTPS)",
+   "एसएमटीपी (SMTP)"
+  ],
+  "correct": 2,
+  "explainEn": "HTTPS (Hypertext Transfer Protocol Secure) encrypts the communication data between the web browser and the server using SSL/TLS protocols.",
+  "sourceHint": "NCERT Class 12 Computer Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:39:48Z"
+ },
+ {
+  "id": "q_450efbc47635b554",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What type of chemical reaction is the conversion of vegetable oil into solid fat (hydrogenation)?",
+  "qHi": "वनस्पति तेल को ठोस वसा में बदलना (हाइड्रोजनीकरण) किस प्रकार की रासायनिक प्रतिक्रिया है?",
+  "optsEn": [
+   "Oxidation reaction",
+   "Addition reaction",
+   "Substitution reaction",
+   "Elimination reaction"
+  ],
+  "optsHi": [
+   "ऑक्सीकरण प्रतिक्रिया",
+   "योगशील प्रतिक्रिया",
+   "प्रतिस्थापन प्रतिक्रिया",
+   "लोप प्रतिक्रिया"
+  ],
+  "correct": 1,
+  "explainEn": "Hydrogenation involves the addition of dihydrogen across carbon-carbon double bonds in unsaturated vegetable oils, making it an addition reaction.",
+  "sourceHint": "NCERT Class 10/12 Chemistry, Organic Chemistry foundations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:39:48Z"
+ },
+ {
+  "id": "q_39bd80350cb49294",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which socio-religious reformer founded the Arya Samaj in 1875?",
+  "qHi": "किस समाज सुधारक ने 1875 में आर्य समाज की स्थापना की थी?",
+  "optsEn": [
+   "Raja Ram Mohan Roy",
+   "Swami Dayanand Saraswati",
+   "Swami Vivekananda",
+   "Jyotirao Phule"
+  ],
+  "optsHi": [
+   "राजा राम मोहन राय",
+   "स्वामी दयानंद सरस्वती",
+   "स्वामी विवेकानंद",
+   "ज्योतिराव फुले"
+  ],
+  "correct": 1,
+  "explainEn": "Swami Dayanand Saraswati founded the Arya Samaj in Bombay in 1875 to promote values and practices based on the belief in the infallible authority of the Vedas.",
+  "sourceHint": "NCERT Class 12 History, Themes in Indian History Part III",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:39:48Z"
+ },
+ {
+  "id": "q_8036624a116c8bdd",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What term describes the total monetary value of all final goods and services produced within a domestic territory of a country in a given year?",
+  "qHi": "किसी दिए गए वर्ष में देश के घरेलू क्षेत्र के भीतर उत्पादित सभी अंतिम वस्तुओं और सेवाओं के कुल मौद्रिक मूल्य को क्या कहा जाता है?",
+  "optsEn": [
+   "Gross National Product",
+   "Gross Domestic Product",
+   "Net National Product",
+   "Disposable Personal Income"
+  ],
+  "optsHi": [
+   " सकल राष्ट्रीय उत्पाद",
+   "सकल घरेलू उत्पाद",
+   "शुद्ध राष्ट्रीय उत्पाद",
+   "प्रयोज्य व्यक्तिगत आय"
+  ],
+  "correct": 1,
+  "explainEn": "Gross Domestic Product (GDP) is defined as the total market value of all final goods and services produced within the domestic territory of a country during a specific period.",
+  "sourceHint": "NCERT Class 12 Macroeconomics, National Income Accounting",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:39:48Z"
+ },
+ {
+  "id": "q_aa44cf6732dbd319",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which of the following tissues in flowering plants is primarily responsible for the transport of water and dissolved minerals from roots to the leaves?",
+  "qHi": "फूल वाले पौधों में निम्नलिखित में से कौन सा ऊतक मुख्य रूप से जड़ों से पत्तियों तक पानी और घुले हुए खनिजों के परिवहन के लिए जिम्मेदार है?",
+  "optsEn": [
+   "Phloem",
+   "Xylem",
+   "Cortex",
+   "Pith"
+  ],
+  "optsHi": [
+   "फ्लोएम",
+   "जाइलम",
+   "कॉर्टेक्स",
+   "मज्जा"
+  ],
+  "correct": 1,
+  "explainEn": "Xylem is the specialized plant tissue that transports water and inorganic solutes upward from the roots to the rest of the plant.",
+  "sourceHint": "NCERT Class 11 Biology, Chapter 6",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:40:37Z"
+ },
+ {
+  "id": "q_de4780de5ff3a6ab",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian constitutional law, which article guarantees the right to equality before the law and equal protection of the laws within the territory of India?",
+  "qHi": "भारतीय संवैधानिक कानून के संदर्भ में, कौन सा अनुच्छेद भारत के राज्यक्षेत्र के भीतर विधि के समक्ष समता और विधियों के समान संरक्षण का अधिकार प्रदान करता है?",
+  "optsEn": [
+   "Article 12",
+   "Article 14",
+   "Article 19",
+   "Article 21"
+  ],
+  "optsHi": [
+   "अनुच्छेद 12",
+   "अनुच्छेद 14",
+   "अनुच्छेद 19",
+   "अनुच्छेद 21"
+  ],
+  "correct": 1,
+  "explainEn": "Article 14 of the Constitution of India states that the State shall not deny to any person equality before the law or the equal protection of the laws.",
+  "sourceHint": "Constitution of India, Part III",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:40:37Z"
+ },
+ {
+  "id": "q_e2bce31a011dbafe",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the molecular geometry of a xenon tetrafluoride (XeF4) molecule according to the Valence Shell Electron Pair Repulsion (VSEPR) theory?",
+  "qHi": "वैलेंस शेल इलेक्ट्रॉन पेयर रिपल्शन (VSEPR) सिद्धांत के अनुसार ज़ेनॉन टेट्राफ्लोराइड (XeF4) अणु की आणविक ज्यामिति क्या है?",
+  "optsEn": [
+   "Tetrahedral",
+   "Square planar",
+   "See-saw",
+   "Octahedral"
+  ],
+  "optsHi": [
+   "चतुष्फलकीय",
+   "वर्ग समतलीय",
+   "सी-सॉ",
+   "अष्टफलकीय"
+  ],
+  "correct": 1,
+  "explainEn": "XeF4 has six electron pairs around the central xenon atom (four bond pairs and two lone pairs), resulting in a square planar molecular geometry.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 7",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:40:37Z"
+ },
+ {
+  "id": "q_bcb3a906a3668a74",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which British Viceroy introduced the partition of Bengal in 1905?",
+  "qHi": "किस ब्रिटिश वायसराय ने 1905 में बंगाल के विभाजन की शुरुआत की थी?",
+  "optsEn": [
+   "Lord Curzon",
+   "Lord Minto",
+   "Lord Ripon",
+   "Lord Dalhousie"
+  ],
+  "optsHi": [
+   "लॉर्ड कर्ज़न",
+   "लॉर्ड मिंटो",
+   "लॉर्ड रिपन",
+   "लॉर्ड डलहौजी"
+  ],
+  "correct": 0,
+  "explainEn": "Lord Curzon announced the partition of Bengal in July 1905, which was implemented in October 1905.",
+  "sourceHint": "NCERT Class 12 History, Chapter 11",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:40:37Z"
+ },
+ {
+  "id": "q_6e55d47c2105c6a1",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In macroeconomics, what does a Lorenz curve graphically represent?",
+  "qHi": "समष्टि अर्थशास्त्र (मैक्रोइकॉनॉमिक्स) में, लोरेंज वक्र क्या दर्शाता है?",
+  "optsEn": [
+   "Inflation rate versus unemployment rate",
+   "Income or wealth distribution inequality",
+   "Money supply versus interest rates",
+   "Tax revenue versus tax rates"
+  ],
+  "optsHi": [
+   "मुद्रास्फीति दर बनाम बेरोजगारी दर",
+   "आय या धन वितरण असमानता",
+   "मुद्रा आपूर्ति बनाम ब्याज दरें",
+   "कर राजस्व बनाम कर दरें"
+  ],
+  "correct": 1,
+  "explainEn": "The Lorenz curve is a graphical representation of the distribution of income or of wealth within a population, used to measure inequality.",
+  "sourceHint": "NCERT Class 12 Economics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:40:37Z"
+ },
+ {
+  "id": "q_7b805ea8488e0b22",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the net electric flux through a closed surface that encloses a single electric dipole?",
+  "qHi": "एक बंद सतह से गुजरने वाला कुल विद्युत फ्लक्स क्या होगा जो एक एकल विद्युत द्विध्रुव को घेरे हुए है?",
+  "optsEn": [
+   "Zero",
+   "Dependent on the dipole moment magnitude",
+   "Dependent on the surface shape",
+   "Infinite"
+  ],
+  "optsHi": [
+   "शून्य",
+   "द्विध्रुव आघूर्ण के परिमाण पर निर्भर",
+   "सतह के आकार पर निर्भर",
+   "अनंत"
+  ],
+  "correct": 0,
+  "explainEn": "An electric dipole consists of equal and opposite charges (+q and -q). According to Gauss's law, the net enclosed charge is zero, making the net electric flux zero.",
+  "sourceHint": "NCERT Class 12 Physics, Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:40:37Z"
+ },
+ {
+  "id": "q_8fefe83e5b7cc183",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which organelle in eukaryotic cells is primarily responsible for the synthesis of lipids and steroid hormones?",
+  "qHi": "यूकेरियोटिक कोशिकाओं में कौन सा अंगक मुख्य रूप से लिपिड और स्टेरॉयड हार्मोन के संश्लेषण के लिए जिम्मेदार है?",
+  "optsEn": [
+   "Rough Endoplasmic Reticulum",
+   "Smooth Endoplasmic Reticulum",
+   "Golgi Apparatus",
+   "Ribosome"
+  ],
+  "optsHi": [
+   "रफ एंडोप्लाज्मिक रेटिकुलम",
+   "स्मूथ एंडोप्लाज्मिक रेटिकुलम",
+   "गोलगी उपकरण",
+   "राइबोसोम"
+  ],
+  "correct": 1,
+  "explainEn": "The smooth endoplasmic reticulum lacks ribosomes on its surface and is the major site for lipid synthesis and steroid hormone production.",
+  "sourceHint": "NCERT Class 11 Biology, Chapter 8",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:40:37Z"
+ },
+ {
+  "id": "q_a8b3af6ae59820a6",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In object-oriented programming, which fundamental pillar describes the ability of a variable, function, or object to take on multiple forms?",
+  "qHi": "ऑब्जेक्ट-ओरिएंटेड प्रोग्रामिंग में, कौन सा मूलभूत स्तंभ किसी चर, फ़ंक्शन या ऑब्जेक्ट के कई रूप धारण करने की क्षमता का वर्णन करता है?",
+  "optsEn": [
+   "Inheritance",
+   "Encapsulation",
+   "Polymorphism",
+   "Abstraction"
+  ],
+  "optsHi": [
+   "इनहेरिटेंस",
+   "एनकैप्सुलेशन",
+   "पॉलीमॉर्फिज्म",
+   "एब्स्ट्रक्शन"
+  ],
+  "correct": 2,
+  "explainEn": "Polymorphism (from Greek meaning 'many forms') allows methods to do different things based on the object it is acting upon.",
+  "sourceHint": "NCERT Class 12 Computer Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T21:40:37Z"
  }
 ]
