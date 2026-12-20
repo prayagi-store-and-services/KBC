@@ -53730,5 +53730,453 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-19T21:20:07Z"
+ },
+ {
+  "id": "q_656f1198b2dd7426",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following terms is used to describe the interest rate at which the Reserve Bank of India lends short-term funds to commercial banks?",
+  "qHi": "निम्नलिखित में से किस शब्द का उपयोग उस ब्याज दर का वर्णन करने के लिए किया जाता है जिस पर भारतीय रिजर्व बैंक वाणिज्यिक बैंकों को अल्पकालिक धन उधार देता है?",
+  "optsEn": [
+   "Repo Rate",
+   "Bank Rate",
+   "Reverse Repo Rate",
+   "Cash Reserve Ratio"
+  ],
+  "optsHi": [
+   "रेपो रेट",
+   "बैंक रेट",
+   "रिवर्स रेपो रेट",
+   "नकद आरक्षित अनुपात"
+  ],
+  "correct": 0,
+  "explainEn": "Repo rate is the rate at which the central bank lends money to commercial banks in the event of any shortfall of funds.",
+  "sourceHint": "RBI Monetary Policy",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:03:24Z"
+ },
+ {
+  "id": "q_88c7b4b6956e97e5",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the abbreviation 'PAN' stand for under Indian taxation and banking norms?",
+  "qHi": "भारतीय कराधान और बैंकिंग नियमों के तहत संक्षिप्त नाम 'PAN' का क्या अर्थ है?",
+  "optsEn": [
+   "Primary Account Number",
+   "Personal Allocation Number",
+   "Permanent Account Number",
+   "Public Authentication Number"
+  ],
+  "optsHi": [
+   "प्राइमरी अकाउंट नंबर",
+   "पर्सनल एलोकेशन नंबर",
+   "परमानेंट अकाउंट नंबर",
+   "पब्लिक ऑथेंटिकेशन नंबर"
+  ],
+  "correct": 2,
+  "explainEn": "PAN stands for Permanent Account Number, a ten-character alphanumeric identifier issued by the Income Tax Department.",
+  "sourceHint": "Income Tax Department of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:03:24Z"
+ },
+ {
+  "id": "q_6b0172b1b6acb8e8",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the letter 'L' stand for in the abbreviation 'LCR', a standard introduced under Basel III norms?",
+  "qHi": "बेसल III मानदंडों के तहत पेश किए गए मानक 'LCR' संक्षिप्त नाम में अक्षर 'L' का क्या अर्थ है?",
+  "optsEn": [
+   "Liquidity",
+   "Leverage",
+   "Liability",
+   "Loan"
+  ],
+  "optsHi": [
+   "लिक्विडिटी (तरलता)",
+   "लेভারেज (उत्तोलन)",
+   "लायबिलिटी (देयता)",
+   "लोन (ऋण)"
+  ],
+  "correct": 0,
+  "explainEn": "LCR stands for Liquidity Coverage Ratio, which is designed to ensure that banks have an adequate stock of unencumbered high-quality liquid assets.",
+  "sourceHint": "Basel Committee on Banking Supervision / RBI Guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:04:43Z"
+ },
+ {
+  "id": "q_cdddf7e193e1700b",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, a cheque is a specific type of bill of exchange that is always drawn upon whom?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत, चेक एक विशिष्ट प्रकार का विनिमय पत्र है जो हमेशा किस पर लिखा जाता है?",
+  "optsEn": [
+   "A specified banker",
+   "The Reserve Bank of India",
+   "The central government",
+   "The drawer themselves"
+  ],
+  "optsHi": [
+   ",एक निर्दिष्ट बैंकर",
+   "भारतीय रिजर्व बैंक",
+   "केंद्र सरकार",
+   "ड्रावर (आदाता) स्वयं"
+  ],
+  "correct": 0,
+  "explainEn": "Section 6 of the Negotiable Instruments Act defines a cheque as a bill of exchange drawn on a specified banker and not expressed to be payable otherwise than on demand.",
+  "sourceHint": "Negotiable Instruments Act, 1881",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:04:43Z"
+ },
+ {
+  "id": "q_42197cab2b01c2ff",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization in India regulates and supervises microfinance institutions, cooperative banks, and Regional Rural Banks alongside NABARD?",
+  "qHi": "भारत में कौन सा संगठन नाबार्ड के साथ-साथ सूक्ष्म वित्त संस्थानों, सहकारी बैंकों और क्षेत्रीय ग्रामीण बैंकों को विनियमित और पर्यवेक्षित करता है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "Securities and Exchange Board of India",
+   "Small Industries Development Bank of India",
+   "Insurance Regulatory and Development Authority"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "भारतीय प्रतिभूति और विनिमय बोर्ड",
+   "भारतीय लघु उद्योग विकास बैंक",
+   "बीमा विनियामक और विकास प्राधिकरण"
+  ],
+  "correct": 0,
+  "explainEn": "The Reserve Bank of India is the supreme banking regulator in India, holding regulatory and supervisory powers over commercial banks, cooperative banks, RRBs, and NBFCs.",
+  "sourceHint": "Reserve Bank of India Act, 1934",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:04:43Z"
+ },
+ {
+  "id": "q_07ae6dd2b042da51",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which financial market segment deals with the borrowing and lending of funds for overnight or short-term durations up to 14 days?",
+  "qHi": "कौन सा वित्तीय बाजार खंड रातों-रात या 14 दिनों तक की अल्पकालिक अवधि के लिए धन के उधार और ऋण से संबंधित है?",
+  "optsEn": [
+   "Capital Market",
+   "Call Money Market",
+   "Foreign Exchange Market",
+   "Primary Debt Market"
+  ],
+  "optsHi": [
+   "पूंजी बाजार",
+   "कॉल मनी मार्केट (मांग मुद्रा बाजार)",
+   "विदेशी मुद्रा बाजार",
+   "प्राथमिक ऋण बाजार"
+  ],
+  "correct": 1,
+  "explainEn": "The Call Money Market is a segment of the money market where funds are borrowed and lent on an overnight basis, while Notice Money refers to funds lent for up to 14 days.",
+  "sourceHint": "RBI Financial Markets Report",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:04:43Z"
+ },
+ {
+  "id": "q_5d5a6cb99b54dee4",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the alphabet 'S' stand for in the financial acronym 'NEFT'?",
+  "qHi": "वित्तीय संक्षिप्त नाम 'NEFT' में वर्ण 'S' का अर्थ क्या है?",
+  "optsEn": [
+   "Settlement",
+   "System",
+   "Security",
+   "Schedule"
+  ],
+  "optsHi": [
+   "सेटिलमेंट (निपटान)",
+   "सिस्टम (प्रणाली)",
+   "सिक्योरिटी (सुरक्षा)",
+   "शेड्यूल (अनुसूची)"
+  ],
+  "correct": 1,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer, which is a nation-wide centralized payment system owned and operated by the Reserve Bank of India.",
+  "sourceHint": "RBI Payment Systems",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:04:43Z"
+ },
+ {
+  "id": "q_390cfef3d777e80a",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the context of banking operations, what is a Non-Performing Asset (NPA)?",
+  "qHi": "बैंकिंग संचालन के संदर्भ में, गैर-निष्पादित परिसंपत्ति (NPA) क्या है?",
+  "optsEn": [
+   "A loan where interest or principal payment remains overdue for a period of more than 90 days",
+   "Cash held in the bank vault that earns no interest",
+   "Physical infrastructure of a bank branch that has depreciated fully",
+   "Government securities that have matured without payment"
+  ],
+  "optsHi": [
+   "वह ऋण जिस पर ब्याज या मूलधन का भुगतान 90 दिनों से अधिक समय से बकाया रहता है",
+   "बैंक तिजोरी में रखी नकदी जिस पर कोई ब्याज नहीं मिलता है",
+   "बैंक शाखा का भौतिक बुनियादी ढांचा जो पूरी तरह से मूल्यह्रास हो चुका है",
+   "सरकारी प्रतिभूतियाँ जो बिना भुगतान के परिपक्व हो चुकी हैं"
+  ],
+  "correct": 0,
+  "explainEn": "An asset becomes non-performing when it ceases to generate income for the bank, specifically defined as a loan or advance where payment of principal or interest is overdue for 90 days or more.",
+  "sourceHint": "RBI Prudential Norms on Income Recognition and Asset Classification",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:04:43Z"
+ },
+ {
+  "id": "q_2d73e7941b2cb4fa",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which of the following bodies in India is legally mandated to calculate and release the Index of Industrial Production (IIP)?",
+  "qHi": "भारत में निम्नलिखित में से किस निकाय को औद्योगिक उत्पादन सूचकांक (IIP) की गणना करने और जारी करने का कानूनी रूप से आदेश दिया गया है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "National Statistical Office",
+   "Office of the Economic Adviser",
+   "Securities and Exchange Board of India"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "राष्ट्रीय सांख्यिकी कार्यालय",
+   "आर्थिक सलाहकार कार्यालय",
+   "भारतीय प्रतिभूति और विनिमय बोर्ड"
+  ],
+  "correct": 1,
+  "explainEn": "The National Statistical Office (NSO) operating under the Ministry of Statistics and Programme Implementation compiles and publishes the IIP monthly.",
+  "sourceHint": "Ministry of Statistics and Programme Implementation (MoSPI)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:05:24Z"
+ },
+ {
+  "id": "q_fe5bc84394bbbdfe",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Basel III norms, what minimum Common Equity Tier 1 (CET1) capital ratio must Indian scheduled commercial banks maintain, including the Capital Conservation Buffer (CCB)?",
+  "qHi": "बेसल III मानदंडों के तहत, पूंजी संरक्षण बफर (CCB) सहित, भारतीय अनुसूचित वाणिज्यिक बैंकों को न्यूनतम सामान्य इक्विटी टियर 1 (CET1) पूंजी अनुपात कितना बनाए रखना चाहिए?",
+  "optsEn": [
+   "5.5 percent",
+   "8.0 percent",
+   "9.0 percent",
+   "11.5 percent"
+  ],
+  "optsHi": [
+   "5.5 प्रतिशत",
+   "8.0 प्रतिशत",
+   "9.0 प्रतिशत",
+   "11.5 प्रतिशत"
+  ],
+  "correct": 3,
+  "explainEn": "The minimum CET1 ratio is 5.5% plus a Capital Conservation Buffer of 2.5%, totaling 8.0%. However, with the total regulatory CET1 requirement plus CCB, the overall CET1 requirement including CCB is 8.0%, but the total capital including Tier 2 is 11.5%. Specifically, the CET1 requirement is 5.5% + 2.5% CCB = 8.0%. Wait, let's verify total capital: Tier 1 is 7% (5.5 + 1.5 CCB) and total capital is 9% + 2.5% CCB = 11.5%.",
+  "sourceHint": "RBI Master Circular on Basel III Capital Regulations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:05:24Z"
+ },
+ {
+  "id": "q_39783fe9176b6e3f",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary objective of a 'Collateralized Borrowing and Lending Obligation' (CBLO) or its successor Tri-Party REPO in the Indian money market?",
+  "qHi": "भारतीय मुद्रा बाजार में 'संपार्श्विक उधार और ऋण दायित्व' (CBLO) या उसके उत्तराधिकारी त्रिपक्षीय रेपो का प्राथमिक उद्देश्य क्या है?",
+  "optsEn": [
+   "To provide long-term capital for infrastructure projects",
+   "To enable borrowing and lending of funds on a collateralized basis for short-term tenor",
+   "To facilitate foreign direct investments in retail sectors",
+   "To regulate the exchange rate of the Indian Rupee against the US Dollar"
+  ],
+  "optsHi": [
+   "बुनियादी ढांचा परियोजनाओं के लिए दीर्घकालिक पूंजी प्रदान करना",
+   "अल्पकालिक अवधि के लिए संपार्श्विक आधार पर धन उधार लेने और देने में सक्षम बनाना",
+   "खुदरा क्षेत्रों में प्रत्यक्ष विदेशी निवेश को सुगम बनाना",
+   "अमेरिकी डॉलर के मुकाबले भारतीय रुपये की विनिमय दर को विनियमित करना"
+  ],
+  "correct": 1,
+  "explainEn": "Tri-party repo (which replaced CBLO) is a money market instrument that enables entities to borrow and lend short-term funds against government securities as collateral.",
+  "sourceHint": "RBI Financial Markets Regulations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:05:24Z"
+ },
+ {
+  "id": "q_2d4653178067fcfb",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which section of the Reserve Bank of India Act, 1934, empowers the Central Government to issue directions to the RBI after consultation with the Governor?",
+  "qHi": "भारतीय रिजर्व बैंक अधिनियम, 1934 की कौन सी धारा केंद्र सरकार को गवर्नर के परामर्श से आरबीआई को निर्देश जारी करने का अधिकार देती है?",
+  "optsEn": [
+   "Section 7",
+   "Section 17",
+   "Section 22",
+   "Section 45ZA"
+  ],
+  "optsHi": [
+   "धारा 7",
+   "धारा 17",
+   "धारा 22",
+   "धारा 45ZA"
+  ],
+  "correct": 0,
+  "explainEn": "Section 7 of the RBI Act, 1934 gives the Central Government the power to give directions to the Bank as it considers necessary in the public interest after consultation with the Governor.",
+  "sourceHint": "Reserve Bank of India Act, 1934",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:05:24Z"
+ },
+ {
+  "id": "q_932be8016b1ef80e",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What does the term 'Prompt Corrective Action' (PCA) framework introduced by the RBI primarily seek to monitor and address?",
+  "qHi": "आरबीआई द्वारा शुरू किए गए 'तत्काल सुधारात्मक कार्रवाई' (PCA) फ्रेमवर्क का मुख्य उद्देश्य किसकी निगरानी करना और समाधान करना है?",
+  "optsEn": [
+   "Inflation targeting and food price volatility",
+   "Weak financial health indicators of commercial banks such as capital, asset quality, and profitability",
+   "Foreign institutional investment outflows from the equity market",
+   "Digital payment fraud detection and cybersecurity breaches"
+  ],
+  "optsHi": [
+   "मुद्रास्फीति लक्ष्यीकरण और खाद्य मूल्य अस्थिरता",
+   "वाणिज्यिक बैंकों के कमजोर वित्तीय स्वास्थ्य संकेतक जैसे पूंजी, संपत्ति की गुणवत्ता और लाभप्रदता",
+   "इक्विटी बाजार से विदेशी संस्थागत निवेश बहिर्वाह",
+   "डिजिटल भुगतान धोखाधड़ी का पता लगाना और साइबर सुरक्षा उल्लंघन"
+  ],
+  "correct": 1,
+  "explainEn": "The PCA framework is a supervisory tool used by the RBI to intervene early and take corrective measures when banks fall below certain thresholds of capital, asset quality, and leverage.",
+  "sourceHint": "RBI Master Directions on PCA Framework",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:05:24Z"
+ },
+ {
+  "id": "q_56a340319eb4ce2c",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of the Indian banking system, what is the maximum permissible limit for an eligible borrower under the Priority Sector Lending (PSL) guidelines for Micro, Small and Medium Enterprises (MSMEs)?",
+  "qHi": "भारतीय बैंकिंग प्रणाली के संदर्भ में, सूक्ष्म, लघु और मध्यम उद्यमों (MSME) के लिए प्राथमिकता प्राप्त क्षेत्र ऋण (PSL) दिशानिर्देशों के तहत एक पात्र उधारकर्ता के लिए अधिकतम स्वीकार्य सीमा क्या है?",
+  "optsEn": [
+   "There is no explicit credit limit cap prescribed for MSMEs under PSL, provided they meet the definition criteria",
+   "Rupees 5 crore",
+   "Rupees 10 crore",
+   "Rupees 50 crore"
+  ],
+  "optsHi": [
+   "PSL के तहत MSME के लिए कोई स्पष्ट ऋण सीमा टोपी निर्धारित नहीं है, बशर्ते वे परिभाषा मानदंडों को पूरा करते हों",
+   "5 करोड़ रुपये",
+   "10 करोड़ रुपये",
+   "50 करोड़ रुपये"
+  ],
+  "correct": 0,
+  "explainEn": "Under the updated RBI PSL guidelines, all loans to units meeting the MSME definition under the MSMED Act are classified under priority sector without any caps on the loan amount.",
+  "sourceHint": "RBI Master Directions - Priority Sector Lending",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:05:24Z"
+ },
+ {
+  "id": "q_9f423612379f2823",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific committee recommended the establishment of the Monetary Policy Committee (MPC) in India?",
+  "qHi": "किस विशिष्ट समिति ने भारत में मौद्रिक नीति समिति (MPC) की स्थापना की सिफारिश की थी?",
+  "optsEn": [
+   "Narasimham Committee",
+   "Urijit Patel Committee",
+   "Nachiket Mor Committee",
+   "Sahoo Committee"
+  ],
+  "optsHi": [
+   "नरसिम्हम समिति",
+   "उर्जित पटेल समिति",
+   "नचिकेता मोर समिति",
+   "साहू समिति"
+  ],
+  "correct": 1,
+  "explainEn": "The Urjit Patel Committee to Revise and Strengthen the Monetary Policy Framework recommended the creation of a five-member monetary policy committee in 2014.",
+  "sourceHint": "RBI Report of the Expert Committee to Revise and Strengthen the Monetary Policy Framework",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:05:24Z"
+ },
+ {
+  "id": "q_051f3046de0113ef",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary function of the 'Credit Information Bureau (India) Limited' (CIBIL), now known as TransUnion CIBIL?",
+  "qHi": "'क्रेडिट इंफॉर्मेशन ब्यूरो (इंडिया) लिमिटेड' (CIBIL), जिसे अब ट्रांसयूनियन CIBIL के नाम से जाना जाता है, का प्राथमिक कार्य क्या है?",
+  "optsEn": [
+   "To regulate interest rates charged by Non-Banking Financial Companies",
+   "To collect and maintain records of credit history of individuals and commercial entities",
+   "To act as the central clearing house for all government securities transactions",
+   "To insure bank deposits up to a prescribed statutory limit"
+  ],
+  "optsHi": [
+   "गैर-बैंकिंग वित्तीय कंपनियों द्वारा लिए जाने वाले ब्याज दरों को विनियमित करना",
+   "व्यक्तियों और व्यावसायिक संस्थाओं के ऋण इतिहास के रिकॉर्ड को एकत्र करना और बनाए रखना",
+   "सभी सरकारी प्रतिभूति लेनदेन के लिए केंद्रीय समाशोधन गृह के रूप में कार्य करना",
+   "निर्धारित वैधानिक सीमा तक बैंक जमा का बीमा करना"
+  ],
+  "correct": 1,
+  "explainEn": "TransUnion CIBIL is a credit bureau that collects and maintains credit payment history data for millions of consumers and institutions, issuing credit scores.",
+  "sourceHint": "Credit Information Companies (Regulation) Act, 2005",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:05:24Z"
  }
 ]

@@ -29426,5 +29426,173 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-19T21:20:10Z"
+ },
+ {
+  "id": "q_17c2c1d3ebda137e",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which wildlife sanctuary in India is famous as the last refuge of the Asiatic lion?",
+  "qHi": "भारत में कौन सा वन्यजीव अभयारण्य एशियाई शेर के अंतिम आश्रय के रूप में प्रसिद्ध है?",
+  "optsEn": [
+   "Jim Corbett National Park",
+   "Kaziranga National Park",
+   "Gir National Park",
+   "Sundarbans National Park"
+  ],
+  "optsHi": [
+   "जिम कार्बेट राष्ट्रीय उद्यान",
+   "काजीरंगा राष्ट्रीय उद्यान",
+   "गीर राष्ट्रीय उद्यान",
+   "सुंदरबन राष्ट्रीय उद्यान"
+  ],
+  "correct": 2,
+  "explainEn": "Gir National Park and Wildlife Sanctuary in Gujarat is the only place in the wild where Asiatic lions are found.",
+  "sourceHint": "Ministry of Environment, Forest and Climate Change, India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:04:47Z"
+ },
+ {
+  "id": "q_20d92c67047665c0",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In which state is the ancient Buddhist site of Sanchi located?",
+  "qHi": "प्राचीन बौद्ध स्थल सांची किस राज्य में स्थित है?",
+  "optsEn": [
+   "Bihar",
+   "Madhya Pradesh",
+   "Uttar Pradesh",
+   "Maharashtra"
+  ],
+  "optsHi": [
+   "बिहार",
+   "मध्य प्रदेश",
+   "उत्तर प्रदेश",
+   "महाराष्ट्र"
+  ],
+  "correct": 1,
+  "explainEn": "Sanchi is located in Raisen District of Madhya Pradesh and is famous for its Great Stupa, originally commissioned by Emperor Ashoka.",
+  "sourceHint": "Archaeological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:04:47Z"
+ },
+ {
+  "id": "q_ac1772d7d4897d90",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Indian state has the highest recorded reserves of crude mica according to the Indian Minerals Yearbook?",
+  "qHi": "भारतीय खनिज वार्षिकी के अनुसार किस भारतीय राज्य में कच्चे अभ्रक का सबसे अधिक दर्ज भंडार है?",
+  "optsEn": [
+   "Andhra Pradesh",
+   "Rajasthan",
+   "Jharkhand",
+   "Bihar"
+  ],
+  "optsHi": [
+   "आंध्र प्रदेश",
+   "राजस्थान",
+   "झारखंड",
+   "बिहार"
+  ],
+  "correct": 0,
+  "explainEn": "Andhra Pradesh leads in mica reserves in India, followed by Rajasthan and Odisha according to official geological data.",
+  "sourceHint": "Indian Minerals Yearbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:05:29Z"
+ },
+ {
+  "id": "q_d56ad195fe5a74a7",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In which year was the Reserve Bank of India (RBI) officially nationalized?",
+  "qHi": "भारतीय रिजर्व बैंक (RBI) का आधिकारिक तौर पर राष्ट्रीयकरण किस वर्ष किया गया था?",
+  "optsEn": [
+   "1949",
+   "1947",
+   "1950",
+   "1955"
+  ],
+  "optsHi": [
+   "1949",
+   "1947",
+   "1950",
+   "1955"
+  ],
+  "correct": 0,
+  "explainEn": "The Reserve Bank of India was nationalized on January 1, 1949, under the Reserve Bank (Transfer of Public Ownership) Act, 1948.",
+  "sourceHint": "Reserve Bank of India official history",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:05:29Z"
+ },
+ {
+  "id": "q_9b780a025c1ec88a",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary law governing the protection of wildlife and birds in India, enacted in 1972?",
+  "qHi": "भारत में वन्यजीवों और पक्षियों की सुरक्षा को नियंत्रित करने वाला प्राथमिक कानून कौन सा है, जिसे 1972 में अधिनियमित किया गया था?",
+  "optsEn": [
+   "Wildlife Protection Act",
+   "Forest Conservation Act",
+   "Environment Protection Act",
+   "Biological Diversity Act"
+  ],
+  "optsHi": [
+   "वन्यजीव संरक्षण अधिनियम",
+   "वन संरक्षण अधिनियम",
+   "पर्यावरण संरक्षण अधिनियम",
+   "जैव विविधता अधिनियम"
+  ],
+  "correct": 0,
+  "explainEn": "The Wildlife Protection Act was passed by the Parliament of India in 1972 to protect plant and animal species.",
+  "sourceHint": "Ministry of Environment, Forest and Climate Change",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:05:29Z"
+ },
+ {
+  "id": "q_a82d6eff6cd328fc",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which chemical element is the primary raw material extracted from monazite sands found extensively along coastal India?",
+  "qHi": "भारत के तटीय क्षेत्रों में प्रचुर मात्रा में पाई जाने वाली मोनाजाइट रेत से मुख्य रूप से कौन सा रासायनिक तत्व निकाला जाता है?",
+  "optsEn": [
+   "Thorium",
+   "Uranium",
+   "Lithium",
+   "Titanium"
+  ],
+  "optsHi": [
+   "थोरियम",
+   "यूरेनियम",
+   "लिथियम",
+   "टाइटेनियम"
+  ],
+  "correct": 0,
+  "explainEn": "Monazite sands along the coasts of Kerala and Tamil Nadu are a major source of thorium in India.",
+  "sourceHint": "Department of Atomic Energy India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:05:29Z"
  }
 ]

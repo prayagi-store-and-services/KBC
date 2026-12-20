@@ -35474,5 +35474,201 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-19T17:09:39Z"
+ },
+ {
+  "id": "q_dbbbbbbaa071d9ce",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "During electrolysis of acidified water, which gases are liberated at the cathode and the anode respectively?",
+  "qHi": "अम्लीकृत जल के विद्युत अपघटन के दौरान, कैथोड और एनोड पर क्रमशः कौन सी गैसें मुक्त होती हैं?",
+  "optsEn": [
+   "Oxygen at cathode, Hydrogen at anode",
+   "Hydrogen at cathode, Oxygen at anode",
+   "Chlorine at cathode, Hydrogen at anode",
+   "Hydrogen at cathode, Chlorine at anode"
+  ],
+  "optsHi": [
+   "कैथोड पर ऑक्सीजन, एनोड पर हाइड्रोजन",
+   "कैथोड पर हाइड्रोजन, एनोड पर ऑक्सीजन",
+   "कैथोड पर क्लोरीन, एनोड पर हाइड्रोजन",
+   "कैथोड पर हाइड्रोजन, एनोड पर क्लोरीन"
+  ],
+  "correct": 1,
+  "explainEn": "During the electrolysis of water, positively charged hydrogen ions migrate to the negatively charged cathode to form hydrogen gas, while negatively charged oxygen-bearing ions migrate to the anode to form oxygen gas.",
+  "sourceHint": "NCERT Class 8 Science Chapter 14",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:06:20Z"
+ },
+ {
+  "id": "q_fb0e73387186f644",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the Indian Parliament, what is the minimum proportion of the total membership required to constitute a quorum for holding a meeting?",
+  "qHi": "भारतीय संसद में, बैठक आयोजित करने के लिए कुल सदस्यता का न्यूनतम कितना अनुपात कोरम (गणपूर्ति) के रूप में आवश्यक है?",
+  "optsEn": [
+   "One-tenth",
+   "One-fourth",
+   "One-third",
+   "One-half"
+  ],
+  "optsHi": [
+   "दसवां हिस्सा",
+   "चौथा हिस्सा",
+   "तिहाई हिस्सा",
+   "आधा हिस्सा"
+  ],
+  "correct": 0,
+  "explainEn": "According to Article 100(3) of the Constitution of India, the quorum to constitute a meeting of either House of Parliament is one-tenth of the total number of members of the House.",
+  "sourceHint": "Constitution of India, Article 100",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:06:20Z"
+ },
+ {
+  "id": "q_c07c982ec36eddc1",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which technique of water conservation involves growing different crops in alternate rows and sowing seeds at different times to reduce surface runoff?",
+  "qHi": "जल संरक्षण की किस तकनीक में भू-पृष्ठीय अपवाह को कम करने के लिए एकांतर पंक्तियों में विभिन्न फसलें उगाई जाती हैं और अलग-अलग समय पर बीज बोए जाते हैं?",
+  "optsEn": [
+   "Mulching",
+   "Contour barriers",
+   "Intercropping",
+   "Rock dam"
+  ],
+  "optsHi": [
+   "मल्चिंग (मल्च बनाना)",
+   "समुच्च रेखा अवरोध",
+   "अंतर फसल (इंटरक्रॉपिंग)",
+   "रॉक डैम"
+  ],
+  "correct": 2,
+  "explainEn": "Intercropping involves growing different crops in alternate rows and sowing them at different times to protect the soil from rain wash and conserve moisture.",
+  "sourceHint": "NCERT Class 8 Geography Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:06:20Z"
+ },
+ {
+  "id": "q_ab107334726e3607",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which micro-organism is primarily responsible for converting plant and animal waste into humus, acting as a natural recycler in soil?",
+  "qHi": "कौन सा सूक्ष्म जीव पौधे और जंतु अपशिष्ट को ह्यूमस में बदलने के लिए मुख्य रूप से उत्तरदायी है, जो मिट्टी में प्राकृतिक रीसाइक्लर के रूप में कार्य करता है?",
+  "optsEn": [
+   "Rhizobium bacteria",
+   "Lactobacillus bacteria",
+   "Saprophytic fungi and bacteria",
+   "Plasmodium parasites"
+  ],
+  "optsHi": [
+   "राइबोज़ियम बैक्टीरिया",
+   "लैक्टोबैसिलस बैक्टीरिया",
+   "मृदुपजीवी कवक और बैक्टीरिया",
+   "प्लास्मोडियम परजीवी"
+  ],
+  "correct": 2,
+  "explainEn": "Saprophytic fungi and bacteria feed on dead and decaying organic matter, breaking it down into simple substances and converting it into humus, enriching soil fertility.",
+  "sourceHint": "NCERT Class 8 Science Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:06:20Z"
+ },
+ {
+  "id": "q_909cc9e6fc0b0480",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific provision of the Indian Constitution empowers courts to issue writs for the enforcement of Fundamental Rights?",
+  "qHi": "भारतीय संविधान का कौन सा विशिष्ट प्रावधान न्यायालयों को मौलिक अधिकारों के प्रवर्तन के लिए रिट जारी करने का अधिकार देता है?",
+  "optsEn": [
+   "Article 14",
+   "Article 19",
+   "Article 21",
+   "Article 32"
+  ],
+  "optsHi": [
+   "अनुच्छेद 14",
+   "अनुच्छेद 19",
+   "अनुच्छेद 21",
+   "अनुच्छेद 32"
+  ],
+  "correct": 3,
+  "explainEn": "Article 32 provides the right to constitutional remedies, empowering the Supreme Court to issue writs (habeas corpus, mandamus, prohibition, certiorari, and quo-warranto) for enforcement of Fundamental Rights.",
+  "sourceHint": "NCERT Class 8 Civics Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:06:20Z"
+ },
+ {
+  "id": "q_9335f661602a5b6a",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In an oscillating simple pendulum, at which point of its motion is the kinetic energy maximum?",
+  "qHi": "दोलन करते हुए एक सरल लोलक में, उसकी गति के किस बिंदु पर गतिज ऊर्जा अधिकतम होती है?",
+  "optsEn": [
+   "At the extreme left position",
+   "At the extreme right position",
+   "At the mean position",
+   "At halfway between mean and extreme positions"
+  ],
+  "optsHi": [
+   "अत्यंत बाएं स्थिति पर",
+   "अत्यंत दाएं स्थिति पर",
+   "मध्य (माध्य) स्थिति पर",
+   "मध्य और चरम स्थितियों के बीच आधे रास्ते पर"
+  ],
+  "correct": 2,
+  "explainEn": "At the mean position, the speed of the pendulum bob is maximum, which means its kinetic energy is at its maximum while potential energy is at its minimum.",
+  "sourceHint": "NCERT Class 8 Science Chapter 11",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:06:20Z"
+ },
+ {
+  "id": "q_d168cd5ed3890ea8",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "During the British colonial period in India, what was the primary purpose of the Vernacular Press Act enacted in 1878?",
+  "qHi": "भारत में ब्रिटिश औपनिवेशिक काल के दौरान, 1878 में बनाए गए वर्नाकुलर प्रेस एक्ट (देशी भाषा प्रेस अधिनियम) का मुख्य उद्देश्य क्या था?",
+  "optsEn": [
+   "To provide financial subsidies to regional newspapers",
+   "To censor and curtail the freedom of Indian-language newspapers",
+   "To promote compulsory primary education in local languages",
+   "To standardise printing press machinery across provinces"
+  ],
+  "optsHi": [
+   "क्षेत्रीय समाचार पत्रों को वित्तीय सब्सिडी प्रदान करना",
+   "भारतीय भाषा के समाचार पत्रों की स्वतंत्रता को सेंसर और सीमित करना",
+   "स्थानीय भाषाओं में अनिवार्य प्राथमिक शिक्षा को बढ़ावा देना",
+   "प्रांतों में प्रिंटिंग प्रेस मशीनरी को मानकीकृत करना"
+  ],
+  "correct": 1,
+  "explainEn": "The Vernacular Press Act of 1878 was enacted to better control the vernacular press and curtail the freedom of expression in Indian-language newspapers that criticized British policies.",
+  "sourceHint": "NCERT Class 8 History Chapter 10",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-20T05:06:20Z"
  }
 ]
