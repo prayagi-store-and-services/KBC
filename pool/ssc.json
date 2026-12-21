@@ -30686,5 +30686,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-21T05:46:07Z"
+ },
+ {
+  "id": "q_08982987bbf5d773",
+  "group": "ssc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which is the standard meridian of India?",
+  "qHi": "भारत की मानक याम्योत्तर (मानक देशांतर रेखा) कौन सी है?",
+  "optsEn": [
+   "82 degree 30 minute East",
+   "80 degree 30 minute East",
+   "85 degree East",
+   "90 degree East"
+  ],
+  "optsHi": [
+   "82 डिग्री 30 मिनट पूर्व",
+   "80 डिग्री 30 मिनट पूर्व",
+   "85 डिग्री पूर्व",
+   "90 डिग्री पूर्व"
+  ],
+  "correct": 0,
+  "explainEn": "The 82 degree 30 minute E meridian passing through Mirzapur is taken as the Indian Standard Time.",
+  "sourceHint": "NCERT Class 9 Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T15:27:08Z"
  }
 ]
