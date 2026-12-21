@@ -42054,5 +42054,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-20T21:40:31Z"
+ },
+ {
+  "id": "q_40819b3c8f88fd1d",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which of the following carbon compounds is used as a basic reagent in the saponification process to manufacture soap?",
+  "qHi": "साबुन के निर्माण के लिए साबुनीकरण प्रक्रिया में निम्नलिखित में से किस कार्बन यौगिक का उपयोग मूल अभिकर्मक के रूप में किया जाता है?",
+  "optsEn": [
+   "Ethanol",
+   "Ethanoic acid",
+   "Sodium hydroxide",
+   "Acetone"
+  ],
+  "optsHi": [
+   "एथेनॉल",
+   "एथेनोइक अम्ल",
+   "सोडियम हाइड्रोक्साइड",
+   "एसीटोन"
+  ],
+  "correct": 2,
+  "explainEn": "Saponification is the alkaline hydrolysis of an ester (fat or oil) using a strong base like sodium hydroxide or potassium hydroxide to form soap.",
+  "sourceHint": "NCERT Class 10 Science - Chapter 4 Carbon and its Compounds",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:45:03Z"
+ },
+ {
+  "id": "q_771dbce5b8e0e942",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "During the Civil Disobedience Movement, which specific act was chosen by Mahatma Gandhi as a symbol to defy British laws?",
+  "qHi": "सविनय अवज्ञा आंदोलन के दौरान, ब्रिटिश कानूनों की अवहेलना के लिए महात्मा गांधी द्वारा किस विशिष्ट कार्य को प्रतीक के रूप में चुना गया था?",
+  "optsEn": [
+   "Boycott of foreign cloth",
+   "Breaking the salt law",
+   "Non-payment of land revenue",
+   "Resignation from government jobs"
+  ],
+  "optsHi": [
+   "विदेशी कपड़ों का बहिष्कार",
+   "नमक कानून तोड़ना",
+   "भू-राजस्व का भुगतान न करना",
+   "सरकारी नौकरियों से त्यागपत्र देना"
+  ],
+  "correct": 1,
+  "explainEn": "Mahatma Gandhi chose salt as a powerful symbol to unite the nation, marching to Dandi to manufacture salt and break the salt tax law.",
+  "sourceHint": "NCERT Class 10 History - Nationalism in India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:45:03Z"
+ },
+ {
+  "id": "q_a18f6243c6082751",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which sector is currently categorized as having the largest share in India's Gross Domestic Product (GDP)?",
+  "qHi": "वर्तमान में भारत के सकल घरेलू उत्पाद (GDP) में सबसे बड़ा हिस्सा किस क्षेत्र का माना जाता है?",
+  "optsEn": [
+   "Primary sector",
+   "Secondary sector",
+   "Tertiary sector",
+   "Quaternary sector"
+  ],
+  "optsHi": [
+   "प्राथमिक क्षेत्र",
+   "द्वितीयक क्षेत्र",
+   "तृतीयक क्षेत्र",
+   "चतुर्थक क्षेत्र"
+  ],
+  "correct": 2,
+  "explainEn": "The tertiary (service) sector has emerged as the largest producing sector in India, contributing more than half of the GDP.",
+  "sourceHint": "NCERT Class 10 Economics - Sectors of the Indian Economy",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:45:03Z"
+ },
+ {
+  "id": "q_32c2955af6f567bc",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which hormone is primarily responsible for the drooping or wilting of leaves in plants in response to environmental stress?",
+  "qHi": "पर्यावरणीय तनाव के जवाब में पौधों की पत्तियों के मुरझाने के लिए मुख्य रूप से कौन सा हार्मोन उत्तरदायी है?",
+  "optsEn": [
+   "Auxin",
+   "Gibberellin",
+   "Cytokinin",
+   "Abscisic acid"
+  ],
+  "optsHi": [
+   "ऑक्सिन",
+   "जिबरेलिन",
+   "साइटोकैिनिन",
+   "एब्सिसिक अम्ल"
+  ],
+  "correct": 3,
+  "explainEn": "Abscisic acid (ABA) is a plant hormone that inhibits growth and promotes stress responses, including the wilting of leaves.",
+  "sourceHint": "NCERT Class 10 Science - Chapter 7 Control and Coordination",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:45:03Z"
+ },
+ {
+  "id": "q_a8e36ebbd8fd4f9a",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What phenomenon causes the apparent twinkling of stars at night?",
+  "qHi": "रात में तारों के टिमटिमाते प्रतीत होने का क्या कारण है?",
+  "optsEn": [
+   "Atmospheric refraction of starlight",
+   "Total internal reflection in the stratosphere",
+   "Scattering of light by dust particles",
+   "Dispersion of light through water droplets"
+  ],
+  "optsHi": [
+   "तारों के प्रकाश का वायुमंडलीय अपवर्तन",
+   "समताप मंडल में पूर्ण आंतरिक परावर्तन",
+   "धूल कणों द्वारा प्रकाश का प्रकीर्णन",
+   "जल की बूंदों द्वारा प्रकाश का विक्षेपण"
+  ],
+  "correct": 0,
+  "explainEn": "Starlight undergoes continuous atmospheric refraction through varying refractive indices of air layers, causing the apparent position and brightness of stars to fluctuate.",
+  "sourceHint": "NCERT Class 10 Science - Chapter 11 Human Eye and Colorful World",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:45:03Z"
  }
 ]

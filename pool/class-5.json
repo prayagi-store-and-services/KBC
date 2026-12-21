@@ -41690,5 +41690,201 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-20T21:40:17Z"
+ },
+ {
+  "id": "q_7572c8a9c7834e55",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which vitamin is primarily obtained by our body from direct sunlight?",
+  "qHi": "सीधे सूर्य के प्रकाश से हमारे शरीर को मुख्य रूप से कौन सा विटामिन प्राप्त होता है?",
+  "optsEn": [
+   "Vitamin A",
+   "Vitamin B",
+   "Vitamin C",
+   "Vitamin D"
+  ],
+  "optsHi": [
+   "विटामिन ए",
+   "विटामिन बी",
+   "विटामिन सी",
+   "विटामिन डी"
+  ],
+  "correct": 3,
+  "explainEn": "Sunlight helps the human body produce Vitamin D in the skin.",
+  "sourceHint": "NCERT Class 6 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:42:30Z"
+ },
+ {
+  "id": "q_34a5ad59ed23ab03",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organ system in the human body is primarily responsible for breathing?",
+  "qHi": "मानव शरीर में सांस लेने के लिए मुख्य रूप से कौन सा अंग तंत्र जिम्मेदार है?",
+  "optsEn": [
+   "Circulatory system",
+   "Respiratory system",
+   "Digestive system",
+   "Skeletal system"
+  ],
+  "optsHi": [
+   "संचरण तंत्र",
+   "श्वसन तंत्र",
+   "पाचन तंत्र",
+   "कंकाल तंत्र"
+  ],
+  "correct": 1,
+  "explainEn": "The respiratory system, which includes the lungs and windpipe, takes in oxygen and removes carbon dioxide.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:43:35Z"
+ },
+ {
+  "id": "q_a1d3d3f7d96b1917",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which vitamin is naturally produced in the human body when exposed to sunlight?",
+  "qHi": "सूर्य के प्रकाश के संपर्क में आने पर मानव शरीर में कौन सा विटामिन प्राकृतिक रूप से बनता है?",
+  "optsEn": [
+   "Vitamin A",
+   "Vitamin B",
+   "Vitamin C",
+   "Vitamin D"
+  ],
+  "optsHi": [
+   "विटामिन ए",
+   "विटामिन बी",
+   "विटामिन सी",
+   "विटामिन डी"
+  ],
+  "correct": 3,
+  "explainEn": "Sunlight helps the skin cells produce Vitamin D, which is essential for strong bones.",
+  "sourceHint": "NCERT Class 6 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:43:35Z"
+ },
+ {
+  "id": "q_e59092cfb5633224",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the name of India's first scientific expedition to Antarctica launched in 1982?",
+  "qHi": "1982 में शुरू किए गए अंटार्कटिका के लिए भारत के पहले वैज्ञानिक अभियान का नाम क्या है?",
+  "optsEn": [
+   "Dakshin Gangotri",
+   "Maitri",
+   "Bharati",
+   "Aditya"
+  ],
+  "optsHi": [
+   "दक्षिण गंगोत्री",
+   "मैत्री",
+   "भारती",
+   "आदित्य"
+  ],
+  "correct": 0,
+  "explainEn": "Dakshin Gangotri was the first scientific base station of India established in Antarctica in 1982.",
+  "sourceHint": "NCERT Geography textbooks / Ministry of Earth Sciences",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:43:35Z"
+ },
+ {
+  "id": "q_2f57b7c2a368b23d",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In which Indian state is the Kaziranga National Park, famous for the one-horned rhinoceros, primarily located?",
+  "qHi": "एक सींग वाले गैंडे के लिए प्रसिद्ध काजीरंगा राष्ट्रीय उद्यान मुख्य रूप से किस भारतीय राज्य में स्थित है?",
+  "optsEn": [
+   "West Bengal",
+   "Assam",
+   "Uttar Pradesh",
+   "Odisha"
+  ],
+  "optsHi": [
+   "पश्चिम बंगाल",
+   "असम",
+   "उत्तर प्रदेश",
+   "ओडिशा"
+  ],
+  "correct": 1,
+  "explainEn": "Kaziranga National Park is located in the state of Assam and hosts two-thirds of the world's great one-horned rhinoceroses.",
+  "sourceHint": "NCERT Class 5 EVS Chapter 11",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:44:29Z"
+ },
+ {
+  "id": "q_2ee2c8a56bd6b449",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary line of latitude used to divide the Earth into the Northern Hemisphere and the Southern Hemisphere?",
+  "qHi": "पृथ्वी को उत्तरी गोलार्ध और दक्षिणी गोलार्ध में विभाजित करने के लिए मुख्य अक्षांश रेखा कौन सी है?",
+  "optsEn": [
+   "Tropic of Cancer",
+   "Equator",
+   "Prime Meridian",
+   "Tropic of Capricorn"
+  ],
+  "optsHi": [
+   "कर्क रेखा",
+   "भूमध्य रेखा",
+   "प्रधान मध्याह्न रेखा",
+   "मकर रेखा"
+  ],
+  "correct": 1,
+  "explainEn": "The Equator is the 0 degrees latitude line that divides the Earth into the Northern and Southern Hemispheres.",
+  "sourceHint": "NCERT Class 6 Geography Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:44:29Z"
+ },
+ {
+  "id": "q_7438a0f2d22be44f",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the process by which green plants prepare their own food using sunlight, water, and carbon dioxide called?",
+  "qHi": "हरे पौधों द्वारा सूर्य के प्रकाश, जल और कार्बन डाइऑक्साइड का उपयोग करके अपना भोजन तैयार करने की प्रक्रिया को क्या कहते हैं?",
+  "optsEn": [
+   "Respiration",
+   "Transpiration",
+   "Photosynthesis",
+   "Germination"
+  ],
+  "optsHi": [
+   "श्वसन",
+   "वाष्पोत्सर्जन",
+   "प्रकाश संश्लेषण",
+   "अंकुरण"
+  ],
+  "correct": 2,
+  "explainEn": "Photosynthesis is the process used by plants to convert light energy into chemical energy.",
+  "sourceHint": "NCERT Class 6 Science Chapter 7",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:44:29Z"
  }
 ]

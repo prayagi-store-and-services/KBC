@@ -29930,5 +29930,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-20T21:40:12Z"
+ },
+ {
+  "id": "q_750bb2aee009b339",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which monument built by Shah Jahan is located on the right bank of the Yamuna river in Agra?",
+  "qHi": "शाहजहाँ द्वारा निर्मित कौन सा स्मारक आगरा में यमुना नदी के दाहिने तट पर स्थित है?",
+  "optsEn": [
+   "Red Fort",
+   "Qutub Minar",
+   "Taj Mahal",
+   "Humaun Tomb"
+  ],
+  "optsHi": [
+   "लाल किला",
+   "कुतुब मीनार",
+   "ताजमहल",
+   "हुमायूँ का मकबरा"
+  ],
+  "correct": 2,
+  "explainEn": "The Taj Mahal is an ivory-white marble mausoleum on the south bank of the Yamuna river in Agra.",
+  "sourceHint": "Archaeological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:43:31Z"
+ },
+ {
+  "id": "q_0fceceb9824b4a57",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "The Ajanta Caves are primarily known for which form of ancient Indian art?",
+  "qHi": "अजंता की गुफाएं मुख्य रूप से प्राचीन भारतीय कला के किस रूप के लिए जानी जाती हैं?",
+  "optsEn": [
+   "Rock-cut temple architecture",
+   "Mural paintings",
+   "Bronze casting",
+   "Terracotta pottery"
+  ],
+  "optsHi": [
+   "शैल-कृत मंदिर वास्तुकला",
+   "भित्ति चित्र",
+   "कांसे की ढलाई",
+   "टेराकोटा मिट्टी के बर्तन"
+  ],
+  "correct": 1,
+  "explainEn": "Ajanta Caves are globally famous for their ancient mural paintings depicting Buddhist themes.",
+  "sourceHint": "NCERT Fine Arts Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:44:23Z"
+ },
+ {
+  "id": "q_27a6ef5a6bfde3aa",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which planet in our solar system is known as the Earth's twin due to similar size and density?",
+  "qHi": "हमारे सौरमंडल के किस ग्रह को उसके समान आकार और घनत्व के कारण पृथ्वी की जुड़वां बहन कहा जाता है?",
+  "optsEn": [
+   "Mars",
+   "Venus",
+   "Mercury",
+   "Jupiter"
+  ],
+  "optsHi": [
+   "मंगल",
+   "शुक्र",
+   "बुध",
+   "बृहस्पति"
+  ],
+  "correct": 1,
+  "explainEn": "Venus is often called Earth's twin because of its similar size, mass, and density.",
+  "sourceHint": "NCERT Geography Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:44:23Z"
  }
 ]

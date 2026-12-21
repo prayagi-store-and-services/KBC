@@ -49866,5 +49866,257 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-20T21:40:37Z"
+ },
+ {
+  "id": "q_505dd80fa78097b4",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which element is naturally liquid at room temperature?",
+  "qHi": "कौन सा तत्व कमरे के तापमान पर स्वाभाविक रूप से तरल होता है?",
+  "optsEn": [
+   "Iron",
+   "Mercury",
+   "Sodium",
+   "Carbon"
+  ],
+  "optsHi": [
+   "लोहा",
+   "पारा",
+   "सोडियम",
+   "कार्बन"
+  ],
+  "correct": 1,
+  "explainEn": "Mercury is a metallic element that is liquid at standard room temperature and pressure.",
+  "sourceHint": "NCERT Science Class 10",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:43:14Z"
+ },
+ {
+  "id": "q_8a8e6dae69f01c9e",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which Harappan site is characterized by a massive dockyard?",
+  "qHi": "कौन सा हड़प्पा स्थल एक विशाल गोदीवाड़ा (डॉkyard) के लिए जाना जाता है?",
+  "optsEn": [
+   "Harappa",
+   "Mohenjo-daro",
+   "Lothal",
+   "Kalibangan"
+  ],
+  "optsHi": [
+   "हड़प्पा",
+   "मोहनजोदड़ो",
+   "लोथल",
+   "कालीबंगा"
+  ],
+  "correct": 2,
+  "explainEn": "Lothal, situated in Gujarat, is well known for its brick dockyard connected to the gulf of Khambhat.",
+  "sourceHint": "NCERT Class 12 History, Themes in Indian History Part I",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:43:46Z"
+ },
+ {
+  "id": "q_a86a756fc5d9d96e",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the primary product formed when an aldehyde reacts with a Grignard reagent followed by acid hydrolysis?",
+  "qHi": "जब किसी एल्डिहाइड की अभिक्रिया ग्रिगनार्ड अभिकर्मक के साथ कराई जाती है और उसके बाद अम्लीय जलअपघटन किया जाता है, तो मुख्य उत्पाद क्या बनता है?",
+  "optsEn": [
+   "Primary alcohol",
+   "Secondary alcohol",
+   "Tertiary alcohol",
+   "Carboxylic acid"
+  ],
+  "optsHi": [
+   "प्राथमिक अल्कोहल",
+   "द्वितीयक अल्कोहल",
+   "तृतीयक अल्कोहल",
+   "कार्बोक्सिलिक अम्ल"
+  ],
+  "correct": 1,
+  "explainEn": "Reaction of a Grignard reagent with any aldehyde (other than formaldehyde) followed by hydrolysis yields a secondary alcohol.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 11",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:43:46Z"
+ },
+ {
+  "id": "q_537b6bd3b79cfb3f",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the molecular geometry of the central atom in the [ClF4]- ion according to the VSEPR theory?",
+  "qHi": "VSEPR सिद्धांत के अनुसार [ClF4]- आयन में केंद्रीय परमाणु की आणविक ज्यामिति क्या है?",
+  "optsEn": [
+   "Tetrahedral",
+   "Square planar",
+   "Seesaw",
+   "Square pyramidal"
+  ],
+  "optsHi": [
+   "चतुष्कोणीय",
+   "वर्ग समतलीय",
+   "सीसाव",
+   "वर्ग पिरामिड"
+  ],
+  "correct": 1,
+  "explainEn": "The central chlorine atom in [ClF4]- has 6 electron pairs (4 bond pairs and 2 lone pairs), resulting in octahedral electron geometry and square planar molecular geometry.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 7: The p-Block Elements",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:45:32Z"
+ },
+ {
+  "id": "q_d0217f62f53ab7c5",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of macroeconomics, which of the following is treated as a 'stock' variable rather than a 'flow' variable?",
+  "qHi": "समष्टि अर्थशास्त्र के संदर्भ में, निम्नलिखित में से किसे 'प्रवाह' चर के बजाय 'स्टॉक' चर माना जाता है?",
+  "optsEn": [
+   "National income",
+   "Capital",
+   "Investment",
+   "Consumption expenditure"
+  ],
+  "optsHi": [
+   "राष्ट्रीय आय",
+   "पूंजी",
+   "निवेश",
+   "उपभोग व्यय"
+  ],
+  "correct": 1,
+  "explainEn": "Capital is measured at a specific point in time, making it a stock variable, whereas income, investment, and consumption are measured over a period of time (flow variables).",
+  "sourceHint": "NCERT Class 12 Macroeconomics, Chapter 1: Introduction",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:45:32Z"
+ },
+ {
+  "id": "q_c210dce0b91651cb",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the physical significance of the Hall effect in semiconductor physics?",
+  "qHi": "अर्चालक भौतिकी में हॉल प्रभाव का भौतिक महत्व क्या है?",
+  "optsEn": [
+   "Determining the sign of charge carriers",
+   "Measuring the bandgap energy directly",
+   "Calculating the dielectric constant",
+   "Finding the optical absorption coefficient"
+  ],
+  "optsHi": [
+   "आवेश वाहकों के चिह्न का निर्धारण",
+   "बैंडगैप ऊर्जा को सीधे मापना",
+   "परावैद्युत स्थिरांक की गणना करना",
+   "ऑप्टिकल अवशोषण गुणांक ज्ञात करना"
+  ],
+  "correct": 0,
+  "explainEn": "The Hall effect helps determine whether a semiconductor is p-type or n-type by finding the sign of the charge carriers.",
+  "sourceHint": "NCERT Class 12 Physics, Chapter 14: Semiconductor Electronics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:45:32Z"
+ },
+ {
+  "id": "q_c2d3d459a30316bc",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In British colonial administration in India, what was the primary purpose of the 'Ilbert Bill' introduced in 1883?",
+  "qHi": "भारत में ब्रिटिश औपनिवेशिक प्रशासन के संदर्भ में, 1883 में प्रस्तुत 'इल्बर्ट बिल' का प्राथमिक उद्देश्य क्या था?",
+  "optsEn": [
+   "To restrict press freedom in vernacular languages",
+   "To allow Indian judges to try criminal cases involving Europeans",
+   "To establish a decentralized local self-government",
+   "To separate executive and judicial functions in districts"
+  ],
+  "optsHi": [
+   "देशी भाषाओं में प्रेस की स्वतंत्रता को प्रतिबंधित करना",
+   "भारतीय न्यायाधीशों को यूरोपीय लोगों से जुड़े आपराधिक मामलों की सुनवाई करने की अनुमति देना",
+   "विकेंद्रीकृत स्थानीय स्वशासन की स्थापना करना",
+   "जिलों में कार्यकारी और न्यायिक कार्यों को अलग करना"
+  ],
+  "correct": 1,
+  "explainEn": "The Ilbert Bill sought to allow Indian magistrates and judges to try British offenders in criminal cases, sparking intense controversy.",
+  "sourceHint": "NCERT Class 12 History, Themes in Indian History Part III",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:45:32Z"
+ },
+ {
+  "id": "q_80afc8e53f99c4e5",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which biogeochemical cycle does not have a gaseous phase in its cycle within the Earth's ecosystem?",
+  "qHi": "पृथ्वी के पारिस्थितिकी तंत्र में किस जैव भूरासायनिक चक्र का गैसीय चरण नहीं होता है?",
+  "optsEn": [
+   "Nitrogen cycle",
+   "Carbon cycle",
+   "Phosphorus cycle",
+   "Water cycle"
+  ],
+  "optsHi": [
+   "नाइट्रोजन चक्र",
+   "कार्बन चक्र",
+   "फास्फोरस चक्र",
+   "जल चक्र"
+  ],
+  "correct": 2,
+  "explainEn": "Phosphorus has a sedimentary cycle and lacks a significant atmospheric or gaseous phase under normal ecological conditions.",
+  "sourceHint": "NCERT Class 12 Biology, Chapter 14: Ecosystem",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:45:32Z"
+ },
+ {
+  "id": "q_447b074f483f3a7c",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which fundamental right in the Indian Constitution specifically prohibits the employment of children below the age of fourteen years in any factory or mine?",
+  "qHi": "भारतीय संविधान में कौन सा मौलिक अधिकार विशेष रूप से चौदह वर्ष से कम आयु के बच्चों को किसी कारखाने या खदान में काम पर रखने पर प्रतिबंध लगाता है?",
+  "optsEn": [
+   "Right to Equality",
+   "Right to Freedom",
+   "Right against Exploitation",
+   "Right to Freedom of Religion"
+  ],
+  "optsHi": [
+   "समानता का अधिकार",
+   "स्वतंत्रता का अधिकार",
+   "शोषण के विरुद्ध अधिकार",
+   "धर्म की स्वतंत्रता का अधिकार"
+  ],
+  "correct": 2,
+  "explainEn": "Article 24, falling under the Right against Exploitation, prohibits employment of children below 14 years in hazardous industries.",
+  "sourceHint": "NCERT Class 11 Political Science, Indian Constitution at Work / Article 24",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-21T05:45:32Z"
  }
 ]
