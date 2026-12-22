@@ -54934,5 +54934,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-21T05:44:20Z"
+ },
+ {
+  "id": "q_c0611fe62149f5ae",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which instrument is used as a money market instrument to raise short-term funds by the Government of India?",
+  "qHi": "भारत सरकार द्वारा अल्पकालिक धन जुटाने के लिए मुद्रा बाजार साधन के रूप में किस साधन का उपयोग किया जाता है?",
+  "optsEn": [
+   "Treasury Bill",
+   "National Saving Certificate",
+   "Kisan Vikas Patra",
+   "Zero Coupon Bond"
+  ],
+  "optsHi": [
+   "राजकोषीय बिल (Treasury Bill)",
+   "राष्ट्रीय बचत प्रमाण पत्र",
+   "किसान विकास पत्र",
+   "शून्य कूपन बांड"
+  ],
+  "correct": 0,
+  "explainEn": "Treasury Bills are short-term money market instruments issued by the Government of India to cover short-term mismatches in receipts and expenditure.",
+  "sourceHint": "Reserve Bank of India publications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T00:39:07Z"
+ },
+ {
+  "id": "q_f8533baf7cde73b0",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which financial statement provides a summary of an entity's assets, liabilities, and shareholders' equity at a specific point in time?",
+  "qHi": "कौन सा वित्तीय विवरण एक विशिष्ट समय पर किसी इकाई की परिसंपत्तियों, देनदारियों और शेयरधारकों की इक्विटी का सारांश प्रदान करता है?",
+  "optsEn": [
+   "Income Statement",
+   "Cash Flow Statement",
+   "Balance Sheet",
+   "Statement of Retained Earnings"
+  ],
+  "optsHi": [
+   "आय विवरण",
+   "नकदी प्रवाह विवरण",
+   "संतुलन पत्र (Balance Sheet)",
+   "प्रतिtained कमाई का विवरण"
+  ],
+  "correct": 2,
+  "explainEn": "The balance sheet is a financial statement that reports a company's assets, liabilities, and shareholder equity at a specific point in time.",
+  "sourceHint": "NCERT Accountancy textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T00:39:07Z"
  }
 ]

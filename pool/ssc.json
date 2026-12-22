@@ -30714,5 +30714,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-21T15:27:08Z"
+ },
+ {
+  "id": "q_c3e816a407563d12",
+  "group": "ssc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which is the largest desert in the world?",
+  "qHi": "विश्व का सबसे बड़ा मरुस्थल कौन सा है?",
+  "optsEn": [
+   "Sahara Desert",
+   "Gobi Desert",
+   "Antarctic Desert",
+   "Thar Desert"
+  ],
+  "optsHi": [
+   "सहारा मरुस्थल",
+   "गोबी मरुस्थल",
+   "अंटार्कटिक मरुस्थल",
+   "थार मरुस्थल"
+  ],
+  "correct": 2,
+  "explainEn": "The Antarctic Desert is the largest desert in the world by area, classified as a polar desert.",
+  "sourceHint": "Britannica Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T00:37:42Z"
+ },
+ {
+  "id": "q_6acae0ff96292676",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "During the reign of which Gupta ruler did the Chinese pilgrim Faxian visit India?",
+  "qHi": "किस गुप्त शासक के शासनकाल के दौरान चीनी यात्री फाह्यान ने भारत का दौरा किया था?",
+  "optsEn": [
+   "Chandragupta I",
+   "Samudragupta",
+   "Chandragupta II",
+   "Skandagupta"
+  ],
+  "optsHi": [
+   "चंद्रगुप्त प्रथम",
+   "समुद्रगुप्त",
+   "चंद्रगुप्त द्वितीय",
+   "स्कंदगुप्त"
+  ],
+  "correct": 2,
+  "explainEn": "Faxian (Fa-Hien) visited India during the reign of Chandragupta II, also known as Vikramaditya, in the early 5th century CE.",
+  "sourceHint": "NCERT Class 12 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T00:39:00Z"
+ },
+ {
+  "id": "q_b17f1ec601a8c833",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which wind system is primarily responsible for the rainfall along the Malabar Coast of India during June?",
+  "qHi": "जून के दौरान भारत के मालाबार तट पर वर्षा के लिए मुख्य रूप से कौन सी पवन प्रणाली जिम्मेदार है?",
+  "optsEn": [
+   "North-East Monsoon",
+   "South-West Monsoon",
+   "Western Disturbances",
+   "Retreating Monsoon"
+  ],
+  "optsHi": [
+   "उत्तर-पूर्वी मानसून",
+   "दक्षिण-पश्चिमी मानसून",
+   "पश्चिमी विक्षोभ",
+   "लौटता हुआ मानसून"
+  ],
+  "correct": 1,
+  "explainEn": "The South-West Monsoon hits the western coast of India, including the Malabar Coast, bringing heavy rainfall starting in early June.",
+  "sourceHint": "NCERT Class 11 Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T00:39:00Z"
+ },
+ {
+  "id": "q_b0e4e38ed505058d",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which cell organelle is known as the powerhouse of the cell due to its role in ATP generation?",
+  "qHi": "किस कोशिका अंगक को एटीपी उत्पादन में अपनी भूमिका के कारण कोशिका का पावरहाउस कहा जाता है?",
+  "optsEn": [
+   "Ribosome",
+   "Golgi apparatus",
+   "Mitochondria",
+   "Lysosome"
+  ],
+  "optsHi": [
+   "राइबोसोम",
+   "गॉल्जी उपकरण",
+   "माइटोकॉन्ड्रिया",
+   "लाइसोसोम"
+  ],
+  "correct": 2,
+  "explainEn": "Mitochondria generate most of the chemical energy needed to power the cell's biochemical reactions in the form of ATP.",
+  "sourceHint": "NCERT Class 9 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T00:39:00Z"
+ },
+ {
+  "id": "q_0488cbcecfdfa6c5",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the chemical formula for ordinary baking soda used in cooking?",
+  "qHi": "खाना पकाने में प्रयुक्त होने वाले सामान्य बेकिंग सोडा का रासायनिक सूत्र क्या है?",
+  "optsEn": [
+   "Na2CO3",
+   "NaHCO3",
+   "NaOH",
+   "NaCl"
+  ],
+  "optsHi": [
+   "Na2CO3",
+   "NaHCO3",
+   "NaOH",
+   "NaCl"
+  ],
+  "correct": 1,
+  "explainEn": "Baking soda is sodium bicarbonate, which has the chemical formula NaHCO3.",
+  "sourceHint": "NCERT Class 10 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T00:39:00Z"
  }
 ]

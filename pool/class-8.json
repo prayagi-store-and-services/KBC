@@ -36398,5 +36398,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-21T05:44:34Z"
+ },
+ {
+  "id": "q_4dc265467b790232",
+  "group": "class-8",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the name of the red planet in our solar system?",
+  "qHi": "हमारे सौर मंडल में लाल ग्रह का क्या नाम है?",
+  "optsEn": [
+   "Venus",
+   "Mars",
+   "Jupiter",
+   "Mercury"
+  ],
+  "optsHi": [
+   "शुक्र",
+   "मंगल",
+   "बृहस्पति",
+   "बुध"
+  ],
+  "correct": 1,
+  "explainEn": "Mars appears reddish due to the presence of iron oxide on its surface.",
+  "sourceHint": "NCERT Class 8 Science Chapter 17",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T00:38:06Z"
  }
 ]
