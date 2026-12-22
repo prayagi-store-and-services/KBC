@@ -30014,5 +30014,397 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-21T05:44:23Z"
+ },
+ {
+  "id": "q_b490e368ad2fe574",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of these classical dance forms originates from Kerala?",
+  "qHi": "इनमें से कौन सा शास्त्रीय नृत्य रूप केरल से संबंधित है?",
+  "optsEn": [
+   "Bharatanatyam",
+   "Kathakali",
+   "Kuchipudi",
+   "Odissi"
+  ],
+  "optsHi": [
+   "भरतनाट्यम",
+   "कथकली",
+   "कुचिपुड़ी",
+   "ओडिसी"
+  ],
+  "correct": 1,
+  "explainEn": "Kathakali is a major form of classical Indian dance that originated in Kerala, known for its elaborate makeup and costumes.",
+  "sourceHint": "Ministry of Culture, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T23:08:40Z"
+ },
+ {
+  "id": "q_938df6c9d5b822a2",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which classical dance form originates from the state of Kerala and is traditionally performed with elaborate facial makeup and vibrant costumes?",
+  "qHi": "कौन सा शास्त्रीय नृत्य रूप केरल राज्य से उत्पन्न हुआ है और पारंपरिक रूप से विस्तृत चेहरे की मेकअप और जीवंत वेशभूषा के साथ किया जाता है?",
+  "optsEn": [
+   "Bharatanatyam",
+   "Kuchipudi",
+   "Kathakali",
+   "Odissi"
+  ],
+  "optsHi": [
+   "भरतनाट्यम",
+   "कुचिपुड़ी",
+   "कथकली",
+   "ओडिसी"
+  ],
+  "correct": 2,
+  "explainEn": "Kathakali is a major form of classical Indian dance native to Kerala, renowned for its striking storytelling through acting and makeup.",
+  "sourceHint": "Ministry of Culture, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T23:09:14Z"
+ },
+ {
+  "id": "q_8c666b194c18295c",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of these major Indian rivers flows into the Arabian Sea instead of the Bay of Bengal?",
+  "qHi": "इनमें से कौन सी प्रमुख भारतीय नदी बंगाल की खाड़ी के बजाय अरब सागर में गिरती है?",
+  "optsEn": [
+   "Mahanadi",
+   "Godavari",
+   "Narmada",
+   "Kaveri"
+  ],
+  "optsHi": [
+   "महानदी",
+   "गोदावरी",
+   "नर्मदा",
+   "कावेरी"
+  ],
+  "correct": 2,
+  "explainEn": "Narmada flows westward through a rift valley and empties into the Arabian Sea, unlike most other major peninsular rivers.",
+  "sourceHint": "NCERT Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T23:09:14Z"
+ },
+ {
+  "id": "q_ca723e81ec4a07a3",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which Indian satellite launch vehicle was successfully used to launch the Mars Orbiter Mission (Mangalyaan) in 2013?",
+  "qHi": "2013 में मंगल ऑर्बिटर मिशन (मंगलायान) को लॉन्च करने के लिए किस भारतीय उपग्रह प्रक्षेपण वाहन का सफलतापूर्वक उपयोग किया गया था?",
+  "optsEn": [
+   "PSLV-XL",
+   "GSLV Mk II",
+   "SSLV",
+   "LVM3"
+  ],
+  "optsHi": [
+   "पीएसएलवी-एक्सएल",
+   "जीएसएलवी एमके II",
+   "एसएसएलवी",
+   "एलवीएम3"
+  ],
+  "correct": 0,
+  "explainEn": "The Polar Satellite Launch Vehicle in its XL configuration (PSLV-C25) successfully launched India's Mars Orbiter Mission.",
+  "sourceHint": "ISRO official records",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T23:09:14Z"
+ },
+ {
+  "id": "q_44b875b3c73c937b",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Constitution of India, which Article abolishes the practice of untouchability and forbids its practice in any form?",
+  "qHi": "भारत के संविधान के तहत, कौन सा अनुच्छेद अस्पृश्यता की प्रथा को समाप्त करता है और किसी भी रूप में इसके अभ्यास को प्रतिबंधित करता है?",
+  "optsEn": [
+   "Article 14",
+   "Article 17",
+   "Article 21",
+   "Article 32"
+  ],
+  "optsHi": [
+   "अनुच्छेद 14",
+   "अनुच्छेद 17",
+   "अनुच्छेद 21",
+   "अनुच्छेद 32"
+  ],
+  "correct": 1,
+  "explainEn": "Article 17 of the Constitution of India abolishes 'untouchability' and makes its practice in any form a punishable offense.",
+  "sourceHint": "Constitution of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T23:09:14Z"
+ },
+ {
+  "id": "q_2c1d8042f3ff5ba7",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which mineral resource is mined extensively in the Khetri region of Rajasthan?",
+  "qHi": "राजस्थान के खेतड़ी क्षेत्र में बड़े पैमाने पर किस खनिज संसाधन का खनन किया जाता है?",
+  "optsEn": [
+   "Bauxite",
+   "Copper",
+   "Manganese",
+   "Iron Ore"
+  ],
+  "optsHi": [
+   "बॉक्साइट",
+   "तांबा",
+   "मैंगनीज",
+   "लोह अयस्क"
+  ],
+  "correct": 1,
+  "explainEn": "Khetri in Rajasthan is historically and economically well known for its rich copper deposits and Hindustan Copper Limited operations.",
+  "sourceHint": "Geological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T23:09:14Z"
+ },
+ {
+  "id": "q_3d2a112bb463484a",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which traditional Indian textile weave from Telangana is characterized by its geometric patterns created through a resist-dyeing technique on warp and weft threads?",
+  "qHi": "तेलंगाना की कौन सी पारंपरिक भारतीय कपड़ा बुनाई ताने और बाने के धागों पर रेजिस्ट-डाईंग तकनीक से बनाए गए अपने ज्यामितीय पैटर्न के लिए जानी जाती है?",
+  "optsEn": [
+   "Pochampally Ikat",
+   "Chanderi",
+   "Baluchari",
+   "Kanjeevaram"
+  ],
+  "optsHi": [
+   "पोचमपल्ली इkat",
+   "चंदेरी",
+   "बालूचरी",
+   "कांजीवरम"
+  ],
+  "correct": 0,
+  "explainEn": "Pochampally Ikat, originating from Bhoodan Pochampally in Telangana, is famous for its intricate geometric ikat design work.",
+  "sourceHint": "Geographical Indications Registry of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T23:09:14Z"
+ },
+ {
+  "id": "q_e7fc0b9ef2eaa0ac",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which constitutional amendment introduced Part IX-A to the Constitution of India, formally recognizing urban local bodies or municipalities?",
+  "qHi": "भारत के संविधान में किस संवैधानिक संशोधन द्वारा भाग IX-A जोड़ा गया, जिससे शहरी स्थानीय निकायों या नगरपालिकाओं को औपचारिक मान्यता मिली?",
+  "optsEn": [
+   "73rd Amendment Act",
+   "74th Amendment Act",
+   "86th Amendment Act",
+   "91st Amendment Act"
+  ],
+  "optsHi": [
+   "73वां संशोधन अधिनियम",
+   "74वां संशोधन अधिनियम",
+   "86वां संशोधन अधिनियम",
+   "91वां संशोधन अधिनियम"
+  ],
+  "correct": 1,
+  "explainEn": "The 74th Constitutional Amendment Act of 1992 added Part IX-A relating to municipalities.",
+  "sourceHint": "Constitution of India, Ministry of Law and Justice",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T23:10:30Z"
+ },
+ {
+  "id": "q_1903e52ab31f3881",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which classical dance form of India traditionally utilizes the 'Sattriya' repertoire that originated in the 15th-century Sattras of Assam?",
+  "qHi": "भारत की किस शास्त्रीय नृत्य शैली में पारंपरिक रूप से 'सत्रिया' प्रदर्शन शामिल है जिसकी उत्पत्ति असम के 15वीं शताब्दी के सत्रों में हुई थी?",
+  "optsEn": [
+   "Kathak",
+   "Manipuri",
+   "Sattriya",
+   "Odissi"
+  ],
+  "optsHi": [
+   "कथक",
+   "मणिपुरी",
+   "सत्रिया",
+   "ओडिसी"
+  ],
+  "correct": 2,
+  "explainEn": "Sattriya is a classical dance-drama performance art originating from the Sattras (monasteries) of Assam, introduced by Srimanta Sankaradeva.",
+  "sourceHint": "Sangeet Natak Akademi",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T23:10:30Z"
+ },
+ {
+  "id": "q_1593e444ac787cd7",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "The ancient port city of Muziris, known in Greco-Roman accounts for lucrative spice trade, is believed to be located near present-day which modern state?",
+  "qHi": "ग्रीक-रोमन वृत्तांतों में मसालों के लाभदायक व्यापार के लिए प्रसिद्ध प्राचीन बंदरगाह शहर मुज़िरिस, वर्तमान में किस आधुनिक राज्य के पास स्थित माना जाता है?",
+  "optsEn": [
+   "Gujarat",
+   "Odisha",
+   "Kerala",
+   "Tamil Nadu"
+  ],
+  "optsHi": [
+   "गुजरात",
+   "ओडिशा",
+   "केरल",
+   "तमिलनाडु"
+  ],
+  "correct": 2,
+  "explainEn": "Muziris was an ancient port and urban center on the Malabar Coast, widely identified with modern-day Kodungallur in Kerala.",
+  "sourceHint": "Archaeological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T23:10:30Z"
+ },
+ {
+  "id": "q_2571d7fe60d4b82e",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary atmospheric phenomenon responsible for the formation of the 'Mango Showers' in Southern India during the pre-monsoon period?",
+  "qHi": "पूर्व-मानसून अवधि के दौरान दक्षिण भारत में 'आम की बौछारें' (मैंगो शॉवर्स) के निर्माण के लिए कौन सी मुख्य वायुमंडलीय घटना जिम्मेदार है?",
+  "optsEn": [
+   "Western Disturbances",
+   "Thunderstorms originating from local heating",
+   "Retreating Northeast Monsoon",
+   "Tropical Cyclones from the Bay of Bengal"
+  ],
+  "optsHi": [
+   "पश्चिमी विक्षोभ",
+   "स्थानीय तापन से उत्पन्न गरज के साथ तूफान",
+   "लौटता हुआ उत्तर-पूर्वी मानसून",
+   "बंगाल की खाड़ी के उष्णकटिबंधीय चक्रवात"
+  ],
+  "correct": 1,
+  "explainEn": "Mango showers are pre-monsoon showers occurring locally in Kerala and Karnataka, often triggered by thunderstorms resulting from intense land heating.",
+  "sourceHint": "NCERT Geography Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T23:10:30Z"
+ },
+ {
+  "id": "q_b3e3b2091c303182",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Indian Penal Code, which section historically dealt with offenses relating to defamation?",
+  "qHi": "भारतीय दंड संहिता के तहत, कौन सी धारा ऐतिहासिक रूप से मानहानि से संबंधित अपराधों से निपटती थी?",
+  "optsEn": [
+   "Section 302",
+   "Section 420",
+   "Section 499",
+   "Section 124A"
+  ],
+  "optsHi": [
+   "धारा 302",
+   "धारा 420",
+   "धारा 499",
+   "धारा 124ए"
+  ],
+  "correct": 2,
+  "explainEn": "Section 499 of the Indian Penal Code defines criminal defamation, while Section 500 prescribes the punishment.",
+  "sourceHint": "Indian Penal Code, 1860",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T23:10:30Z"
+ },
+ {
+  "id": "q_a58aa032a8b5a15f",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which space launch vehicle was utilized by ISRO for the successful injection of the Chandrayaan-1 lunar probe in 2008?",
+  "qHi": "2008 में चंद्रयान-1 चंद्र जांच के सफल प्रक्षेपण के लिए इसरो द्वारा किस अंतरिक्ष प्रक्षेपण यान का उपयोग किया गया था?",
+  "optsEn": [
+   "PSLV-C11",
+   "GSLV Mk II",
+   "LVM3",
+   "PSLV-C25"
+  ],
+  "optsHi": [
+   "पीएसएलवी-सी11",
+   "जीएसएलवी मार्क II",
+   "एलवीएम3",
+   "पीएसएलवी-सी25"
+  ],
+  "correct": 0,
+  "explainEn": "Chandrayaan-1 was launched on October 22, 2008, using a Polar Satellite Launch Vehicle, specifically the PSLV-C11 variant.",
+  "sourceHint": "ISRO Official Archives",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T23:10:30Z"
+ },
+ {
+  "id": "q_cbad3f0e61e62b04",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In Carnatic music, a 'Melakarta' raga is defined as a parent raga that possesses which structural property?",
+  "qHi": "कर्नाटक संगीत में, 'मेलकर्ता' राग को एक ऐसे जनक राग के रूप में परिभाषित किया जाता है जिसमें कौन सी संरचनात्मक विशेषता होती है?",
+  "optsEn": [
+   "It must contain only five notes in ascending order.",
+   "It must be a sampurna raga containing all seven swaras in both ascending and descending scales.",
+   "It can only be performed during the evening hours.",
+   "It must strictly avoid any vakra (zigzag) movements in its scale."
+  ],
+  "optsHi": [
+   "इसमें आरोही क्रम में केवल पांच स्वर होने चाहिए।",
+   "यह एक संपूर्ण राग होना चाहिए जिसमें आरोही और अवरोही दोनों पैमानों में सभी सात स्वर शामिल हों।",
+   "इसे केवल शाम के समय ही गाया जा सकता है।",
+   "इसके पैमाने में किसी भी वक्र (टेढ़े-मेढ़े) संचलन से सख्ती से बचना चाहिए।"
+  ],
+  "correct": 1,
+  "explainEn": "Melakarta ragas are parent or fundamental ragas in Carnatic music that are sampurna, meaning they contain all seven foundational swaras in a strict ascending and descending sequence.",
+  "sourceHint": "Centre for Cultural Resources and Training (CCRT)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T23:10:30Z"
  }
 ]

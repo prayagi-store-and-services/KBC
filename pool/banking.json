@@ -55242,5 +55242,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-22T14:08:24Z"
+ },
+ {
+  "id": "q_cc32f1c3eb5ae2c4",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which organization is responsible for issuing currency notes in India?",
+  "qHi": "भारत में करेंसी नोट जारी करने के लिए कौन सा संगठन जिम्मेदार है?",
+  "optsEn": [
+   "Ministry of Finance",
+   "State Bank of India",
+   "Reserve Bank of India",
+   "Comptroller and Auditor General"
+  ],
+  "optsHi": [
+   "वित्त मंत्रालय",
+   "भारतीय स्टेट बैंक",
+   "भारतीय रिजर्व बैंक",
+   "भारत के नियंत्रक-महालेखापरीक्षक"
+  ],
+  "correct": 2,
+  "explainEn": "Under the Reserve Bank of India Act, the RBI has the sole right to issue bank notes in India.",
+  "sourceHint": "Reserve Bank of India Act, 1934",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T23:09:09Z"
+ },
+ {
+  "id": "q_ddf5009adc2c27bb",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the letter 'L' stand for in the abbreviation 'LAF', a tool used by the Reserve Bank of India in monetary policy?",
+  "qHi": "भारतीय रिजर्व बैंक द्वारा मौद्रिक नीति में उपयोग किए जाने वाले उपकरण 'LAF' संक्षिप्ताक्षर में अक्षर 'L' का क्या अर्थ है?",
+  "optsEn": [
+   "Liquidity",
+   "Liability",
+   "Leverage",
+   "Loan"
+  ],
+  "optsHi": [
+   "Liquidity (तरलता)",
+   "Liability (दायित्व)",
+   "Leverage (उत्प्रेत)",
+   "Loan (ऋण)"
+  ],
+  "correct": 0,
+  "explainEn": "LAF stands for Liquidity Adjustment Facility, which is used to aid banks in adjusting their daily liquidity mismatches.",
+  "sourceHint": "RBI Publications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T23:10:17Z"
+ },
+ {
+  "id": "q_33cdafbecb641168",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, a cheque becomes stale in India after the completion of how many months from its date of issue?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत, भारत में जारी होने की तारीख से कितने महीने पूरे होने के बाद एक चेक पुराना (बासी) हो जाता है?",
+  "optsEn": [
+   "1 month",
+   "3 months",
+   "6 months",
+   "12 months"
+  ],
+  "optsHi": [
+   "1 महीना",
+   "3 महीने",
+   "6 महीने",
+   "12 महीने"
+  ],
+  "correct": 1,
+  "explainEn": "RBI guidelines specify the validity period of a cheque as 3 months from the date of issuance.",
+  "sourceHint": "Reserve Bank of India Banking Regulations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T23:10:17Z"
+ },
+ {
+  "id": "q_7c106bcf831a30ab",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the term 'Capital Adequacy Ratio' (CAR) primarily measure for a commercial bank?",
+  "qHi": "वाणिज्यिक बैंक के लिए 'पूंजी पर्याप्तता अनुपात' (CAR) शब्द मुख्य रूप से क्या मापता है?",
+  "optsEn": [
+   "Total profitability",
+   "Financial strength and risk absorption capacity",
+   "Growth rate of retail branches",
+   "Total quantum of non-performing assets"
+  ],
+  "optsHi": [
+   "कुल लाभप्रदता",
+   "वित्तीय ताकत और जोखिम अवशोषण क्षमता",
+   "खुदरा शाखाओं की विकास दर",
+   "गैर-निष्पादित परिसंपत्तियों की कुल मात्रा"
+  ],
+  "correct": 1,
+  "explainEn": "Capital Adequacy Ratio measures a bank's capital in relation to its risk-weighted assets to absorb potential losses.",
+  "sourceHint": "Basel III Norms / RBI Guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T23:10:17Z"
  }
 ]
