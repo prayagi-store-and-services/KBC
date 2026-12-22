@@ -51658,5 +51658,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-22T00:38:51Z"
+ },
+ {
+  "id": "q_361b325713746da0",
+  "group": "upsc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which atmospheric layer contains the ozone layer, which absorbs harmful ultraviolet radiation from the Sun?",
+  "qHi": "किस वायुमंडलीय परत में ओजोन परत पाई जाती है, जो सूर्य से आने वाली हानिकारक पराबैंगनी विकिरण को अवशोषित करती है?",
+  "optsEn": [
+   "Troposphere",
+   "Stratosphere",
+   "Mesosphere",
+   "Thermosphere"
+  ],
+  "optsHi": [
+   "क्षोभमंडल",
+   "समताप मंडल",
+   "मध्यमंडल",
+   "तापमंडल"
+  ],
+  "correct": 1,
+  "explainEn": "The stratosphere contains the ozone layer, located roughly between 10 and 50 kilometers above Earth's surface.",
+  "sourceHint": "NCERT Class 7 Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T14:07:06Z"
+ },
+ {
+  "id": "q_f112b701848dc2fa",
+  "group": "upsc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following types of soil is best suited for the cultivation of cotton and is also known as regur soil?",
+  "qHi": "निम्नलिखित में से किस प्रकार की मिट्टी कपास की खेती के लिए सबसे उपयुक्त है और इसे रेगुर मिट्टी भी कहा जाता है?",
+  "optsEn": [
+   "Laterite soil",
+   "Red soil",
+   "Black soil",
+   "Alluvial soil"
+  ],
+  "optsHi": [
+   "लैटेराइट मिट्टी",
+   "लाल मिट्टी",
+   "काली मिट्टी",
+   "जलोढ़ मिट्टी"
+  ],
+  "correct": 2,
+  "explainEn": "Black soil, also known as regur soil, is ideal for growing cotton due to its high moisture retention capacity.",
+  "sourceHint": "NCERT Class 10 Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T14:07:06Z"
  }
 ]

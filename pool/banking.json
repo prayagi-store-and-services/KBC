@@ -54990,5 +54990,257 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-22T00:39:07Z"
+ },
+ {
+  "id": "q_27e9693aee39abe4",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the maximum limit of digits in a standard Indian Financial System Code (IFSC)?",
+  "qHi": "मानक भारतीय वित्तीय प्रणाली कोड (IFSC) में अंकों की अधिकतम संख्या कितनी होती है?",
+  "optsEn": [
+   "11",
+   "10",
+   "12",
+   "9"
+  ],
+  "optsHi": [
+   "11",
+   "10",
+   "12",
+   "9"
+  ],
+  "correct": 0,
+  "explainEn": "An IFSC is an 11-character alphanumeric code that uniquely identifies a bank branch participating in NEFT/RTGS.",
+  "sourceHint": "Reserve Bank of India Guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T14:04:08Z"
+ },
+ {
+  "id": "q_bf53c17a2842158f",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the letter 'P' stand for in 'PAN' card used for financial transactions?",
+  "qHi": "वित्तीय लेनदेन के लिए उपयोग किए जाने वाले 'PAN' कार्ड में अक्षर 'P' का क्या अर्थ है?",
+  "optsEn": [
+   "Permanent",
+   "Personal",
+   "Public",
+   "Primary"
+  ],
+  "optsHi": [
+   "परमानेंट",
+   "पर्सनल",
+   "पब्लिक",
+   "प्राइमरी"
+  ],
+  "correct": 0,
+  "explainEn": "PAN stands for Permanent Account Number, issued by the Income Tax Department of India.",
+  "sourceHint": "Income Tax Department of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T14:04:08Z"
+ },
+ {
+  "id": "q_848c1c5c545c2080",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following is a digital payment system operated by NPCI in India?",
+  "qHi": "निम्नलिखित में से कौन सी भारत में एनपीसीआई (NPCI) द्वारा संचालित डिजिटल भुगतान प्रणाली है?",
+  "optsEn": [
+   "Unified Payments Interface",
+   "Global Interbank Financial Telecommunication",
+   "Real Time Gross Settlement System",
+   "Electronic Clearing Service"
+  ],
+  "optsHi": [
+   "यूनिफाइड पेमेंट इंटरफेस",
+   "ग्लोबल इंटरबैंक फाइनेंशियल टेलीकम्युनिकेशन",
+   "रियल टाइम ग्रॉस सेटलमेंट सिस्टम",
+   "इलेक्ट्रॉनिक क्लियरिंग सर्विस"
+  ],
+  "correct": 0,
+  "explainEn": "Unified Payments Interface (UPI) is an instant real-time payment system developed by the National Payments Corporation of India (NPCI).",
+  "sourceHint": "NPCI Official Website",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T14:04:08Z"
+ },
+ {
+  "id": "q_d103a28a0eace26f",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the full form of 'REPO' in Repo Rate?",
+  "qHi": "रेपो रेट में 'REPO' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Repurchase Agreement",
+   "Reverse Economic Policy Option",
+   "Rate of Economic Price Output",
+   "Reserve Portfolio Order"
+  ],
+  "optsHi": [
+   "रिपरचेस एग्रीमेंट",
+   "रिवर्स इकोनॉमिक पॉलिसी ऑप्शन",
+   "रेट ऑफ इकोनॉमिक प्राइस आउटपुट",
+   "रिजर्व पोर्टफोलियो ऑर्डर"
+  ],
+  "correct": 0,
+  "explainEn": "REPO stands for Repurchase Agreement, which is the rate at which the central bank of a country lends money to commercial banks.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T14:04:08Z"
+ },
+ {
+  "id": "q_9c6ee3e783647a2a",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, a cheque becomes stale in India after the completion of how many months from the date of its issuance?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत, भारत में कोई चेक जारी होने की तारीख से कितने महीने पूरे होने के बाद पुराना (stale) हो जाता है?",
+  "optsEn": [
+   "1 month",
+   "3 months",
+   "6 months",
+   "12 months"
+  ],
+  "optsHi": [
+   "1 महीना",
+   "3 महीने",
+   "6 महीने",
+   "12 महीने"
+  ],
+  "correct": 1,
+  "explainEn": "The Reserve Bank of India directed that the validity period of cheques, demand drafts, and pay orders be reduced from 6 months to 3 months.",
+  "sourceHint": "RBI Circulars on Banking Operations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T14:08:24Z"
+ },
+ {
+  "id": "q_510b661dc8624503",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the maximum deposit insurance cover provided by the Deposit Insurance and Credit Guarantee Corporation (DICGC) to an individual depositor per bank in India?",
+  "qHi": "भारत में DICGC द्वारा प्रति बैंक एक व्यक्तिगत जमाकर्ता को प्रदान किया जाने वाला अधिकतम जमा बीमा कवर कितना है?",
+  "optsEn": [
+   "Rs. 1 Lakh",
+   "Rs. 2 Lakh",
+   "Rs. 5 Lakh",
+   "Rs. 10 Lakh"
+  ],
+  "optsHi": [
+   "1 लाख रुपये",
+   "2 लाख रुपये",
+   "5 लाख रुपये",
+   "10 लाख रुपये"
+  ],
+  "correct": 2,
+  "explainEn": "DICGC insures all bank deposits, such as savings, fixed, current, and recurring deposits up to a limit of Rs. 5 lakh per depositor per bank.",
+  "sourceHint": "DICGC Official Guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T14:08:24Z"
+ },
+ {
+  "id": "q_88f14e16b2577bc8",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following money market instruments is essentially an unsecured promissory note issued by highly rated corporate entities?",
+  "qHi": "निम्नलिखित में से कौन सा मुद्रा बाजार साधन अनिवार्य रूप से उच्च रेटिंग वाली कॉर्पोरेट संस्थाओं द्वारा जारी एक असुरक्षित वचन पत्र है?",
+  "optsEn": [
+   "Treasury Bill",
+   "Commercial Paper",
+   "Certificate of Deposit",
+   "Government Security"
+  ],
+  "optsHi": [
+   "राजकोषीय बिल (Treasury Bill)",
+   "वाणिज्यिक पत्र (Commercial Paper)",
+   "जमा प्रमाण पत्र (Certificate of Deposit)",
+   "सरकारी प्रतिभूति (Government Security)"
+  ],
+  "correct": 1,
+  "explainEn": "Commercial Paper (CP) is an unsecured money market instrument issued in the form of a promissory note.",
+  "sourceHint": "RBI Guidelines on Money Market Instruments",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T14:08:24Z"
+ },
+ {
+  "id": "q_d437ac2d29c3158d",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the letter 'F' stand for in the financial acronym 'NEFT', a popular electronic funds transfer system in India?",
+  "qHi": "भारत में एक लोकप्रिय इलेक्ट्रॉनिक फंड ट्रांसफर प्रणाली, वित्तीय संक्षिप्त नाम 'NEFT' में अक्षर 'F' का क्या अर्थ है?",
+  "optsEn": [
+   "Facility",
+   "Finance",
+   "Funds",
+   "Forward"
+  ],
+  "optsHi": [
+   "सुविधा (Facility)",
+   "वित्त (Finance)",
+   "फंड्स (Funds)",
+   "फॉरवर्ड (Forward)"
+  ],
+  "correct": 2,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer, a nationwide centralized payment system.",
+  "sourceHint": "RBI Payment Systems Documentation",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T14:08:24Z"
+ },
+ {
+  "id": "q_a23bbf9d4440c799",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which global multilateral financial institution is headquartered in Washington, D.C. and works alongside the International Monetary Fund, primarily focusing on poverty reduction and developmental loans?",
+  "qHi": "वाशिंगटन डी.सी. में किस वैश्विक बहुपक्षीय वित्तीय संस्थान का मुख्यालय है और जो अंतर्राष्ट्रीय मुद्रा कोष के साथ काम करता है, जिसका मुख्य ध्यान गरीबी उन्मूलन और विकासात्मक ऋणों पर है?",
+  "optsEn": [
+   "World Bank",
+   "Asian Development Bank",
+   "New Development Bank",
+   "Bank for International Settlements"
+  ],
+  "optsHi": [
+   "विश्व बैंक (World Bank)",
+   "एशियाई विकास बैंक",
+   "नया विकास बैंक",
+   "बैंक फॉर इंटरनेशनल सेटलमेंट्स"
+  ],
+  "correct": 0,
+  "explainEn": "The World Bank is headquartered in Washington, D.C. and provides loans and grants to the governments of low- and middle-income countries.",
+  "sourceHint": "World Bank Group Official Overview",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T14:08:24Z"
  }
 ]

@@ -41886,5 +41886,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-21T05:44:29Z"
+ },
+ {
+  "id": "q_3eba803c7e341ca7",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which organ pumps blood to different parts of the human body?",
+  "qHi": "मानव शरीर के विभिन्न अंगों में रक्त कौन सा अंग पंप करता है?",
+  "optsEn": [
+   "Lungs",
+   "Stomach",
+   "Heart",
+   "Kidney"
+  ],
+  "optsHi": [
+   "फेफड़े",
+   "पेट",
+   "हृदय",
+   "गुर्दा"
+  ],
+  "correct": 2,
+  "explainEn": "The heart is the muscular organ responsible for pumping blood throughout the circulatory system.",
+  "sourceHint": "NCERT Science textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T14:05:33Z"
+ },
+ {
+  "id": "q_3f7471192f102bff",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of these animals is known to migrate thousands of kilometers during winter?",
+  "qHi": "इनमें से कौन सा जानवर सर्दियों के दौरान हजारों किलोमीटर प्रवास करने के लिए जाना जाता है?",
+  "optsEn": [
+   "Siberian Crane",
+   "House sparrow",
+   "Bengal tiger",
+   "Indian elephant"
+  ],
+  "optsHi": [
+   "साइबेरियन सारस",
+   "घरेलू गौरैया",
+   "बंगाल टाइगर",
+   "भारतीय हाथी"
+  ],
+  "correct": 0,
+  "explainEn": "Siberian cranes migrate to warmer regions like India during the winter season.",
+  "sourceHint": "NCERT Class 5 EVS Chapter on animal migration",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T14:05:33Z"
+ },
+ {
+  "id": "q_90a579286bdd1ce3",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which part of the plant anchors it firmly in the soil?",
+  "qHi": "पौधे का कौन सा भाग उसे मिट्टी में मजबूती से जकड़ कर रखता है?",
+  "optsEn": [
+   "Leaf",
+   "Flower",
+   "Root",
+   "Stem"
+  ],
+  "optsHi": [
+   "पत्ती",
+   "फूल",
+   "जड़",
+   "तना"
+  ],
+  "correct": 2,
+  "explainEn": "Roots grow underground and anchor the plant securely while absorbing water and minerals.",
+  "sourceHint": "NCERT Class 3-5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T14:05:33Z"
  }
 ]

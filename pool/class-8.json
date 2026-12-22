@@ -36426,5 +36426,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-22T00:38:06Z"
+ },
+ {
+  "id": "q_1fbc49b2e5517d29",
+  "group": "class-8",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the name of the imaginary line at 0 degrees latitude?",
+  "qHi": "0 डिग्री अक्षांश पर स्थित काल्पनिक रेखा का नाम क्या है?",
+  "optsEn": [
+   "Tropic of Cancer",
+   "Equator",
+   "Prime Meridian",
+   "Tropic of Capricorn"
+  ],
+  "optsHi": [
+   "कर्क रेखा",
+   "भूमध्य रेखा (विषुवत वृत्त)",
+   "प्रधान मध्याह्न रेखा",
+   "मकर रेखा"
+  ],
+  "correct": 1,
+  "explainEn": "The 0 degree latitude line is known as the Equator.",
+  "sourceHint": "NCERT Class 6 Geography Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T14:06:05Z"
  }
 ]

@@ -30854,5 +30854,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-22T00:39:00Z"
+ },
+ {
+  "id": "q_444ae2510fa6428b",
+  "group": "ssc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which river originates from the Trimbakeshwar in Nashik?",
+  "qHi": "नासिक में त्र्यंबकेश्वर से कौन सी नदी निकलती है?",
+  "optsEn": [
+   "Godavari",
+   "Mahanadi",
+   "Narmada",
+   "Tapi"
+  ],
+  "optsHi": [
+   "गोदावरी",
+   "महानदी",
+   "नर्मदा",
+   "तापी"
+  ],
+  "correct": 0,
+  "explainEn": "The Godavari River originates from Trimbakeshwar in the Nashik district of Maharashtra.",
+  "sourceHint": "NCERT Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T14:07:10Z"
+ },
+ {
+  "id": "q_345ecf105e524928",
+  "group": "ssc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which battle was fought in the year 1526?",
+  "qHi": "वर्ष 1526 में कौन सा युद्ध लड़ा गया था?",
+  "optsEn": [
+   "First Battle of Panipat",
+   "Battle of Plassey",
+   "Battle of Buxar",
+   "Battle of Haldighati"
+  ],
+  "optsHi": [
+   "पानीपत का प्रथम युद्ध",
+   "प्लासी का युद्ध",
+   "बक्सर का युद्ध",
+   "हल्दीघाटी का युद्ध"
+  ],
+  "correct": 0,
+  "explainEn": "The First Battle of Panipat was fought in 1526 between Babur and Ibrahim Lodi.",
+  "sourceHint": "NCERT History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-22T14:07:10Z"
  }
 ]
