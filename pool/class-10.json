@@ -42586,5 +42586,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-23T06:02:51Z"
+ },
+ {
+  "id": "q_bea330a76ee405b6",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which part of the human eye controls the amount of light entering?",
+  "qHi": "मानव आँख का कौन सा भाग प्रवेश करने वाले प्रकाश की मात्रा को नियंत्रित करता है?",
+  "optsEn": [
+   "Cornea",
+   "Retina",
+   "Pupil",
+   "Iris"
+  ],
+  "optsHi": [
+   "कॉर्निया",
+   "रेटिना",
+   "पुतली",
+   "परितारिका"
+  ],
+  "correct": 3,
+  "explainEn": "The iris is a dark muscular diaphragm that controls the size of the pupil and thus the light entering the eye.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 11",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T13:51:12Z"
+ },
+ {
+  "id": "q_4c87eda705ab7fd6",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the primary mineral used in the production of aluminum?",
+  "qHi": "एल्यूमीनियम के उत्पादन में प्रयुक्त होने वाला मुख्य खनिज कौन सा है?",
+  "optsEn": [
+   "Bauxite",
+   "Hematite",
+   "Galena",
+   "Mica"
+  ],
+  "optsHi": [
+   "बॉक्साइट",
+   "हेमेटाइट",
+   "गैलेना",
+   "अभ्रक"
+  ],
+  "correct": 0,
+  "explainEn": "Bauxite is a clayey rock that is the primary ore of aluminum.",
+  "sourceHint": "NCERT Class 10 Social Science, Chapter 5",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T13:51:12Z"
  }
 ]
