@@ -36734,5 +36734,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-22T23:11:02Z"
+ },
+ {
+  "id": "q_5dcd48f3ea5f17fe",
+  "group": "class-8",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the minimum age required for a person to vote in Lok Sabha elections in India?",
+  "qHi": "भारत में लोकसभा चुनाव में मतदान करने के लिए व्यक्ति की न्यूनतम आयु कितनी होनी चाहिए?",
+  "optsEn": [
+   "18 years",
+   "21 years",
+   "25 years",
+   "35 years"
+  ],
+  "optsHi": [
+   "18 वर्ष",
+   "21 वर्ष",
+   "25 वर्ष",
+   "35 वर्ष"
+  ],
+  "correct": 0,
+  "explainEn": "According to the Indian Constitution, any citizen who is 18 years of age or older is eligible to vote.",
+  "sourceHint": "NCERT Class 8 Civics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T06:02:44Z"
+ },
+ {
+  "id": "q_6fda316d5505d43d",
+  "group": "class-8",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What name is given to the rhythmic contraction and relaxation of the walls of the food pipe (oesophagus)?",
+  "qHi": "भोजन नली की दीवारों के क्रमिक संकुचन और शिथिलन को क्या नाम दिया जाता है?",
+  "optsEn": [
+   "Peristalsis",
+   "Assimilation",
+   "Ingestion",
+   "Egestion"
+  ],
+  "optsHi": [
+   "क्रमाकुंचन",
+   "स्वांगीकरण",
+   "अंतर्ग्रहण",
+   "मलत्याग"
+  ],
+  "correct": 0,
+  "explainEn": "Peristalsis is the wave-like muscle contractions that move food down through the digestive tract.",
+  "sourceHint": "NCERT Class 7 Science Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T06:02:44Z"
+ },
+ {
+  "id": "q_7dd35ebea35b480e",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following imaginary lines divides India into almost two equal parts?",
+  "qHi": "निम्नलिखित में से कौन सी काल्पनिक रेखा भारत को लगभग दो बराबर भागों में विभाजित करती है?",
+  "optsEn": [
+   "Equator",
+   "Tropic of Cancer",
+   "Tropic of Capricorn",
+   "Prime Meridian"
+  ],
+  "optsHi": [
+   "विषुवत वृत्त",
+   "कर्क वृत्त",
+   "मकर वृत्त",
+   "प्रमुख याम्योत्तर"
+  ],
+  "correct": 1,
+  "explainEn": "The Tropic of Cancer (23°30' N) passes almost through the middle of the country.",
+  "sourceHint": "NCERT Class 6 and Class 8 Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T06:05:33Z"
+ },
+ {
+  "id": "q_b0a268e928309554",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "During which historical event did the Indigo revolt take place in Bengal?",
+  "qHi": "बंगाल में नील विद्रोह किस ऐतिहासिक घटना के दौरान हुआ था?",
+  "optsEn": [
+   "1857 Revolt",
+   "Indigo cultivation crisis of 1859",
+   "Partition of Bengal in 1905",
+   "Non-Cooperation Movement of 1920"
+  ],
+  "optsHi": [
+   "1857 का विद्रोह",
+   "1859 का नील खेती संकट",
+   "1905 का बंगाल विभाजन",
+   "1920 का असहयोग आंदोलन"
+  ],
+  "correct": 1,
+  "explainEn": "The ryots of Bengal refused to grow indigo and rose in revolt starting in the spring of 1859.",
+  "sourceHint": "NCERT Class 8 History, Chapter 3",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T06:05:33Z"
+ },
+ {
+  "id": "q_d5bba58a160eb051",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which force is responsible for changing the state of motion of an object?",
+  "qHi": "किसी वस्तु की गति की अवस्था को बदलने के लिए कौन सा बल उत्तरदायी है?",
+  "optsEn": [
+   "Only frictional force",
+   "Only gravitational force",
+   "Force applied (push or pull)",
+   "Only magnetic force"
+  ],
+  "optsHi": [
+   "केवल घर्षण बल",
+   "केवल गुरुत्वाकर्षण बल",
+   "बल (धक्का देना या खींचना)",
+   "केवल चुम्बकीय बल"
+  ],
+  "correct": 2,
+  "explainEn": "A force, in the form of a push or a pull, can change the state of motion of an object.",
+  "sourceHint": "NCERT Class 8 Science, Chapter 11",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T06:05:33Z"
  }
 ]

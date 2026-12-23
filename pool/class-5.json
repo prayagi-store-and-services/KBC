@@ -42222,5 +42222,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-22T23:10:55Z"
+ },
+ {
+  "id": "q_b587920a4703840a",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of these animals is an example of an insect?",
+  "qHi": "इनमें से कौन सा जानवर कीट का एक उदाहरण है?",
+  "optsEn": [
+   "Spider",
+   "Ant",
+   "Earthworm",
+   "Snail"
+  ],
+  "optsHi": [
+   "मकड़ी",
+   "चींटी",
+   "केंचुआ",
+   "घोंघा"
+  ],
+  "correct": 1,
+  "explainEn": "An ant is an insect, having three body parts and six legs, which characterizes insects.",
+  "sourceHint": "NCERT Class 5 EVS",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T06:05:25Z"
+ },
+ {
+  "id": "q_ed1ef9fe30241f59",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What type of map shows countries, state boundaries, and capital cities?",
+  "qHi": "किस प्रकार का मानचित्र देशों, राज्य की सीमाओं और राजधानी शहरों को दर्शाता है?",
+  "optsEn": [
+   "Physical map",
+   "Political map",
+   "Thematic map",
+   "Weather map"
+  ],
+  "optsHi": [
+   "भौतिक मानचित्र",
+   "राजनीतिक मानचित्र",
+   "थीम आधारित मानचित्र",
+   "मौसम मानचित्र"
+  ],
+  "correct": 1,
+  "explainEn": "Political maps are designed to show governmental boundaries of countries, states, and major cities.",
+  "sourceHint": "NCERT Class 6 Social Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T06:05:25Z"
  }
 ]

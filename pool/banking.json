@@ -55354,5 +55354,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-22T23:10:17Z"
+ },
+ {
+  "id": "q_63325ac577da1804",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the letter 'L' stand for in the widely used banking term 'SLR'?",
+  "qHi": "व्यापक रूप से प्रयुक्त बैंकिंग शब्द 'SLR' में अक्षर 'L' का क्या अर्थ है?",
+  "optsEn": [
+   "Liquidity",
+   "Liability",
+   "Loan",
+   "Ledger"
+  ],
+  "optsHi": [
+   "लिक्विडिटी",
+   "लायबिलिटी",
+   "लोन",
+   "लेजर"
+  ],
+  "correct": 0,
+  "explainEn": "SLR stands for Statutory Liquidity Ratio, which is the minimum percentage of deposits that a commercial bank has to maintain in the form of liquid cash, gold, or approved securities.",
+  "sourceHint": "Banking Regulation Act, 1949",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T06:05:13Z"
+ },
+ {
+  "id": "q_d911a73edf2b7b09",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the full form of 'NEFT' in the context of Indian banking transactions?",
+  "qHi": "भारतीय बैंकिंग लेनदेन के संदर्भ में 'NEFT' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "National Electronic Funds Transfer",
+   "New Economy Finance Terminal",
+   "National Equity and Finance Trust",
+   "Net Electronic Fund Turnover"
+  ],
+  "optsHi": [
+   "नेशनल इलेक्ट्रॉनिक फंड्स ट्रांसफर",
+   "न्यू इकोनॉमी फाइनेंस टर्मिनल",
+   "नेशनल इक्विटी एंड फाइनेंस ट्रस्ट",
+   "नेट इलेक्ट्रॉनिक फंड टर्नओवर"
+  ],
+  "correct": 0,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer, an online system for transferring funds from one bank account to another.",
+  "sourceHint": "RBI guidelines on payment systems",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T06:05:13Z"
+ },
+ {
+  "id": "q_eb072024fb187333",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which specialized bank in India focuses primarily on agricultural and rural development?",
+  "qHi": "भारत में कौन सा विशेष बैंक मुख्य रूप से कृषि और ग्रामीण विकास पर ध्यान केंद्रित करता है?",
+  "optsEn": [
+   "EXIM Bank",
+   "NABARD",
+   "SIDBI",
+   "NHB"
+  ],
+  "optsHi": [
+   "एक्सिम बैंक",
+   "नाबार्ड",
+   "सिडबी",
+   "एनएचबी"
+  ],
+  "correct": 1,
+  "explainEn": "NABARD (National Bank for Agriculture and Rural Development) is an apex regulatory body for overall regulation of regional rural banks and apex cooperative banks in India.",
+  "sourceHint": "NABARD Act, 1981",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T06:05:13Z"
+ },
+ {
+  "id": "q_e15aa3413a37c9ec",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "In banking terminology, what does the letter 'A' stand for in 'ATM'?",
+  "qHi": "बैंकिंग शब्दावली में, 'ATM' में अक्षर 'A' का क्या अर्थ है?",
+  "optsEn": [
+   "Automated",
+   "Annual",
+   "Asset",
+   "Authorized"
+  ],
+  "optsHi": [
+   "ऑटोमेटेड",
+   "एन्युअल",
+   "एसेट",
+   "ऑथराइज्ड"
+  ],
+  "correct": 0,
+  "explainEn": "ATM stands for Automated Teller Machine, an electronic telecommunications device that enables customers to perform financial transactions.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T06:05:13Z"
+ },
+ {
+  "id": "q_59bc1fd20e8f9987",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which digital payment system in India is operated by the National Payments Corporation of India (NPCI) for instant real-time fund transfers using a mobile device?",
+  "qHi": "मोबाइल डिवाइस का उपयोग करके तत्काल रीयल-टाइम फंड ट्रांसफर के लिए नेशनल पेमेंट्स कॉर्पोरेशन ऑफ इंडिया (NPCI) द्वारा भारत में कौन सी डिजिटल भुगतान प्रणाली संचालित की जाती है?",
+  "optsEn": [
+   "NEFT",
+   "RTGS",
+   "UPI",
+   "IMPS"
+  ],
+  "optsHi": [
+   "एनईएफटी",
+   "आरटीजीएस",
+   "यूपीआई",
+   "आईएमपीएस"
+  ],
+  "correct": 2,
+  "explainEn": "UPI (Unified Payments Interface) is an instant real-time payment system developed by NPCI facilitating inter-bank transactions.",
+  "sourceHint": "NPCI official portal",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T06:05:13Z"
  }
 ]

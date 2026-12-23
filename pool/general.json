@@ -30406,5 +30406,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-22T23:10:30Z"
+ },
+ {
+  "id": "q_12f5ab51e9f029fe",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "How many players are there in a standard playing team on the field for a match of cricket?",
+  "qHi": "क्रिकेट के एक मैच में मैदान पर खेलने वाली मानक टीम में कितने खिलाड़ी होते हैं?",
+  "optsEn": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "optsHi": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "correct": 2,
+  "explainEn": "A standard cricket team consists of eleven players on the field.",
+  "sourceHint": "ICC Official Laws of Cricket",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T06:05:20Z"
  }
 ]

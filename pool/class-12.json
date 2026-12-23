@@ -50314,5 +50314,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-22T23:09:56Z"
+ },
+ {
+  "id": "q_8f755c7c0de39423",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Who was the author of the ancient Indian treatise 'Arthashastra'?",
+  "qHi": "प्राचीन भारतीय ग्रंथ 'अर्थशास्त्र' के लेखक कौन थे?",
+  "optsEn": [
+   "Kalidasa",
+   "Kautilya",
+   "Banabhatta",
+   "Aryabhata"
+  ],
+  "optsHi": [
+   "कालिदास",
+   "कौटिल्य",
+   "बाणभट्ट",
+   "आर्यभट्ट"
+  ],
+  "correct": 1,
+  "explainEn": "Arthashastra was authored by Kautilya, also known as Chanakya.",
+  "sourceHint": "NCERT Class 12 History, Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T06:04:18Z"
+ },
+ {
+  "id": "q_c377e999b73a6931",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In macroeconomics, what does 'GDP deflator' measure?",
+  "qHi": "समष्टि अर्थशास्त्र (मैक्रोइकॉनॉमिक्स) में 'जीडीपी डिफ्लेटर' क्या मापता है?",
+  "optsEn": [
+   "The rate of population growth",
+   "Inflation by comparing nominal and real GDP",
+   "The total unemployment rate",
+   "Foreign exchange reserves"
+  ],
+  "optsHi": [
+   "जनसंख्या वृद्धि की दर",
+   "नाममात्र और वास्तविक जीडीपी की तुलना करके मुद्रास्फीति",
+   "कुल बेरोजगारी दर",
+   "विदेशी मुद्रा भंडार"
+  ],
+  "correct": 1,
+  "explainEn": "The GDP deflator is a measure of general price inflation, calculated as the ratio of nominal GDP to real GDP multiplied by 100.",
+  "sourceHint": "NCERT Class 12 Economics (Macroeconomics), Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T06:05:51Z"
+ },
+ {
+  "id": "q_6b728404d923899c",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which Harappan site is well known for its elaborate system of water reservoirs and large stone inscriptions known as the Harappan signboards?",
+  "qHi": "जल जलाशयों की विस्तृत प्रणाली और हड़प्पा साइनबोर्ड के रूप में जाने जाने वाले बड़े पत्थर के शिलालेखों के लिए कौन सी हड़प्पा स्थल प्रसिद्ध है?",
+  "optsEn": [
+   "Harappa",
+   "Mohenjo-daro",
+   "Dholavira",
+   "Lothal"
+  ],
+  "optsHi": [
+   "हड़प्पा",
+   "मोहनजोदड़ो",
+   "धौलाविरा",
+   "लोथल"
+  ],
+  "correct": 2,
+  "explainEn": "Dholavira is unique for its advanced water management system with multiple reservoirs and a large inscription containing Harappan characters.",
+  "sourceHint": "NCERT Class 12 History, Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T06:05:51Z"
+ },
+ {
+  "id": "q_c67cb5f6eeea40f3",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which process of rock weathering involves the expansion and contraction of minerals due to daily temperature changes?",
+  "qHi": "चट्टान के अपक्षय (वेदरिंग) की किस प्रक्रिया में दैनिक तापमान परिवर्तन के कारण खनिजों का विस्तार और संकुचन शामिल होता है?",
+  "optsEn": [
+   "Carbonation",
+   "Exfoliation",
+   "Thermal expansion and contraction",
+   "Hydration"
+  ],
+  "optsHi": [
+   "कार्बोनेशन",
+   "एक्सफोलिएशन (पपड़ी उतरना)",
+   "तापीय विस्तार और संकुचन",
+   "जलयोजन"
+  ],
+  "correct": 2,
+  "explainEn": "Thermal expansion and contraction occurs due to alternate heating and cooling of rocks, causing rock surfaces to fracture over time.",
+  "sourceHint": "NCERT Class 11 Geography (Fundamentals of Physical Geography), Chapter 6",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T06:05:51Z"
+ },
+ {
+  "id": "q_3ca0c7653650fbf8",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In which type of ecological interaction do both interacting species benefit from each other?",
+  "qHi": "किस प्रकार की पारिस्थितिक अंतःक्रिया में दोनों संबंधित प्रजातियों को एक-दूसरे से लाभ होता है?",
+  "optsEn": [
+   "Mutualism",
+   "Competition",
+   "Predation",
+   "Parasitism"
+  ],
+  "optsHi": [
+   "सहजीविता (म्यूचुअलिज्म)",
+   "प्रतिस्पर्धा",
+   "परभक्षण",
+   "परजीविता"
+  ],
+  "correct": 0,
+  "explainEn": "Mutualism is an ecological interaction between two or more species where each species has a net benefit, such as pollination between plants and bees.",
+  "sourceHint": "NCERT Class 12 Biology, Chapter 13",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T06:05:51Z"
  }
 ]
