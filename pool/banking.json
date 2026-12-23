@@ -55494,5 +55494,257 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-23T06:05:13Z"
+ },
+ {
+  "id": "q_d2b13f0e95784c68",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the letter 'F' stand for in the financial term 'NEFT'?",
+  "qHi": "वित्तीय शब्द 'NEFT' में अक्षर 'F' का क्या अर्थ है?",
+  "optsEn": [
+   "Funds",
+   "Finance",
+   "Fiscal",
+   "Facility"
+  ],
+  "optsHi": [
+   "फंड्स",
+   "फाइनेंस",
+   "फिस्कल",
+   "फैसिलिटी"
+  ],
+  "correct": 0,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer.",
+  "sourceHint": "RBI Glossary",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T22:57:54Z"
+ },
+ {
+  "id": "q_8a8e3d6373720fe6",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which type of bank account generally does not earn any interest for the depositor?",
+  "qHi": "किस प्रकार के बैंक खाते पर जमाकर्ता को आमतौर पर कोई ब्याज नहीं मिलता है?",
+  "optsEn": [
+   "Current Account",
+   "Savings Account",
+   "Fixed Deposit Account",
+   "Recurring Deposit Account"
+  ],
+  "optsHi": [
+   "चालू खाता",
+   "बचत खाता",
+   "सावधि जमा खाता",
+   "आवर्ती जमा खाता"
+  ],
+  "correct": 0,
+  "explainEn": "Current accounts are meant for businesses and generally offer high liquidity with zero interest, whereas savings and deposit accounts earn interest.",
+  "sourceHint": "NCERT Economics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T22:57:54Z"
+ },
+ {
+  "id": "q_0ed74cbff3280e65",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which type of inflation is characterized by a rapid and uncontrolled increase in prices, often exceeding 50 percent per month?",
+  "qHi": "किस प्रकार की मुद्रास्फीति की विशेषता कीमतों में तीव्र और अनियंत्रित वृद्धि है, जो अक्सर प्रति माह 50 प्रतिशत से अधिक हो जाती है?",
+  "optsEn": [
+   "Creeping inflation",
+   "Galloping inflation",
+   "Hyperinflation",
+   "Stagflation"
+  ],
+  "optsHi": [
+   "रेंगती मुद्रास्फीति",
+   "दौड़ती मुद्रास्फीति",
+   "अतिमुद्रास्फीति",
+   "स्टैगफ्लेशन"
+  ],
+  "correct": 2,
+  "explainEn": "Hyperinflation is extreme and typicallyaccelerating inflation, crossing 50% a month, severely eroding the real value of the local currency.",
+  "sourceHint": "Macroeconomics NCERT",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T22:59:14Z"
+ },
+ {
+  "id": "q_53567e254a23dfef",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which institution provides refinancing facilities specifically to Regional Rural Banks (RRBs) and cooperative banks in India?",
+  "qHi": "भारत में कौन सी संस्था विशेष रूप से क्षेत्रीय ग्रामीण बैंकों (RRBs) और सहकारी बैंकों को पुनर्वित्त सुविधाएं प्रदान करती है?",
+  "optsEn": [
+   "SIDBI",
+   "NABARD",
+   "EXIM Bank",
+   "IFCI"
+  ],
+  "optsHi": [
+   "सिडबी",
+   "नाबार्ड",
+   "एजिम बैंक",
+   "आईएफसीआई"
+  ],
+  "correct": 1,
+  "explainEn": "NABARD (National Bank for Agriculture and Rural Development) was established to provide and regulate credit and other facilities for the promotion of agriculture and rural sectors.",
+  "sourceHint": "NABARD Act, 1981",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T22:59:14Z"
+ },
+ {
+  "id": "q_84741955b6d1aae8",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of international banking standards, Basel III norms require banks to maintain a capital conservation buffer over and above the minimum Common Equity Tier 1 capital ratio. What is this standard buffer percentage?",
+  "qHi": "अंतर्राष्ट्रीय बैंकिंग मानकों के संदर्भ में, बासेल III मानदंडों के तहत बैंकों को न्यूनतम कॉमन इक्विटी टीयर 1 पूंजी अनुपात से ऊपर पूंजी संरक्षण बफर बनाए रखना आवश्यक है। यह मानक बफर प्रतिशत क्या है?",
+  "optsEn": [
+   "1.50 percent",
+   "2.00 percent",
+   "2.50 percent",
+   "3.00 percent"
+  ],
+  "optsHi": [
+   "1.50 प्रतिशत",
+   "2.00 प्रतिशत",
+   "2.50 प्रतिशत",
+   "3.00 प्रतिशत"
+  ],
+  "correct": 2,
+  "explainEn": "Basel III guidelines stipulate that banks must maintain a capital conservation buffer of 2.50 percent in the form of Common Equity Tier 1 capital.",
+  "sourceHint": "Bank for International Settlements (BIS) Basel III standards",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T23:00:15Z"
+ },
+ {
+  "id": "q_645842b639e6ecef",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific category of financial instruments is regulated directly by the Securities and Exchange Board of India (SEBI) as Mutual Funds, but was introduced specifically to pool investments exclusively for real estate assets?",
+  "qHi": "वित्तीय साधनों की किस विशिष्ट श्रेणी को भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI) द्वारा म्यूचुअल फंड के रूप में सीधे विनियमित किया जाता है, जिसे विशेष रूप से अचल संपत्ति परिसंपत्तियों के लिए निवेश को पूल करने के लिए पेश किया गया था?",
+  "optsEn": [
+   "Infrastructure Investment Trusts",
+   "Real Estate Investment Trusts",
+   "Alternative Investment Funds",
+   "Securitized Debt Instruments"
+  ],
+  "optsHi": [
+   "इन्फ्रास्ट्रक्चर इनवेस्टमेंट ट्रस्ट",
+   "रियल एस्टेट इन्वेस्टमेंट ट्रस्ट",
+   "अल्टरनेटिव इन्वेस्टमेंट फंड्स",
+   "सिक्युरिटाइज्ड डेट इंस्ट्रूमेंट्स"
+  ],
+  "correct": 1,
+  "explainEn": "Real Estate Investment Trusts (REITs) are regulated by SEBI (REIT) Regulations, 2014, pooling funds specifically for real estate assets.",
+  "sourceHint": "SEBI Regulations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T23:00:15Z"
+ },
+ {
+  "id": "q_ddbef4267c7dfd75",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What does the letter 'L' stand for in the Liquidity Coverage Ratio (LCR) framework introduced under Basel III guidelines?",
+  "qHi": "बासेल III दिशानिर्देशों के तहत शुरू किए गए तरलता कवरेज अनुपात (LCR) ढांचे में अक्षर 'L' का क्या अर्थ है?",
+  "optsEn": [
+   "Liability",
+   "Leverage",
+   "Liquidity",
+   "Liquid"
+  ],
+  "optsHi": [
+   "दायित्व (Liability)",
+   "उत्तोलन (Leverage)",
+   "तरलता (Liquidity)",
+   "तरल (Liquid)"
+  ],
+  "correct": 2,
+  "explainEn": "LCR stands for Liquidity Coverage Ratio, which ensures that banks have an adequate stock of unencumbered high-quality liquid assets.",
+  "sourceHint": "RBI Prudential Guidelines on Basel III",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T23:00:15Z"
+ },
+ {
+  "id": "q_71590456afb692e2",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the Indian monetary policy framework, the Marginal Standing Facility (MSF) rate is typically linked to which other key policy rate?",
+  "qHi": "भारतीय मौद्रिक नीति फ्रेमवर्क में, सीमांत स्थायी सुविधा (MSF) दर आमतौर पर किस अन्य प्रमुख नीतिगत दर से जुड़ी होती है?",
+  "optsEn": [
+   "Reverse Repo Rate",
+   "Bank Rate",
+   "Cash Reserve Ratio",
+   "Statutory Liquidity Ratio"
+  ],
+  "optsHi": [
+   "रिवर्स रेपो रेट",
+   "बैंक दर",
+   "नकद आरक्षित अनुपात",
+   "वैधानिक तरलता अनुपात"
+  ],
+  "correct": 1,
+  "explainEn": "The Marginal Standing Facility (MSF) rate is pegged at a specified margin above the policy Repo rate, and historically aligns directly with the Bank Rate.",
+  "sourceHint": "RBI Monetary Policy Report",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T23:00:15Z"
+ },
+ {
+  "id": "q_fc4bfb572dc027eb",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "As per the provisions of the Foreign Exchange Management Act (FEMA), 1999, who administers foreign exchange regulations in India?",
+  "qHi": "विदेशी मुद्रा प्रबंधन अधिनियम (FEMA), 1999 के प्रावधानों के अनुसार, भारत में विदेशी मुद्रा नियमों का प्रशासन कौन करता है?",
+  "optsEn": [
+   "Ministry of Finance",
+   "Reserve Bank of India",
+   "Directorate General of Foreign Trade",
+   "Securities and Exchange Board of India"
+  ],
+  "optsHi": [
+   "वित्त मंत्रालय",
+   "भारतीय रिजर्व बैंक",
+   "विदेश व्यापार महानिदेशालय",
+   "भारतीय प्रतिभूति और विनिमय बोर्ड"
+  ],
+  "correct": 1,
+  "explainEn": "Under FEMA, 1999, the Reserve Bank of India is empowered to issue regulations and administer foreign exchange transactions in India.",
+  "sourceHint": "Foreign Exchange Management Act, 1999",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T23:00:15Z"
  }
 ]

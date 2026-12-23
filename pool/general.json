@@ -30434,5 +30434,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-23T06:05:20Z"
+ },
+ {
+  "id": "q_d6366dbd40c62fad",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "How many players are on the field for one team in a standard cricket match?",
+  "qHi": "एक मानक क्रिकेट मैच में एक टीम के कितने खिलाड़ी मैदान पर होते हैं?",
+  "optsEn": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "optsHi": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "correct": 2,
+  "explainEn": "A standard cricket team consists of 11 playing members on the field.",
+  "sourceHint": "ICC Official Rules",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T22:57:58Z"
+ },
+ {
+  "id": "q_848fc6ea2cc6da09",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which wildlife sanctuary in Assam is famous for being the primary habitat of the Indian rhinoceros?",
+  "qHi": "असम का कौन सा वन्यजीव अभ्यारण्य भारतीय गैंडे के मुख्य निवास स्थान के रूप में प्रसिद्ध है?",
+  "optsEn": [
+   "Jim Corbett National Park",
+   "Kaziranga National Park",
+   "Sundarbans National Park",
+   "Gir National Park"
+  ],
+  "optsHi": [
+   "जिम कॉर्बेट राष्ट्रीय उद्यान",
+   "काजीरंगा राष्ट्रीय उद्यान",
+   "सुंदरबन राष्ट्रीय उद्यान",
+   "गीर राष्ट्रीय उद्यान"
+  ],
+  "correct": 1,
+  "explainEn": "Kaziranga National Park in Assam hosts a significant portion of the world's wild population of the great Indian one-horned rhinoceros.",
+  "sourceHint": "UNESCO World Heritage Centre",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T22:59:18Z"
+ },
+ {
+  "id": "q_d65225cd09012f9e",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In which year was the Reserve Bank of India formally established and commenced its operations?",
+  "qHi": "भारतीय रिजर्व बैंक की औपचारिक रूप से स्थापना किस वर्ष हुई और इसने अपना कामकाज शुरू किया?",
+  "optsEn": [
+   "1935",
+   "1947",
+   "1950",
+   "1921"
+  ],
+  "optsHi": [
+   "1935",
+   "1947",
+   "1950",
+   "1921"
+  ],
+  "correct": 0,
+  "explainEn": "The Reserve Bank of India was established on April 1, 1935, in accordance with the provisions of the Reserve Bank of India Act, 1934.",
+  "sourceHint": "Reserve Bank of India official history",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T23:00:40Z"
+ },
+ {
+  "id": "q_f209ddee96ba5892",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Harappan site is uniquely characterized by a lower town that was also walled and fortified, unlike most other Harappan cities?",
+  "qHi": "हड़प्पा की किस साइट की यह अनूठी विशेषता है कि इसके निचले शहर को भी अन्य अधिकांश हड़प्पा शहरों के विपरीत चारदीवारी से घेरा गया था?",
+  "optsEn": [
+   "Kalibangan",
+   "Mohenjo-daro",
+   "Harappa",
+   "Chanhudaro"
+  ],
+  "optsHi": [
+   "कालीबंगा",
+   "मोहनजोदड़ो",
+   "हड़प्पा",
+   "चन्हूड़ो"
+  ],
+  "correct": 0,
+  "explainEn": "At Kalibangan, both the citadel and the lower town were separately fortified, setting it apart from several contemporary sites.",
+  "sourceHint": "NCERT History textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T23:00:40Z"
+ },
+ {
+  "id": "q_67f5e17a2c3dbb08",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In Indian classical music, which thaat scale contains all natural notes except for a flattened seventh (komal ni)?",
+  "qHi": "भारतीय शास्त्रीय संगीत में, किस थाट में कोमल निषाद को छोड़कर सभी स्वर शुद्ध होते हैं?",
+  "optsEn": [
+   "Khamaj",
+   "Kalyan",
+   "Bhairav",
+   "Asavari"
+  ],
+  "optsHi": [
+   "खमाज",
+   "कल्याण",
+   "भैरव",
+   "आसावरी"
+  ],
+  "correct": 0,
+  "explainEn": "Khamaj thaat consists of all natural notes (shuddh swar) except for a flattened seventh (komal ni).",
+  "sourceHint": "NCERT Musicology publications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T23:00:40Z"
  }
 ]

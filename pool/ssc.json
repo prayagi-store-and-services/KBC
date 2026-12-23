@@ -30938,5 +30938,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-22T23:10:09Z"
+ },
+ {
+  "id": "q_940446ded6c41d70",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which administrative division was introduced by the British in India through the Cornwallis Code of 1793?",
+  "qHi": "1793 के कॉर्नवालिस कोड के माध्यम से अंग्रेजों द्वारा भारत में कौन सी प्रशासनिक व्यवस्था शुरू की गई थी?",
+  "optsEn": [
+   "Separation of revenue administration from the administration of justice",
+   "Establishment of the dual system of government in Bengal",
+   "Introduction of the portfolio system in the Viceroy's Executive Council",
+   "Creation of separate electorates for Muslims"
+  ],
+  "optsHi": [
+   "न्याय प्रशासन से राजस्व प्रशासन का पृथक्करण",
+   "बंगाल में शासन की दोहरी प्रणाली की स्थापना",
+   "वायसराय की कार्यकारी परिषद में पोर्टफोलियो प्रणाली की शुरुआत",
+   "मुसलमानों के लिए पृथक निर्वाचक मंडल का सृजन"
+  ],
+  "correct": 0,
+  "explainEn": "The Cornwallis Code of 1793 institutionalized the separation of revenue administration from judicial administration, depriving collectors of their magisterial and judicial powers.",
+  "sourceHint": "Bipin Chandra, India's Struggle for Independence / Standard History Textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T23:00:10Z"
+ },
+ {
+  "id": "q_e82a75ed2da112db",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Indian classical dance form traces its primary roots to the Natya Shastra and was historically known as Sadir Attattam?",
+  "qHi": "किस भारतीय शास्त्रीय नृत्य रूप की प्राथमिक जड़ें नाट्य शास्त्र से जुड़ी हैं और जिसे ऐतिहासिक रूप से सादिर अट्टट्टम के रूप में जाना जाता था?",
+  "optsEn": [
+   "Kathakali",
+   "Bharatanatyam",
+   "Odissi",
+   "Manipuri"
+  ],
+  "optsHi": [
+   "कथकली",
+   "भरतनाट्यम",
+   "ओडिसी",
+   "मणिपुरी"
+  ],
+  "correct": 1,
+  "explainEn": "Bharatanatyam, originating in Tamil Nadu, is based on the precepts of Bharata Muni's Natya Shastra and was formerly known as Sadir or Dasi Attam.",
+  "sourceHint": "CCRT (Centre for Cultural Resources and Training) India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T23:00:10Z"
  }
 ]

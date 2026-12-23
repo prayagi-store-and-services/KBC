@@ -50454,5 +50454,285 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-23T06:05:51Z"
+ },
+ {
+  "id": "q_f1d876532472fa9b",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Who wrote the ancient Indian text 'Arthashastra'?",
+  "qHi": "प्राचीन भारतीय ग्रंथ 'अर्थशास्त्र' किसने लिखा था?",
+  "optsEn": [
+   "Kalidasa",
+   "Kautilya",
+   "Valmiki",
+   "Banabhatta"
+  ],
+  "optsHi": [
+   "कालिदास",
+   "कौटिल्य",
+   "वाल्मीकि",
+   "बाणभट्ट"
+  ],
+  "correct": 1,
+  "explainEn": "Arthashastra was authored by Kautilya, also known as Chanakya.",
+  "sourceHint": "NCERT Class 12 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T22:57:43Z"
+ },
+ {
+  "id": "q_faec3ddc549a574d",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which fundamental right in the Indian Constitution guarantees protection against arrest and detention in certain cases under Article 22?",
+  "qHi": "भारतीय संविधान के किस अनुच्छेद के तहत कुछ मामलों में गिरफ्तारी और हिरासत के खिलाफ संरक्षण की गारंटी दी गई है?",
+  "optsEn": [
+   "Article 14",
+   "Article 19",
+   "Article 22",
+   "Article 32"
+  ],
+  "optsHi": [
+   "अनुच्छेद 14",
+   "अनुच्छेद 19",
+   "अनुच्छेद 22",
+   "अनुच्छेद 32"
+  ],
+  "correct": 2,
+  "explainEn": "Article 22 of the Indian Constitution grants protection against arrest and arbitrary detention in certain cases.",
+  "sourceHint": "Constitution of India, Part III",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T22:58:53Z"
+ },
+ {
+  "id": "q_1411607ecc769f27",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which process is used for the concentration of sulphide ores in metallurgy?",
+  "qHi": "धातुकर्मा में सल्फाइड अयस्कों के सांद्रण के लिए किस प्रक्रिया का उपयोग किया जाता है?",
+  "optsEn": [
+   "Hydraulic washing",
+   "Froth floatation process",
+   "Magnetic separation",
+   "Leaching"
+  ],
+  "optsHi": [
+   "हाइड्रोलिक धुलाई",
+   "फेन प्लवन विधि",
+   "चुंबकीय पृथक्करण",
+   "निक्षालन"
+  ],
+  "correct": 1,
+  "explainEn": "The froth floatation method is commonly used to concentrate sulphide ores by making use of the difference in wetting properties of ore and gangue particles.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 6 (Old) / General Principles of Isolation of Elements",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T22:58:53Z"
+ },
+ {
+  "id": "q_2517f69ad05bad18",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which British official introduced the Doctrine of Lapse policy in India during the 19th century?",
+  "qHi": "19वीं शताब्दी के दौरान किस ब्रिटिश अधिकारी ने भारत में हड़प नीति (डॉक्ट्रिन ऑफ लैप्स) की शुरुआत की थी?",
+  "optsEn": [
+   "Lord Wellesley",
+   "Lord Dalhousie",
+   "Lord Curzon",
+   "Lord Cornwallis"
+  ],
+  "optsHi": [
+   "लॉर्ड वेलेजली",
+   "लॉर्ड डलहौजी",
+   "लॉर्ड कर्जन",
+   "लॉर्ड कार्नवालिस"
+  ],
+  "correct": 1,
+  "explainEn": "Lord Dalhousie, who served as the Governor-General of India from 1848 to 1856, widely applied the Doctrine of Lapse.",
+  "sourceHint": "NCERT Class 12 History, Themes in Indian History Part III",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T22:58:53Z"
+ },
+ {
+  "id": "q_efdb13bb0502b07f",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In a p-type semiconductor, which of the following statements is correct regarding charge carriers?",
+  "qHi": "एक p-प्रकार के अर्धचालक में, आवेश वाहकों के संबंध में निम्नलिखित में से कौन सा कथन सही है?",
+  "optsEn": [
+   "Electrons are the majority charge carriers and trivalent impurities are doped.",
+   "Holes are the majority charge carriers and trivalent impurities are doped.",
+   "Electrons are the majority charge carriers and pentavalent impurities are doped.",
+   "Holes are the majority charge carriers and pentavalent impurities are doped."
+  ],
+  "optsHi": [
+   "इलेक्ट्रॉन बहुसंख्यक आवेश वाहक हैं और त्रिसंयोजक अशुद्धियाँ डोप की जाती हैं।",
+   "होल बहुसंख्यक आवेश वाहक हैं और त्रिसंयोजक अशुद्धियाँ डोप की जाती हैं।",
+   "इलेक्ट्रॉन बहुसंख्यक आवेश वाहक हैं और पंचसंयोजक अशुद्धियाँ डोप की जाती हैं।",
+   "होल बहुसंख्यक आवेश वाहक हैं और पंचसंयोजक अशुद्धियाँ डोप की जाती हैं।"
+  ],
+  "correct": 1,
+  "explainEn": "Doping intrinsic silicon with trivalent impurities creates electron vacancies known as holes, making them the majority charge carriers.",
+  "sourceHint": "NCERT Class 12 Physics, Chapter 14: Semiconductor Electronics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T22:59:56Z"
+ },
+ {
+  "id": "q_ad783dacd9319477",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Article of the Indian Constitution provides the President of India the power to promulgate ordinances during recess of Parliament?",
+  "qHi": "भारतीय संविधान का कौन सा अनुच्छेद भारत के राष्ट्रपति को संसद के अवकाश के दौरान अध्यादेश प्रख्यापित करने की शक्ति प्रदान करता है?",
+  "optsEn": [
+   "Article 123",
+   "Article 213",
+   "Article 352",
+   "Article 356"
+  ],
+  "optsHi": [
+   "अनुच्छेद 123",
+   "अनुच्छेद 213",
+   "अनुच्छेद 352",
+   "अनुच्छेद 356"
+  ],
+  "correct": 0,
+  "explainEn": "Article 123 empowers the President to promulgate ordinances when both Houses of Parliament are not in session.",
+  "sourceHint": "Constitution of India, Article 123 / NCERT Class 12 Political Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T22:59:56Z"
+ },
+ {
+  "id": "q_ea54e16fd1392497",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the double slit experiment, what happens to the fringe width if the entire apparatus is immersed in a liquid of refractive index 1.5?",
+  "qHi": "द्वि-झिरी प्रयोग में, यदि पूरे उपकरण को 1.5 अपवर्तनांक वाले द्रव में डुबो दिया जाए, तो फ्रिंज चौड़ाई का क्या होगा?",
+  "optsEn": [
+   "It increases by a factor of 1.5",
+   "It remains unchanged",
+   "It decreases by a factor of 1.5",
+   "It becomes zero"
+  ],
+  "optsHi": [
+   "यह 1.5 गुना बढ़ जाती है",
+   "यह अपरिवर्तित रहती है",
+   "यह 1.5 गुना कम हो जाती है",
+   "यह शून्य हो जाती है"
+  ],
+  "correct": 2,
+  "explainEn": "Fringe width is inversely proportional to the refractive index of the medium, so it decreases by a factor equal to the refractive index.",
+  "sourceHint": "NCERT Class 12 Physics, Chapter 10: Wave Optics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T22:59:56Z"
+ },
+ {
+  "id": "q_ad4a2198b1ebd18c",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which taxonomic category contains organisms most similar to one another, sharing the maximum number of common characters?",
+  "qHi": "किस वर्गीकी श्रेणी में जीवों के बीच सबसे अधिक समानता होती है, जो सामान्य लक्षणों की अधिकतम संख्या साझा करते हैं?",
+  "optsEn": [
+   "Family",
+   "Order",
+   "Species",
+   "Genus"
+  ],
+  "optsHi": [
+   "कुल (Family)",
+   "गण (Order)",
+   "जाति (Species)",
+   "वंश (Genus)"
+  ],
+  "correct": 2,
+  "explainEn": "Species is the lowest basic taxonomic category comprising individuals with fundamental similarities and maximum common characters.",
+  "sourceHint": "NCERT Class 11/12 Biology, Chapter 1: The Living World",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T22:59:56Z"
+ },
+ {
+  "id": "q_d2b9ae0cfeb59d71",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary product formed when primary aliphatic amines react with nitrous acid (NaNO2 + HCl) at 0-5 degrees Celsius?",
+  "qHi": "0-5 डिग्री सेल्सियस पर प्राथमिक एलिफैटिक एमीन की नाइट्रस अम्ल (NaNO2 + HCl) के साथ प्रतिक्रिया होने पर प्राथमिक उत्पाद क्या बनता है?",
+  "optsEn": [
+   "A diazonium salt that is stable",
+   "An alcohol with evolution of nitrogen gas",
+   "A secondary amine",
+   "A nitroalkane"
+  ],
+  "optsHi": [
+   "एक डाइजोनियम लवण जो स्थिर होता है",
+   "नाइट्रोजन गैस के निकास के साथ एक अल्कोहल",
+   "एक द्वितीयक एमीन",
+   "एक नाइट्रोएल्केन"
+  ],
+  "correct": 1,
+  "explainEn": "Aliphatic primary amines react with nitrous acid to form unstable aliphatic diazonium salts, which immediately decompose to yield alcohols and nitrogen gas.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 13: Amines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T22:59:56Z"
+ },
+ {
+  "id": "q_b6b17240b4cfc3cc",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which macroeconomic identity represents aggregate demand in an open economy model?",
+  "qHi": "कौन सा व्यापक आर्थिक समीकरण एक खुली अर्थव्यवस्था मॉडल में कुल मांग का प्रतिनिधित्व करता है?",
+  "optsEn": [
+   "AD = C + I + G",
+   "AD = C + I + G + (X - M)",
+   "AD = C + S + T",
+   "AD = C + I + (X - M)"
+  ],
+  "optsHi": [
+   "AD = C + I + G",
+   "AD = C + I + G + (X - M)",
+   "AD = C + S + T",
+   "AD = C + I + (X - M)"
+  ],
+  "correct": 1,
+  "explainEn": "In an open economy, aggregate demand comprises consumption, investment, government expenditure, and net exports (Exports minus Imports).",
+  "sourceHint": "NCERT Class 12 Macroeconomics, Chapter 5: Determination of Income and Employment",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T22:59:56Z"
  }
 ]

@@ -42642,5 +42642,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-23T13:51:12Z"
+ },
+ {
+  "id": "q_a3e2bf19ff31b8be",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "In which type of energy conversion does a simple electric motor operate?",
+  "qHi": "एक साधारण विद्युत मोटर किस प्रकार के ऊर्जा रूपांतरण पर कार्य करती है?",
+  "optsEn": [
+   "Electrical energy to mechanical energy",
+   "Mechanical energy to electrical energy",
+   "Chemical energy to electrical energy",
+   "Light energy to electrical energy"
+  ],
+  "optsHi": [
+   "विद्युत ऊर्जा से यांत्रिक ऊर्जा",
+   "यांत्रिक ऊर्जा से विद्युत ऊर्जा",
+   "रासायनिक ऊर्जा से विद्युत ऊर्जा",
+   "प्रकाश ऊर्जा से विद्युत ऊर्जा"
+  ],
+  "correct": 0,
+  "explainEn": "An electric motor is a rotating device that converts electrical energy into mechanical energy.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 13: Magnetic Effects of Electric Current",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T22:58:28Z"
+ },
+ {
+  "id": "q_1e937d137b950ecb",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which renewable energy resource is harnessed using photovoltaic cells?",
+  "qHi": "फोटोवोल्टिक सेल का उपयोग करके किस नवीकरणीय ऊर्जा स्रोत का दोहन किया जाता है?",
+  "optsEn": [
+   "Wind energy",
+   "Solar energy",
+   "Geothermal energy",
+   "Hydro energy"
+  ],
+  "optsHi": [
+   "पवन ऊर्जा",
+   "सौर ऊर्जा",
+   "भूतापीय ऊर्जा",
+   "जल विद्युत ऊर्जा"
+  ],
+  "correct": 1,
+  "explainEn": "Solar cells (photovoltaic cells) convert sunlight directly into electricity.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 14: Sources of Energy",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T22:58:28Z"
+ },
+ {
+  "id": "q_89edcccecaac072d",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the process of coating iron with a thin layer of zinc to prevent rusting called?",
+  "qHi": "लोहे को जंग लगने से बचाने के लिए उस पर जस्ते की पतली परत चढ़ाने की प्रक्रिया को क्या कहते हैं?",
+  "optsEn": [
+   "Galvanisation",
+   "Anodising",
+   "Smelting",
+   "Roasting"
+  ],
+  "optsHi": [
+   "यशद लेपन (गैल्वेनीकरण)",
+   "एनोडाइजिंग",
+   "प्रदलन (स्मेल्टिंग)",
+   "भर्जन"
+  ],
+  "correct": 0,
+  "explainEn": "Galvanisation is a method of protecting steel and iron from rusting by coating them with a thin layer of zinc.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 3: Metals and Non-metals",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-23T22:58:28Z"
  }
 ]
