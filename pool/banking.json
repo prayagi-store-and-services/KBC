@@ -56054,5 +56054,313 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-24T06:10:40Z"
+ },
+ {
+  "id": "q_3008ed47e092a944",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the primary objective of monetary policy in India?",
+  "qHi": "भारत में मौद्रिक नीति का प्राथमिक उद्देश्य क्या है?",
+  "optsEn": [
+   "Price stability with regard to growth",
+   "Maximizing corporate profits",
+   "Collecting maximum income tax",
+   "Managing stock market shares"
+  ],
+  "optsHi": [
+   "विकास को ध्यान में रखते हुए मूल्य स्थिरता",
+   "कॉर्पोरेट मुनाफे को अधिकतम करना",
+   "अधिकतम आयकर एकत्र करना",
+   "शेयर बाजार के शेयरों का प्रबंधन करना"
+  ],
+  "correct": 0,
+  "explainEn": "The primary objective of monetary policy is maintaining price stability while keeping in mind the objective of growth.",
+  "sourceHint": "Reserve Bank of India Act, 1934",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:54:42Z"
+ },
+ {
+  "id": "q_2a3acb2020e84f14",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, a promissory note must contain:",
+  "qHi": "परिक्राम्य लिखत अधिनियम, 1881 के तहत, एक वचन पत्र (प्रॉमिसरी नोट) में क्या होना चाहिए?",
+  "optsEn": [
+   "An unconditional undertaking to pay a certain sum of money",
+   "A conditional order to deliver goods",
+   "An order to a third party to pay money on demand",
+   "A verbal promise witnessed by two people"
+  ],
+  "optsHi": [
+   "एक निश्चित राशि का भुगतान करने का एक बे शर्त उपक्रम",
+   "माल entreg करने का एक सशर्त आदेश",
+   "मांग पर पैसे का भुगतान करने के लिए किसी तीसरे पक्ष को आदेश",
+   "दो लोगों द्वारा देखा गया एक मौखिक वादा"
+  ],
+  "correct": 0,
+  "explainEn": "Section 4 of the Negotiable Instruments Act defines a promissory note as an instrument in writing containing an unconditional undertaking, signed by the maker, to pay a certain sum of money.",
+  "sourceHint": "Negotiable Instruments Act, 1881",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:56:43Z"
+ },
+ {
+  "id": "q_f5e1cf9f7b2beb58",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the full form of 'NEFT' in the context of banking fund transfers?",
+  "qHi": "बैंकिंग फंड ट्रांसफर के संदर्भ में 'NEFT' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "National Electronic Funds Transfer",
+   "National Economic Financial Transaction",
+   "Net Equity Fund Transfer",
+   "New Electronic Finance Terminal"
+  ],
+  "optsHi": [
+   "नेशनल इलेक्ट्रॉनिक फंड्स ट्रांसफर",
+   "नेशनल इकोनॉमिक फाइनेंशियल ट्रांजैक्शन",
+   "नेट इक्विटी फंड ट्रांसफर",
+   "न्यू इलेक्ट्रॉनिक फाइनेंस टर्मिनल"
+  ],
+  "correct": 0,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer, a nation-wide centralized payment system owned and operated by the RBI.",
+  "sourceHint": "RBI Payment Systems",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:56:43Z"
+ },
+ {
+  "id": "q_519bb0975692db86",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does 'CASA' stand for in the context of bank deposits?",
+  "qHi": "बैंक जमा के संदर्भ में 'CASA' का क्या अर्थ है?",
+  "optsEn": [
+   "Current Account Savings Account",
+   "Credit And Savings Asset",
+   "Centralised Asset Settlement Agency",
+   "Current Asset Savings Arrangement"
+  ],
+  "optsHi": [
+   "करंट अकाउंट सेविंग्स अकाउंट",
+   "क्रेडिट एंड सेविंग्स एसेट",
+   "सेंट्रलाइज्ड एसेट सेटलमेंट एजेंसी",
+   "करंट एसेट सेविंग्स अरेंजमेंट"
+  ],
+  "correct": 0,
+  "explainEn": "CASA ratio represents the proportion of deposits a bank raises through current and savings accounts, which are low-cost funds for the bank.",
+  "sourceHint": "Banking Glossary, IIBF",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:56:43Z"
+ },
+ {
+  "id": "q_4cd3b75e12142f58",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Prompt Corrective Action (PCA) framework for commercial banks, the Reserve Bank of India imposes mandatory restrictions when a bank breaches which specific threshold of Net Non-Performing Assets (Net NPA)?",
+  "qHi": "वाणिज्यिक बैंकों के लिए त्वरित सुधार कार्रवाई (PCA) ढांचे के तहत, भारतीय रिजर्व बैंक कब अनिवार्य प्रतिबंध लगाता है जब कोई बैंक शुद्ध गैर-निष्पादित परिसंपत्तियों (Net NPA) के किस विशिष्ट सीमा को पार कर जाता है?",
+  "optsEn": [
+   "Above 3 percent",
+   "Above 6 percent",
+   "Above 9 percent",
+   "Above 12 percent"
+  ],
+  "optsHi": [
+   "3 प्रतिशत से अधिक",
+   "6 प्रतिशत से अधिक",
+   "9 प्रतिशत से अधिक",
+   "12 प्रतिशत से अधिक"
+  ],
+  "correct": 1,
+  "explainEn": "As per the revised PCA framework for scheduled commercial banks, Risk Threshold 1 is triggered when Net NPA crosses 6% and up to 9%.",
+  "sourceHint": "RBI Master Directions on PCA Framework",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:57:56Z"
+ },
+ {
+  "id": "q_6f632513de686aee",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary role of the Clearing Corporation of India Limited (CCIL) in the Indian financial system?",
+  "qHi": "भारतीय वित्तीय प्रणाली में क्लियरिंग कॉर्पोरेशन ऑफ इंडिया लिमिटेड (CCIL) की प्राथमिक भूमिका क्या है?",
+  "optsEn": [
+   "Regulating mutual funds and alternative investment funds",
+   "Providing guaranteed clearing and settlement for money, g-sec, and foreign exchange markets",
+   "Issuing currency notes on behalf of the Central Government",
+   "Insuring bank deposits up to a specified monetary limit"
+  ],
+  "optsHi": [
+   "म्यूचुअल फंड और वैकल्पिक निवेश फंड को विनियमित करना",
+   "मुद्रा, सरकारी प्रतिभूतियों और विदेशी मुद्रा बाजारों के लिए गारंटीकृत समाशोधन और निपटान प्रदान करना",
+   "केंद्र सरकार की ओर से करेंसी नोट जारी करना",
+   "एक निश्चित मौद्रिक सीमा तक बैंक जमा का बीमा करना"
+  ],
+  "correct": 1,
+  "explainEn": "CCIL was set up in 2001 to provide clearing and settlement services for transactions in money, government securities, and foreign exchange markets.",
+  "sourceHint": "Reserve Bank of India website",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:57:56Z"
+ },
+ {
+  "id": "q_ae60f589ee61395a",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of priority sector lending (PSL) in India, what is the overall sub-target set for lending to Small and Marginal Farmers for domestic scheduled commercial banks?",
+  "qHi": "भारत में प्राथमिकता प्राप्त क्षेत्र को ऋण (PSL) के संदर्भ में, घरेलू अनुसूचित वाणिज्यिक बैंकों के लिए छोटे और सीमांत किसानों को ऋण देने के लिए निर्धारित समग्र उप-लक्ष्य क्या है?",
+  "optsEn": [
+   "7.5 percent of Adjusted Net Bank Credit",
+   "10 percent of Adjusted Net Bank Credit",
+   "12 percent of Adjusted Net Bank Credit",
+   "15 percent of Adjusted Net Bank Credit"
+  ],
+  "optsHi": [
+   "समायोजित शुद्ध बैंक ऋण का 7.5 प्रतिशत",
+   "समायोजित शुद्ध बैंक ऋण का 10 प्रतिशत",
+   "समायोजित शुद्ध बैंक ऋण का 12 प्रतिशत",
+   "समायोजित शुद्ध बैंक ऋण का 15 प्रतिशत"
+  ],
+  "correct": 0,
+  "explainEn": "RBI guidelines mandate a sub-target of 7.5 percent of ANBC or Credit Equivalent Amount of Off-Balance Sheet Exposure for Small and Marginal Farmers.",
+  "sourceHint": "RBI Master Directions on Priority Sector Lending",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:57:56Z"
+ },
+ {
+  "id": "q_7f518f7596037c8a",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which financial instrument represents a foreign currency-denominated debt instrument issued by an Indian entity overseas?",
+  "qHi": "कौन सा वित्तीय साधन किसी भारतीय इकाई द्वारा विदेश में जारी किए गए विदेशी मुद्रा-मूल्येवान ऋण साधन का प्रतिनिधित्व करता है?",
+  "optsEn": [
+   "Participatory Notes",
+   "Masala Bonds",
+   "External Commercial Borrowings",
+   "Global Depository Receipts"
+  ],
+  "optsHi": [
+   "पार्टिसिपेटरी नोट्स",
+   "मसाला बॉन्ड",
+   "बाहरी वाणिज्यिक उधार",
+   "वैश्विक डिपॉजिटरी रसीदें"
+  ],
+  "correct": 2,
+  "explainEn": "External Commercial Borrowings (ECB) refer to commercial loans borrowed by eligible resident entities from non-resident lenders in foreign currency.",
+  "sourceHint": "FEMA Regulations / RBI Guidelines on ECB",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:57:56Z"
+ },
+ {
+  "id": "q_003154255be2d62e",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What does the 'Letter of Comfort' issued by a parent company in corporate finance typically imply?",
+  "qHi": "कॉर्पोरेट वित्त में मूल कंपनी द्वारा जारी किए गए 'लेटर ऑफ कम्फर्ट' का आमतौर पर क्या तात्पर्य होता है?",
+  "optsEn": [
+   "An unconditional financial guarantee to pay off the subsidiary's debt under all circumstances",
+   "A statement of intent or backing that does not constitute a legally binding absolute guarantee",
+   "A government-backed certificate assuring tax exemption for foreign direct investment",
+   "A mandatory document required by SEBI for initiating an Initial Public Offering"
+  ],
+  "optsHi": [
+   "सभी परिस्थितियों में सहायक कंपनी के ऋण का भुगतान करने की एक बिना शर्त वित्तीय गारंटी",
+   "इरादे या समर्थन का एक बयान जो कानूनी रूप से बाध्यकारी पूर्ण गारंटी नहीं बनाता है",
+   "प्रत्यक्ष विदेशी निवेश के लिए कर छूट का आश्वासन देने वाला सरकार समर्थित प्रमाण पत्र",
+   "प्रारंभिक सार्वजनिक पेशकश शुरू करने के लिए सेबी द्वारा आवश्यक एक अनिवार्य दस्तावेज"
+  ],
+  "correct": 1,
+  "explainEn": "A Letter of Comfort is a document given by a parent company acknowledging the subsidiary's transaction, providing moral backing, but falling short of an absolute guarantee.",
+  "sourceHint": "Indian Contract Act / Financial Accounting Principles",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:57:56Z"
+ },
+ {
+  "id": "q_65287103060c4f52",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Basel III norms implemented in India, what constitutes Tier 1 Capital for a bank?",
+  "qHi": "भारत में लागू बेसल III मानदंडों के तहत, किसी बैंक के लिए टियर 1 पूंजी में क्या शामिल है?",
+  "optsEn": [
+   "Only equity share capital and statutory reserves",
+   "Common Equity Tier 1 capital and Additional Tier 1 capital",
+   "Subordinated debt instruments with an original maturity of over five years",
+   "General provisions and loss reserves on standard assets"
+  ],
+  "optsHi": [
+   "केवल इक्विटी शेयर पूंजी और वैधानिक भंडार",
+   "कॉमन इक्विटी टियर 1 पूंजी और अतिरिक्त टियर 1 पूंजी",
+   "पाँच साल से अधिक की मूल परिपक्वता वाले अधीनस्थ ऋण साधन",
+   "मानक परिसंपत्तियों पर सामान्य प्रावधान और हानि भंडार"
+  ],
+  "correct": 1,
+  "explainEn": "Total Tier 1 Capital under Basel III consists of Common Equity Tier 1 (CET1) capital and Additional Tier 1 (AT1) capital.",
+  "sourceHint": "RBI Basel III Capital Regulations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:57:56Z"
+ },
+ {
+  "id": "q_eb2f421bda2a4311",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific rate acts as the operational target for monetary policy in India as determined by the Monetary Policy Committee?",
+  "qHi": "मौद्रिक नीति समिति द्वारा निर्धारित भारत में मौद्रिक नीति के लिए परिचालन लक्ष्य के रूप में कौन सी विशिष्ट दर कार्य करती है?",
+  "optsEn": [
+   "Bank Rate",
+   "Repo Rate",
+   "Reverse Repo Rate",
+   "Marginal Standing Facility Rate"
+  ],
+  "optsHi": [
+   "बैंक दर",
+   "रेपो रेट",
+   "रिवर्स रेपो रेट",
+   "सीमांत स्थायी सुविधा दर"
+  ],
+  "correct": 1,
+  "explainEn": "The policy repo rate is the operating target of the monetary policy framework in India.",
+  "sourceHint": "RBI Monetary Policy Report / Reserve Bank of India Act, 1934",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:57:56Z"
  }
 ]

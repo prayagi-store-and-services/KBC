@@ -30714,5 +30714,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-24T06:10:50Z"
+ },
+ {
+  "id": "q_9c3414c456630997",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which tiger reserve, located in Uttarakhand, was the first national park established in India?",
+  "qHi": "उत्तराखंड में स्थित कौन सा टाइगर रिजर्व, भारत में स्थापित होने वाला पहला राष्ट्रीय उद्यान था?",
+  "optsEn": [
+   "Kaziranga National Park",
+   "Jim Corbett National Park",
+   "Sundarbans National Park",
+   "Gir National Park"
+  ],
+  "optsHi": [
+   "काजीरंगा राष्ट्रीय उद्यान",
+   "जिम कॉर्बेट राष्ट्रीय उद्यान",
+   "सुंदरबन राष्ट्रीय उद्यान",
+   "गिर राष्ट्रीय उद्यान"
+  ],
+  "correct": 1,
+  "explainEn": "Jim Corbett National Park, established in 1936 as Hailey National Park in Uttarakhand, is India's oldest national park.",
+  "sourceHint": "Ministry of Environment, Forest and Climate Change",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:56:48Z"
+ },
+ {
+  "id": "q_0c37c4a8f3ab097d",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In which Indian state is the ancient Buddhist site of Sanchi located?",
+  "qHi": "प्राचीन बौद्ध स्थल सांची किस भारतीय राज्य में स्थित है?",
+  "optsEn": [
+   "Bihar",
+   "Uttar Pradesh",
+   "Madhya Pradesh",
+   "Odisha"
+  ],
+  "optsHi": [
+   "बिहार",
+   "उत्तर प्रदेश",
+   "मध्य प्रदेश",
+   "ओडिशा"
+  ],
+  "correct": 2,
+  "explainEn": "The Great Stupa at Sanchi is located in the Raisen District of Madhya Pradesh and is a UNESCO World Heritage Site.",
+  "sourceHint": "Archaeological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:56:48Z"
+ },
+ {
+  "id": "q_7a8f0d3f33c16e13",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Indian state has the largest total forest cover by area according to the India State of Forest Report?",
+  "qHi": "भारतीय वन स्थिति रिपोर्ट के अनुसार किस भारतीय राज्य में कुल वन आवरण क्षेत्रफल सबसे अधिक है?",
+  "optsEn": [
+   "Arunachal Pradesh",
+   "Chhattisgarh",
+   "Madhya Pradesh",
+   "Maharashtra"
+  ],
+  "optsHi": [
+   "अरुणाचल प्रदेश",
+   "छत्तीसगढ़",
+   "मध्य प्रदेश",
+   "महाराष्ट्र"
+  ],
+  "correct": 2,
+  "explainEn": "Madhya Pradesh has the largest forest cover in the country in terms of area, followed by Arunachal Pradesh.",
+  "sourceHint": "Forest Survey of India (ISFR)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:58:07Z"
+ },
+ {
+  "id": "q_6be1f04fa65721ef",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "The ancient port city of Lothal, associated with the Indus Valley Civilization, is located in which present-day Indian state?",
+  "qHi": "सिंधु घाटी सभ्यता से जुड़ा प्राचीन बंदरगाह शहर लोथल, वर्तमान में किस भारतीय राज्य में स्थित है?",
+  "optsEn": [
+   "Gujarat",
+   "Rajasthan",
+   "Haryana",
+   "Punjab"
+  ],
+  "optsHi": [
+   "गुजरात",
+   "राजस्थान",
+   "हरियाणा",
+   "पंजाब"
+  ],
+  "correct": 0,
+  "explainEn": "Lothal is one of the southernmost cities of the ancient Indus Valley civilization, located in the Bhal region of the modern state of Gujarat.",
+  "sourceHint": "Archaeological Survey of India (ASI) / NCERT",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:58:07Z"
+ },
+ {
+  "id": "q_9c3d322eaaa6df8e",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which schedule of the Constitution of India contains provisions regarding the disqualification of elected members on the ground of defection?",
+  "qHi": "भारत के संविधान की किस अनुसूची में दलबदल के आधार पर निर्वाचित सदस्यों की अयोग्यता से संबंधित प्रावधान हैं?",
+  "optsEn": [
+   "Eighth Schedule",
+   "Ninth Schedule",
+   "Tenth Schedule",
+   "Eleventh Schedule"
+  ],
+  "optsHi": [
+   "आठवीं अनुसूची",
+   "नौवीं अनुसूची",
+   "दसवीं अनुसूची",
+   "ग्यारहवीं अनुसूची"
+  ],
+  "correct": 2,
+  "explainEn": "The Tenth Schedule of the Indian Constitution, popularly known as the Anti-Defection Law, was added by the 52nd Amendment Act of 1985.",
+  "sourceHint": "Constitution of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:58:07Z"
  }
 ]

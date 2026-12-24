@@ -50846,5 +50846,173 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-24T06:10:17Z"
+ },
+ {
+  "id": "q_e69badba88e3f556",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which SI unit is used to measure electric current?",
+  "qHi": "विद्युत धारा को मापने के लिए किस SI इकाई का उपयोग किया जाता है?",
+  "optsEn": [
+   "Volt",
+   "Ohm",
+   "Ampere",
+   "Watt"
+  ],
+  "optsHi": [
+   "वाल्ट",
+   "ओम",
+   "एम्पियर",
+   "वाट"
+  ],
+  "correct": 2,
+  "explainEn": "Ampere is the standard SI unit of electric current.",
+  "sourceHint": "NCERT Class 12 Physics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:55:25Z"
+ },
+ {
+  "id": "q_7b1321d9e982d183",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following is a primary greenhouse gas responsible for global warming?",
+  "qHi": "निम्नलिखित में से कौन सी एक मुख्य ग्रीनहाउस गैस है जो ग्लोबल वार्मिंग के लिए उत्तरदायी है?",
+  "optsEn": [
+   "Carbon dioxide",
+   "Argon",
+   "Helium",
+   "Neon"
+  ],
+  "optsHi": [
+   "कार्बन डाइऑक्साइड",
+   "ऑर्गन",
+   "हीलीम",
+   "नियॉन"
+  ],
+  "correct": 0,
+  "explainEn": "Carbon dioxide is the primary greenhouse gas emitted through human activities and natural processes, contributing significantly to global warming.",
+  "sourceHint": "NCERT Class 12 Biology, Environmental Issues",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:57:30Z"
+ },
+ {
+  "id": "q_f1b85adc2495ab08",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the phenomenon called when the pollen grain is transferred from the anther to the stigma of another flower of the same plant?",
+  "qHi": "उस घटना को क्या कहा जाता है जब परागकण एक ही पौधे के दूसरे फूल के परागकोश से वर्तिकाग्र पर स्थानांतरित होते हैं?",
+  "optsEn": [
+   "Autogamy",
+   "Geitonogamy",
+   "Xenogamy",
+   "Cleistogamy"
+  ],
+  "optsHi": [
+   "स्वयुग्मन",
+   "सजातपुष्पी परागण",
+   "पर-परागण",
+   "उन्मील परागण"
+  ],
+  "correct": 1,
+  "explainEn": "Geitonogamy is the transfer of pollen grains from the anther to the stigma of another flower of the same plant, which is functionally cross-pollination involving a pollinating agent.",
+  "sourceHint": "NCERT Class 12 Biology, Sexual Reproduction in Flowering Plants",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:57:30Z"
+ },
+ {
+  "id": "q_047d3e6def73a3bd",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which enzyme is primarily responsible for the transcription of tRNA in eukaryotes?",
+  "qHi": "यूकैरियोट्स में tRNA के अनुलेखन (transcription) के लिए मुख्य रूप से कौन सा एंजाइम उत्तरदायी है?",
+  "optsEn": [
+   "RNA polymerase I",
+   "RNA polymerase II",
+   "RNA polymerase III",
+   "DNA polymerase III"
+  ],
+  "optsHi": [
+   "RNA पॉलीमरेज़ I",
+   "RNA पॉलीमरेज़ II",
+   "RNA पॉलीमरेज़ III",
+   "DNA पॉलीमरेज़ III"
+  ],
+  "correct": 2,
+  "explainEn": "In eukaryotes, RNA polymerase III is responsible for the transcription of tRNA, 5S rRNA, and snRNAs.",
+  "sourceHint": "NCERT Class 12 Biology, Molecular Basis of Inheritance",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:57:30Z"
+ },
+ {
+  "id": "q_508fc194fd387fcd",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Who formulated the classic economic model known as the Principle of Population in 1798?",
+  "qHi": "1798 में 'प्रिंसिपल ऑफ पापुलेशन' के रूप में जाने जाने वाले क्लासिक आर्थिक मॉडल को किसने प्रतिपादित किया था?",
+  "optsEn": [
+   "Adam Smith",
+   "Thomas Malthus",
+   "David Ricardo",
+   "Karl Marx"
+  ],
+  "optsHi": [
+   "एडम स्मिथ",
+   "थॉमस माल्थस",
+   "डेविड रिकार्डो",
+   "कार्ल मार्क्स"
+  ],
+  "correct": 1,
+  "explainEn": "Thomas Malthus published his views on population growth and food supply in his 1798 work, An Essay on the Principle of Population.",
+  "sourceHint": "NCERT Class 12 Geography, Human Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:57:30Z"
+ },
+ {
+  "id": "q_0f5d95311980ad16",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In alternating current circuits, what is the unit of inductive reactance?",
+  "qHi": "प्रत्यावर्ती धारा (AC) परिपथों में, प्रेरणिक प्रतिघात (inductive reactance) की इकाई क्या है?",
+  "optsEn": [
+   "Ohm",
+   "Henry",
+   "Farad",
+   "Tesla"
+  ],
+  "optsHi": [
+   "ओम",
+   "हेनरी",
+   "फैराड",
+   "टेस्ला"
+  ],
+  "correct": 0,
+  "explainEn": "Inductive reactance opposes the change in current in an AC circuit and is measured in ohms, just like electrical resistance.",
+  "sourceHint": "NCERT Class 12 Physics, Alternating Current",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:57:30Z"
  }
 ]

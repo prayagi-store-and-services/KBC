@@ -31274,5 +31274,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-24T06:10:35Z"
+ },
+ {
+  "id": "q_87922a86c914a408",
+  "group": "ssc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which Indian state is the largest producer of sugarcane?",
+  "qHi": "कौन सा भारतीय राज्य गन्ने का सबसे बड़ा उत्पादक है?",
+  "optsEn": [
+   "Punjab",
+   "Uttar Pradesh",
+   "Maharashtra",
+   "Bihar"
+  ],
+  "optsHi": [
+   "पंजाब",
+   "उत्तर प्रदेश",
+   "महाराष्ट्र",
+   "बिहार"
+  ],
+  "correct": 1,
+  "explainEn": "Uttar Pradesh leads India in sugarcane cultivation and production.",
+  "sourceHint": "Ministry of Agriculture and Farmers Welfare, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:56:17Z"
+ },
+ {
+  "id": "q_13e5d8287c0195f4",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "The Panchsheel Treaty on principles of peaceful coexistence was signed between India and which country?",
+  "qHi": "शांतिपूर्ण सह-अस्तित्व के सिद्धांतों पर पंचशील समझौता भारत और किस देश के बीच हस्ताक्षरित किया गया था?",
+  "optsEn": [
+   "China",
+   "Nepal",
+   "Bhutan",
+   "Myanmar"
+  ],
+  "optsHi": [
+   "चीन",
+   "नेपाल",
+   "भूटान",
+   "म्याममार"
+  ],
+  "correct": 0,
+  "explainEn": "The Five Principles of Peaceful Coexistence, known as Panchsheel Treaty, was formally signed between India and China in April 1954.",
+  "sourceHint": "NCERT Class 12 Political Science Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:57:49Z"
+ },
+ {
+  "id": "q_a8141f33995e15b1",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which vitamin is primarily responsible for blood clotting in human beings?",
+  "qHi": "मनुष्यों में रक्त का थक्का जमने के लिए मुख्य रूप से कौन सा विटामिन उत्तरदायी है?",
+  "optsEn": [
+   "Vitamin A",
+   "Vitamin B",
+   "Vitamin C",
+   "Vitamin K"
+  ],
+  "optsHi": [
+   "विटामिन ए",
+   "विटामिन बी",
+   "विटामिन सी",
+   "विटामिन के"
+  ],
+  "correct": 3,
+  "explainEn": "Vitamin K plays a major role in blood clotting, helping the body heal wounds properly.",
+  "sourceHint": "NCERT Class 6 Science, Components of Food",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:57:49Z"
+ },
+ {
+  "id": "q_665f95fc1ec19eed",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "The headquarters of the International Court of Justice is located in which city?",
+  "qHi": "अंतर्राष्ट्रीय न्यायालय का मुख्यालय किस शहर में स्थित है?",
+  "optsEn": [
+   "Geneva",
+   "The Hague",
+   "New York",
+   "Vienna"
+  ],
+  "optsHi": [
+   "जेनेवा",
+   "द हेग",
+   "न्यूयार्क",
+   "विएना"
+  ],
+  "correct": 1,
+  "explainEn": "The International Court of Justice (ICJ) is the principal judicial organ of the United Nations, located at the Peace Palace in The Hague, Netherlands.",
+  "sourceHint": "Encyclopaedia Britannica, United Nations Organs",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T13:57:49Z"
  }
 ]
