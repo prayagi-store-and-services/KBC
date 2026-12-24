@@ -43062,5 +43062,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-24T13:58:33Z"
+ },
+ {
+  "id": "q_076d0e7b10dbb95d",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the freezing point of water in the Celsius scale?",
+  "qHi": "सेल्सियस पैमाने पर पानी का हिमांक (फ्रीजिंग पॉइंट) क्या है?",
+  "optsEn": [
+   "0 degree Celsius",
+   "50 degree Celsius",
+   "100 degree Celsius",
+   "37 degree Celsius"
+  ],
+  "optsHi": [
+   "0 डिग्री सेल्सियस",
+   "50 डिग्री सेल्सियस",
+   "100 डिग्री सेल्सियस",
+   "37 डिग्री सेल्सियस"
+  ],
+  "correct": 0,
+  "explainEn": "Pure water freezes at 0 degrees Celsius under standard atmospheric pressure.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:56:35Z"
+ },
+ {
+  "id": "q_244554e3b7a7bef0",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which vitamin is primarily obtained by the human body when exposed to sunlight?",
+  "qHi": "मानव शरीर को धूप के संपर्क में आने पर मुख्य रूप से कौन सा विटामिन प्राप्त होता है?",
+  "optsEn": [
+   "Vitamin D",
+   "Vitamin A",
+   "Vitamin C",
+   "Vitamin K"
+  ],
+  "optsHi": [
+   "विटामिन डी",
+   "विटामिन ए",
+   "विटामिन सी",
+   "विटामिन के"
+  ],
+  "correct": 0,
+  "explainEn": "Sunlight helps the skin produce Vitamin D, which is essential for healthy bones and teeth.",
+  "sourceHint": "NCERT Class 6 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:57:54Z"
+ },
+ {
+  "id": "q_80cccbc53f2f8a03",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which part of a plant cell contains the green pigment chlorophyll that is essential for photosynthesis?",
+  "qHi": "पादप कोशिका के किस भाग में क्लोरोफिल नामक हरा वर्णक होता है जो प्रकाश संश्लेषण के लिए आवश्यक है?",
+  "optsEn": [
+   "Mitochondria",
+   "Vacuole",
+   "Chloroplast",
+   "Nucleus"
+  ],
+  "optsHi": [
+   "माइटोकॉन्ड्रिया",
+   "रिक्तिका",
+   "क्लोरोप्लास्ट",
+   "केंद्रक"
+  ],
+  "correct": 2,
+  "explainEn": "Chloroplasts are the plant cell organelles that contain chlorophyll and carry out photosynthesis.",
+  "sourceHint": "NCERT Science textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:58:55Z"
+ },
+ {
+  "id": "q_d02a944908b153c1",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What term is used to describe the movement of the Earth on its own axis from west to east?",
+  "qHi": "पश्चिम से पूर्व की ओर अपनी धुरी पर पृथ्वी की गति को क्या कहा जाता है?",
+  "optsEn": [
+   "Revolution",
+   "Rotation",
+   "Orbiting",
+   "Precession"
+  ],
+  "optsHi": [
+   "परिक्रमण",
+   "घूर्णन",
+   "परिक्रमा",
+   "अक्षीय झुकाव"
+  ],
+  "correct": 1,
+  "explainEn": "Rotation is the spinning of Earth on its axis, which causes day and night.",
+  "sourceHint": "NCERT Class 6 Geography Chapter 3",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:58:55Z"
+ },
+ {
+  "id": "q_124f6d706c21530e",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What type of simple machine is a staircase or a wheelchair ramp an example of?",
+  "qHi": "सीढ़ियाँ या व्हीलचेयर रैंप किस प्रकार की सरल मशीन का उदाहरण हैं?",
+  "optsEn": [
+   "Pulley",
+   "Inclined plane",
+   "Lever",
+   "Wheel and axle"
+  ],
+  "optsHi": [
+   "घिरनी",
+   "नत समतल",
+   "उत्पलावक",
+   "पहिया और धुरी"
+  ],
+  "correct": 1,
+  "explainEn": "An inclined plane is a flat supporting surface tilted at an angle, used to help raise loads, like a ramp.",
+  "sourceHint": "NCERT Science curriculum",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:58:55Z"
  }
 ]

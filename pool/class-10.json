@@ -43034,5 +43034,313 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-24T13:58:46Z"
+ },
+ {
+  "id": "q_f88420d0c63b03b2",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which mineral resource is primarily mined in the Kudremukh deposits of Karnataka?",
+  "qHi": "कर्नाटक की कुद्रेमुख खदानों में मुख्य रूप से किस खनिज का खनन किया जाता है?",
+  "optsEn": [
+   "Copper",
+   "Iron ore",
+   "Bauxite",
+   "Mica"
+  ],
+  "optsHi": [
+   "तांबा",
+   "लोह अयस्क",
+   "बॉक्साइट",
+   "अभ्रक"
+  ],
+  "correct": 1,
+  "explainEn": "Kudremukh in Karnataka is known for its large reserves of high-grade iron ore.",
+  "sourceHint": "NCERT Class 10 Geography, Chapter 5: Minerals and Energy Resources",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:56:46Z"
+ },
+ {
+  "id": "q_cb6cd2d3fa224e91",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which type of mirror is commonly used as a rear-view mirror in vehicles because it provides an erect and diminished image with a wider field of view?",
+  "qHi": "वाहनों में पीछे देखने के लिए किस प्रकार के दर्पण का सामान्यतः उपयोग किया जाता है क्योंकि यह सीधा और छोटा प्रतिबिंब तथा दृष्टि क्षेत्र अधिक देता है?",
+  "optsEn": [
+   "Concave mirror",
+   "Convex mirror",
+   "Plane mirror",
+   "Inverted mirror"
+  ],
+  "optsHi": [
+   "अवतल दर्पण",
+   "उत्तल दर्पण",
+   "समतल दर्पण",
+   "उल्टा दर्पण"
+  ],
+  "correct": 1,
+  "explainEn": "Convex mirrors are used as rear-view mirrors because they always give an erect, diminished image and have a wide field of view.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 10",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:58:25Z"
+ },
+ {
+  "id": "q_d8346606c9ba467f",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What was the main objective of the Simon Commission when it visited British India in 1928?",
+  "qHi": "सन 1928 में जब साइमन कमीशन ब्रिटिश भारत आया था, तब उसका मुख्य उद्देश्य क्या था?",
+  "optsEn": [
+   "To transfer complete independence to India",
+   "To look into the working of the constitutional system in India and suggest changes",
+   "To collect war taxes from Indian provinces",
+   "To divide Bengal into smaller administrative units"
+  ],
+  "optsHi": [
+   "भारत को पूर्ण स्वतंत्रता हस्तांतरित करना",
+   "भारत में संवैधानिक व्यवस्था की कार्यप्रणाली की जाँच करना और बदलाव सुझाना",
+   "भारतीय प्रांतों से युद्ध कर एकत्र करना",
+   "बंगाल को छोटी प्रशासनिक इकाइयों में विभाजित करना"
+  ],
+  "correct": 1,
+  "explainEn": "The Simon Commission was constituted under Sir John Simon to review the Government of India Act 1919 and suggest constitutional reforms.",
+  "sourceHint": "NCERT Class 10 India and the Contemporary World II, Chapter 3",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:58:25Z"
+ },
+ {
+  "id": "q_2239e75a59fa4d74",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which of the following carbon compounds is primarily used as an active ingredient in most commercial antiseptic tinctures?",
+  "qHi": "निम्नलिखित में से किस कार्बन यौगिक का उपयोग मुख्य रूप से अधिकांश व्यावसायिक एंटीसेप्टिक टिंचर में सक्रिय घटक के रूप में किया जाता है?",
+  "optsEn": [
+   "Ethanol",
+   "Methanoic acid",
+   "Acetone",
+   "Chloroform"
+  ],
+  "optsHi": [
+   "एथेनॉल",
+   "मेथेनोइक अम्ल",
+   "एसीटोन",
+   "क्लोरोफॉर्म"
+  ],
+  "correct": 0,
+  "explainEn": "A tincture of iodine is made by dissolving iodine in a solution of ethanol and water.",
+  "sourceHint": "NCERT Science Class 10 Chapter 4 Carbon and its Compounds",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:59:04Z"
+ },
+ {
+  "id": "q_6a5cf10b1470e028",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "During the electrolytic refining of copper, where is the pure copper deposited?",
+  "qHi": "तांबे के विद्युत अपघटनी परिष्करण के दौरान, शुद्ध तांबा कहाँ जमा होता है?",
+  "optsEn": [
+   "Anode",
+   "Cathode",
+   "Electrolyte solution",
+   "Vessel bottom"
+  ],
+  "optsHi": [
+   "एनोड",
+   "कैथोड",
+   "विद्युत अपघट्य विलयन",
+   "बर्तन का तला"
+  ],
+  "correct": 1,
+  "explainEn": "During electrolytic refining of copper, pure copper from the electrolyte deposits on the negative cathode.",
+  "sourceHint": "NCERT Science Class 10 Chapter 3 Metals and Non-metals",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:59:04Z"
+ },
+ {
+  "id": "q_3fb992f1234ec341",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which plant hormone is primarily responsible for the phenomenon of phototropism in stems?",
+  "qHi": "तनों में प्रकाशानुवर्तन की घटना के लिए मुख्य रूप से कौन सा पादप हार्मोन उत्तरदायी है?",
+  "optsEn": [
+   "Gibberellin",
+   "Cytokinin",
+   "Auxin",
+   "Abscisic acid"
+  ],
+  "optsHi": [
+   "जिबरेलिन",
+   "साइटोकिनिन",
+   "ऑक्सिन",
+   "एब्सिसिक अम्ल"
+  ],
+  "correct": 2,
+  "explainEn": "Auxin synthesised at the shoot tip helps the cells grow longer when light comes from one side, causing bending.",
+  "sourceHint": "NCERT Science Class 10 Chapter 7 Control and Coordination",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:59:04Z"
+ },
+ {
+  "id": "q_8036b4fa27d3beea",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which part of the human eye is responsible for controlling the size of the pupil?",
+  "qHi": "मानव नेत्र का कौन सा भाग पुतली के आकार को नियंत्रित करने के लिए उत्तरदायी है?",
+  "optsEn": [
+   "Cornea",
+   "Iris",
+   "Retina",
+   "Ciliary muscles"
+  ],
+  "optsHi": [
+   "कॉर्निया",
+   "परितारिका",
+   "दृष्टि पटल",
+   "सिलिअरी मांसपेशियाँ"
+  ],
+  "correct": 1,
+  "explainEn": "The iris is a dark muscular diaphragm that controls the size of the pupil.",
+  "sourceHint": "NCERT Science Class 10 Chapter 11 The Human Eye and the Colourful World",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:59:04Z"
+ },
+ {
+  "id": "q_8f509c66eb5db028",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which constitutional body is responsible for conducting elections to Panchayats and Municipalities in each Indian state?",
+  "qHi": "प्रत्येक भारतीय राज्य में पंचायतों और नगर पालिकाوं के चुनाव कराने के लिए कौन सा संवैधानिक निकाय उत्तरदायी है?",
+  "optsEn": [
+   "Election Commission of India",
+   "State Election Commission",
+   "Union Public Service Commission",
+   "Supreme Court of India"
+  ],
+  "optsHi": [
+   "भारत का निर्वाचन आयोग",
+   "राज्य निर्वाचन आयोग",
+   "संघ लोक सेवा आयोग",
+   "भारत का सर्वोच्च न्यायालय"
+  ],
+  "correct": 1,
+  "explainEn": "State Election Commissions were created under Articles 243K and 243ZA to conduct local body elections.",
+  "sourceHint": "NCERT Political Science Class 10 Chapter 2 Federalism",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:59:04Z"
+ },
+ {
+  "id": "q_7beba8ab27d4feb4",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which soil type is formed due to intense leaching in tropical regions with high rainfall and is generally humus rich in upper layers?",
+  "qHi": "उच्च वर्षा वाले उष्णकटिबंधीय क्षेत्रों में तीव्र निक्षालन के कारण कौन सी मिट्टी बनती है और आमतौर पर ऊपरी परतों में ह्यूमस से भरपूर होती है?",
+  "optsEn": [
+   "Alluvial soil",
+   "Black soil",
+   "Laterite soil",
+   "Arid soil"
+  ],
+  "optsHi": [
+   "जलोढ़ मृदा",
+   "काली मृदा",
+   "लैटेराइट मृदा",
+   "मरुस्थलीय मृदा"
+  ],
+  "correct": 2,
+  "explainEn": "Laterite soil develops in areas with high temperature and heavy rainfall, resulting from intense leaching.",
+  "sourceHint": "NCERT Geography Class 10 Chapter 1 Resources and Development",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:59:04Z"
+ },
+ {
+  "id": "q_51bf3515fb3631ef",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "According to the Reserve Bank of India, currency notes in India are officially issued by whom?",
+  "qHi": "भारतीय रिजर्व बैंक के अनुसार, भारत में करेंसी नोट आधिकारिक तौर पर किसके द्वारा जारी किए जाते हैं?",
+  "optsEn": [
+   "Ministry of Finance",
+   "State Bank of India",
+   "Reserve Bank of India",
+   "NITI Aayog"
+  ],
+  "optsHi": [
+   "वित्त मंत्रालय",
+   "भारतीय स्टेट बैंक",
+   "भारतीय रिजर्व बैंक",
+   "नीति आयोग"
+  ],
+  "correct": 2,
+  "explainEn": "In India, the Reserve Bank of India issues currency notes on behalf of the Central Government.",
+  "sourceHint": "NCERT Economics Class 10 Chapter 3 Money and Credit",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:59:04Z"
+ },
+ {
+  "id": "q_fbb7457bd3bad7eb",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which organism lacks cell walls and is placed in the kingdom Monera?",
+  "qHi": "किस जीव में कोशिका भित्ति का अभाव होता है और उसे मोनेरा जगत में रखा गया है?",
+  "optsEn": [
+   "Bacterium",
+   "Amoeba",
+   "Yeast",
+   "Spirogyra"
+  ],
+  "optsHi": [
+   "जीवाणु",
+   "अमीबा",
+   "यीस्ट",
+   "स्पाइरोगायरा"
+  ],
+  "correct": 0,
+  "explainEn": "Bacteria are prokaryotic microorganisms belonging to the kingdom Monera; many lack rigid cell walls or have unique peptidoglycan structures, while eukaryotic single-celled organisms like Amoeba are protists.",
+  "sourceHint": "NCERT Science Class 10 Chapter 6 Life Processes (Contextual Cell Biology)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:59:04Z"
  }
 ]

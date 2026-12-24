@@ -30854,5 +30854,229 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-24T13:58:07Z"
+ },
+ {
+  "id": "q_e172102710354d9f",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which monumental white marble mausoleum is located on the southern bank of the Yamuna river in Agra?",
+  "qHi": "आगरा में यमुना नदी के दक्षिणी तट पर कौन सा संगमरमर का ऐतिहासिक मकबरा स्थित है?",
+  "optsEn": [
+   "Red Fort",
+   "Taj Mahal",
+   "Qutub Minar",
+   "Hawa Mahal"
+  ],
+  "optsHi": [
+   "लाल किला",
+   "ताजमहल",
+   "कुतुब मीनार",
+   "हवा महल"
+  ],
+  "correct": 1,
+  "explainEn": "The Taj Mahal is an ivory-white marble mausoleum on the right bank of the Yamuna river in Agra.",
+  "sourceHint": "Archaeological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:56:30Z"
+ },
+ {
+  "id": "q_a855c5625f906a93",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In which year was the Classical Dance status officially accorded to the Sattriya dance form of Assam?",
+  "qHi": "असम के सत्स्रिया नृत्य शैली को आधिकारिक तौर पर किस वर्ष शास्त्रीय नृत्य का दर्जा दिया गया था?",
+  "optsEn": [
+   "2000",
+   "1992",
+   "2005",
+   "1956"
+  ],
+  "optsHi": [
+   "2000",
+   "1992",
+   "2005",
+   "1956"
+  ],
+  "correct": 0,
+  "explainEn": "Sattriya was officially recognized as a classical dance of India by the Sangeet Natak Akademi in the year 2000.",
+  "sourceHint": "Sangeet Natak Akademi",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:58:51Z"
+ },
+ {
+  "id": "q_21488f390e90b0e7",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which element has the chemical symbol W, derived from its historical German name wolfram?",
+  "qHi": "किस रासायनिक तत्व का प्रतीक W है, जो इसके ऐतिहासिक जर्मन नाम वोल्फ्राम से लिया गया है?",
+  "optsEn": [
+   "Tungsten",
+   "Vanadium",
+   "Zinc",
+   "Yttrium"
+  ],
+  "optsHi": [
+   "टंगस्टन",
+   "वैनेडियम",
+   "जिंक",
+   "इत्ट्रियम"
+  ],
+  "correct": 0,
+  "explainEn": "Tungsten has the chemical symbol W from wolfram, originating from the mineral wolframite.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:58:51Z"
+ },
+ {
+  "id": "q_0851f7a77e89e2dc",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Indian national park is situated at the foothills of the Himalayas in Assam and is renowned for its golden langur population?",
+  "qHi": "असम में हिमालय की तलहटी में स्थित कौन सा राष्ट्रीय उद्यान अपने सुनहरे लंगूरों की आबादी के लिए प्रसिद्ध है?",
+  "optsEn": [
+   "Manas National Park",
+   "Kaziranga National Park",
+   "Nameri National Park",
+   "Dibru-Saikhowa National Park"
+  ],
+  "optsHi": [
+   "मानस राष्ट्रीय उद्यान",
+   "काजीरंगा राष्ट्रीय उद्यान",
+   "नामेरी राष्ट्रीय उद्यान",
+   "डिब्रू-सैkhova राष्ट्रीय उद्यान"
+  ],
+  "correct": 0,
+  "explainEn": "Manas National Park, a UNESCO World Heritage Site located in the Himalayan foothills, is famous for the golden langur and pygmy hog.",
+  "sourceHint": "UNESCO World Heritage Centre",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:58:51Z"
+ },
+ {
+  "id": "q_d4a7789110f3303e",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Who wrote the famous Sanskrit treatise on statecraft and political economy titled Arthashastra?",
+  "qHi": "राज्यकला और राजनीतिक अर्थशास्त्र पर प्रसिद्ध संस्कृत ग्रंथ 'अर्थशास्त्र' किसने लिखा था?",
+  "optsEn": [
+   "Kautilya",
+   "Kalidasa",
+   "Banabhatta",
+   "Visakhadatta"
+  ],
+  "optsHi": [
+   "कौटिल्य",
+   "कालिदास",
+   "बाणभट्ट",
+   "विशाखदत्त"
+  ],
+  "correct": 0,
+  "explainEn": "Arthashastra was authored by Kautilya, also known as Chanakya or Vishnugupta, during the Maurya Empire period.",
+  "sourceHint": "NCERT History Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:58:51Z"
+ },
+ {
+  "id": "q_8d66c27b86605d86",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which planetary body in our solar system has a moon named Titan, which is larger than the planet Mercury?",
+  "qHi": "हमारे सौरमंडल के किस ग्रह का टाइटन नामक उपग्रह है, जो बुध ग्रह से भी बड़ा है?",
+  "optsEn": [
+   "Saturn",
+   "Jupiter",
+   "Uranus",
+   "Neptune"
+  ],
+  "optsHi": [
+   "शनि",
+   "बृहस्पति",
+   "अरुण",
+   "वरुण"
+  ],
+  "correct": 0,
+  "explainEn": "Titan is the largest moon of Saturn and the second-largest natural satellite in the Solar System, possessing a dense nitrogen-rich atmosphere.",
+  "sourceHint": "NASA Solar System Exploration",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:58:51Z"
+ },
+ {
+  "id": "q_a51854b69292edd2",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary mineral ore from which the metal aluminium is commercially extracted?",
+  "qHi": "वह प्रमुख खनिज अयस्क कौन सा है जिससे व्यावसायिक रूप से एल्युमिनियम धातु निकाली जाती है?",
+  "optsEn": [
+   "Bauxite",
+   "Hematite",
+   "Galena",
+   "Cinnabar"
+  ],
+  "optsHi": [
+   "बॉक्साइट",
+   "हेमेटाइट",
+   "गैलेना",
+   "सिन्नाबार"
+  ],
+  "correct": 0,
+  "explainEn": "Bauxite is the world's primary source of aluminium, consisting mainly of hydrated aluminium oxides.",
+  "sourceHint": "NCERT Science Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:58:51Z"
+ },
+ {
+  "id": "q_124c9dd0ae8e780a",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which musical instrument is Ustad Amjad Ali Khan famously associated with?",
+  "qHi": "उस्ताद अमजद अली खान किस वाद्य यंत्र से प्रसिद्ध रूप से जुड़े हैं?",
+  "optsEn": [
+   "Sarod",
+   "Sitar",
+   "Santoor",
+   "Flute"
+  ],
+  "optsHi": [
+   "सरोद",
+   "सिटार",
+   "संतूर",
+   "बांसुरी"
+  ],
+  "correct": 0,
+  "explainEn": "Ustad Amjad Ali Khan is one of India's preeminent classical sarod players, belonging to a musical lineage tracing back to the Senia Bangash gharana.",
+  "sourceHint": "Ministry of Culture, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:58:51Z"
  }
 ]

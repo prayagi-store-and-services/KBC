@@ -31386,5 +31386,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-24T13:57:49Z"
+ },
+ {
+  "id": "q_172495e9e79ca48e",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In which state is the Bandhavgarh National Park located?",
+  "qHi": "बाधवगढ़ राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+  "optsEn": [
+   "Madhya Pradesh",
+   "Uttarakhand",
+   "Karnataka",
+   "Assam"
+  ],
+  "optsHi": [
+   "मध्य प्रदेश",
+   "उत्तराखंड",
+   "कर्नाटक",
+   "असम"
+  ],
+  "correct": 0,
+  "explainEn": "Bandhavgarh National Park is located in the Umaria district of Madhya Pradesh.",
+  "sourceHint": "Ministry of Environment, Forest and Climate Change",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:58:41Z"
  }
 ]

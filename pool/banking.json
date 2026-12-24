@@ -56362,5 +56362,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-24T13:57:56Z"
+ },
+ {
+  "id": "q_e192628a166f613e",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the maximum number of digits present in a PAN (Permanent Account Number) issued in India?",
+  "qHi": "भारत में जारी किए गए PAN (स्थायी खाता संख्या) में अधिकतम कितने अंक या अक्षर होते हैं?",
+  "optsEn": [
+   "8",
+   "10",
+   "12",
+   "16"
+  ],
+  "optsHi": [
+   "8",
+   "10",
+   "12",
+   "16"
+  ],
+  "correct": 1,
+  "explainEn": "PAN is a ten-character alphanumeric identifier issued by the Income Tax Department of India.",
+  "sourceHint": "Income Tax Department of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:57:25Z"
+ },
+ {
+  "id": "q_75afab83b8eaed4b",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which payment system in India operates on a 24x7 basis for immediate interbank fund transfers?",
+  "qHi": "तत्काल अंतर-बैंक फंड ट्रांसफर के लिए भारत में कौन सी भुगतान प्रणाली 24x7 आधार पर काम करती है?",
+  "optsEn": [
+   "NEFT",
+   "IMPS",
+   "RTGS",
+   "Cheque Clearing"
+  ],
+  "optsHi": [
+   "NEFT",
+   "IMPS",
+   "RTGS",
+   "चेक समाशोधन"
+  ],
+  "correct": 1,
+  "explainEn": "Immediate Payment Service (IMPS) provides robust instant domestic funds transfer across channels 24x7.",
+  "sourceHint": "National Payments Corporation of India (NPCI)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:57:25Z"
+ },
+ {
+  "id": "q_515a0ad23bd55c0f",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the unique identification number assigned to every Aadhaar card holder in India?",
+  "qHi": "भारत में प्रत्येक आधार कार्ड धारक को दी जाने वाली विशिष्ट पहचान संख्या कितने अंकों की होती है?",
+  "optsEn": [
+   "10 digits",
+   "12 digits",
+   "14 digits",
+   "16 digits"
+  ],
+  "optsHi": [
+   "10 अंक",
+   "12 अंक",
+   "14 अंक",
+   "16 अंक"
+  ],
+  "correct": 1,
+  "explainEn": "Aadhaar is a 12-digit random number issued by the Unique Identification Authority of India (UIDAI).",
+  "sourceHint": "UIDAI official website",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:57:25Z"
+ },
+ {
+  "id": "q_aae733ece014bf50",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Priority Sector Lending (PSL) norms for domestic commercial banks in India, what is the overall target percentage of Adjusted Net Bank Credit (ANBC)?",
+  "qHi": "भारत में घरेलू वाणिज्यिक बैंकों के लिए प्राथमिकता प्राप्त क्षेत्र ऋण (PSL) मानदंडों के तहत, समायोजित शुद्ध बैंक ऋण (ANBC) का कुल लक्ष्य प्रतिशत कितना है?",
+  "optsEn": [
+   "18 percent",
+   "32 percent",
+   "40 percent",
+   "75 percent"
+  ],
+  "optsHi": [
+   "18 प्रतिशत",
+   "32 प्रतिशत",
+   "40 प्रतिशत",
+   "75 प्रतिशत"
+  ],
+  "correct": 2,
+  "explainEn": "Domestic commercial banks and foreign banks with 20 branches and above are mandated to achieve a PSL target of 40 percent of ANBC.",
+  "sourceHint": "RBI Master Directions on Priority Sector Lending",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:58:46Z"
+ },
+ {
+  "id": "q_515856f050e4e33d",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following entities acts as the central counterparty for clearing and settlement of government securities in India?",
+  "qHi": "निम्नलिखित में से कौन सी संस्था भारत में सरकारी प्रतिभूतियों के समाशोधन और निपटान के लिए केंद्रीय प्रतिपक्ष के रूप में कार्य करती है?",
+  "optsEn": [
+   "Clearing Corporation of India Limited",
+   "National Stock Exchange",
+   "National Payments Corporation of India",
+   "Small Industries Development Bank of India"
+  ],
+  "optsHi": [
+   "Clearing Corporation of India Limited (CCIL)",
+   "National Stock Exchange",
+   "National Payments Corporation of India",
+   "भारतीय लघु उद्योग विकास बैंक"
+  ],
+  "correct": 0,
+  "explainEn": "CCIL provides guaranteed clearing and settlement functions for transactions in money, G-secs, and foreign exchange markets.",
+  "sourceHint": "RBI Financial Markets Report",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T22:58:46Z"
  }
 ]
