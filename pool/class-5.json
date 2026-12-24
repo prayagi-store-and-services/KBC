@@ -42418,5 +42418,257 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-23T22:59:23Z"
+ },
+ {
+  "id": "q_12e6b52c3b94a620",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following is a greenhouse gas that traps heat in Earth's atmosphere?",
+  "qHi": "निम्नलिखित में से कौन सी एक ग्रीनहाउस गैस है जो पृथ्वी के वायुमंडल में गर्मी को रोकती है?",
+  "optsEn": [
+   "Oxygen",
+   "Carbon dioxide",
+   "Nitrogen",
+   "Hydrogen"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "कार्बन डाइऑक्साइड",
+   "नाइट्रोजन",
+   "हाइड्रोजन"
+  ],
+  "correct": 1,
+  "explainEn": "Carbon dioxide is a well-known greenhouse gas that absorbs and traps heat in the atmosphere.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:07:18Z"
+ },
+ {
+  "id": "q_d5d3996eb887f40c",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the primary natural source of light and energy for the Earth?",
+  "qHi": "पृथ्वी के लिए प्रकाश और ऊर्जा का मुख्य प्राकृतिक स्रोत क्या है?",
+  "optsEn": [
+   "The Moon",
+   "The Sun",
+   "Stars",
+   "Electricity"
+  ],
+  "optsHi": [
+   "चंद्रमा",
+   "सूर्य",
+   "तारे",
+   "बिजली"
+  ],
+  "correct": 1,
+  "explainEn": "The Sun is the main source of light and heat energy for the Earth.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:07:18Z"
+ },
+ {
+  "id": "q_c3af8df42edcaafc",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which part of a plant takes in water and minerals from the soil?",
+  "qHi": "पौधे का कौन सा भाग मिट्टी से पानी और खनिज सोखता है?",
+  "optsEn": [
+   "Leaf",
+   "Stem",
+   "Root",
+   "Flower"
+  ],
+  "optsHi": [
+   "पत्ती",
+   "तना",
+   "जड़",
+   "फूल"
+  ],
+  "correct": 2,
+  "explainEn": "Roots absorb water and essential minerals from the soil for the plant.",
+  "sourceHint": "NCERT Class 6 Science Chapter 7",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:08:49Z"
+ },
+ {
+  "id": "q_0b537925a1181f0f",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the main source of energy for the water cycle?",
+  "qHi": "जल चक्र के लिए ऊर्जा का मुख्य स्रोत क्या है?",
+  "optsEn": [
+   "The Sun",
+   "The Moon",
+   "Wind",
+   "Volcanoes"
+  ],
+  "optsHi": [
+   "सूरज",
+   "चंद्रमा",
+   "हवा",
+   "ज्वालामुखी"
+  ],
+  "correct": 0,
+  "explainEn": "Heat from the Sun causes water to evaporate, driving the water cycle.",
+  "sourceHint": "NCERT Class 6 Geography Chapter 3",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:08:49Z"
+ },
+ {
+  "id": "q_5e274fc5a73492c1",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which part of a plant is primarily responsible for the process of transpiration?",
+  "qHi": "पौधे का कौन सा भाग मुख्य रूप से वाष्पसर्जन की प्रक्रिया के लिए उत्तरदायी है?",
+  "optsEn": [
+   "Roots",
+   "Stem",
+   "Leaves",
+   "Flowers"
+  ],
+  "optsHi": [
+   "जड़ें",
+   "तना",
+   "पत्तियाँ",
+   "फूल"
+  ],
+  "correct": 2,
+  "explainEn": "Transpiration mainly occurs through stomata present on the surface of leaves.",
+  "sourceHint": "NCERT Class 6 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:11:22Z"
+ },
+ {
+  "id": "q_a26e6b6f03a9892a",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What type of rock is basalt, which is formed by the cooling of lava on the Earth's surface?",
+  "qHi": "बेसाल्ट किस प्रकार की चट्टान है, जो पृथ्वी की सतह पर लावा के ठंडे होने से बनती है?",
+  "optsEn": [
+   "Sedimentary rock",
+   "Metamorphic rock",
+   "Extrusive igneous rock",
+   "Intrusive igneous rock"
+  ],
+  "optsHi": [
+   "अवसादी चट्टान",
+   "कायांतरित चट्टान",
+   "बाह्य आग्नेय चट्टान",
+   "आंतरिक आग्नेय चट्टान"
+  ],
+  "correct": 2,
+  "explainEn": "Extrusive igneous rocks are formed when molten lava comes onto the Earth's surface and cools rapidly.",
+  "sourceHint": "NCERT Class 7 Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:11:22Z"
+ },
+ {
+  "id": "q_3206badc93678851",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which instrument is traditionally used by meteorologists to measure atmospheric pressure?",
+  "qHi": "मौसम वैज्ञानिकों द्वारा वायुमंडलीय दबाव मापने के लिए पारंपरिक रूप से किस यंत्र का उपयोग किया जाता है?",
+  "optsEn": [
+   "Thermometer",
+   "Barometer",
+   "Rain gauge",
+   "Anemometer"
+  ],
+  "optsHi": [
+   "थर्मोमीटर",
+   "बैरोमीटर",
+   "वर्षा मापी",
+   "एनीमोमीटर"
+  ],
+  "correct": 1,
+  "explainEn": "A barometer is a scientific instrument used in meteorology to measure atmospheric pressure.",
+  "sourceHint": "NCERT Class 7 Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:11:22Z"
+ },
+ {
+  "id": "q_f90b310eccbfaa80",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary gas that makes up the bulk of Earth's atmosphere by volume?",
+  "qHi": "आयतन के हिसाब से पृथ्वी के वायुमंडल का अधिकांश भाग बनाने वाली मुख्य गैस कौन सी है?",
+  "optsEn": [
+   "Oxygen",
+   "Carbon dioxide",
+   "Nitrogen",
+   "Argon"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "कार्बन डाइऑक्साइड",
+   "नाइट्रोजन",
+   "आर्गन"
+  ],
+  "correct": 2,
+  "explainEn": "Nitrogen makes up about 78 percent of Earth's atmosphere by volume.",
+  "sourceHint": "NCERT Class 7 Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:11:22Z"
+ },
+ {
+  "id": "q_059c2abb1a19e400",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which traditional Indian water harvesting system is commonly associated with ancient stepwells?",
+  "qHi": "कौन सी पारंपरिक भारतीय जल संचयन प्रणाली आमतौर पर प्राचीन सीढ़ीदार कुओं से जुड़ी है?",
+  "optsEn": [
+   "Baoli",
+   "Kuls",
+   "Johad",
+   "Zabo"
+  ],
+  "optsHi": [
+   "बावली",
+   "कुल्स",
+   "जोहड़",
+   "जाबो"
+  ],
+  "correct": 0,
+  "explainEn": "Baolis are traditional stepwells built in ancient India for water storage and harvesting.",
+  "sourceHint": "NCERT Class 5 Environmental Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:11:22Z"
  }
 ]

@@ -55746,5 +55746,313 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-23T23:00:15Z"
+ },
+ {
+  "id": "q_1e557cdc612cdcee",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which type of bank account does not earn any interest on the deposited money?",
+  "qHi": "किस प्रकार के बैंक खाते में जमा राशि पर कोई ब्याज नहीं मिलता है?",
+  "optsEn": [
+   "Current Account",
+   "Savings Account",
+   "Fixed Deposit Account",
+   "Recurring Deposit Account"
+  ],
+  "optsHi": [
+   "चालू खाता",
+   "बचत खाता",
+   "सावधि जमा खाता",
+   "आवर्ती जमा खाता"
+  ],
+  "correct": 0,
+  "explainEn": "Current accounts are designed for businesses and do not offer any interest, as they are meant for frequent transactions with high liquidity.",
+  "sourceHint": "Indian Banking Fundamentals",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:07:09Z"
+ },
+ {
+  "id": "q_8d2f8fc38db97bc9",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which organization issues currency notes of denomination one rupee and above in India?",
+  "qHi": "भारत में एक रुपये और उससे अधिक मूल्य के करेंसी नोट कौन सा संगठन जारी करता है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "State Bank of India",
+   "NITI Aayog",
+   "Comptroller and Auditor General of India"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "भारतीय स्टेट बैंक",
+   "नीति आयोग",
+   "भारत के नियंत्रक और महालेखा परीक्षक"
+  ],
+  "correct": 0,
+  "explainEn": "Under the Reserve Bank of India Act, the RBI has the sole right to issue currency notes in India, excluding the one-rupee note which is issued by the Ministry of Finance.",
+  "sourceHint": "Reserve Bank of India Act, Section 22",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:07:09Z"
+ },
+ {
+  "id": "q_8468deccc182694e",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which financial market is primarily responsible for short-term funds in India?",
+  "qHi": "भारत में कौन सा वित्तीय बाजार मुख्य रूप से अल्पकालिक धन के लिए जिम्मेदार है?",
+  "optsEn": [
+   "Money Market",
+   "Capital Market",
+   "Foreign Exchange Market",
+   "Commodity Market"
+  ],
+  "optsHi": [
+   "मुद्रा बाजार",
+   "पूंजी बाजार",
+   "विदेशी मुद्रा बाजार",
+   "कमोडिटी बाजार"
+  ],
+  "correct": 0,
+  "explainEn": "The money market deals in short-term debt financing and investments, typically with a maturity of one year or less.",
+  "sourceHint": "NCERT Economics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:07:09Z"
+ },
+ {
+  "id": "q_69a420e9146cd09c",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does 'C' stand for in the digital payment term KYC?",
+  "qHi": "डिजिटल भुगतान शब्द KYC में 'C' का क्या अर्थ है?",
+  "optsEn": [
+   "Customer",
+   "Credit",
+   "Currency",
+   "Capital"
+  ],
+  "optsHi": [
+   "कस्टमर",
+   "क्रेडिट",
+   "करेंसी",
+   "कैपिटल"
+  ],
+  "correct": 0,
+  "explainEn": "KYC stands for Know Your Customer, which is a mandatory process by financial institutions to verify the identity of their clients.",
+  "sourceHint": "RBI KYC Master Directions",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:07:09Z"
+ },
+ {
+  "id": "q_b296506aad514789",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, a cheque becomes stale in India after the expiration of how many months from the date of its issuance?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत, भारत में जारी होने की तारीख से कितने महीनों की समाप्ति के बाद एक चेक पुराना (बासी) हो जाता है?",
+  "optsEn": [
+   "1 month",
+   "3 months",
+   "6 months",
+   "12 months"
+  ],
+  "optsHi": [
+   "1 महीना",
+   "3 महीने",
+   "6 महीने",
+   "12 महीने"
+  ],
+  "correct": 1,
+  "explainEn": "Reserve Bank of India guidelines state that validity of cheques, drafts, and pay orders is 3 months from the date of issuance.",
+  "sourceHint": "RBI master circulars on banking operations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:08:11Z"
+ },
+ {
+  "id": "q_a3fe13363df160df",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which committee was appointed by the Government of India on banking sector reforms that recommended the introduction of the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act (SARFAESI)?",
+  "qHi": "बैंकिंग क्षेत्र सुधारों पर भारत सरकार द्वारा किस समिति की नियुक्ति की गई थी जिसने वित्तीय परिसंपत्तियों के प्रतिभूतिकरण और पुनर्निर्माण तथा सुरक्षा हित के प्रवर्तन अधिनियम (SARFAESI) को शुरू करने की सिफारिश की थी?",
+  "optsEn": [
+   "Narasimham Committee",
+   "Kelkar Committee",
+   "Sarkaria Commission",
+   "Urjit Patel Committee"
+  ],
+  "optsHi": [
+   "न नरसिंहम समिति",
+   "केल्कर समिति",
+   "सरकारिया आयोग",
+   "उर्जित पटेल समिति"
+  ],
+  "correct": 0,
+  "explainEn": "The Narasimham Committee on Banking Sector Reforms recommended various measures including the establishment of asset reconstruction funds and legal frameworks like SARFAESI.",
+  "sourceHint": "RBI history and committee reports",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:08:11Z"
+ },
+ {
+  "id": "q_08a0f7ecc9365d8e",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under Basel III norms, what minimum Common Equity Tier 1 (CET1) capital ratio must banks maintain as a percentage of Risk-Weighted Assets, excluding the Capital Conservation Buffer?",
+  "qHi": "बेसल III मानदंडों के तहत, बैंकों को जोखिम-भारित संपत्तियों के प्रतिशत के रूप में पूंजी संरक्षण बफर को छोड़कर न्यूनतम सामान्य इक्विटी टियर 1 (CET1) पूंजी अनुपात कितना बनाए रखना चाहिए?",
+  "optsEn": [
+   "4.5 percent",
+   "5.5 percent",
+   "8.0 percent",
+   "9.0 percent"
+  ],
+  "optsHi": [
+   "4.5 प्रतिशत",
+   "5.5 प्रतिशत",
+   "8.0 प्रतिशत",
+   "9.0 प्रतिशत"
+  ],
+  "correct": 0,
+  "explainEn": "Under Basel III guidelines, the minimum CET1 capital ratio is 4.5% of Risk-Weighted Assets (RWA).",
+  "sourceHint": "Basel Committee on Banking Supervision (BCBS)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:10:40Z"
+ },
+ {
+  "id": "q_b551dad00be835aa",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which institutional mechanism in India is responsible for computing and publishing the Wholesale Price Index (WPI)?",
+  "qHi": "भारत में थोक मूल्य सूचकांक (WPI) की गणना और प्रकाशन के लिए कौन सा संस्थागत तंत्र जिम्मेदार है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "Office of the Economic Adviser, Ministry of Commerce and Industry",
+   "National Statistical Office",
+   "Securities and Exchange Board of India"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "आर्थिक सलाहकार कार्यालय, वाणिज्य और उद्योग मंत्रालय",
+   "राष्ट्रीय सांख्यिकी कार्यालय",
+   "भारतीय प्रतिभूति और विनिमय बोर्ड"
+  ],
+  "correct": 1,
+  "explainEn": "The WPI in India is compiled and published by the Office of the Economic Adviser in the Ministry of Commerce and Industry.",
+  "sourceHint": "Ministry of Commerce and Industry, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:10:40Z"
+ },
+ {
+  "id": "q_6da8c98e5b8dcf02",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian money markets, what is the maximum maturity period of a Treasury Bill issued by the Government of India?",
+  "qHi": "भारतीय मुद्रा बाजार के संदर्भ में, भारत सरकार द्वारा जारी ट्रेजरी बिल की अधिकतम परिपक्वता अवधि क्या है?",
+  "optsEn": [
+   "91 days",
+   "182 days",
+   "364 days",
+   "728 days"
+  ],
+  "optsHi": [
+   "91 दिन",
+   "182 दिन",
+   "364 दिन",
+   "728 दिन"
+  ],
+  "correct": 2,
+  "explainEn": "Treasury bills are short-term debt instruments issued by the Government of India with maturities of 91 days, 182 days, and 364 days.",
+  "sourceHint": "Reserve Bank of India FAQ on T-Bills",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:10:40Z"
+ },
+ {
+  "id": "q_352431394d426400",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What does the letter 'L' stand for in the liquidity aggregate measure 'LM3' published by the Reserve Bank of India?",
+  "qHi": "भारतीय रिजर्व बैंक द्वारा प्रकाशित तरलता समग्र माप 'LM3' में अक्षर 'L' का क्या अर्थ है?",
+  "optsEn": [
+   "Leverage",
+   "Liquidity",
+   "Liabilities",
+   "Loans"
+  ],
+  "optsHi": [
+   "लेভারেज",
+   "लिक्विडिटी",
+   "लायबिलिटीज",
+   "लोन्स"
+  ],
+  "correct": 1,
+  "explainEn": "RBI publishes liquidity aggregates (LM1, LM2, LM3) where 'L' stands for Liquidity, capturing broader measures including deposits with non-banking entities and term borrowings.",
+  "sourceHint": "RBI Bulletin / Monetary Policy Report",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:10:40Z"
+ },
+ {
+  "id": "q_7e99b6299779ab0f",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Prompt Corrective Action (PCA) framework for commercial banks, which of the following is considered a threshold parameter for triggering risk limits?",
+  "qHi": "वाणिज्यिक बैंकों के लिए त्वरित सुधारात्मक कार्रवाई (PCA) फ्रेमवर्क के तहत, जोखिम सीमा को ट्रिगर करने के लिए निम्नलिखित में से किसे थ्रेशोल्ड पैरामीटर माना जाता है?",
+  "optsEn": [
+   "Capital to Risk-Weighted Assets Ratio",
+   "Credit-Deposit Ratio",
+   "CASA Ratio",
+   "Statutory Liquidity Ratio"
+  ],
+  "optsHi": [
+   "पूंजी से जोखिम-भारित संपत्ति अनुपात",
+   "ऋण-जमा अनुपात",
+   "कासा अनुपात",
+   "वैधानिक तरलता अनुपात"
+  ],
+  "correct": 0,
+  "explainEn": "The PCA framework is invoked based on three parameters: Capital to Risk-Weighted Assets Ratio (CRAR), Net Non-Performing Assets (NPA), and Leverage Ratio.",
+  "sourceHint": "RBI Master Directions on PCA Framework",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:10:40Z"
  }
 ]

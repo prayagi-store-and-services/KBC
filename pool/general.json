@@ -30574,5 +30574,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-23T23:00:40Z"
+ },
+ {
+  "id": "q_886b0bccc788bb80",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which article of the Constitution of India deals with the Right to Equality before Law?",
+  "qHi": "भारत के संविधान का कौन सा अनुच्छेद कानून के समक्ष समानता के अधिकार से संबंधित है?",
+  "optsEn": [
+   "Article 14",
+   "Article 19",
+   "Article 21",
+   "Article 32"
+  ],
+  "optsHi": [
+   "अनुच्छेद 14",
+   "अनुच्छेद 19",
+   "अनुच्छेद 21",
+   "अनुच्छेद 32"
+  ],
+  "correct": 0,
+  "explainEn": "Article 14 of the Indian Constitution states that the State shall not deny to any person equality before the law or the equal protection of the laws within the territory of India.",
+  "sourceHint": "Constitution of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:08:19Z"
+ },
+ {
+  "id": "q_5ac194ba128d611a",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which mineral is mined extensively in the Khetri region of Rajasthan?",
+  "qHi": "राजस्थान के खेतड़ी क्षेत्र में बड़े पैमाने पर किस खनिज का खनन किया जाता है?",
+  "optsEn": [
+   "Bauxite",
+   "Copper",
+   "Mica",
+   "Iron ore"
+  ],
+  "optsHi": [
+   "बॉक्साइट",
+   "तांबा",
+   "अभ्रक",
+   "लोह अयस्क"
+  ],
+  "correct": 1,
+  "explainEn": "Khetri in Rajasthan is well known for its copper mines operated by Hindustan Copper Limited.",
+  "sourceHint": "Geological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:08:19Z"
+ },
+ {
+  "id": "q_aa3badba7b254cb3",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What was the code name of the Indian nuclear test conducted in May 1998 at Pokhran?",
+  "qHi": "मई 1998 में पोखरण में किए गए भारतीय परमाणु परीक्षण का कूट नाम क्या था?",
+  "optsEn": [
+   "Smiling Buddha",
+   "Operation Vijay",
+   "Operation Meghdoot",
+   "Operation Shakti"
+  ],
+  "optsHi": [
+   "स्माइलिंग बुद्ध",
+   "ऑपरेशन विजय",
+   "ऑपरेशन मेघदूत",
+   "ऑपरेशन शक्ति"
+  ],
+  "correct": 3,
+  "explainEn": "Pokhran-II, a series of five underground nuclear test explosions conducted in May 1998, was collectively designated as Operation Shakti.",
+  "sourceHint": "Department of Atomic Energy, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:10:50Z"
+ },
+ {
+  "id": "q_306835c628bb19bb",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which administrative division of the Mauryan Empire was governed from Taxila according to historical records?",
+  "qHi": "ऐतिहासिक अभिलेखों के अनुसार मौर्य साम्राज्य का कौन सा प्रशासनिक प्रभाग तक्षशिला से शासित था?",
+  "optsEn": [
+   "Uttarapatha",
+   "Avantiratha",
+   "Prachyapatha",
+   "Dakshinapatha"
+  ],
+  "optsHi": [
+   "उत्तरापथ",
+   "अवंतीरथ",
+   "प्राच्यपथ",
+   "दक्षिणपथ"
+  ],
+  "correct": 0,
+  "explainEn": "In the Mauryan Empire, Uttarapatha was the northern province, and its capital was Taxila.",
+  "sourceHint": "NCERT History Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:10:50Z"
+ },
+ {
+  "id": "q_fda73331ab225397",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary chemical composition of the mineral bauxite, the chief ore of aluminum?",
+  "qHi": "एल्युमिनियम के मुख्य अयस्क खनिज बॉक्साइट की प्राथमिक रासायनिक संरचना क्या है?",
+  "optsEn": [
+   "Aluminum sulfide",
+   "Hydrated aluminum oxide",
+   "Aluminum silicate",
+   "Aluminum carbonate"
+  ],
+  "optsHi": [
+   "एल्युमिनियम सल्फाइड",
+   "हाइड्रेटेड एल्युमिनियम ऑक्साइड",
+   "एल्युमिनियम सिलिकेट",
+   "एल्युमिनियम कार्बोनेट"
+  ],
+  "correct": 1,
+  "explainEn": "Bauxite is primarily composed of hydrated aluminum oxides, predominantly gibbsite, boehmite, and diaspore.",
+  "sourceHint": "Geological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-24T06:10:50Z"
  }
 ]
