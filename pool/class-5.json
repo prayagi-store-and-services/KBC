@@ -43286,5 +43286,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-25T13:55:17Z"
+ },
+ {
+  "id": "q_145e2d5b8a7ccbf1",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the direction of the sunrise?",
+  "qHi": "सूर्य उदय किस दिशा में होता है?",
+  "optsEn": [
+   "North",
+   "South",
+   "East",
+   "West"
+  ],
+  "optsHi": [
+   "उत्तर",
+   "दक्षिण",
+   "पूर्व",
+   "पश्चिम"
+  ],
+  "correct": 2,
+  "explainEn": "The Sun always rises in the East due to the rotation of the Earth.",
+  "sourceHint": "NCERT Class 5 Geography basics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:57:14Z"
+ },
+ {
+  "id": "q_09cc57aa6e64f808",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organ system in the human body is primarily responsible for pumping blood?",
+  "qHi": "मानव शरीर में कौन सा अंग तंत्र मुख्य रूप से रक्त पंप करने के लिए जिम्मेदार है?",
+  "optsEn": [
+   "Respiratory system",
+   "Digestive system",
+   "Circulatory system",
+   "Nervous system"
+  ],
+  "optsHi": [
+   "श्वसन तंत्र",
+   "पाचन तंत्र",
+   "संचरण तंत्र",
+   "तंत्रिका तंत्र"
+  ],
+  "correct": 2,
+  "explainEn": "The circulatory system, which includes the heart and blood vessels, pumps and transports blood throughout the body.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:58:44Z"
+ },
+ {
+  "id": "q_194065764d80ccb9",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What type of mirror is commonly used as a rear-view mirror in vehicles due to its ability to give a wider field of view?",
+  "qHi": "वाहनों में पीछे का दृश्य देखने के लिए आमतौर पर किस प्रकार के दर्पण का उपयोग किया जाता है क्योंकि यह व्यापक क्षेत्र का दृश्य देता है?",
+  "optsEn": [
+   "Concave mirror",
+   "Convex mirror",
+   "Plane mirror",
+   "Inverted mirror"
+  ],
+  "optsHi": [
+   "अवतल दर्पण",
+   "उत्तल दर्पण",
+   "समतल दर्पण",
+   "उल्टा दर्पण"
+  ],
+  "correct": 1,
+  "explainEn": "Convex mirrors are used as rear-view mirrors because they always give an erect, diminished image, enabling drivers to view a large area.",
+  "sourceHint": "NCERT Science Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:58:44Z"
+ },
+ {
+  "id": "q_e4ae9d3d0c390449",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of these vitamins is primarily obtained by the human body through exposure to sunlight?",
+  "qHi": "इनमें से कौन सा विटामिन मानव शरीर को मुख्य रूप से सूर्य के प्रकाश के संपर्क में आने से प्राप्त होता है?",
+  "optsEn": [
+   "Vitamin A",
+   "Vitamin B",
+   "Vitamin C",
+   "Vitamin D"
+  ],
+  "optsHi": [
+   "विटामिन ए",
+   "विटामिन बी",
+   "विटामिन सी",
+   "विटामिन डी"
+  ],
+  "correct": 3,
+  "explainEn": "Vitamin D is produced in the skin when it is exposed to ultraviolet rays from sunlight.",
+  "sourceHint": "NCERT Class 6 Science (Health and Nutrition)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:58:44Z"
  }
 ]

@@ -57118,5 +57118,285 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-25T13:57:14Z"
+ },
+ {
+  "id": "q_980ef39f9cafa4e0",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which type of bank account generally does not earn any interest?",
+  "qHi": "किस प्रकार के बैंक खाते पर आमतौर पर कोई ब्याज नहीं मिलता है?",
+  "optsEn": [
+   "Current Account",
+   "Savings Account",
+   "Fixed Deposit Account",
+   "Recurring Deposit Account"
+  ],
+  "optsHi": [
+   "चालू खाता",
+   "बचत खाता",
+   "सावधि जमा खाता",
+   "आवर्ती जमा खाता"
+  ],
+  "correct": 0,
+  "explainEn": "Current accounts are meant for businesses and commercial transactions and do not offer interest on deposits.",
+  "sourceHint": "Banking Ombudsman guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:57:08Z"
+ },
+ {
+  "id": "q_fa1755f109b089c8",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization in India regulates and develops the microfinance, agriculture, and rural sectors?",
+  "qHi": "भारत में कौन सा संगठन सूक्ष्म वित्त, कृषि और ग्रामीण क्षेत्रों को विनियमित और विकसित करता है?",
+  "optsEn": [
+   "SIDBI",
+   "NABARD",
+   "SEBI",
+   "EXIM Bank"
+  ],
+  "optsHi": [
+   "सिडबी",
+   "नाबार्ड",
+   "सेबी",
+   "एक्जिम बैंक"
+  ],
+  "correct": 1,
+  "explainEn": "NABARD (National Bank for Agriculture and Rural Development) is the apex regulatory body for overall rural development in India.",
+  "sourceHint": "NABARD Act, 1981 and Reserve Bank of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:58:16Z"
+ },
+ {
+  "id": "q_3a714b0540f13f35",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the maximum limit for transactions under the Immediate Payment Service (IMPS) as regulated by NPCI?",
+  "qHi": "NPCI द्वारा विनियमित तत्काल भुगतान सेवा (IMPS) के तहत लेनदेन के लिए अधिकतम सीमा क्या है?",
+  "optsEn": [
+   "Rupees 1 Lakh",
+   "Rupees 2 Lakhs",
+   "Rupees 5 Lakhs",
+   "No upper limit"
+  ],
+  "optsHi": [
+   "1 लाख रुपये",
+   "2 लाख रुपये",
+   "5 लाख रुपये",
+   "कोई ऊपरी सीमा नहीं"
+  ],
+  "correct": 2,
+  "explainEn": "The Reserve Bank of India and NPCI increased the maximum per-transaction limit for IMPS to Rupees 5 Lakhs.",
+  "sourceHint": "National Payments Corporation of India (NPCI) circulars",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:58:16Z"
+ },
+ {
+  "id": "q_3037f955a685935e",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which financial institution in India is exclusively mandated to promote and finance Micro, Small, and Medium Enterprises (MSMEs)?",
+  "qHi": "भारत में कौन सा वित्तीय संस्थान विशेष रूप से सूक्ष्म, लघु और मध्यम उद्यमों (MSMEs) को बढ़ावा देने और वित्त पोषित करने के लिए अधिकृत है?",
+  "optsEn": [
+   "NABARD",
+   "SIDBI",
+   "IFCI",
+   "NHB"
+  ],
+  "optsHi": [
+   "नाबार्ड",
+   "सिडबी",
+   "आईएफसीआई",
+   "एनएचबी"
+  ],
+  "correct": 1,
+  "explainEn": "SIDBI (Small Industries Development Bank of India) is the principal financial institution for the promotion and financing of MSMEs.",
+  "sourceHint": "SIDBI Act, 1989 and Ministry of MSME",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:58:16Z"
+ },
+ {
+  "id": "q_6593684e98d2c976",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the letter 'L' stand for in the Liquidity Coverage Ratio (LCR), a standard introduced under Basel III?",
+  "qHi": "बेसल III के तहत पेश किए गए मानक, तरलता कवरेज अनुपात (LCR) में अक्षर 'L' का क्या अर्थ है?",
+  "optsEn": [
+   "Liability",
+   "Liquidity",
+   "Leverage",
+   "Ledger"
+  ],
+  "optsHi": [
+   "लायबिलिटी",
+   "लिक्विडिटी",
+   "लेवेज",
+   "लेजर"
+  ],
+  "correct": 1,
+  "explainEn": "LCR stands for Liquidity Coverage Ratio, which ensures that banks have an adequate stock of unencumbered high-quality liquid assets.",
+  "sourceHint": "Basel III framework by Bank for International Settlements (BIS)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:58:16Z"
+ },
+ {
+  "id": "q_447372db559e26dc",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Prompt Corrective Action (PCA) framework for Scheduled Commercial Banks in India, which of the following is classified as a risk threshold indicator relating to asset quality?",
+  "qHi": "भारत में अनुसूचित वाणिज्यिक बैंकों के लिए त्वरित सुधार कार्रवाई (PCA) ढांचे के तहत, निम्नलिखित में से किसे परिसंपत्ति गुणवत्ता से संबंधित जोखिम सीमा संकेतक के रूप में वर्गीकृत किया गया है?",
+  "optsEn": [
+   "Return on Assets",
+   "Tier 1 Leverage Ratio",
+   "Net Non-Performing Advances ratio",
+   "Liquidity Coverage Ratio"
+  ],
+  "optsHi": [
+   "परिसंपत्तियों पर रिटर्न",
+   "टियर 1 उत्तोलन अनुपात",
+   "शुद्ध गैर-निष्पादित अग्रिम अनुपात",
+   "तरलता कवरेज अनुपात"
+  ],
+  "correct": 2,
+  "explainEn": "The PCA framework monitors three main parameters: Capital (CRAR/Common Equity Tier 1), Asset Quality (Net NPA ratio), and Profitability (Return on Assets).",
+  "sourceHint": "RBI Master Directions on PCA Framework",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:59:12Z"
+ },
+ {
+  "id": "q_4c8a3d5ce0dda38c",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of international trade finance, which document of title to goods is issued by a carrier acknowledging receipt of goods for shipment and is also a negotiable instrument?",
+  "qHi": "अंतर्राष्ट्रीय व्यापार वित्त के संदर्भ में, माल के स्वामित्व का कौन सा दस्तावेज एक वाहक द्वारा शिपमेंट के लिए माल की प्राप्ति को स्वीकार करते हुए जारी किया जाता है और यह एक negotiable instrument भी है?",
+  "optsEn": [
+   "Bill of Lading",
+   "Air Waybill",
+   "Mate's Receipt",
+   "Certificate of Origin"
+  ],
+  "optsHi": [
+   "बिल ऑफ लैडिंग",
+   "एयर वेबिल",
+   "मेट्स रसीद",
+   "मूल प्रमाण पत्र"
+  ],
+  "correct": 0,
+  "explainEn": "A Bill of Lading serves as a receipt of goods, a contract of carriage, and a document of title, making it a transferable negotiable instrument unlike an Air Waybill.",
+  "sourceHint": "Uniform Customs and Practice for Documentary Credits (UCPDC)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:59:12Z"
+ },
+ {
+  "id": "q_0211694c6ade246d",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific category of Non-Performing Assets (NPAs) has remained in the substandard category for a period exceeding 12 months but not exceeding 3 years?",
+  "qHi": "गैर-निष्पादित परिसंपत्तियों (NPA) की कौन सी विशिष्ट श्रेणी 12 महीने से अधिक लेकिन 3 वर्ष से अधिक न होने की अवधि के लिए उप-मान (substandard) श्रेणी में रही है?",
+  "optsEn": [
+   "Substandard asset",
+   "Doubtful asset - 1",
+   "Doubtful asset - 2",
+   "Loss asset"
+  ],
+  "optsHi": [
+   "उप-मान परिसंपत्ति",
+   "संदिग्ध परिसंपत्ति - 1",
+   "संदिग्ध परिसंपत्ति - 2",
+   "हानि परिसंपत्ति"
+  ],
+  "correct": 1,
+  "explainEn": "An asset remains substandard for up to 12 months. If it remains in the doubtful category, Doubtful 1 (D1) applies up to 1 year, Doubtful 2 (D2) from 1 to 3 years, and Doubtful 3 (D3) beyond 3 years.",
+  "sourceHint": "RBI Prudential Norms on Income Recognition, Asset Classification and Provisioning",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:59:12Z"
+ },
+ {
+  "id": "q_065379d9781967a1",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which financial market instrument issued by the Reserve Bank of India on behalf of the Government of India does not carry any coupon rate but is sold at a discount to its face value?",
+  "qHi": "भारत सरकार की ओर से भारतीय रिजर्व बैंक द्वारा जारी किया जाने वाला कौन सा वित्तीय बाजार साधन कोई कूपन दर नहीं रखता है बल्कि उसके अंकित मूल्य पर छूट के साथ बेचा जाता है?",
+  "optsEn": [
+   "Dated Government Securities",
+   "Treasury Bills",
+   "Cash Management Bills",
+   "State Development Loans"
+  ],
+  "optsHi": [
+   "दिनांकित सरकारी प्रतिभूतियाँ",
+   "राजकोषीय हुंडी (Treasury Bills)",
+   "नकद प्रबंधन बिल",
+   "राज्य विकास ऋण"
+  ],
+  "correct": 1,
+  "explainEn": "Treasury Bills (T-Bills) are zero-coupon instruments issued by the RBI on behalf of the Central Government at a discount and redeemed at face value.",
+  "sourceHint": "RBI Handbook of Statistics on Indian Economy",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:59:12Z"
+ },
+ {
+  "id": "q_646284c907dc6ae8",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary purpose of the 'Countercyclical Capital Buffer' (CCyB) introduced under the Basel III norms for commercial banks?",
+  "qHi": "वाणिज्यिक बैंकों के लिए बेसल III मानदंडों के तहत शुरू किए गए 'काउंटरसाइक्लिकल कैपिटल बफर' (CCyB) का मुख्य उद्देश्य क्या है?",
+  "optsEn": [
+   "To protect banks against specific credit concentration risks",
+   "To ensure banks maintain adequate liquidity during daily settlements",
+   "To safeguard the banking sector from systemic risks arising from excess credit growth",
+   "To manage foreign exchange volatility in international trade"
+  ],
+  "optsHi": [
+   "विशिष्ट क्रेडिट एकाग्रता जोखिमों के खिलाफ बैंकों की रक्षा करना",
+   "यह सुनिश्चित करना कि बैंक दैनिक निपटान के दौरान पर्याप्त तरलता बनाए रखें",
+   "अत्यधिक ऋण वृद्धि से उत्पन्न होने वाले प्रणालीगत जोखिमों से बैंकिंग क्षेत्र की रक्षा करना",
+   "अंतर्राष्ट्रीय व्यापार में विदेशी मुद्रा अस्थिरता का प्रबंधन करना"
+  ],
+  "correct": 2,
+  "explainEn": "The CCyB aims to ensure that banking system capital requirements take account of the macro-financial environment in which banks operate, building up capital in boom times to absorb losses during busts.",
+  "sourceHint": "Basel Committee on Banking Supervision (BCBS) / RBI Guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:59:12Z"
  }
 ]

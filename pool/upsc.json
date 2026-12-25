@@ -53310,5 +53310,257 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-25T13:56:42Z"
+ },
+ {
+  "id": "q_e69cf1940365c7b4",
+  "group": "upsc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which planet in our solar system has the maximum number of natural satellites or moons, as confirmed by recent astronomical discoveries?",
+  "qHi": "हाल की खगोलीय खोजों के अनुसार, हमारे सौर मंडल के किस ग्रह के पास प्राकृतिक उपग्रहों या चंद्रमाओं की संख्या सबसे अधिक है?",
+  "optsEn": [
+   "Jupiter",
+   "Saturn",
+   "Uranus",
+   "Neptune"
+  ],
+  "optsHi": [
+   "बृहस्पति",
+   "शनि",
+   "यूरेनस",
+   "नेपच्यून"
+  ],
+  "correct": 1,
+  "explainEn": "Saturn holds the record for having the largest number of confirmed natural satellites in the solar system.",
+  "sourceHint": "NASA Solar System Exploration",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:57:02Z"
+ },
+ {
+  "id": "q_088962567c4e8640",
+  "group": "upsc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "In which historical site were the famous rock-cut caves of Ajanta and Ellora excavated?",
+  "qHi": "अजंता और एलोरा की प्रसिद्ध चट्टان को काटकर बनाई गई गुफाओं की खुदाई किस ऐतिहासिक स्थल पर की गई थी?",
+  "optsEn": [
+   "Aurangabad district, Maharashtra",
+   "Bhopal district, Madhya Pradesh",
+   "Junagadh district, Gujarat",
+   "Mysuru district, Karnataka"
+  ],
+  "optsHi": [
+   "औरंगाबाद जिला, महाराष्ट्र",
+   "भोपाल जिला, मध्य प्रदेश",
+   "जूनागढ़ जिला, गुजरात",
+   "मैसूर जिला, कर्नाटक"
+  ],
+  "correct": 0,
+  "explainEn": "The Ajanta and Ellora caves are located in the Aurangabad district (now Chhatrapati Sambhajinagar) of Maharashtra.",
+  "sourceHint": "NCERT History Class 12, Archaeological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:57:02Z"
+ },
+ {
+  "id": "q_3632c7abe93d29d5",
+  "group": "upsc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following crops is classified as a Kharif crop in India?",
+  "qHi": "निम्नलिखित में से किस फसल को भारत में खरीफ की फसल के रूपમાં वर्गीकृत किया गया है?",
+  "optsEn": [
+   "Wheat",
+   "Barley",
+   "Paddy",
+   "Mustard"
+  ],
+  "optsHi": [
+   "गेहूं",
+   "जौ",
+   "धान",
+   "सरसों"
+  ],
+  "correct": 2,
+  "explainEn": "Paddy (rice) is a major Kharif crop grown with the onset of the monsoon rains in India.",
+  "sourceHint": "NCERT Agriculture Chapter, Ministry of Agriculture",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:57:02Z"
+ },
+ {
+  "id": "q_53c2b129102c9f22",
+  "group": "upsc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "The institution of Lokpal at the central level in India was established under an Act passed in which year?",
+  "qHi": "भारत में केंद्रीय स्तर पर लोकपाल संस्था की स्थापना किस वर्ष पारित अधिनियम के तहत की गई थी?",
+  "optsEn": [
+   "2005",
+   "2013",
+   "2016",
+   "2019"
+  ],
+  "optsHi": [
+   "2005",
+   "2013",
+   "2016",
+   "2019"
+  ],
+  "correct": 1,
+  "explainEn": "The Lokpal and Lokayuktas Act was passed by the Parliament of India in 2013.",
+  "sourceHint": "Department of Personnel and Training (DoPT), PIB",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:57:02Z"
+ },
+ {
+  "id": "q_35c02bf0f99412ef",
+  "group": "upsc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the provisions of the Wildlife Protection Act, 1972, which of the following is prohibited?",
+  "qHi": "वन्यजीव संरक्षण अधिनियम, 1972 के प्रावधानों के तहत, निम्नलिखित में से क्या प्रतिबंधित है?",
+  "optsEn": [
+   "Hunting of any wild animal specified in Schedules I to IV",
+   "Cultivation of medicinal plants on private agricultural lands",
+   "Beekeeping within reserved forest boundaries with permits",
+   "Traditional fishing by local communities in non-protected areas"
+  ],
+  "optsHi": [
+   "अनुसूची I से IV में निर्दिष्ट किसी भी जंगली जानवर का शिकार करना",
+   "निजी कृषि भूमि पर औषधीय पौधों की खेती",
+   "परमिट के साथ आरक्षित वन सीमाओं के भीतर मधुमक्खी पालन",
+   "गैर-संरक्षित क्षेत्रों में स्थानीय समुदायों द्वारा पारंपरिक मछली पकड़ना"
+  ],
+  "correct": 0,
+  "explainEn": "Section 9 of the Wildlife Protection Act, 1972, prohibits the hunting of any wild animal specified in Schedules I, II, III, and IV.",
+  "sourceHint": "Wildlife Protection Act, 1972 (Bare Act)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:57:49Z"
+ },
+ {
+  "id": "q_d9b802498a6f54c2",
+  "group": "upsc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In Indian architecture, the term 'Mandapa' refers to which of the following?",
+  "qHi": "भारतीय वास्तुकला में, 'मंडप' शब्द किसे संदर्भित करता है?",
+  "optsEn": [
+   "The sanctum sanctorum housing the main deity",
+   "The pillared hall in front of the temple sanctum",
+   "The curved tower rising above the sanctum",
+   "The gateway leading into the temple complex"
+  ],
+  "optsHi": [
+   "मुख्य देवता को रखने वाला गर्भगृह",
+   "मंदिर के गर्भगृह के सामने का स्तंभयुक्त हॉल",
+   "गर्भगृह के ऊपर उठने वाला वक्र मीनार",
+   "मंदिर परिसर में प्रवेश करने वाला द्वार"
+  ],
+  "correct": 1,
+  "explainEn": "A mandapa in Indian temple architecture is a pillared hall or pavilion for public ceremonies, situated immediately in front of the temple sanctum (garbhagriha).",
+  "sourceHint": "An Introduction to Indian Art, Class XI NCERT",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:57:49Z"
+ },
+ {
+  "id": "q_a37156a7c7bbc3fc",
+  "group": "upsc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian monetary policy, which of the following institutions regulates the Clearing Corporation of India Limited (CCIL)?",
+  "qHi": "भारतीय मौद्रिक नीति के संदर्भ में, निम्नलिखित में से कौन सी संस्था क्लियरिंग कॉर्पोरेशन ऑफ़ इंडिया लिमिटेड (CCIL) को विनियमित करती है?",
+  "optsEn": [
+   "Securities and Exchange Board of India",
+   "Reserve Bank of India",
+   "Ministry of Finance",
+   "National Bank for Agriculture and Rural Development"
+  ],
+  "optsHi": [
+   "भारतीय प्रतिभूति और विनिमय बोर्ड",
+   "भारतीय रिजर्व बैंक",
+   "वित्त मंत्रालय",
+   "राष्ट्रीय कृषि और ग्रामीण विकास बैंक"
+  ],
+  "correct": 1,
+  "explainEn": "CCIL sets up and operates clearing and settlement systems for money, government securities, and foreign exchange markets, and is regulated by the Reserve Bank of India under the Payment and Settlement Systems Act, 2007.",
+  "sourceHint": "RBI Official Website and Economic Survey",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:59:02Z"
+ },
+ {
+  "id": "q_798dc1eb67cdfc1f",
+  "group": "upsc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which of the following Harappan sites is characterized by the presence of a dockyard?",
+  "qHi": "निम्नलिखित में से किस हड़प्पा स्थल की विशेषता गोदी (डॉकिंग यार्ड) की उपस्थिति है?",
+  "optsEn": [
+   "Harappa",
+   "Kalibangan",
+   "Lothal",
+   "Banawali"
+  ],
+  "optsHi": [
+   "हड़प्पा",
+   "कालीबंगा",
+   "लोथल",
+   "बनावाली"
+  ],
+  "correct": 2,
+  "explainEn": "Lothal, situated in Gujarat, is famous for the discovery of a massive brick structure identified as a tidal dockyard, linking the city to an ancient course of the Sabarmati river.",
+  "sourceHint": "NCERT Class 12 History - Bricks, Beads and Bones",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:59:02Z"
+ },
+ {
+  "id": "q_5c4d9470ff05606f",
+  "group": "upsc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian art and architecture, the 'Panchayatana' style refers to:",
+  "qHi": "भारतीय कला और वास्तुकला के संदर्भ में, 'पंचायतन' शैली का तात्पर्य है:",
+  "optsEn": [
+   "A five-tier administrative council in ancient village governance",
+   "A temple architectural style with a central shrine surrounded by four subsidiary shrines",
+   "A musical scale comprising five fundamental notes used in classical ragas",
+   "A system of five primary land revenue assessment circles in medieval India"
+  ],
+  "optsHi": [
+   "प्राचीन ग्राम शासन में पांच स्तरीय प्रशासनिक परिषद",
+   "चार सहायक मंदिरों से घिरे केंद्रीय मंदिर के साथ एक मंदिर वास्तुकला शैली",
+   "शास्त्रीय रागों में प्रयुक्त पांच मौलिक स्वरों वाला एक संगीत पैमाना",
+   "मध्यकालीन भारत में पांच प्राथमिक भूमि राजस्व मूल्यांकन चक्रों की प्रणाली"
+  ],
+  "correct": 1,
+  "explainEn": "Panchayatana is a style of temple architecture where the main shrine is built on a rectangular plinth with four smaller subsidiary shrines at the four corners.",
+  "sourceHint": "NCERT Class 11 Fine Arts - An Introduction to Indian Art",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T22:59:02Z"
  }
 ]
