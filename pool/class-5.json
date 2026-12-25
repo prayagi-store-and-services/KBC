@@ -43202,5 +43202,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-24T22:58:55Z"
+ },
+ {
+  "id": "q_6eaaf1bcbf58b460",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "How many lines of stars are there in the constellation Ursa Major commonly known as?",
+  "qHi": "सप्तर्षि तारामंडल में कितने मुख्य तारे होते हैं?",
+  "optsEn": [
+   "Five",
+   "Six",
+   "Seven",
+   "Eight"
+  ],
+  "optsHi": [
+   "पाँच",
+   "छह",
+   "सात",
+   "आठ"
+  ],
+  "correct": 2,
+  "explainEn": "Ursa Major is also known as Saptarshi, which means a group of seven stars.",
+  "sourceHint": "NCERT Class 6 Geography / General Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T13:50:48Z"
+ },
+ {
+  "id": "q_1e34bfdf474dc824",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which type of waste decomposes easily and mixes with the soil?",
+  "qHi": "किस प्रकार का कचरा आसानी से सड़ जाता है और मिट्टी में मिल जाता है?",
+  "optsEn": [
+   "Plastic bag",
+   "Glass bottle",
+   "Vegetable peel",
+   "Aluminum can"
+  ],
+  "optsHi": [
+   "प्लास्टिक बैग",
+   "कांच की बोतल",
+   "सब्जी के छिलके",
+   "एल्युमिनियम का डिब्बा"
+  ],
+  "correct": 2,
+  "explainEn": "Vegetable peels are biodegradable and decompose easily in the soil.",
+  "sourceHint": "NCERT Class 5 EVS",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T13:50:48Z"
+ },
+ {
+  "id": "q_71e6b1878bcc7a3b",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of these lines of latitude passes directly through India?",
+  "qHi": "अक्षांश रेखाओं में से कौन सी भारत के लगभग बीच से गुजरती है?",
+  "optsEn": [
+   "Equator",
+   "Tropic of Cancer",
+   "Tropic of Capricorn",
+   "Arctic Circle"
+  ],
+  "optsHi": [
+   "भूमध्य रेखा",
+   "कर्क रेखा",
+   "मकर रेखा",
+   "आर्कटिक वृत्त"
+  ],
+  "correct": 1,
+  "explainEn": "The Tropic of Cancer passes through the middle of India, dividing the country into two parts.",
+  "sourceHint": "NCERT Class 6 Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T13:55:17Z"
  }
 ]

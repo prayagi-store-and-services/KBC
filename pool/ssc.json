@@ -31414,5 +31414,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-24T22:58:41Z"
+ },
+ {
+  "id": "q_841021ec59c4eb9c",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which constitutional article provides for the appointment of the Prime Minister of India by the President?",
+  "qHi": "भारत के राष्ट्रपति द्वारा प्रधानमंत्री की नियुक्ति का प्रावधान कौन सा संवैधानिक अनुच्छेद करता है?",
+  "optsEn": [
+   "Article 74",
+   "Article 75",
+   "Article 78",
+   "Article 81"
+  ],
+  "optsHi": [
+   "अनुच्छेद 74",
+   "अनुच्छेद 75",
+   "अनुच्छेद 78",
+   "अनुच्छेद 81"
+  ],
+  "correct": 1,
+  "explainEn": "Article 75 of the Constitution of India states that the Prime Minister shall be appointed by the President and the other Ministers shall be appointed by the President on the advice of the Prime Minister.",
+  "sourceHint": "Constitution of India, Part V",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T13:53:41Z"
+ },
+ {
+  "id": "q_8beb241e3b14fb8a",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which battle is generally considered to have laid the foundation of the Mughal Empire in India?",
+  "qHi": "किस युद्ध को आमतौर पर भारत में मुगल साम्राज्य की नींव रखने वाला माना जाता है?",
+  "optsEn": [
+   "First Battle of Panipat",
+   "Battle of Plassey",
+   "Battle of Buxar",
+   "Battle of Khanwa"
+  ],
+  "optsHi": [
+   "पानीपत का प्रथम युद्ध",
+   "प्लासी का युद्ध",
+   "बक्सर का युद्ध",
+   "खानवा का युद्ध"
+  ],
+  "correct": 0,
+  "explainEn": "The First Battle of Panipat in 1526 was fought between Babur and Ibrahim Lodi, leading to the establishment of the Mughal Empire.",
+  "sourceHint": "NCERT History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T13:53:41Z"
  }
 ]

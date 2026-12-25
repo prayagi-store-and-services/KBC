@@ -31078,5 +31078,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-24T22:58:51Z"
+ },
+ {
+  "id": "q_d6edcbe8e4b03c7f",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Ajanta Caves, known for their rock-cut cave monuments and paintings, are located in which district of Maharashtra?",
+  "qHi": "रॉक-कट गुफा स्मारकों और चित्रों के लिए प्रसिद्ध अजंता की गुफाएं महाराष्ट्र के किस जिले में स्थित हैं?",
+  "optsEn": [
+   "Aurangabad",
+   "Pune",
+   "Nagpur",
+   "Nashik"
+  ],
+  "optsHi": [
+   "औरंगाबाद",
+   "पुणे",
+   "नागपुर",
+   "नासिक"
+  ],
+  "correct": 0,
+  "explainEn": "The Ajanta Caves are located in the Chhatrapati Sambhaji Nagar (formerly Aurangabad) district of Maharashtra.",
+  "sourceHint": "Archaeological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T13:55:13Z"
+ },
+ {
+  "id": "q_f1091c31a930c45c",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the context of Indian banking, what does the letter 'I' stand for in the acronym IFSC?",
+  "qHi": "भारतीय बैंकिंग के संदर्भ में, संक्षिप्त नाम IFSC में अक्षर 'I' का क्या अर्थ है?",
+  "optsEn": [
+   "International",
+   "Indian",
+   "Interbank",
+   "Investment"
+  ],
+  "optsHi": [
+   "अंतर्राष्ट्रीय",
+   "इंडियन",
+   "इंटरबैंक",
+   "इन्वेस्टमेंट"
+  ],
+  "correct": 1,
+  "explainEn": "IFSC stands for Indian Financial System Code, which is an 11-character alphanumeric code used for electronic fund transfers.",
+  "sourceHint": "Reserve Bank of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T13:55:13Z"
+ },
+ {
+  "id": "q_d0a7119e3622773a",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "The famous wildlife sanctuary Kaziranga National Park is primarily famous for the conservation of which animal?",
+  "qHi": "प्रसिद्ध वन्यजीव अभ्यारण्य काजीरंगा राष्ट्रीय उद्यान मुख्य रूप से किस जानवर के संरक्षण के लिए प्रसिद्ध है?",
+  "optsEn": [
+   "Asian Elephant",
+   "One-horned Rhinoceros",
+   "Bengal Tiger",
+   "Asiatic Lion"
+  ],
+  "optsHi": [
+   "एशियाई हाथी",
+   "एक सींग वाला गैंडा",
+   "बंगाल टाइगर",
+   "एशियाई शेर"
+  ],
+  "correct": 1,
+  "explainEn": "Kaziranga National Park in Assam is world-renowned for hosting two-thirds of the world's great Indian one-horned rhinoceroses.",
+  "sourceHint": "Ministry of Environment, Forest and Climate Change",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-25T13:55:13Z"
  }
 ]
