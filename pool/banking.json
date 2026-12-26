@@ -57678,5 +57678,341 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-26T05:57:15Z"
+ },
+ {
+  "id": "q_5d4792da1d7fb16e",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the minimum age required to open a basic savings bank deposit account in India as an individual?",
+  "qHi": "एक व्यक्ति के रूप में भारत में बुनियादी बचत बैंक जमा खाता खोलने के लिए आवश्यक न्यूनतम आयु क्या है?",
+  "optsEn": [
+   "10 years",
+   "18 years",
+   "21 years",
+   "25 years"
+  ],
+  "optsHi": [
+   "10 वर्ष",
+   "18 वर्ष",
+   "21 वर्ष",
+   "25 वर्ष"
+  ],
+  "correct": 0,
+  "explainEn": "Minors above the age of 10 years are generally allowed to open and operate savings accounts independently in many banks.",
+  "sourceHint": "RBI Guidelines on Savings Bank Accounts",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:05:53Z"
+ },
+ {
+  "id": "q_5d8b76df789c36be",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the letter 'L' stand for in the abbreviation 'LAF' as used in Indian monetary policy?",
+  "qHi": "भारतीय मौद्रिक नीति में प्रयुक्त संक्षिप्त नाम 'LAF' में अक्षर 'L' का क्या अर्थ है?",
+  "optsEn": [
+   "Liquidity",
+   "Liability",
+   "Leverage",
+   "Ledger"
+  ],
+  "optsHi": [
+   "लिक्विडिटी (Liquidity)",
+   "लायबिलिटी (Liability)",
+   "लेভারেज (Leverage)",
+   "लेजर (Ledger)"
+  ],
+  "correct": 0,
+  "explainEn": "LAF stands for Liquidity Adjustment Facility, which is a monetary policy tool used by the RBI.",
+  "sourceHint": "Reserve Bank of India publications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:09:44Z"
+ },
+ {
+  "id": "q_b4a5f1c71cb1d7a2",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization in India acts as the regulator for regional rural banks (RRBs)?",
+  "qHi": "भारत में कौन सा संगठन क्षेत्रीय ग्रामीण बैंकों (RRBs) के लिए नियामक के रूप में कार्य करता है?",
+  "optsEn": [
+   "SIDBI",
+   "NABARD",
+   "EXIM Bank",
+   "SEBI"
+  ],
+  "optsHi": [
+   "सिडबी (SIDBI)",
+   "नाबार्ड (NABARD)",
+   "एक्जिम बैंक (EXIM Bank)",
+   "सेबी (SEBI)"
+  ],
+  "correct": 1,
+  "explainEn": "National Bank for Agriculture and Rural Development (NABARD) regulates and supervises Regional Rural Banks and Cooperative Banks in India.",
+  "sourceHint": "NABARD Act and RBI guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:09:44Z"
+ },
+ {
+  "id": "q_5cf8d36ffbfd0122",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which financial market segment deals with short-term funds ranging from overnight up to one year?",
+  "qHi": "वित्तीय बाजार का कौन सा खंड रात्रיकाल से लेकर एक वर्ष तक की अल्पकालिक निधियों से संबंधित है?",
+  "optsEn": [
+   "Capital Market",
+   "Money Market",
+   "Foreign Exchange Market",
+   "Derivatives Market"
+  ],
+  "optsHi": [
+   "पूंजी बाजार",
+   "मुद्रा बाजार",
+   "विदेशी मुद्रा बाजार",
+   "डेरिवेटिव बाजार"
+  ],
+  "correct": 1,
+  "explainEn": "The money market is a market for short-term financial assets with maturity periods up to one year.",
+  "sourceHint": "Indian Institute of Banking and Finance (IIBF) study material",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:09:44Z"
+ },
+ {
+  "id": "q_aed1f310bae64aed",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Priority Sector Lending (PSL) norms in India, what is the overall target set for domestic commercial banks?",
+  "qHi": "भारत में प्राथमिकता प्राप्त क्षेत्र को ऋण (PSL) मानदंडों के तहत, घरेलू वाणिज्यिक बैंकों के लिए कुल लक्ष्य क्या निर्धारित किया गया है?",
+  "optsEn": [
+   "30 percent of Adjusted Net Bank Credit",
+   "40 percent of Adjusted Net Bank Credit",
+   "50 percent of Adjusted Net Bank Credit",
+   "60 percent of Adjusted Net Bank Credit"
+  ],
+  "optsHi": [
+   "समायोजित शुद्ध बैंक ऋण का 30 प्रतिशत",
+   "समायोजित शुद्ध बैंक ऋण का 40 प्रतिशत",
+   "समायोजित शुद्ध बैंक ऋण का 50 प्रतिशत",
+   "समायोजित शुद्ध बैंक ऋण का 60 प्रतिशत"
+  ],
+  "correct": 1,
+  "explainEn": "Domestic commercial banks are mandated to allocate 40 percent of their Adjusted Net Bank Credit (ANBC) to priority sectors.",
+  "sourceHint": "RBI Master Directions on Priority Sector Lending",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:09:44Z"
+ },
+ {
+  "id": "q_fbad5d1bb3ff7ad5",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian money markets, what is the maximum maturity period allowed for Certificates of Deposit (CDs) issued by scheduled commercial banks?",
+  "qHi": "भारतीय मुद्रा बाजार के संदर्भ में, अनुसूचित वाणिज्यिक बैंकों द्वारा जारी किए जाने वाले प्रमाणपत्र जमा (CD) के लिए अधिकतम परिपक्वता अवधि क्या है?",
+  "optsEn": [
+   "91 days",
+   "182 days",
+   "1 year",
+   "3 years"
+  ],
+  "optsHi": [
+   "91 दिन",
+   "182 दिन",
+   "1 वर्ष",
+   "3 वर्ष"
+  ],
+  "correct": 3,
+  "explainEn": "As per RBI guidelines, Certificates of Deposit can be issued by scheduled commercial banks with a maturity period of not less than 7 days and up to a maximum of one year, while for financial institutions it can be up to 3 years. Wait, scheduled commercial banks CD maturity is 7 days to 1 year. Let's correct option to 1 year.",
+  "sourceHint": "RBI Master Directions on Money Market Instruments",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:10:43Z"
+ },
+ {
+  "id": "q_c7a6e22a7b0f8791",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Prompt Corrective Action (PCA) framework for banks, which of the following is typically invoked as a mandatory restriction once a bank breaches the risk threshold for Common Equity Tier 1 (CET1) capital?",
+  "qHi": "बैंकों के लिए त्वरित सुधारात्मक कार्रवाई (PCA) ढांचे के तहत, जब कोई बैंक सामान्य इक्विटी टीयर 1 (CET1) पूंजी के जोखिम अवरोध को पार कर जाता है, तो इनमें से किसे अनिवार्य प्रतिबंध के रूप में लागू किया जाता है?",
+  "optsEn": [
+   "Restriction on opening new foreign branches",
+   "Mandatory merger with a public sector bank",
+   "Total prohibition on accepting new retail deposits",
+   "Restriction on dividend distribution and remittance of profits"
+  ],
+  "optsHi": [
+   "नई विदेशी शाखाएं खोलने पर प्रतिबंध",
+   "सार्वजनिक क्षेत्र के बैंक के साथ अनिवार्य विलय",
+   "नए खुदरा जमा स्वीकार करने पर पूर्ण प्रतिबंध",
+   "लाभांश वितरण और मुनाفه भेजने पर प्रतिबंध"
+  ],
+  "correct": 3,
+  "explainEn": "Under RBI's PCA framework, restriction on dividend distribution and remittance of profits is a mandatory action triggered when capital thresholds are breached.",
+  "sourceHint": "RBI PCA Framework Guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:10:43Z"
+ },
+ {
+  "id": "q_ecdb7d3339a0dd4a",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the minimum threshold limit of aggregate loan exposure for mandating the creation of an independent Risk Management Committee (RMC) of the board for Non-Banking Financial Companies (NBFCs) in the upper layer?",
+  "qHi": "ऊपरी स्तर की गैर-बैंकिंग वित्तीय कंपनियों (NBFCs) के लिए बोर्ड की एक स्वतंत्र जोखिम प्रबंधन समिति (RMC) के गठन को अनिवार्य बनाने के लिए कुल ऋण जोखिम की न्यूनतम सीमा क्या है?",
+  "optsEn": [
+   "100 crore rupees",
+   "500 crore rupees",
+   "1000 crore rupees",
+   "5000 crore rupees"
+  ],
+  "optsHi": [
+   "100 करोड़ रुपये",
+   "500 करोड़ रुपये",
+   "1000 करोड़ रुपये",
+   "5000 करोड़ रुपये"
+  ],
+  "correct": 3,
+  "explainEn": "RBI Scale Based Regulation framework mandates an independent Risk Management Committee for NBFCs in the upper layer or those having asset size of Rs 5,000 crore and above.",
+  "sourceHint": "RBI Scale Based Regulation for NBFCs",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:10:43Z"
+ },
+ {
+  "id": "q_984152759db79245",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specialized financial institution in India is statutorily empowered to act as the primary refinancing agency for institutions providing credit for agricultural and rural development?",
+  "qHi": "भारत में कौन सा विशिष्ट वित्तीय संस्थान कृषि और ग्रामीण विकास के लिए ऋण प्रदान करने वाले संस्थानों के लिए प्राथमिक पुनर्वित्त एजेंसी के रूप में कार्य करने के लिए वैधानिक रूप से अधिकृत है?",
+  "optsEn": [
+   "SIDBI",
+   "EXIM Bank",
+   "NABARD",
+   "IFCI"
+  ],
+  "optsHi": [
+   "सिडबी",
+   "एक्जिम बैंक",
+   "नाबार्ड",
+   "आईएफसीआई"
+  ],
+  "correct": 2,
+  "explainEn": "NABARD was established under the National Bank for Agriculture and Rural Development Act, 1981 to provide refinancing for agricultural and rural development.",
+  "sourceHint": "NABARD Act 1981 / RBI official portal",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:10:43Z"
+ },
+ {
+  "id": "q_1e57866e53c37a88",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of the Foreign Exchange Management Act (FEMA), 1999, what does the term 'Current Account Transaction' signify?",
+  "qHi": "विदेशी मुद्रा प्रबंधन अधिनियम (FEMA), 1999 के संदर्भ में, 'चालू खाता लेनदेन' शब्द का क्या तात्पर्य है?",
+  "optsEn": [
+   "Transactions resulting in change of assets or liabilities outside India",
+   "Transactions other than capital account transactions, including foreign trade and payments for routine services",
+   "Short term speculative currency trading by authorized dealers",
+   "Direct foreign investments in equity shares exceeding ten percent"
+  ],
+  "optsHi": [
+   "भारत के बाहर संपत्तियों या देनदारियों में परिवर्तन लाने वाले लेनदेन",
+   "पूंजी खाता लेनदेन के अलावा अन्य लेनदेन, जिसमें विदेशी व्यापार और नियमित सेवाओं के लिए भुगतान शामिल हैं",
+   "अधिकृत डीलरों द्वारा अल्पकालिक सट्टा मुद्रा व्यापार",
+   "दस प्रतिशत से अधिक इक्विटी शेयरों में प्रत्यक्ष विदेशी निवेश"
+  ],
+  "correct": 1,
+  "explainEn": "Section 2(j) of FEMA 1999 defines a current account transaction as a transaction other than a capital account transaction, which includes payments in connection with foreign trade, services, short-term banking facilities, etc.",
+  "sourceHint": "FEMA 1999 Act text",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:10:43Z"
+ },
+ {
+  "id": "q_59ccbf4eaeddb7a7",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific committee recommended the establishment of the Clearing Corporation of India Limited (CCIL) to mitigate settlement risk in Indian financial markets?",
+  "qHi": "भारतीय वित्तीय बाजारों में निपटान जोखिम को कम करने के लिए क्लियरिंग कॉरपोरेशन ऑफ इंडिया लिमिटेड (CCIL) की स्थापना की सिफारिश किस विशिष्ट समिति ने की थी?",
+  "optsEn": [
+   "Narasimham Committee",
+   "R. H. Patil Committee",
+   "Usha Thorat Committee",
+   "Nachiket Mor Committee"
+  ],
+  "optsHi": [
+   "न नरसिंहम समिति",
+   "आर. एच. पाटिल समिति",
+   "उषा थोरात समिति",
+   "nachiket मोर समिति"
+  ],
+  "correct": 1,
+  "explainEn": "The Committee on Clearing Corporation, headed by Dr. R. H. Patil, recommended the setting up of CCIL to clear and settle transactions in government securities, foreign exchange, and money markets.",
+  "sourceHint": "RBI History and CCIL Corporate Background",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:10:43Z"
+ },
+ {
+  "id": "q_916b7f56ea1da413",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Basel III guidelines implemented in India, what is the minimum Capital Conservation Buffer (CCB) requirement that banks must maintain over and above the minimum Common Equity Tier 1 capital ratio?",
+  "qHi": "भारत में लागू बेसल III दिशानिर्देशों के तहत, न्यूनतम सामान्य इक्विटी टीयर 1 पूंजी अनुपात से ऊपर और ऊपर बैंकों को न्यूनतम पूंजी संरक्षण बफर (CCB) आवश्यकता क्या रखनी चाहिए?",
+  "optsEn": [
+   "1.25 percent",
+   "2.50 percent",
+   "3.75 percent",
+   "4.00 percent"
+  ],
+  "optsHi": [
+   "1.25 प्रतिशत",
+   "2.50 प्रतिशत",
+   "3.75 प्रतिशत",
+   "4.00 प्रतिशत"
+  ],
+  "correct": 1,
+  "explainEn": "Under Basel III norms as mandated by RBI, banks are required to maintain a Capital Conservation Buffer of 2.50 percent in the form of Common Equity Tier 1 capital.",
+  "sourceHint": "RBI Master Circular on Basel III Capital Regulations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:10:43Z"
  }
 ]

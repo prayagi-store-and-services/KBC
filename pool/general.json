@@ -31806,5 +31806,257 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-26T05:57:20Z"
+ },
+ {
+  "id": "q_a4c6085bf245f008",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which musical instrument is Ustad Zakir Hussain famous for playing?",
+  "qHi": "उस्ताद जाकिर हुसैन कौन सा वाद्य यंत्र बजाने के लिए प्रसिद्ध हैं?",
+  "optsEn": [
+   "Sitar",
+   "Tabla",
+   "Flute",
+   "Veena"
+  ],
+  "optsHi": [
+   "सतार",
+   "tabla",
+   "बांसुरी",
+   "वीणा"
+  ],
+  "correct": 1,
+  "explainEn": "Ustad Zakir Hussain is a legendary Indian tabla virtuoso.",
+  "sourceHint": "Ministry of Culture, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:05:57Z"
+ },
+ {
+  "id": "q_5bd2648061e3fb83",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which constitutional amendment introduced Part IXB to the Constitution of India, dealing with cooperative societies?",
+  "qHi": "भारत के संविधान में किस संवैधानिक संशोधन द्वारा सहकारी समितियों से संबंधित भाग IXB जोड़ा गया था?",
+  "optsEn": [
+   "86th Amendment Act",
+   "91st Amendment Act",
+   "97th Amendment Act",
+   "103rd Amendment Act"
+  ],
+  "optsHi": [
+   "86वां संशोधन अधिनियम",
+   "91वां संशोधन अधिनियम",
+   "97वां संशोधन अधिनियम",
+   "103वां संशोधन अधिनियम"
+  ],
+  "correct": 2,
+  "explainEn": "The 97th Constitutional Amendment Act of 2011 added Part IXB relating to cooperative societies in the Constitution of India.",
+  "sourceHint": "Constitution of India, Legislative Department",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:10:51Z"
+ },
+ {
+  "id": "q_ddda67c52fe9a10f",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which rock-cut temple in India is famous for being excavated entirely from top to bottom, making it the largest monolithic rock-cut excavation in the world?",
+  "qHi": "भारत का कौन सा शैलकृत मंदिर पूरी तरह से ऊपर से नीचे की ओर उत्खनन किए जाने के लिए प्रसिद्ध है, जो इसे दुनिया की सबसे बड़ी अखंड शैलकृत खुदाई बनाता है?",
+  "optsEn": [
+   "Kailasa Temple at Ellora",
+   "Shore Temple at Mahabalipuram",
+   "Virupaksha Temple at Hampi",
+   "Elephanta Caves Temple"
+  ],
+  "optsHi": [
+   "एलोरा का कैलाश मंदिर",
+   "महाबलीपुरम का शोर मंदिर",
+   "हम्पी का विरुपाक्ष मंदिर",
+   "एलीफेंटा गुफा मंदिर"
+  ],
+  "correct": 0,
+  "explainEn": "Cave 16 of the Ellora Caves, known as the Kailasa temple, was excavated from top to bottom, removing thousands of tons of rock.",
+  "sourceHint": "Archaeological Survey of India (ASI)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:10:51Z"
+ },
+ {
+  "id": "q_df051ddeba4abe41",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In Indian classical music, which thaat does not belong to the ten foundational thaats classified by Pandit Vishnu Narayan Bhatkhande?",
+  "qHi": "भारतीय शास्त्रीय संगीत में, कौन सा थाट पंडित विष्णु नारायण भातखंडे द्वारा वर्गीकृत दस बुनियादी थाटों में शामिल नहीं है?",
+  "optsEn": [
+   "Asavari",
+   "Bhairavi",
+   "Poorvi",
+   "Malhar"
+  ],
+  "optsHi": [
+   "आसावरी",
+   "भैरवी",
+   "पूर्वी",
+   "मल्हार"
+  ],
+  "correct": 3,
+  "explainEn": "Malhar is a raga group, not one of the ten primary thaats (Bilawal, Kalyan, Khamaj, Bhairav, Bhairavi, Asavari, Todi, Poorvi, Marwa, Kafi) defined by Bhatkhande.",
+  "sourceHint": "Centre for Cultural Resources and Training (CCRT)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:10:51Z"
+ },
+ {
+  "id": "q_54a2f0b682976dd4",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Indian state is the sole producer of the rare gemstone 'fire agate' and gemstone quality 'chrysoberyl' in significant commercial quantities?",
+  "qHi": "कौन सा भारतीय राज्य महत्वपूर्ण व्यावसायिक मात्रा में दुर्लभ रत्न 'फायर एगेट' और रत्न-गुणवत्ता वाले 'क्रिसोबेरिल' का एकमात्र उत्पादक है?",
+  "optsEn": [
+   "Rajasthan",
+   "Kerala",
+   "Odisha",
+   "Karnataka"
+  ],
+  "optsHi": [
+   "राजस्थान",
+   "केरल",
+   "ओडिशा",
+   "कर्नाटक"
+  ],
+  "correct": 1,
+  "explainEn": "Kerala's river placers and beach sands contain significant deposits of chrysoberyl, making it a prominent source for this gemstone in India.",
+  "sourceHint": "Geological Survey of India (GSI)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:10:51Z"
+ },
+ {
+  "id": "q_55c8c22aa4155a25",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which historical text written in Sanskrit by Kalhana primarily chronicles the history of kings of Kashmir?",
+  "qHi": "कल्हन द्वारा संस्कृत में लिखा गया कौन सा ऐतिहासिक ग्रंथ मुख्य रूप से कश्मीर के राजाओं का इतिहास दर्ज करता है?",
+  "optsEn": [
+   "Harshacharita",
+   "Rajatarangini",
+   "Mudrarakshasa",
+   "Kathasaritsagara"
+  ],
+  "optsHi": [
+   "हर्षचरित",
+   "राजतरंगिणी",
+   "मुद्राराक्षस",
+   "कथासरित्सागर"
+  ],
+  "correct": 1,
+  "explainEn": "Rajatarangini (The River of Kings), composed by Kalhana in the 12th century, is a metrical historical chronicle of northwestern India, particularly Kashmir.",
+  "sourceHint": "NCERT History Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:10:51Z"
+ },
+ {
+  "id": "q_ec74306fd1f698bc",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian monetary policy, what is the upper tolerance limit for the consumer price index inflation target mandated for the Reserve Bank of India?",
+  "qHi": "भारतीय मौद्रिक नीति के संदर्भ में, भारतीय रिजर्व बैंक के लिए निर्धारित उपभोक्ता मूल्य सूचकांक मुद्रास्फीति लक्ष्य की ऊपरी सहनशीलता सीमा क्या है?",
+  "optsEn": [
+   "4 percent",
+   "5 percent",
+   "6 percent",
+   "7 percent"
+  ],
+  "optsHi": [
+   "4 प्रतिशत",
+   "5 प्रतिशत",
+   "6 प्रतिशत",
+   "7 प्रतिशत"
+  ],
+  "correct": 2,
+  "explainEn": "The inflation target is 4% with a tolerance band of +/- 2%, meaning the lower limit is 2% and the upper tolerance limit is 6%.",
+  "sourceHint": "Reserve Bank of India (RBI) Act, 1934",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:10:51Z"
+ },
+ {
+  "id": "q_65605636266c2e10",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which biosphere reserve in India is located at the confluence of the Western Ghats and the Eastern Ghats hill ranges?",
+  "qHi": "भारत का कौन सा बायोस्फीयर रिजर्व पश्चिमी घाट और पूर्वी घाट पर्वत श्रृंखलाओं के संगम पर स्थित है?",
+  "optsEn": [
+   "Nilgiri Biosphere Reserve",
+   "Agasthyamalai Biosphere Reserve",
+   "Seshachalam Biosphere Reserve",
+   "Pachmarhi Biosphere Reserve"
+  ],
+  "optsHi": [
+   "नीलगिरी बायोस्फीयर रिजर्व",
+   "अगस्त्यमलायी बायोस्फीयर रिजर्व",
+   "शेषचलम बायोस्फीयर रिजर्व",
+   "पचमढ़ी बायोस्फीयर रिजर्व"
+  ],
+  "correct": 0,
+  "explainEn": "The Nilgiri Biosphere Reserve encompasses parts of Tamil Nadu, Kerala, and Karnataka, forming a crucial meeting point for the Western and Eastern Ghats.",
+  "sourceHint": "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:10:51Z"
+ },
+ {
+  "id": "q_385d490a51419782",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which satellite launch vehicle was successfully used by ISRO to place the Chandrayaan-1 spacecraft into its lunar transfer trajectory in 2008?",
+  "qHi": "2008 में चंद्रयान-1 अंतरिक्ष यान को उसकी चंद्र अंतरण कक्षा में स्थापित करने के लिए इसरो द्वारा किस उपग्रह प्रक्षेपण यान का सफलतापूर्वक उपयोग किया गया था?",
+  "optsEn": [
+   "PSLV-C11",
+   "GSLV-F04",
+   "LVM3-M1",
+   "PSLV-C25"
+  ],
+  "optsHi": [
+   "पीएसएलवी-सी11",
+   "जीएसएलवी-एफ04",
+   "एलवीएम3-एम1",
+   "पीएसएलवी-सी25"
+  ],
+  "correct": 0,
+  "explainEn": "Chandrayaan-1 was launched on October 22, 2008, using a modified version of the Polar Satellite Launch Vehicle, specifically PSLV-C11.",
+  "sourceHint": "ISRO Official Website",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:10:51Z"
  }
 ]

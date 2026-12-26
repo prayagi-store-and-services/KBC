@@ -31918,5 +31918,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-26T05:57:10Z"
+ },
+ {
+  "id": "q_7eb6e02b52ef29de",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the primary function of white blood cells (leukocytes) in human blood?",
+  "qHi": "मानव रक्त में श्वेत रक्त कोशिकाओं (ल्यूकोसाइट्स) का प्राथमिक कार्य क्या है?",
+  "optsEn": [
+   "Transporting oxygen",
+   "Fighting infections and diseases",
+   "Clotting of blood",
+   "Regulating blood pressure"
+  ],
+  "optsHi": [
+   "ऑक्सीजन का परिवहन करना",
+   "संक्रमण और बीमारियों से लड़ना",
+   "रक्त का थक्का जमाना",
+   "रक्तचाप को नियंत्रित करना"
+  ],
+  "correct": 1,
+  "explainEn": "White blood cells are an essential part of the immune system, protecting the body against infectious disease and foreign invaders.",
+  "sourceHint": "NCERT Class 10 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:10:33Z"
  }
 ]

@@ -38190,5 +38190,229 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-26T05:56:32Z"
+ },
+ {
+  "id": "q_58e14bfd45fa66c0",
+  "group": "class-8",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Who authored the book 'An Autobiography', written while he was in prison?",
+  "qHi": "'एन ऑटोबायोग्राफी' पुस्तक के लेखक कौन हैं, जिसे उन्होंने जेल में लिखा था?",
+  "optsEn": [
+   "Mahatma Gandhi",
+   "Subhas Chandra Bose",
+   "Jawaharlal Nehru",
+   "Rabindranath Tagore"
+  ],
+  "optsHi": [
+   "महात्मा गांधी",
+   "सुभाष चंद्र बोस",
+   "जवाहरलाल नेहरू",
+   "रवींद्रनाथ टैगोर"
+  ],
+  "correct": 2,
+  "explainEn": "Jawaharlal Nehru wrote his autobiography during his imprisonment between 1934 and 1935.",
+  "sourceHint": "NCERT Class 8 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:07:33Z"
+ },
+ {
+  "id": "q_e1a3d5e0dab736b3",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific atmospheric layer is characterized by an increase in temperature with height due to the absorption of ultraviolet radiation by ozone?",
+  "qHi": "कौन सी विशिष्ट वायुमंडलीय परत ओजोन द्वारा पराबैंगनी विकिरण के अवशोषण के कारण ऊंचाई के साथ तापमान में वृद्धि की विशेषता रखती है?",
+  "optsEn": [
+   "Troposphere",
+   "Stratosphere",
+   "Mesosphere",
+   "Thermosphere"
+  ],
+  "optsHi": [
+   "क्षोभमंडल",
+   "समताप मंडल",
+   "मध्यमंडल",
+   "तापमंडल"
+  ],
+  "correct": 1,
+  "explainEn": "The stratosphere contains the ozone layer which absorbs UV rays, causing temperatures to rise in this layer.",
+  "sourceHint": "NCERT Class 7 Geography Chapter 4 (Air)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:11:05Z"
+ },
+ {
+  "id": "q_e66c537199483599",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "During which historical period in India were the administrative units known as 'Parganas' further subdivided into 'Villages' as the lowest fiscal units?",
+  "qHi": "भारत के किस ऐतिहासिक काल में 'परगना' के रूप में जाने जाने वाले प्रशासनिक इकाइयों को सबसे छोटी राजकोषीय इकाइयों के रूप में 'गांवों' में उपविभाजित किया गया था?",
+  "optsEn": [
+   "Mauryan Empire",
+   "Gupta Empire",
+   "Delhi Sultanate and Mughal Empire",
+   "British Raj"
+  ],
+  "optsHi": [
+   "मौर्य साम्राज्य",
+   "गुप्त साम्राज्य",
+   "दिल्ली सल्तनत और मुगल साम्राज्य",
+   "ब्रिटिश राज"
+  ],
+  "correct": 2,
+  "explainEn": "In the administrative hierarchy of medieval India under the Mughals and Sultanate, the empire was divided into Subas, Sarkar, Pargana, and finally villages.",
+  "sourceHint": "NCERT Class 7/8 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:11:05Z"
+ },
+ {
+  "id": "q_50b36e8b4cbc5a91",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of the Indian Parliament, what is the mandatory minimum percentage of the total membership required to constitute a quorum for conducting its meetings?",
+  "qHi": "भारतीय संसद के संदर्भ में, इसकी बैठकों का संचालन करने के लिए कोरम (गणपूर्ति) का गठन करने के लिए आवश्यक कुल सदस्यता का अनिवार्य न्यूनतम प्रतिशत क्या है?",
+  "optsEn": [
+   "Five percent",
+   "Ten percent",
+   "Twenty-five percent",
+   "Fifty percent"
+  ],
+  "optsHi": [
+   "पांच प्रतिशत",
+   "दस प्रतिशत",
+   "पच्चीस प्रतिशत",
+   "पचास प्रतिशत"
+  ],
+  "correct": 1,
+  "explainEn": "According to Articles 100(3) and 189(3) of the Constitution, the quorum to constitute a meeting of either House of Parliament is one-tenth (10 percent) of the total members of that House.",
+  "sourceHint": "Constitution of India, Article 100",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:11:05Z"
+ },
+ {
+  "id": "q_dd95eff17335c70c",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which synthetic fibre is often referred to as 'artificial silk' because its appearance resembles that of silk and it can be obtained by the chemical treatment of wood pulp?",
+  "qHi": "किस सिंथेटिक रेशे को अक्सर 'कृत्रिम रेशम' कहा जाता है क्योंकि इसकी उपस्थिति रेशम जैसी होती है और इसे लकड़ी की लुगदी के रासायनिक उपचार से प्राप्त किया जा सकता है?",
+  "optsEn": [
+   "Nylon",
+   "Polyester",
+   "Rayon",
+   "Acrylic"
+  ],
+  "optsHi": [
+   "नायलॉन",
+   "पॉलिएस्टर",
+   "रेयान",
+   "एक्रीलिक"
+  ],
+  "correct": 2,
+  "explainEn": "Rayon is a man-made fibre obtained from wood pulp, having properties similar to silk, hence called artificial silk.",
+  "sourceHint": "NCERT Class 8 Science Chapter 3 (Synthetic Fibres and Plastics)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:11:05Z"
+ },
+ {
+  "id": "q_25f26b5591a83cb2",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What type of coal has the highest carbon content and is considered the highest quality of coal?",
+  "qHi": "किस प्रकार के कोयले में कार्बन की मात्रा सबसे अधिक होती है और इसे सबसे उच्च गुणवत्ता का कोयला माना जाता है?",
+  "optsEn": [
+   "Peat",
+   "Lignite",
+   "Bituminous",
+   "Anthracite"
+  ],
+  "optsHi": [
+   "पीट",
+   "लिग्नाइट",
+   "बिटुमिनस",
+   "एंथरासाइट"
+  ],
+  "correct": 3,
+  "explainEn": "Anthracite is the highest grade of coal containing 80 to 95 percent carbon, burning cleanly with little smoke.",
+  "sourceHint": "NCERT Class 8 Geography / Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:11:05Z"
+ },
+ {
+  "id": "q_89d400895fc945ea",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which term describes the practice of growing two or more crops simultaneously on the same piece of land in a definite pattern, such as alternating rows?",
+  "qHi": "कौन सा शब्द एक ही भूमि के टुकड़े पर एक निश्चित पैटर्न में, जैसे कि वैकल्पिक पंक्तियों में, एक साथ दो या दो से अधिक फसलें उगाने की प्रथा का वर्णन करता है?",
+  "optsEn": [
+   "Crop rotation",
+   "Mixed cropping",
+   "Intercropping",
+   "Fallowing"
+  ],
+  "optsHi": [
+   "फसल चक्र",
+   "मिश्रित खेती",
+   "अंतर फसल (इंटरक्रॉपिंग)",
+   "परती छोड़ना"
+  ],
+  "correct": 2,
+  "explainEn": "Intercropping involves growing two or more crops simultaneously on the same field in a definite pattern to maximize productivity.",
+  "sourceHint": "NCERT Class 8 Science Chapter 1 (Crop Production and Management)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:11:05Z"
+ },
+ {
+  "id": "q_9d8a58ecd9333476",
+  "group": "class-8",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In physics, what is the SI unit of pressure, defined as one Newton per square metre?",
+  "qHi": "भौतिकी में, दबाव की एसआई इकाई क्या है, जिसे प्रति वर्ग मीटर एक न्यूटन के रूप में परिभाषित किया गया है?",
+  "optsEn": [
+   "Pascal",
+   "Joule",
+   "Watt",
+   "Tesla"
+  ],
+  "optsHi": [
+   "पास्कल",
+   "जूल",
+   "वाट",
+   "टेसला"
+  ],
+  "correct": 0,
+  "explainEn": "Pressure is force per unit area. Its SI unit is the pascal (Pa), which is equivalent to N/m².",
+  "sourceHint": "NCERT Class 8 Science Chapter 11 (Force and Pressure)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:11:05Z"
  }
 ]

@@ -52246,5 +52246,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-26T05:57:01Z"
+ },
+ {
+  "id": "q_44ea1e4227820bbf",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Who wrote the historical novel 'Pinjar'?",
+  "qHi": "ऐतिहासिक उपन्यास 'पिंजर' किसने लिखा है?",
+  "optsEn": [
+   "Amrita Pritam",
+   "Khushwant Singh",
+   "Rabindranath Tagore",
+   "R. K. Narayan"
+  ],
+  "optsHi": [
+   "अमृता प्रीतम",
+   "खुशवंत सिंह",
+   "रवींद्रनाथ टैगोर",
+   "आर. के. नारायण"
+  ],
+  "correct": 0,
+  "explainEn": "Pinjar is a famous Punjabi novel written by the eminent writer Amrita Pritam.",
+  "sourceHint": "NCERT Class 12 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:07:41Z"
+ },
+ {
+  "id": "q_f4bbaa3b0204f970",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which functional group isomer of propanal is commonly known as acetone?",
+  "qHi": "प्रोपेनल का कौन सा कार्यात्मक समूह समावयवी (functional group isomer) एसीटोन के रूप में जाना जाता है?",
+  "optsEn": [
+   "Propan-1-ol",
+   "Propan-2-ol",
+   "Propanone",
+   "Propanoic acid"
+  ],
+  "optsHi": [
+   "प्रोपेन-1-ऑल",
+   "प्रोपेन-2-ऑल",
+   "प्रोपेनोन",
+   "प्रोपेनोइक अम्ल"
+  ],
+  "correct": 2,
+  "explainEn": "Propanal is an aldehyde with formula C3H6O, and Propanone (acetone) is its functional isomer, a ketone with the same molecular formula.",
+  "sourceHint": "NCERT Class 12 Chemistry, Aldehydes, Ketones and Carboxylic Acids",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:10:20Z"
+ },
+ {
+  "id": "q_d248c8187ac64a00",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Who wrote the famous socio-political text 'Ain-i-Akbari'?",
+  "qHi": "प्रसिद्ध सामाजिक-राजनीतिक ग्रंथ 'आइने अकबरी' किसने लिखा था?",
+  "optsEn": [
+   "Abul Fazl",
+   "Badauni",
+   "Faizi",
+   "Birbal"
+  ],
+  "optsHi": [
+   "अुल फज़ल",
+   "बदायूँनी",
+   "फैज़ी",
+   "बीरबल"
+  ],
+  "correct": 0,
+  "explainEn": "Ain-i-Akbari is the third volume of the Akbar Nama, authored by Akbar's court historian Abul Fazl.",
+  "sourceHint": "NCERT Class 12 History, Themes in Indian History Part II",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:10:20Z"
+ },
+ {
+  "id": "q_7ba1e2b872f7142e",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following is a non-endospermic seed?",
+  "qHi": "निम्नलिखित में से कौन सा एक गैर-भ्रूणपोषी (non-endospermic) बीज है?",
+  "optsEn": [
+   "Castor",
+   "Barley",
+   "Maize",
+   "Pea"
+  ],
+  "optsHi": [
+   "अरंडी",
+   "जौ",
+   "मक्का",
+   "मटर"
+  ],
+  "correct": 3,
+  "explainEn": "Pea seeds are non-endospermic (ex-albuminous) because the endosperm is completely consumed during embryo development.",
+  "sourceHint": "NCERT Class 12 Biology, Sexual Reproduction in Flowering Plants",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T13:10:20Z"
  }
 ]
