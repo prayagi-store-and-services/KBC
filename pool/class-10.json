@@ -44462,5 +44462,341 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-26T13:11:13Z"
+ },
+ {
+  "id": "q_22cb198a2241c8f1",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which organelle in plant cells contains chlorophyll?",
+  "qHi": "पादप कोशिकाओं के किस कोशिकांग में क्लोरोफिल पाया जाता है?",
+  "optsEn": [
+   "Mitochondria",
+   "Ribosome",
+   "Chloroplast",
+   "Nucleus"
+  ],
+  "optsHi": [
+   "माइटोकॉन्ड्रिया",
+   "राइबोसोम",
+   "क्लोरोप्लास्ट",
+   "केंद्रक"
+  ],
+  "correct": 2,
+  "explainEn": "Chloroplasts are plant cell organelles that contain chlorophyll and carry out photosynthesis.",
+  "sourceHint": "NCERT Science Class 10, Chapter 6: Life Processes",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T21:51:49Z"
+ },
+ {
+  "id": "q_f0b5930a2be5c6b2",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which instrument is used to measure electric current in a circuit?",
+  "qHi": "किसी परिपथ में विद्युत धारा मापने के लिए किस उपकरण का उपयोग किया जाता है?",
+  "optsEn": [
+   "Voltmeter",
+   "Ammeter",
+   "Galvanometer",
+   "Rheostat"
+  ],
+  "optsHi": [
+   "वोल्टमीटर",
+   "अमीटर",
+   "गैल्वेनोमीटर",
+   "रियोस्टेट"
+  ],
+  "correct": 1,
+  "explainEn": "An ammeter is connected in series in a circuit to measure the electric current flowing through it.",
+  "sourceHint": "NCERT Science Class 10, Chapter 12: Electricity",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T21:51:49Z"
+ },
+ {
+  "id": "q_dfa2e970371cea44",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which subject of legislation belongs to the Union List in the Indian Constitution?",
+  "qHi": "भारतीय संविधान में कौन सा विषय संघ सूची के अंतर्गत आता है?",
+  "optsEn": [
+   "Police",
+   "Agriculture",
+   "Defence",
+   "Education"
+  ],
+  "optsHi": [
+   "पुलिस",
+   "कृषि",
+   "रक्षा",
+   "शिक्षा"
+  ],
+  "correct": 2,
+  "explainEn": "Defence of the country is a matter of national importance and is included in the Union List.",
+  "sourceHint": "NCERT Social Science Class 10, Political Science Chapter 2: Federalism",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T21:51:49Z"
+ },
+ {
+  "id": "q_807f6ff52b324652",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What happens when a drop of dilute hydrochloric acid is added to iron filings?",
+  "qHi": "लोहे के चूर्ण पर तनु हाइड्रोक्लोरिक अम्ल की एक बूंद मिलाने पर क्या होता है?",
+  "optsEn": [
+   "Hydrogen gas and iron chloride are produced",
+   "Chlorine gas and iron hydroxide are produced",
+   "No reaction takes place",
+   "Iron salt and water are produced"
+  ],
+  "optsHi": [
+   "हाइड्रोजन गैस और आयरन क्लोराइड बनते हैं",
+   "क्लोरिन गैस और आयरन हाइड्रॉक्साइड बनते हैं",
+   "कोई प्रतिक्रिया नहीं होती है",
+   "आयरन लवण और जल बनते हैं"
+  ],
+  "correct": 0,
+  "explainEn": "Dilute acids react with reactive metals like iron to form a metal salt and hydrogen gas.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T21:52:27Z"
+ },
+ {
+  "id": "q_f69d09d07369d225",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organ of the Indian government is responsible for resolving disputes between citizens and the government?",
+  "qHi": "नागरिकों और सरकार के बीच विवादों को सुलझाने के लिए भारत सरकार का कौन सा अंग जिम्मेदार है?",
+  "optsEn": [
+   "The Legislature",
+   "The Executive",
+   "The Judiciary",
+   "The Election Commission"
+  ],
+  "optsHi": [
+   "विधायिका",
+   "कार्यपालिका",
+   "न्यायपालिका",
+   "निर्वाचन आयोग"
+  ],
+  "correct": 2,
+  "explainEn": "The judiciary acts as an independent body to resolve disputes between citizens and the government.",
+  "sourceHint": "NCERT Class 10 Democratic Politics, Chapter 5",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T21:52:27Z"
+ },
+ {
+  "id": "q_d794b0430e475d1c",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In which sector does manufacturing primarily belong according to economic classification?",
+  "qHi": "आर्थिक वर्गीकरण के अनुसार विनिर्माण मुख्य रूप से किस क्षेत्र के अंतर्गत आता है?",
+  "optsEn": [
+   "Primary sector",
+   "Secondary sector",
+   "Tertiary sector",
+   "Quaternary sector"
+  ],
+  "optsHi": [
+   "प्राथमिक क्षेत्र",
+   "द्वितीयक क्षेत्र",
+   "तृतीयक क्षेत्र",
+   "चतुर्थक क्षेत्र"
+  ],
+  "correct": 1,
+  "explainEn": "The secondary sector covers activities in which natural products are changed into other forms through manufacturing.",
+  "sourceHint": "NCERT Class 10 Economics, Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T21:52:27Z"
+ },
+ {
+  "id": "q_e92cc630a61c1b37",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What type of soil is most suitable for growing cotton in the plateau region of India?",
+  "qHi": "भारत के पठारी क्षेत्र में कपास उगाने के लिए किस प्रकार की मिट्टी सबसे उपयुक्त है?",
+  "optsEn": [
+   "Laterite soil",
+   "Alluvial soil",
+   "Black soil",
+   "Arid soil"
+  ],
+  "optsHi": [
+   "लैटेराइट मिट्टी",
+   "जलोढ़ मिट्टी",
+   "काली मिट्टी",
+   "मरुस्थलीय मिट्टी"
+  ],
+  "correct": 2,
+  "explainEn": "Black soil, also known as regur soil, is ideal for growing cotton and is found in the Deccan trap region.",
+  "sourceHint": "NCERT Class 10 Geography, Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T21:52:27Z"
+ },
+ {
+  "id": "q_944c8b1a0c76c880",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which constitutional provision in India allows the creation of a new All India Service common to both the Union and the States?",
+  "qHi": "भारत में कौन सा संवैधानिक प्रावधान केंद्र और राज्यों दोनों के लिए सामान्य नई अखिल भारतीय सेवा के सृजन की अनुमति देता है?",
+  "optsEn": [
+   "Article 312",
+   "Article 356",
+   "Article 249",
+   "Article 360"
+  ],
+  "optsHi": [
+   "अनुच्छेद 312",
+   "अनुच्छेद 356",
+   "अनुच्छेद 249",
+   "अनुच्छेद 360"
+  ],
+  "correct": 0,
+  "explainEn": "Article 312 empowers Parliament to create one or more All India Services common to the Union and the States if the Rajya Sabha passes a resolution supported by two-thirds.",
+  "sourceHint": "Constitution of India, Article 312",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T21:54:08Z"
+ },
+ {
+  "id": "q_a1c53f992aabea02",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "During the Non-Cooperation Movement, which incident in February 1922 led Mahatma Gandhi to call off the nationwide agitation?",
+  "qHi": "असहयोग आंदोलन के दौरान, फरवरी 1922 की किस घटना के कारण महात्मा गांधी को देशव्यापी आंदोलन वापस लेना पड़ा?",
+  "optsEn": [
+   "Jallianwala Bagh massacre",
+   "Chauri Chaura incident",
+   "Rowlatt Satyagraha",
+   "Kakori conspiracy"
+  ],
+  "optsHi": [
+   "जलियांवाला बाग हत्याकांड",
+   "चौरी चौरा कांड",
+   "रॉलेट सत्याग्रह",
+   "काकोरी षड्यंत्र"
+  ],
+  "correct": 1,
+  "explainEn": "The violent clash at Chauri Chaura resulted in the death of policemen, prompting Gandhi to suspend the Non-Cooperation Movement.",
+  "sourceHint": "NCERT Class 10 History, Chapter 3",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T21:54:08Z"
+ },
+ {
+  "id": "q_c9cd4a9bfc1ee684",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which sector is currently categorized under the primary sector of the Indian economy?",
+  "qHi": "वर्तमान में कौन सा क्षेत्र भारतीय अर्थव्यवस्था के प्राथमिक क्षेत्र के अंतर्गत वर्गीकृत है?",
+  "optsEn": [
+   "Banking",
+   "Manufacturing",
+   "Forestry",
+   "Information Technology"
+  ],
+  "optsHi": [
+   "बैंकिंग",
+   "विनिर्माण",
+   "वानिकी",
+   "सूचना प्रौद्योगिकी"
+  ],
+  "correct": 2,
+  "explainEn": "Forestry, agriculture, fishing, and mining are activities undertaken by directly using natural resources, which defines the primary sector.",
+  "sourceHint": "NCERT Class 10 Economics, Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T21:54:08Z"
+ },
+ {
+  "id": "q_b14c218b2c239850",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which type of forest vegetation is predominantly found in regions receiving annual rainfall between 70 cm and 100 cm in India?",
+  "qHi": "भारत में 70 सेमी से 100 सेमी के बीच वार्षिक वर्षा प्राप्त करने वाले क्षेत्रों में मुख्य रूप से किस प्रकार की वनस्पति पाई जाती है?",
+  "optsEn": [
+   "Tropical evergreen forests",
+   "Tropical deciduous forests",
+   "Mangrove forests",
+   "Thorny bushes and scrubs"
+  ],
+  "optsHi": [
+   "उष्णकटिबंधीय सदाबहार वन",
+   "उष्णकटिबंधीय पर्णपाती वन",
+   "मैंग्रोव वन",
+   "कटीली झाड़ियाँ"
+  ],
+  "correct": 1,
+  "explainEn": "Tropical deciduous forests are the most widespread forests in India, thriving in regions with rainfall between 70 cm and 200 cm.",
+  "sourceHint": "NCERT Class 10 Geography, Chapter 5",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T21:54:08Z"
+ },
+ {
+  "id": "q_5094ea67031866c7",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary role of abscisic acid in plants?",
+  "qHi": "पौधों में एब्सिसिक एसिड (abscisic acid) की प्राथमिक भूमिका क्या है?",
+  "optsEn": [
+   "Promoting cell division in stems",
+   "Inhibiting growth and causing wilting of leaves",
+   "Stimulating rapid elongation of internodes",
+   "Inducing fruit ripening"
+  ],
+  "optsHi": [
+   "तनों में कोशिका विभाजन को बढ़ावा देना",
+   "विकास को रोकना और पत्तियों का मुरझाना",
+   "पर्वों की तेजी से वृद्धि को उत्तेजित करना",
+   "फल पकने को प्रेरित करना"
+  ],
+  "correct": 1,
+  "explainEn": "Abscisic acid is a plant hormone that functions mainly as a growth inhibitor, playing a key role in responses to environmental stress like drought.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 7",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T21:54:08Z"
  }
 ]

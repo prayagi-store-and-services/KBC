@@ -58014,5 +58014,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-26T13:10:43Z"
+ },
+ {
+  "id": "q_74b07ebf591d313f",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which organization issues currency notes in India under the guidance of the Central Government?",
+  "qHi": "केंद्र सरकार के मार्गदर्शन में भारत में करेंसी नोट कौन सा संगठन जारी करता है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "State Bank of India",
+   "NITI Aayog",
+   "Ministry of Commerce"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "भारतीय स्टेट बैंक",
+   "नीति आयोग",
+   "वाणिज्य मंत्रालय"
+  ],
+  "correct": 0,
+  "explainEn": "Under Section 22 of the Reserve Bank of India Act, 1934, RBI has the sole right to issue bank notes in India.",
+  "sourceHint": "Reserve Bank of India Act",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T21:52:04Z"
+ },
+ {
+  "id": "q_94adac80a4fe171b",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does 'ATM' stand for in the context of banking technology?",
+  "qHi": "बैंकिंग तकनीक के संदर्भ में 'ATM' का क्या अर्थ है?",
+  "optsEn": [
+   "Automated Teller Machine",
+   "Any Time Money",
+   "Automated Transfer Method",
+   "Audit Trail Mechanism"
+  ],
+  "optsHi": [
+   "ऑटोमेटेड टेलर मशीन",
+   "एनी टाइम मनी",
+   "ऑटोमेटेड ट्रांसफर मेथड",
+   "ऑडिट ट्रेल मैकेनिज्म"
+  ],
+  "correct": 0,
+  "explainEn": "ATM stands for Automated Teller Machine, an electronic telecommunication device that enables customers to perform financial transactions.",
+  "sourceHint": "Banking Glossary by IIBF",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T21:52:04Z"
+ },
+ {
+  "id": "q_e1e45c07b423b51e",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which specialized financial institution in India was established in 1990 specifically to promote, finance, and develop micro, small, and medium enterprises?",
+  "qHi": "भारत में किस विशिष्ट वित्तीय संस्थान की स्थापना विशेष रूप से सूक्ष्म, लघु और मध्यम उद्यमों को बढ़ावा देने, वित्त पोषण करने और विकसित करने के लिए 1990 में की गई थी?",
+  "optsEn": [
+   "NABARD",
+   "SIDBI",
+   "EXIM Bank",
+   "NHB"
+  ],
+  "optsHi": [
+   "नाबार्ड",
+   "सिडबी",
+   "एक्सिम बैंक",
+   "एनएचबी"
+  ],
+  "correct": 1,
+  "explainEn": "Small Industries Development Bank of India (SIDBI) was established on April 2, 1990, under an Act of Parliament.",
+  "sourceHint": "SIDBI official website and parliamentary acts",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T21:52:48Z"
+ },
+ {
+  "id": "q_930d378cd8915efa",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the maximum deposit insurance coverage limit provided by the Deposit Insurance and Credit Guarantee Corporation (DICGC) per depositor per bank?",
+  "qHi": "डिपॉजिट इंश्योरेंस एंड क्रेडिट गारंटी कॉरपोरेशन (DICGC) द्वारा प्रति जमाकर्ता प्रति बैंक प्रदान की जाने वाली अधिकतम जमा बीमा कवरेज सीमा क्या है?",
+  "optsEn": [
+   "One Lakh Rupees",
+   "Two Lakh Rupees",
+   "Five Lakh Rupees",
+   "Ten Lakh Rupees"
+  ],
+  "optsHi": [
+   "एक लाख रुपये",
+   "दो लाख रुपये",
+   "पाँच लाख रुपये",
+   "दस लाख रुपये"
+  ],
+  "correct": 2,
+  "explainEn": "DICGC provides insurance coverage up to Rs. 5,00,000 per depositor per insured bank for both principal and interest.",
+  "sourceHint": "DICGC official website FAQs",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T21:52:48Z"
+ },
+ {
+  "id": "q_07de4bffdc47c6b8",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization in India regulates and supervises the housing finance companies alongside the Reserve Bank of India?",
+  "qHi": "भारतीय रिजर्व बैंक के अलावा भारत में कौन सा संगठन आवास वित्त कंपनियों को विनियमित और पर्यवेक्षण करता है?",
+  "optsEn": [
+   "SEBI",
+   "IRDAI",
+   "NHB",
+   "PFRDA"
+  ],
+  "optsHi": [
+   "सेबी",
+   "इरडाई",
+   "एनएचबी",
+   "पीएफआरडीए"
+  ],
+  "correct": 2,
+  "explainEn": "National Housing Bank (NHB), a wholly owned subsidiary of RBI, regulates housing finance companies.",
+  "sourceHint": "National Housing Bank official mandate",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T21:52:48Z"
  }
 ]

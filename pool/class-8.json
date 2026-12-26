@@ -38414,5 +38414,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-26T13:11:05Z"
+ },
+ {
+  "id": "q_00861d74d3b6017f",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which micro-organism reproduces only inside the cells of a host organism?",
+  "qHi": "कौन सा सूक्ष्मजीव केवल किसी मेजबान जीव की कोशिकाओं के भीतर ही प्रजनन करता है?",
+  "optsEn": [
+   "Bacterium",
+   "Amoeba",
+   "Virus",
+   "Fungus"
+  ],
+  "optsHi": [
+   "जीवाणु",
+   "अमीबा",
+   "विषाणु",
+   "कवक"
+  ],
+  "correct": 2,
+  "explainEn": "Viruses are unique because they reproduce only inside the host organism's cells, which can be a bacterium, plant, or animal.",
+  "sourceHint": "NCERT Class 8 Science Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T21:52:23Z"
  }
 ]
