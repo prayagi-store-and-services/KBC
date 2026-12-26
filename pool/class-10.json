@@ -44154,5 +44154,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-25T22:58:53Z"
+ },
+ {
+  "id": "q_9feef871030909a3",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which element has the lowest melting point among the given options?",
+  "qHi": "दिए गए विकल्पों में से किस तत्व का गलनांक सबसे कम है?",
+  "optsEn": [
+   "Gallium",
+   "Sodium",
+   "Cesium",
+   "Iron"
+  ],
+  "optsHi": [
+   "गैलियम",
+   "सोडियम",
+   "सीज़ियम",
+   "लोहा"
+  ],
+  "correct": 2,
+  "explainEn": "Cesium and Gallium have very low melting points, but among the standard textbook options discussed in Class 10 science regarding exceptional physical properties, Cesium melts just above room temperature (at about 28.5 degrees Celsius).",
+  "sourceHint": "NCERT Class 10 Science, Chapter 3",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:56:56Z"
+ },
+ {
+  "id": "q_558e6ab3c0849270",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which administrative tier in India constitutes the Zilla Parishad?",
+  "qHi": "भारत में कौन सा प्रशासनिक स्तर जिला परिषद का गठन करता है?",
+  "optsEn": [
+   "Village level",
+   "Block level",
+   "District level",
+   "State level"
+  ],
+  "optsHi": [
+   "ग्राम स्तर",
+   "खंड (ब्लॉक) स्तर",
+   "जिला स्तर",
+   "राज्य स्तर"
+  ],
+  "correct": 2,
+  "explainEn": "Panchayati Raj at the district level is known as the Zilla Parishad.",
+  "sourceHint": "NCERT Class 10 Political Science, Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:56:56Z"
+ },
+ {
+  "id": "q_1b2eb5b82b3d64e1",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the human respiratory system, where does the exchange of gases actually take place?",
+  "qHi": "मानव श्वसन तंत्र में, गैसों का वास्तविक आदान-प्रदान कहाँ होता है?",
+  "optsEn": [
+   "Trachea",
+   "Larynx",
+   "Alveoli",
+   "Bronchi"
+  ],
+  "optsHi": [
+   "श्वासनली (ट्रेक्या)",
+   "कंठ (लैरिंक्स)",
+   "कूपिका (एल्वेओली)",
+   "श्वासिका (ब्रॉन्काई)"
+  ],
+  "correct": 2,
+  "explainEn": "Within the lungs, the passage divides into smaller and smaller tubes that finally terminate in balloon-like structures called alveoli, which provide a surface where the exchange of gases can take place.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 6",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:56:56Z"
+ },
+ {
+  "id": "q_5df1a0da9498ce43",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which mineral is primarily mined from the Balaghat mines in Madhya Pradesh?",
+  "qHi": "मध्य प्रदेश की बालाघाट खानों से मुख्य रूप से कौन सा खनिज निकाला जाता है?",
+  "optsEn": [
+   "Iron ore",
+   "Manganese",
+   "Coal",
+   "Bauxite"
+  ],
+  "optsHi": [
+   "लोह अयस्क",
+   "मैंगनीज",
+   "कोयला",
+   "बॉक्साइट"
+  ],
+  "correct": 1,
+  "explainEn": "Madhya Pradesh produces a significant share of India's manganese ore, and Balaghat is a prominent area for manganese production.",
+  "sourceHint": "NCERT Class 10 Geography, Chapter 5",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:56:56Z"
  }
 ]

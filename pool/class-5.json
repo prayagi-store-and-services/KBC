@@ -43398,5 +43398,229 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-25T22:58:44Z"
+ },
+ {
+  "id": "q_ca2623bcc12053a0",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which is the national heritage animal of India?",
+  "qHi": "भारत का राष्ट्रीय विरासत पशु कौन सा है?",
+  "optsEn": [
+   "Tiger",
+   "Elephant",
+   "Lion",
+   "Leopard"
+  ],
+  "optsHi": [
+   "बाघ",
+   "हाथी",
+   "शेर",
+   "तेंदुआ"
+  ],
+  "correct": 1,
+  "explainEn": "The Indian elephant was declared the national heritage animal of India in 2010.",
+  "sourceHint": "Ministry of Environment and Forests, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:55:37Z"
+ },
+ {
+  "id": "q_b651e2dc37881630",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which instrument is used to measure wind direction?",
+  "qHi": " हवा की दिशा मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+  "optsEn": [
+   "Thermometer",
+   "Barometer",
+   "Wind vane",
+   "Rain gauge"
+  ],
+  "optsHi": [
+   "थर्मामीटर",
+   "बैरोमीटर",
+   "विंड वेन",
+   "वर्षा मापक"
+  ],
+  "correct": 2,
+  "explainEn": "A wind vane or weather vane is an instrument used for showing the direction of the wind.",
+  "sourceHint": "General Science NCERT",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:56:29Z"
+ },
+ {
+  "id": "q_b1495b34c95368ef",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What type of seeds are dispersed mainly by the explosion of fruit pods?",
+  "qHi": "किस प्रकार के बीज मुख्य रूप से फलों के फटने से फैलते हैं?",
+  "optsEn": [
+   "Maple seeds",
+   "Pea seeds",
+   "Coconut",
+   "Dandelion seeds"
+  ],
+  "optsHi": [
+   "मेपल के बीज",
+   "मटर के बीज",
+   "नारियल",
+   "डेंडेलियन के बीज"
+  ],
+  "correct": 1,
+  "explainEn": "Pea and soybean pods dry up and burst open suddenly, scattering their seeds away from the parent plant.",
+  "sourceHint": "NCERT Class 5 Science Chapter Seeds and Seeds",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:56:29Z"
+ },
+ {
+  "id": "q_9d8343811806e6df",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which type of seed dispersal method is typically used by plants like peas and balsam, where the pods burst open?",
+  "qHi": "मटर और बालसम जैसे पौधों द्वारा बीज प्रकीर्णन की किस विधि का आमतौर पर उपयोग किया जाता है, जिसमें फली फट जाती है?",
+  "optsEn": [
+   "Wind dispersal",
+   "Water dispersal",
+   "Explosion or bursting",
+   "Animal dispersal"
+  ],
+  "optsHi": [
+   "वायु द्वारा प्रकीर्णन",
+   "जल द्वारा प्रकीर्णन",
+   "विस्फोट या फटना",
+   "जंतुओं द्वारा प्रकीर्णन"
+  ],
+  "correct": 2,
+  "explainEn": "Pea pods and balsam pods dry up and burst with a sudden jerk, scattering seeds away from the parent plant.",
+  "sourceHint": "NCERT Class 5 EVS Chapter 2 (A Snake Charmer's Story / Seed contexts)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:57:24Z"
+ },
+ {
+  "id": "q_ef663755d7f591cc",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the name of the process by which green plants make their own food using sunlight, water, and carbon dioxide?",
+  "qHi": "उस प्रक्रिया का क्या नाम है जिसके द्वारा हरे पौधे सूर्य के प्रकाश, जल और कार्बन डाइऑक्साइड का उपयोग करके अपना भोजन बनाते हैं?",
+  "optsEn": [
+   "Transpiration",
+   "Photosynthesis",
+   "Respiration",
+   "Germination"
+  ],
+  "optsHi": [
+   "वाष्पोत्सर्जन",
+   "प्रकाश संश्लेषण",
+   "श्वसन",
+   "अंकुरण"
+  ],
+  "correct": 1,
+  "explainEn": "Photosynthesis is the process used by plants to convert light energy into chemical energy.",
+  "sourceHint": "NCERT Science textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:57:24Z"
+ },
+ {
+  "id": "q_d6821ab077886b6c",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which historical monument in India was built by Mughal Emperor Shah Jahan as a mausoleum for his wife Mumtaz Mahal?",
+  "qHi": "भारत में किस ऐतिहासिक स्मारक का निर्माण मुगल सम्राट शाहजहाँ ने अपनी पत्नी मुमताज महल के मकबरे के रूप में करवाया था?",
+  "optsEn": [
+   "Qutub Minar",
+   "Red Fort",
+   "Taj Mahal",
+   "Humayun's Tomb"
+  ],
+  "optsHi": [
+   "कुतुब मीनार",
+   "लाल किला",
+   "ताजमहल",
+   "हुमायूं का मकबरा"
+  ],
+  "correct": 2,
+  "explainEn": "The Taj Mahal in Agra was commissioned by Shah Jahan in 1631 for his wife Mumtaz Mahal.",
+  "sourceHint": "NCERT History textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:57:24Z"
+ },
+ {
+  "id": "q_8ec1bb68d37c0b90",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which traditional Indian stepwell or water reservoir structure is famously depicted on the reverse side of the Indian 100-rupee currency note?",
+  "qHi": "भारतीय 100 रुपये के नोट के पिछले हिस्से पर किस पारंपरिक भारतीय बावड़ी या जल जलाशय संरचना को दर्शाया गया है?",
+  "optsEn": [
+   "Rani ki Vav",
+   "Agrasen ki Baoli",
+   "Chand Baori",
+   "Adalaj Stepwell"
+  ],
+  "optsHi": [
+   "रानी की वाव",
+   "अग्रसेन की बावली",
+   "चांद बावड़ी",
+   "अडालाज स्टेपवेल"
+  ],
+  "correct": 0,
+  "explainEn": "Rani ki Vav in Patan, Gujarat, is featured on the lavender-colored 100-rupee currency note.",
+  "sourceHint": "Reserve Bank of India (RBI) currency specifications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:57:24Z"
+ },
+ {
+  "id": "q_af7e62f0fc3480f5",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What type of force pulls objects down towards the center of the Earth?",
+  "qHi": "किस प्रकार का बल वस्तुओं को पृथ्वी के केंद्र की ओर खींचता है?",
+  "optsEn": [
+   "Friction",
+   "Magnetic force",
+   "Gravity",
+   "Muscular force"
+  ],
+  "optsHi": [
+   "घर्षण",
+   "चुंबकीय बल",
+   "गुरुत्वाकर्षण",
+   "पेशीय बल"
+  ],
+  "correct": 2,
+  "explainEn": "Gravity is the natural phenomenon by which all things with mass are brought toward one another.",
+  "sourceHint": "NCERT Class 5 EVS Chapter 11 (Up You Go! / Sunita Williams gravity context)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:57:24Z"
  }
 ]

@@ -57398,5 +57398,285 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-25T22:59:12Z"
+ },
+ {
+  "id": "q_003cca9acab2ef98",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which financial instrument is used by the Government of India to raise short-term funds for periods of less than one year?",
+  "qHi": "एक वर्ष से कम अवधि के लिए अल्पकालिक धन जुटाने के लिए भारत सरकार द्वारा किस वित्तीय साधन का उपयोग किया जाता है?",
+  "optsEn": [
+   "Treasury Bills",
+   "Dated Government Securities",
+   "Infrastructure Bonds",
+   "Zero Coupon Bonds"
+  ],
+  "optsHi": [
+   "राजकोषीय हुंडी",
+   "दिनांकित सरकारी प्रतिभूतियां",
+   "बुनियादी ढांचा बॉन्ड",
+   "शून्य कूपन बॉन्ड"
+  ],
+  "correct": 0,
+  "explainEn": "Treasury bills are money market instruments issued by the Government of India to meet short-term liquidity mismatches, with maturities up to 364 days.",
+  "sourceHint": "RBI Handbook of Statistics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:56:23Z"
+ },
+ {
+  "id": "q_08ba9dff3e91a18a",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Priority Sector Lending (PSL) norms in India, what is the overall PSL target generally mandated for domestic commercial banks?",
+  "qHi": "भारत में प्राथमिकता प्राप्त क्षेत्र को ऋण (PSL) मानदंडों के तहत, घरेलू वाणिज्यिक बैंकों के लिए सामान्यतः कुल PSL लक्ष्य क्या निर्धारित किया गया है?",
+  "optsEn": [
+   "30 percent of Adjusted Net Bank Credit",
+   "40 percent of Adjusted Net Bank Credit",
+   "50 percent of Adjusted Net Bank Credit",
+   "60 percent of Adjusted Net Bank Credit"
+  ],
+  "optsHi": [
+   "समायोजित शुद्ध बैंक ऋण का 30 प्रतिशत",
+   "समायोजित शुद्ध बैंक ऋण का 40 प्रतिशत",
+   "समायोजित शुद्ध बैंक ऋण का 50 प्रतिशत",
+   "समायोजित शुद्ध बैंक ऋण का 60 प्रतिशत"
+  ],
+  "correct": 1,
+  "explainEn": "Domestic commercial banks are mandated to allocate 40 percent of their Adjusted Net Bank Credit (ANBC) or Credit Equivalent Amount of Off-Balance Sheet Exposure, whichever is higher, to priority sectors.",
+  "sourceHint": "RBI Master Directions on Priority Sector Lending",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:56:23Z"
+ },
+ {
+  "id": "q_b2e54275a9017979",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the letter 'C' represent in the acronym 'CASA' used in banking parlance?",
+  "qHi": "बैंकिंग शब्दावली में प्रयुक्त संक्षिप्त नाम 'CASA' में अक्षर 'C' क्या दर्शाता है?",
+  "optsEn": [
+   "Capital",
+   "Current",
+   "Commercial",
+   "Credit"
+  ],
+  "optsHi": [
+   "पूंजी",
+   "चालू",
+   "वाणिज्यिक",
+   "ऋण"
+  ],
+  "correct": 1,
+  "explainEn": "CASA stands for Current Account Savings Account, which represents low-cost deposit funds for banks.",
+  "sourceHint": "Indian Institute of Banking and Finance textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:56:23Z"
+ },
+ {
+  "id": "q_c2480993517bda2e",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which market deals with the sale and purchase of long-term debt and equity instruments?",
+  "qHi": "कौन सा बाजार दीर्घकालिक ऋण और इक्विटी उपकरणों की खरीद और बिक्री से संबंधित है?",
+  "optsEn": [
+   "Money Market",
+   "Capital Market",
+   "Foreign Exchange Market",
+   "Interbank Call Money Market"
+  ],
+  "optsHi": [
+   "मुद्रा बाजार",
+   "पूंजी बाजार",
+   "विदेशी मुद्रा बाजार",
+   "अंतरबैंक मांग मुद्रा बाजार"
+  ],
+  "correct": 1,
+  "explainEn": "The capital market is a financial market where long-term debt (bonds) and equity-backed securities are bought and sold.",
+  "sourceHint": "NCERT Economics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:56:23Z"
+ },
+ {
+  "id": "q_3d26860633a82001",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of international trade finance, which UCP publication governs Documentary Credits globally, as published by the International Chamber of Commerce?",
+  "qHi": "अंतर्राष्ट्रीय व्यापार वित्त के संदर्भ में, अंतर्राष्ट्रीय चैंबर ऑफ कॉमर्स द्वारा प्रकाशित कौन सा UCP प्रकाशन विश्व स्तर पर दस्तावेजी साख (डॉक्यूमेंट्री क्रेडिट) को नियंत्रित करता है?",
+  "optsEn": [
+   "UCP 400",
+   "UCP 500",
+   "UCP 600",
+   "UCP 700"
+  ],
+  "optsHi": [
+   "UCP 400",
+   "UCP 500",
+   "UCP 600",
+   "UCP 700"
+  ],
+  "correct": 2,
+  "explainEn": "Uniform Customs and Practice for Documentary Credits (UCP 600) is the current set of rules issued by the International Chamber of Commerce for letters of credit.",
+  "sourceHint": "International Chamber of Commerce Publications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:57:15Z"
+ },
+ {
+  "id": "q_1e8f9f9cd902d3f7",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific money market instrument in India has a maturity period ranging from a minimum of 7 days to a maximum of 1 year?",
+  "qHi": "भारत में किस विशिष्ट मुद्रा बाज़ार उपकरण की परिपक्वता अवधि न्यूनतम 7 दिनों से अधिकतम 1 वर्ष तक होती है?",
+  "optsEn": [
+   "Treasury Bills",
+   "Certificate of Deposit",
+   "Commercial Paper",
+   "Cash Management Bills"
+  ],
+  "optsHi": [
+   "राजकोषीय विपत्र (ट्रेजरी बिल)",
+   "साझा जमा प्रमाणपत्र (सर्टिफिकेट ऑफ डिपॉजिट)",
+   "वाणिज्यिक पत्र (कमर्शियल पेपर)",
+   "नकद प्रबंधन विपत्र"
+  ],
+  "correct": 1,
+  "explainEn": "Certificates of Deposit (CDs) issued by banks have a maturity period of not less than 7 days and up to one year from the date of issue for commercial banks.",
+  "sourceHint": "RBI Guidelines on Money Market Instruments",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:57:15Z"
+ },
+ {
+  "id": "q_38747b662777b384",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Basel III norms, what constitutes Tier 1 Capital primarily for a commercial bank?",
+  "qHi": "बेसल III मानदंडों के तहत, किसी वाणिज्यिक बैंक के लिए मुख्य रूप से टियर 1 पूंजी में क्या शामिल है?",
+  "optsEn": [
+   "Subordinated debt of indefinite maturity",
+   "Common Equity Tier 1 and Additional Tier 1 capital",
+   "General provisions and loan loss reserves",
+   "Revaluation reserves and undisclosed reserves"
+  ],
+  "optsHi": [
+   "अनिश्चित परिपक्वता का अधीनस्थ ऋण",
+   "सामान्य इक्विटी टियर 1 और अतिरिक्त टियर 1 पूंजी",
+   "सामान्य प्रावधान और ऋण हानि भंडार",
+   "पुनर्मूल्यांकन भंडार और गुप्त भंडार"
+  ],
+  "correct": 1,
+  "explainEn": "Tier 1 capital under Basel III consists of Common Equity Tier 1 (CET1) capital and Additional Tier 1 (AT1) capital.",
+  "sourceHint": "Basel Committee on Banking Supervision (BCBS)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:57:15Z"
+ },
+ {
+  "id": "q_593b7bd9c3ee2380",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What does the 'S' stand for in the financial acronym 'LEI', which is used globally for uniquely identifying financial transaction parties?",
+  "qHi": "वित्तीय संक्षिप्त नाम 'LEI' में 'S' का क्या अर्थ है, जिसका उपयोग वैश्विक रूप से वित्तीय लेनदेन पक्षों की अनूठी पहचान के लिए किया जाता है?",
+  "optsEn": [
+   "System",
+   "Standard",
+   "Security",
+   "Society"
+  ],
+  "optsHi": [
+   "सिस्टम",
+   "स्टैंडर्ड",
+   "सिक्योरिटी",
+   "सोसाइटी"
+  ],
+  "correct": 1,
+  "explainEn": "LEI stands for Legal Entity Identifier, a 20-character alpha-numeric code used to uniquely identify entities participating in financial transactions.",
+  "sourceHint": "Financial Stability Board (FSB)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:57:15Z"
+ },
+ {
+  "id": "q_2deb01af0d16133e",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "As per the Negotiable Instruments Act, 1881, which section defines a 'Cheque' specifically as a bill of exchange drawn on a specified banker?",
+  "qHi": "परक्राम्य लिखत अधिनियम (Negotiable Instruments Act), 1881 के अनुसार, कौन सी धारा विशेष रूप से 'चेक' को एक निर्दिष्ट बैंकर पर लिखे गए विनिमय पत्र के रूप में परिभाषित करती है?",
+  "optsEn": [
+   "Section 5",
+   "Section 6",
+   "Section 13",
+   "Section 15"
+  ],
+  "optsHi": [
+   "धारा 5",
+   "धारा 6",
+   "धारा 13",
+   "धारा 15"
+  ],
+  "correct": 1,
+  "explainEn": "Section 6 of the Negotiable Instruments Act, 1881 defines a cheque as a bill of exchange drawn on a specified banker and not expressed to be payable otherwise than on demand.",
+  "sourceHint": "Negotiable Instruments Act, 1881",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:57:15Z"
+ },
+ {
+  "id": "q_ec02dd40fa7244cc",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which organization in India acts as the central nodal agency responsible for operating the Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE)?",
+  "qHi": "भारत में सूक्ष्म और लघु उद्यमों के लिए क्रेडिट गारंटी फंड ट्रस्ट (CGTMSE) का संचालन करने के लिए जिम्मेदार केंद्रीय नोडल एजेंसी के रूप में कौन सा संगठन कार्य करता है?",
+  "optsEn": [
+   "SIDBI",
+   "NABARD",
+   "EXIM Bank",
+   "IFCI"
+  ],
+  "optsHi": [
+   "सिडबी (SIDBI)",
+   "नाबार्ड (NABARD)",
+   "एक्सिम बैंक",
+   "आईएफसीआई (IFCI)"
+  ],
+  "correct": 0,
+  "explainEn": "CGTMSE has been set up by the Ministry of Micro, Small and Medium Enterprises (MSME) and SIDBI to implement the credit guarantee scheme for micro and small enterprises.",
+  "sourceHint": "Ministry of MSME, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:57:15Z"
  }
 ]

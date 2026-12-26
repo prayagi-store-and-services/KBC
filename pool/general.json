@@ -31610,5 +31610,201 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-25T22:58:20Z"
+ },
+ {
+  "id": "q_9346b7bac5c3cea6",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Who wrote the famous ancient Indian treatise on statecraft and economics, Arthashastra?",
+  "qHi": "राजनीति और अर्थशास्त्र पर प्रसिद्ध प्राचीन भारतीय ग्रंथ अर्थशास्त्र किसने लिखा था?",
+  "optsEn": [
+   "Kalidasa",
+   "Chanakya",
+   "Banabhatta",
+   "Aryabhata"
+  ],
+  "optsHi": [
+   "कालिदास",
+   "चाणक्य",
+   "बाणभट्ट",
+   "आर्यभट्ट"
+  ],
+  "correct": 1,
+  "explainEn": "Arthashastra was authored by Chanakya, also known as Kautilya or Vishnugupta.",
+  "sourceHint": "NCERT History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:56:26Z"
+ },
+ {
+  "id": "q_b4fca0e9a3dd821f",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of these tissues in plants is primarily responsible for transporting water from roots to leaves?",
+  "qHi": "पौधों में इनमें से कौन सा ऊतक मुख्य रूप से जड़ों से पत्तियों तक पानी पहुँचाने के लिए जिम्मेदार है?",
+  "optsEn": [
+   "Xylem",
+   "Phloem",
+   "Cortex",
+   "Cambium"
+  ],
+  "optsHi": [
+   "जाइलम",
+   "फ्लोएम",
+   "कॉर्टेक्स",
+   "कैम्बियम"
+  ],
+  "correct": 0,
+  "explainEn": "Xylem tissue transports water and dissolved minerals upward from the roots in vascular plants.",
+  "sourceHint": "NCERT Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:56:26Z"
+ },
+ {
+  "id": "q_c58d40ac988c91c5",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Indian state has the maximum geographical area under mangrove cover according to the India State of Forest Report?",
+  "qHi": "भारतीय वन स्थिति रिपोर्ट के अनुसार किस भारतीय राज्य में मैंग्रोव आवरण के अंतर्गत सर्वाधिक भौगोलिक क्षेत्र है?",
+  "optsEn": [
+   "Gujarat",
+   "Andaman and Nicobar Islands",
+   "West Bengal",
+   "Odisha"
+  ],
+  "optsHi": [
+   "गुजरात",
+   "अंडमान और निकोबार द्वीप समूह",
+   "पश्चिम बंगाल",
+   "ओडिशा"
+  ],
+  "correct": 2,
+  "explainEn": "West Bengal has the highest mangrove cover in India, largely due to the Sundarbans.",
+  "sourceHint": "India State of Forest Report",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:57:20Z"
+ },
+ {
+  "id": "q_6ee82255c0296386",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In which Indian classical dance form is the performance repertoire traditionally preceded by an item called 'Alarippu'?",
+  "qHi": "किस भारतीय शास्त्रीय नृत्य शैली की प्रस्तुति पारंपरिक रूप से 'अल्लारिप्पु' नामक खंड से शुरू होती है?",
+  "optsEn": [
+   "Kathakali",
+   "Bharatanatyam",
+   "Odissi",
+   "Kuchipudi"
+  ],
+  "optsHi": [
+   "कथकली",
+   "भरतनाट्यम",
+   "ओडिसी",
+   "कुचिपुड़ी"
+  ],
+  "correct": 1,
+  "explainEn": "In Bharatanatyam, Alarippu is the first dance piece performed in the traditional margam, serving as a prayer and a warm-up.",
+  "sourceHint": "Centre for Cultural Resources and Training",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:57:20Z"
+ },
+ {
+  "id": "q_100c3a7d6456472a",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "The Daspalla rebellion of the 19th century took place in a princely state located in present-day which state?",
+  "qHi": "19वीं शताब्दी का दसपल्ला विद्रोह वर्तमान में किस राज्य में स्थित एक रियासत में हुआ था?",
+  "optsEn": [
+   "Odisha",
+   "Jharkhand",
+   "Chhattisgarh",
+   "Maharashtra"
+  ],
+  "optsHi": [
+   "ओडिशा",
+   "झारखंड",
+   "छत्तीसगढ़",
+   "महाराष्ट्र"
+  ],
+  "correct": 0,
+  "explainEn": "Daspalla was a princely state during the British Raj located in present-day Odisha, which witnessed tribal uprisings.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:57:20Z"
+ },
+ {
+  "id": "q_7d50afe6089df37d",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which national highway connects Delhi and Mumbai via Jaipur and Ahmedabad, designated under the primary route numbering system?",
+  "qHi": "जयपुर और अहमदाबाद के रास्ते दिल्ली और मुंबई को जोड़ने वाला राष्ट्रीय राजमार्ग कौन सा है?",
+  "optsEn": [
+   "National Highway 44",
+   "National Highway 8",
+   "National Highway 48",
+   "National Highway 27"
+  ],
+  "optsHi": [
+   "राष्ट्रीय राजमार्ग 44",
+   "राष्ट्रीय राजमार्ग 8",
+   "राष्ट्रीय राजमार्ग 48",
+   "राष्ट्रीय राजमार्ग 27"
+  ],
+  "correct": 2,
+  "explainEn": "National Highway 48 (NH 48) is a major national highway that runs from New Delhi to Chennai, passing through Jaipur, Ahmedabad, and Mumbai.",
+  "sourceHint": "Ministry of Road Transport and Highways",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:57:20Z"
+ },
+ {
+  "id": "q_9db9c2c1629c18a9",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary chemical compound responsible for the pungent aroma and taste of raw garlic?",
+  "qHi": "कच्चे लहसुन की तीखी गंध और स्वाद के लिए मुख्य रूप से कौन सा रासायनिक यौगिक जिम्मेदार है?",
+  "optsEn": [
+   "Capsaicin",
+   "Allicin",
+   "Curcumin",
+   "Piperine"
+  ],
+  "optsHi": [
+   "कैप्साइसिन",
+   "एलिसिन",
+   "करक्यूमिन",
+   "पाइपरिन"
+  ],
+  "correct": 1,
+  "explainEn": "Allicin is released when garlic is crushed or chopped, giving it its characteristic pungent smell and biological activity.",
+  "sourceHint": "NCERT Chemistry",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:57:20Z"
  }
 ]

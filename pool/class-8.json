@@ -38106,5 +38106,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-25T22:58:48Z"
+ },
+ {
+  "id": "q_42b6d3955f96713f",
+  "group": "class-8",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the topmost layer of the soil profile called?",
+  "qHi": "मृदा परिच्छेदिका की सबसे ऊपरी परत को क्या कहा जाता है?",
+  "optsEn": [
+   "Subsoil",
+   "Bedrock",
+   "Topsoil",
+   "Weathered rock"
+  ],
+  "optsHi": [
+   "अवरोही मृदा",
+   "आधार चट्टान",
+   "शीर्ष मृदा",
+   "अपक्षयित चट्टान"
+  ],
+  "correct": 2,
+  "explainEn": "The topsoil (A-horizon) is the topmost layer rich in humus and minerals.",
+  "sourceHint": "NCERT Class 8 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:56:03Z"
+ },
+ {
+  "id": "q_410d26ef7acb24e8",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What type of resource is petroleum, which is formed from the remains of ancient organisms?",
+  "qHi": "पेट्रोलियम किस प्रकार का संसाधन है, जो प्राचीन जीवों के अवशेषों से बनता है?",
+  "optsEn": [
+   "Exhaustible natural resource",
+   "Inexhaustible natural resource",
+   "Human-made resource",
+   "Biotic renewable resource"
+  ],
+  "optsHi": [
+   "समाप्य प्राकृतिक संसाधन",
+   "अक्षय प्राकृतिक संसाधन",
+   "मानव निर्मित संसाधन",
+   "जैविक नवीकरणीय संसाधन"
+  ],
+  "correct": 0,
+  "explainEn": "Petroleum is a fossil fuel and an exhaustible natural resource because its reserves in nature are limited.",
+  "sourceHint": "NCERT Class 8 Science, Chapter 5",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:56:32Z"
+ },
+ {
+  "id": "q_c8809a74bd943a03",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following metals is stored in kerosene because it reacts very vigorously with air and water?",
+  "qHi": "निम्नलिखित में से किस धातु को मिट्टी के तेल में रखा जाता है क्योंकि यह हवा और पानी के साथ बहुत तेजी से प्रतिक्रिया करती है?",
+  "optsEn": [
+   "Copper",
+   "Sodium",
+   "Iron",
+   "Aluminum"
+  ],
+  "optsHi": [
+   "तांबा",
+   "सोडियम",
+   "लोहा",
+   "एल्युमीनियम"
+  ],
+  "correct": 1,
+  "explainEn": "Sodium is a highly reactive metal that catches fire if it comes in contact with air and water, so it is stored in kerosene.",
+  "sourceHint": "NCERT Class 8 Science, Chapter 4",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-26T05:56:32Z"
  }
 ]
