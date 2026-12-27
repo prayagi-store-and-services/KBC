@@ -52666,5 +52666,369 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-26T21:54:14Z"
+ },
+ {
+  "id": "q_c0333ae15f601ddb",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which greenhouse gas is primarily produced by agricultural activities like paddy cultivation?",
+  "qHi": "धान की खेती जैसी कृषि गतिविधियों द्वारा मुख्य रूप से कौन सी ग्रीनहाउस गैस उत्पन्न होती है?",
+  "optsEn": [
+   "Carbon dioxide",
+   "Methane",
+   "CFC",
+   "Oxygen"
+  ],
+  "optsHi": [
+   "कार्बन डाइऑक्साइड",
+   "मीथेन",
+   "सीएफसी",
+   "ऑक्सीजन"
+  ],
+  "correct": 1,
+  "explainEn": "Methane is produced in flooded rice fields through anaerobic decomposition of organic matter.",
+  "sourceHint": "NCERT Class 12 Biology Chapter 16",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:48:27Z"
+ },
+ {
+  "id": "q_94576e83ccfd95b2",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which article of the Constitution of India provides the right to equality before the law?",
+  "qHi": "भारत के संविधान का कौन सा अनुच्छेद कानून के समक्ष समानता का अधिकार प्रदान करता है?",
+  "optsEn": [
+   "Article 14",
+   "Article 19",
+   "Article 21",
+   "Article 32"
+  ],
+  "optsHi": [
+   "अनुच्छेद 14",
+   "अनुच्छेद 19",
+   "अनुच्छेद 21",
+   "अनुच्छेद 32"
+  ],
+  "correct": 0,
+  "explainEn": "Article 14 of the Indian Constitution states that the State shall not deny to any person equality before the law or the equal protection of the laws within the territory of India.",
+  "sourceHint": "Constitution of India, Part III",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:49:30Z"
+ },
+ {
+  "id": "q_186facc4e5af5dbe",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which physical quantity has the SI unit of Henry?",
+  "qHi": "किस भौतिक राशि का एसआई मात्रक हेनरी है?",
+  "optsEn": [
+   "Capacitance",
+   "Inductance",
+   "Magnetic flux",
+   "Electric resistance"
+  ],
+  "optsHi": [
+   "धारिता",
+   "प्रेरकतत्व",
+   "चुंबकीय फ्लक्स",
+   "विद्युत प्रतिरोध"
+  ],
+  "correct": 1,
+  "explainEn": "Inductance (both self and mutual inductance) is measured in Henry (H), named after Joseph Henry.",
+  "sourceHint": "NCERT Class 12 Physics, Chapter 6",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:49:30Z"
+ },
+ {
+  "id": "q_91fe778d3c092098",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which phenomenon demonstrates the particle nature of light?",
+  "qHi": "कौन सी परिघटना प्रकाश की कण प्रकृति को प्रदर्शित करती है?",
+  "optsEn": [
+   "Interference",
+   "Diffraction",
+   "Photoelectric effect",
+   "Polarization"
+  ],
+  "optsHi": [
+   "व्यतिकरण",
+   "विवर्तन",
+   "प्रकाशवैद्युत प्रभाव",
+   "ध्रुवण"
+  ],
+  "correct": 2,
+  "explainEn": "The photoelectric effect cannot be explained by wave theory and requires light to be considered as discrete packets of energy called photons.",
+  "sourceHint": "NCERT Class 12 Physics, Chapter 11",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:49:30Z"
+ },
+ {
+  "id": "q_563bb2bb1a367a0f",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What type of chemical reaction is the conversion of ethyl alcohol to ethanal using acidified potassium permanganate?",
+  "qHi": "अम्लीय पोटेशियम परमैंगनेट का उपयोग करके एथिल अल्कोहल का एथेनल में रूपांतरण किस प्रकार की रासायनिक प्रतिक्रिया है?",
+  "optsEn": [
+   "Reduction",
+   "Oxidation",
+   "Hydrolysis",
+   "Substitution"
+  ],
+  "optsHi": [
+   "अपचयन",
+   "ऑक्सीकरण",
+   "जलअपघटन",
+   "प्रतिस्थापन"
+  ],
+  "correct": 1,
+  "explainEn": "The conversion of an alcohol to an aldehyde involves the removal of hydrogen, which is defined as oxidation.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 11",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:49:30Z"
+ },
+ {
+  "id": "q_1796a4b8c58ae0d5",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In which plant was the phenomenon of incomplete dominance first observed by Carl Correns?",
+  "qHi": "कार्ल कोरेंस द्वारा अपूर्ण प्रभाविता की परिघटना सबसे पहले किस पौधे में देखी गई थी?",
+  "optsEn": [
+   "Pisum sativum",
+   "Mirabilis jalapa",
+   "Oryza sativa",
+   "Hibiscus rosa-sinensis"
+  ],
+  "optsHi": [
+   "पाइसम सेटिवम",
+   "मिराबिलिस जलापा",
+   "ओराइजा साटिवा",
+   "हिबिस्कस रोजा-साइनेन्सिस"
+  ],
+  "correct": 1,
+  "explainEn": "Mirabilis jalapa (four o'clock plant) exhibits incomplete dominance, where the cross between red and white flowers produces pink flowers.",
+  "sourceHint": "NCERT Class 12 Biology, Chapter 5",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:49:30Z"
+ },
+ {
+  "id": "q_6e397b11b40edc4b",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which sector is typically the largest contributor to India's Gross Domestic Product in terms of value added?",
+  "qHi": "मूल्य संवर्धन के मामले में कौन सा क्षेत्र आमतौर पर भारत के सकल घरेलू उत्पाद में सबसे बड़ा योगदानकर्ता है?",
+  "optsEn": [
+   "Primary sector",
+   "Secondary sector",
+   "Tertiary sector",
+   "Quaternary sector"
+  ],
+  "optsHi": [
+   "प्राथमिक क्षेत्र",
+   "द्वितीयक क्षेत्र",
+   "तृतीयक क्षेत्र",
+   "चतुर्धातुक क्षेत्र"
+  ],
+  "correct": 2,
+  "explainEn": "The tertiary sector (services sector) accounts for the largest share of India's GDP output.",
+  "sourceHint": "NCERT Class 12 Economics, Introductory Macroeconomics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:49:30Z"
+ },
+ {
+  "id": "q_529bee342193a5e2",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In a p-n junction diode, what constitutes the reverse saturation current?",
+  "qHi": "एक पी-एन जंक्शन डायोड में, रिवर्स सैचुरेशन करंट का निर्माण किसके कारण होता है?",
+  "optsEn": [
+   "Diffusion of majority charge carriers across the junction",
+   "Drift of minority charge carriers generated thermally in both regions",
+   "Recombination of electrons and holes in the depletion region",
+   "Breakthrough of the covalent bonds due to high external electric field"
+  ],
+  "optsHi": [
+   "जंक्शन के पार बहुसंख्यक आवेश वाहकों का विसरण",
+   "दोनों क्षेत्रों में तापीय रूप से उत्पन्न अल्पसंख्यक आवेश वाहकों का बहाव",
+   "अवक्षय क्षेत्र में इलेक्ट्रॉनों और होलों का पुनर्संयोजन",
+   "उच्च बाहरी विद्युत क्षेत्र के कारण सहसंयोजक बंधनों का टूटना"
+  ],
+  "correct": 1,
+  "explainEn": "The reverse saturation current in a diode is due to the drift of thermally generated minority carriers across the junction under reverse bias.",
+  "sourceHint": "NCERT Class 12 Physics, Chapter 14: Semiconductor Electronics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:50:40Z"
+ },
+ {
+  "id": "q_a993840e51c53abc",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under Article 352 of the Constitution of India, a Proclamation of National Emergency may be issued on the grounds of war, external aggression, or:",
+  "qHi": "भारत के संविधान के अनुच्छेद 352 के तहत, युद्ध, बाहरी आक्रामकता या किस आधार पर राष्ट्रीय आपातकाल की उद्घोषणा की जा सकती है?",
+  "optsEn": [
+   "Internal disturbance",
+   "Armed rebellion",
+   "Financial instability",
+   "Failure of constitutional machinery in states"
+  ],
+  "optsHi": [
+   "आंतरिक अशांति",
+   "सशस्त्र विद्रोह",
+   "वित्तीय अस्थिरता",
+   "राज्यों में संवैधानिक मशीनरी की विफलता"
+  ],
+  "correct": 1,
+  "explainEn": "The 44th Constitutional Amendment Act of 1978 replaced 'internal disturbance' with 'armed rebellion' as a ground for National Emergency.",
+  "sourceHint": "Constitution of India, Article 352",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:50:40Z"
+ },
+ {
+  "id": "q_e2d2c82515419cd2",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary mechanism of action of cyanobacteria in biofertilizer applications?",
+  "qHi": "जैविक उर्वरک अनुप्रयोगों में सायनोबैक्टीरिया की क्रिया का प्राथमिक तंत्र क्या है?",
+  "optsEn": [
+   "Solubilization of insoluble soil phosphates",
+   "Secretion of phytohormones to stimulate root growth",
+   "Fixation of atmospheric nitrogen into organic forms",
+   "Chelation of heavy metals in the rhizosphere"
+  ],
+  "optsHi": [
+   "अघुलनशील मृदा फॉस्फेट का विलेनीकरण",
+   "जड़ वृद्धि को उत्तेजित करने के लिए पादप हार्मोन का स्रावण",
+   "वायुमंडलीय नाइट्रोजन का कार्बनिक रूपों में स्थिरीकरण",
+   "राइजोस्फीयर में भारी धातुओं का कीलेशन"
+  ],
+  "correct": 2,
+  "explainEn": "Cyanobacteria such as Anabaena and Nostoc fix atmospheric dinitrogen and enrich the soil with organic nitrogen compounds.",
+  "sourceHint": "NCERT Class 12 Biology, Chapter 10: Microbes in Human Welfare",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:50:40Z"
+ },
+ {
+  "id": "q_59bcf0c3556a1331",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of macroeconomic equilibrium in a two-sector economy, what condition must be satisfied?",
+  "qHi": "द्वि-क्षेत्रीय अर्थव्यवस्था में व्यापक आर्थिक संतुलन के संदर्भ में, कौन सी शर्त पूरी होनी चाहिए?",
+  "optsEn": [
+   "Savings must equal investment (S = I)",
+   "Aggregate demand must equal aggregate supply (AD = AS)",
+   "Government expenditure must equal tax revenue (G = T)",
+   "Exports must equal imports (X = M)"
+  ],
+  "optsHi": [
+   "बचत निवेश के बराबर होनी चाहिए (S = I)",
+   "समग्र मांग समग्र आपूर्ति के बराबर होनी चाहिए (AD = AS)",
+   "सरकारी व्यय कर राजस्व के बराबर होना चाहिए (G = T)",
+   "निर्यात आयात के बराबर होना चाहिए (X = M)"
+  ],
+  "correct": 1,
+  "explainEn": "In any economy, macroeconomic equilibrium is universally defined by the identity where aggregate demand equals aggregate supply (AD = AS).",
+  "sourceHint": "NCERT Class 12 Economics (Introductory Macroeconomics), Chapter 4",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:50:40Z"
+ },
+ {
+  "id": "q_280ae3497718364f",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which of the following lanthanoids exhibits a stable +4 oxidation state in aqueous solutions or solid compounds due to a noble gas configuration?",
+  "qHi": "निम्नलिखित में से कौन सा लैंथेनाइड उत्कृष्ट गैस विन्यास के कारण जलीय विलयनों या ठोस यौगिकों में स्थिर +4 ऑक्सीकरण अवस्था प्रदर्शित करता है?",
+  "optsEn": [
+   "Europium (Eu)",
+   "Cerium (Ce)",
+   "Gadolinium (Gd)",
+   "Ytterbium (Yb)"
+  ],
+  "optsHi": [
+   "यूरोपियम (Eu)",
+   "सीरियम (Ce)",
+   "गैडोलिनियम (Gd)",
+   "इटेरबियम (Yb)"
+  ],
+  "correct": 1,
+  "explainEn": "Cerium attains a stable [Xe] noble gas configuration when it loses four electrons to form the Ce4+ ion.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 8: The d- and f-Block Elements",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:50:40Z"
+ },
+ {
+  "id": "q_814a053658c3f11e",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the nature of the image formed by an objective lens of a compound microscope when viewing a specimen placed just beyond its principal focus?",
+  "qHi": "संयुक्त सूक्ष्मदर्शी के अभिदृश्यक लेंस द्वारा बनाए गए प्रतिबिंब की प्रकृति क्या होती है जब किसी नमूने को उसके मुख्य फोकस से ठीक परे रखा जाता है?",
+  "optsEn": [
+   "Virtual, erect, and magnified",
+   "Real, inverted, and diminished",
+   "Real, inverted, and magnified",
+   "Virtual, inverted, and magnified"
+  ],
+  "optsHi": [
+   "आभासी, सीधा और आवर्धित",
+   "वास्तविक, उलटा और छोटा",
+   "वास्तविक, उलटा और आवर्धित",
+   "आभासी, उलटा और आवर्धित"
+  ],
+  "correct": 2,
+  "explainEn": "The objective lens of a microscope forms a real, inverted, and magnified image of the object just inside the focus of the eyepiece.",
+  "sourceHint": "NCERT Class 12 Physics, Chapter 9: Ray Optics and Optical Instruments",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:50:40Z"
  }
 ]

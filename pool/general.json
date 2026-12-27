@@ -32254,5 +32254,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-26T21:53:54Z"
+ },
+ {
+  "id": "q_8ea4722226bfca97",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "The Ajanta Caves, known for their rock-cut Buddhist monuments and paintings, are located in which district of Maharashtra?",
+  "qHi": "अपनी पाषाण-उत्कीर्ण बौद्ध स्मारकों और चित्रों के लिए प्रसिद्ध अजंता गुफाएँ महाराष्ट्र के किस जिले में स्थित हैं?",
+  "optsEn": [
+   "Pune",
+   "Aurangabad",
+   "Nashik",
+   "Nagpur"
+  ],
+  "optsHi": [
+   "पुणे",
+   "औरंगाबाद",
+   "नासिक",
+   "नागपुर"
+  ],
+  "correct": 1,
+  "explainEn": "The Ajanta Caves are located in the Chhatrapati Sambhajinagar (formerly Aurangabad) district of Maharashtra.",
+  "sourceHint": "Archaeological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:50:13Z"
  }
 ]

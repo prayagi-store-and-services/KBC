@@ -44798,5 +44798,313 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-26T21:54:08Z"
+ },
+ {
+  "id": "q_c8dc1e27adc24321",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which hormone is responsible for the regulation of blood sugar levels?",
+  "qHi": "रक्त शर्करा के स्तर को नियंत्रित करने के लिए कौन सा हार्मोन उत्तरदायी है?",
+  "optsEn": [
+   "Thyroxine",
+   "Adrenaline",
+   "Insulin",
+   "Growth hormone"
+  ],
+  "optsHi": [
+   "थायरोक्सिन",
+   "एड्रेनालाईन",
+   "इंसुलिन",
+   "वृद्धि हार्मोन"
+  ],
+  "correct": 2,
+  "explainEn": "Insulin is produced by the pancreas and helps regulate blood glucose levels.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 7: Control and Coordination",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:48:20Z"
+ },
+ {
+  "id": "q_4b2809fa942ae8f0",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following organic compounds is the main active constituent of wine and beer?",
+  "qHi": "निम्नलिखित में से कौन-सा कार्बनिक यौगिक शराब और बीयर का मुख्य सक्रिय घटक है?",
+  "optsEn": [
+   "Methanol",
+   "Ethanol",
+   "Ethanoic acid",
+   "Acetone"
+  ],
+  "optsHi": [
+   "मेथेनॉल",
+   "एथेनॉल",
+   "एथेनोइक अम्ल",
+   "एसिटोन"
+  ],
+  "correct": 1,
+  "explainEn": "Ethanol is commonly known as alcohol and is the active ingredient in all alcoholic drinks.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 4",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:49:22Z"
+ },
+ {
+  "id": "q_dd581d07e440c3d6",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which level of the food chain in an ecosystem has the maximum concentration of harmful non-biodegradable chemicals due to biological magnification?",
+  "qHi": "जैविक आवर्धन के कारण पारिस्थितिकी तंत्र में खाद्य श्रृंखला के किस स्तर पर हानिकारक अजैव निम्नीकरणीय रसायनों की सांद्रता सबसे अधिक होती है?",
+  "optsEn": [
+   "Producers",
+   "Herbivores",
+   "Carnivores",
+   "Top carnivores"
+  ],
+  "optsHi": [
+   "उत्पादक",
+   "शाकाहारी",
+   "मांसाहारी",
+   "शीर्ष मांसाहारी"
+  ],
+  "correct": 3,
+  "explainEn": "Biological magnification causes harmful chemicals to accumulate progressively at each trophic level, reaching the maximum concentration at the top trophic level.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 15",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:49:22Z"
+ },
+ {
+  "id": "q_f4b1f4e5feba27ce",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following soils is formed by the deposition of sediments brought down by rivers and is extremely fertile?",
+  "qHi": "नदियों द्वारा लाई गई तलछट के निक्षेपण से कौन-सी मिट्टी बनती है और वह अत्यधिक उपजाऊ होती है?",
+  "optsEn": [
+   "Laterite soil",
+   "Black soil",
+   "Alluvial soil",
+   "Arid soil"
+  ],
+  "optsHi": [
+   "लेटराइट मिट्टी",
+   "काली मिट्टी",
+   "जलोढ़ मिट्टी",
+   "मरुस्थलीय मिट्टी"
+  ],
+  "correct": 2,
+  "explainEn": "Alluvial soil is deposited by rivers like the Indus, Ganga, and Brahmaputra and is very fertile.",
+  "sourceHint": "NCERT Class 10 Geography, Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:49:22Z"
+ },
+ {
+  "id": "q_bf5cb4e6a18566f1",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of carbon compounds, what is the functional group present in propanone?",
+  "qHi": "कार्बन यौगिकों के संदर्भ में, प्रोपेनोन में उपस्थित प्रकार्य समूह (फंक्शनल ग्रुप) कौन सा है?",
+  "optsEn": [
+   "Aldehyde",
+   "Ketone",
+   "Carboxylic acid",
+   "Alcohol"
+  ],
+  "optsHi": [
+   "एल्डिहाइड",
+   "कीटोन",
+   "कार्बोक्सिलिक अम्ल",
+   "अल्कोहल"
+  ],
+  "correct": 1,
+  "explainEn": "Propanone, commonly known as acetone, has the chemical formula CH3COCH3, which contains a carbonyl group bonded to two carbon atoms, defining a ketone.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 4",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:50:33Z"
+ },
+ {
+  "id": "q_73685b69bfdf6dca",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "During which phase of meiosis does the phenomenon of crossing over between non-sister chromatids of homologous chromosomes typically occur?",
+  "qHi": "अर्धसूत्रीविभाजन (मीयोसिस) की किस अवस्था के दौरान समजात गुणसूत्रों के गैर-बहिन क्रोमैटिड्स के बीच क्रॉसिंग ओवर की घटना सामान्यतः होती है?",
+  "optsEn": [
+   "Leptotene",
+   "Pachytene",
+   "Diplotene",
+   "Zygotene"
+  ],
+  "optsHi": [
+   "लैप्टोटीन",
+   "पैकाइटीन",
+   "डिप्लोटीन",
+   "जाइगोटीन"
+  ],
+  "correct": 1,
+  "explainEn": "Crossing over, the exchange of genetic material between non-sister chromatids of homologous chromosomes, takes place during the pachytene stage of prophase I in meiosis.",
+  "sourceHint": "NCERT Class 11 Biology, Chapter 10 (Advanced reference for Class 10 depth)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:50:33Z"
+ },
+ {
+  "id": "q_73afcaf337805040",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which plateau region in India is rich in mineral reserves and is formed by ancient volcanic activity resulting in basaltic lava flows?",
+  "qHi": "भारत का कौन सा पठारी क्षेत्र खनिज भंडारों से समृद्ध है और प्राचीन ज्वालामुखी गतिविधि के परिणामस्वरूप बेसाल्टिक लावा प्रवाह से बना है?",
+  "optsEn": [
+   "Chota Nagpur Plateau",
+   "Deccan Plateau",
+   "Malwa Plateau",
+   "Meghalaya Plateau"
+  ],
+  "optsHi": [
+   "छोटा नागपुर पठार",
+   "दक्कन का पठार",
+   "मालवा पठार",
+   "मेघालय पठार"
+  ],
+  "correct": 1,
+  "explainEn": "The Deccan Plateau is composed of igneous rocks known as basalt, formed by extensive volcanic eruptions during the Cretaceous period.",
+  "sourceHint": "NCERT Class 9/10 Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:50:33Z"
+ },
+ {
+  "id": "q_4e58663c4c8757ed",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which chemical substance is responsible for the stinging hair of nettle leaves injecting a painful acid upon contact?",
+  "qHi": "बिच्छू बूटी (नेटल) की पत्तियों के डंक वाले रोम संपर्क में आने पर कौन सा दर्दनाक अम्ल प्रवाहित करते हैं?",
+  "optsEn": [
+   "Methanoic acid",
+   "Ethanoic acid",
+   "Citric acid",
+   "Oxalic acid"
+  ],
+  "optsHi": [
+   "मेथेनोइक अम्ल",
+   "एथेनोइक अम्ल",
+   "साइट्रिक अम्ल",
+   "ऑक्जेलिक अम्ल"
+  ],
+  "correct": 0,
+  "explainEn": "Nettle leaves secrete methanoic acid (also known as formic acid) when touched, causing a burning pain.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:50:33Z"
+ },
+ {
+  "id": "q_5fbfb1136227ec11",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which treaty or agreement marked the formal transfer of Pondicherry and other French establishments in India to the Indian Union de jure?",
+  "qHi": "किस संधि या समझौते ने भारत में पांडिचेरी और अन्य फ्रांसीसी बस्तियों के भारतीय संघ में औपचारिक रूप से विधिक (डी ज्यूरे) स्थानांतरण को चिह्नित किया?",
+  "optsEn": [
+   "Treaty of Paris (1783)",
+   "Treaty of Cession (1956)",
+   "Delhi Agreement (1952)",
+   "Pondicherry Merger Act (1962)"
+  ],
+  "optsHi": [
+   "पेरिस की संधि (1783)",
+   "संधि पत्र (1956)",
+   "दिल्ली समझौता (1952)",
+   "पांडिचेरी विलय अधिनियम (1962)"
+  ],
+  "correct": 1,
+  "explainEn": "The Treaty of Cession was signed in May 1956 by India and France, transferring the de jure sovereignty of French settlements to India, followed by de jure ratification in 1962.",
+  "sourceHint": "Ministry of External Affairs archives, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:50:33Z"
+ },
+ {
+  "id": "q_c778ae1ce2b092bc",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the human nephron, where does the maximum reabsorption of glomerular filtrate constituents such as glucose, amino acids, and major part of water take place?",
+  "qHi": "मानव वृक्काणु (नेफ्रॉन) में, ग्लूकोज, अमीनो एसिड और पानी के बड़े हिस्से जैसे ग्लोमेरुलर निस्यंद घटकों का अधिकतम पुनravशोषण कहाँ होता है?",
+  "optsEn": [
+   "Bowman's capsule",
+   "Proximal convoluted tubule",
+   "Loop of Henle",
+   "Distal convoluted tubule"
+  ],
+  "optsHi": [
+   "बाउमैन संपूट",
+   "समीपस्थ संवलित नलिका",
+   "हेनले का लूप",
+   "दूरस्थ संवलित नलिका"
+  ],
+  "correct": 1,
+  "explainEn": "The proximal convoluted tubule (PCT) is lined by microvilli that facilitate the reabsorption of nearly all essential nutrients and 70-80% of electrolytes and water.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 6",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:50:33Z"
+ },
+ {
+  "id": "q_5628d6383cb33aa0",
+  "group": "class-10",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the phenomenon called when the resistance of certain materials drops to zero below a certain critical temperature?",
+  "qHi": "उस परिघटना को क्या कहते हैं जब कुछ निश्चित सामग्रियों का प्रतिरोध एक निश्चित क्रांतिक तापमान से नीचे गिरने पर शून्य हो जाता है?",
+  "optsEn": [
+   "Superconductivity",
+   "Ferromagnetism",
+   "Dielectric breakdown",
+   "Seemingly ohmic conduction"
+  ],
+  "optsHi": [
+   "अतिचालकता",
+   "लौहचुंबकत्व",
+   "परावैद्युत भंजन",
+   "ओमीय चालन"
+  ],
+  "correct": 0,
+  "explainEn": "Superconductivity is a state of matter characterized by zero electrical resistance and expulsion of magnetic fields occurring below a characteristic critical temperature.",
+  "sourceHint": "NCERT Class 12 Physics (Conceptual extension from Class 10 Electricity chapter)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:50:33Z"
  }
 ]

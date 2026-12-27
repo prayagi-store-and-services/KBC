@@ -58154,5 +58154,257 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-26T21:52:48Z"
+ },
+ {
+  "id": "q_f123a5060e89d3cb",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the letter 'I' stand for in the acronym 'IFSC', which is used in electronic fund transfers?",
+  "qHi": "इलेक्ट्रॉनिक फंड ट्रांसफर में प्रयुक्त संक्षिप्त नाम 'IFSC' में अक्षर 'I' का क्या अर्थ है?",
+  "optsEn": [
+   "International",
+   "Indian",
+   "Interbank",
+   "Investment"
+  ],
+  "optsHi": [
+   "इंटरनेशनल",
+   "इंडियन",
+   "इंटरबैंक",
+   "इन्वेस्टमेंट"
+  ],
+  "correct": 1,
+  "explainEn": "IFSC stands for Indian Financial System Code, an alphanumeric code that uniquely identifies a bank-branch participating in electronic funds transfer systems.",
+  "sourceHint": "Reserve Bank of India guidelines on NEFT and RTGS",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:48:40Z"
+ },
+ {
+  "id": "q_ffe3cd9d9980cc77",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which payment system in India operates round-the-clock (24x7) for real-time fund transfers?",
+  "qHi": "वास्तविक समय में फंड ट्रांसफर के लिए भारत में कौन सी भुगतान प्रणाली चौबीसों घंटे (24x7) संचालित होती है?",
+  "optsEn": [
+   "NEFT",
+   "RTGS",
+   "Cheque Clearing",
+   "Money Order"
+  ],
+  "optsHi": [
+   "NEFT",
+   "RTGS",
+   "चेक क्लियरिंग",
+   "मनी ऑर्डर"
+  ],
+  "correct": 1,
+  "explainEn": "Real Time Gross Settlement (RTGS) enables continuous, real-time settlement of fund transfers individually on a transaction-by-transaction basis 24x7.",
+  "sourceHint": "NPCI and Reserve Bank of India payment systems overview",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:48:40Z"
+ },
+ {
+  "id": "q_b990100fbc15e33d",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the full form of ATM, a common machine used for banking transactions?",
+  "qHi": "बैंकिंग लेनदेन के लिए प्रयुक्त होने वाली सामान्य मशीन ATM का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Automated Teller Machine",
+   "Any Time Money",
+   "Automated Transfer Module",
+   "Account Transaction Machine"
+  ],
+  "optsHi": [
+   "ऑटोमेटेड टेलर मशीन",
+   "एनी टाइम मनी",
+   "ऑटोमेटेड ट्रांसफर मॉड्यूल",
+   "अकाउंट ट्रांजैक्शन मशीन"
+  ],
+  "correct": 0,
+  "explainEn": "ATM stands for Automated Teller Machine, an electronic telecommunication device that enables customers to perform financial transactions without the need for a human cashier.",
+  "sourceHint": "Encyclopædia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:48:40Z"
+ },
+ {
+  "id": "q_d335d72bf049cef7",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which institutional body in India regulates the microfinance sector and regional rural banks as an apex development bank?",
+  "qHi": "भारत में कौन सा संस्थागत निकाय शीर्ष विकास बैंक के रूप में सूक्ष्म वित्त क्षेत्र और क्षेत्रीय ग्रामीण बैंकों को नियंत्रित करता है?",
+  "optsEn": [
+   "SIDBI",
+   "NABARD",
+   "EXIM Bank",
+   "NHB"
+  ],
+  "optsHi": [
+   "सिडबी",
+   "नाबार्ड",
+   "एक्ज़िम बैंक",
+   "एनएचबी"
+  ],
+  "correct": 1,
+  "explainEn": "NABARD (National Bank for Agriculture and Rural Development) is the apex institution for agriculture and rural development financing in India.",
+  "sourceHint": "NABARD Act 1981",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:49:49Z"
+ },
+ {
+  "id": "q_2ab7e25b6c2c0dc2",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Priority Sector Lending (PSL) guidelines for domestic commercial banks in India, what is the overall target percentage for lending to the priority sector as a percentage of Adjusted Net Bank Credit (ANBC)?",
+  "qHi": "भारत में घरेलू वाणिज्यिक बैंकों के लिए प्राथमिकता प्राप्त क्षेत्र ऋण (PSL) दिशानिर्देशों के तहत, समायोजित शुद्ध बैंक ऋण (ANBC) के प्रतिशत के रूप में प्राथमिकता प्राप्त क्षेत्र को ऋण देने का कुल लक्ष्य प्रतिशत क्या है?",
+  "optsEn": [
+   "30 percent",
+   "40 percent",
+   "50 percent",
+   "75 percent"
+  ],
+  "optsHi": [
+   "30 प्रतिशत",
+   "40 प्रतिशत",
+   "50 प्रतिशत",
+   "75 प्रतिशत"
+  ],
+  "correct": 1,
+  "explainEn": "Domestic commercial banks are required to meet an overall Priority Sector Lending target of 40 percent of ANBC.",
+  "sourceHint": "RBI Master Directions on Priority Sector Lending",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:49:49Z"
+ },
+ {
+  "id": "q_77543b404d3f2368",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization in India assigns credit ratings to various debt instruments and is popularly known as a credit rating agency regulated by SEBI?",
+  "qHi": "भारत में कौन सा संगठन विभिन्न ऋण उपकरणों को क्रेडिट रेटिंग प्रदान करता है और इसे SEBI द्वारा विनियमित क्रेडिट रेटिंग एजेंसी के रूप में जाना जाता है?",
+  "optsEn": [
+   "CRISIL",
+   "TRAI",
+   "IRDAI",
+   "FSSAI"
+  ],
+  "optsHi": [
+   "क्रिसिल",
+   "ट्राई",
+   "इरडाई",
+   "एफएसएसएआई"
+  ],
+  "correct": 0,
+  "explainEn": "CRISIL (Credit Rating Information Services of India Limited) is a leading credit rating agency regulated by SEBI.",
+  "sourceHint": "SEBI Registered Agencies List",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:49:49Z"
+ },
+ {
+  "id": "q_7f71e9ef085d0a38",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the letter 'L' stand for in the Liquidity Adjustment Facility (LAF), a monetary policy tool used by the Reserve Bank of India?",
+  "qHi": "भारतीय रिजर्व बैंक द्वारा उपयोग किए जाने वाले मौद्रिक नीति उपकरण, तरलता समायोजन सुविधा (LAF) में अक्षर 'L' का क्या अर्थ है?",
+  "optsEn": [
+   "Liability",
+   "Liquidity",
+   "Leverage",
+   "Ledger"
+  ],
+  "optsHi": [
+   "दायित्व",
+   "तरलता",
+   "उत्पीडन",
+   "बही-खाता"
+  ],
+  "correct": 1,
+  "explainEn": "LAF stands for Liquidity Adjustment Facility, which helps banks adjust their daily liquidity mismatches.",
+  "sourceHint": "RBI Glossary of Banking Terms",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:49:49Z"
+ },
+ {
+  "id": "q_56b9ddc2274c6f6c",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the context of banking technology, what is the expanded form of the acronym IFSC used for electronic fund transfers in India?",
+  "qHi": "बैंकिंग प्रौद्योगिकी के संदर्भ में, भारत में इलेक्ट्रॉनिक फंड ट्रांसफर के लिए उपयोग किए जाने वाले संक्षिप्त नाम IFSC का विस्तारित रूप क्या है?",
+  "optsEn": [
+   "Indian Financial System Code",
+   "International Fund Settlement Corporation",
+   "Interbank Financial Security Check",
+   "Indian Fund Standard Currency"
+  ],
+  "optsHi": [
+   "इंडियन फाइनेंशियल सिस्टम कोड",
+   "इंटरनेशनल फंड सेटलमेंट कॉरपोरेशन",
+   "इंटरबैंक फाइनेंशियल सिक्योरिटी चेक",
+   "इंडियन फंड स्टैंडर्ड करेंसी"
+  ],
+  "correct": 0,
+  "explainEn": "IFSC stands for Indian Financial System Code, an 11-character alphanumeric code used for NEFT, RTGS, and IMPS transactions.",
+  "sourceHint": "RBI Payment Systems",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:49:49Z"
+ },
+ {
+  "id": "q_c4f468f6fdcda029",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which financial market segment deals with short-term funds, typically ranging from overnight up to one year?",
+  "qHi": "कौन सा वित्तीय बाजार खंड अल्पावधि फंडों से संबंधित है, जो आमतौर पर रातों-रात से लेकर एक वर्ष तक के होते हैं?",
+  "optsEn": [
+   "Capital Market",
+   "Money Market",
+   "Foreign Exchange Market",
+   "Derivatives Market"
+  ],
+  "optsHi": [
+   "पूंजी बाजार",
+   "मुद्रा बाजार",
+   "विदेशी मुद्रा बाजार",
+   "डेरिवेटिव बाजार"
+  ],
+  "correct": 1,
+  "explainEn": "The money market is a market for short-term financial assets with maturities of up to one year.",
+  "sourceHint": "NCERT Economics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T05:49:49Z"
  }
 ]
