@@ -44574,5 +44574,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-27T05:50:18Z"
+ },
+ {
+  "id": "q_f49fafbaa3c7925a",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which layer of the Earth do we live on?",
+  "qHi": "हम पृथ्वी की किस परत पर रहते हैं?",
+  "optsEn": [
+   "Core",
+   "Mantle",
+   "Crust",
+   "Atmosphere"
+  ],
+  "optsHi": [
+   "कोर",
+   "मैंटल",
+   "पर्पटी",
+   "वायुमंडल"
+  ],
+  "correct": 2,
+  "explainEn": "The crust is the solid outermost layer of the Earth where living beings reside.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T13:20:46Z"
+ },
+ {
+  "id": "q_79ddae75980beb01",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of these animals is known as a scavenger that helps clean the environment?",
+  "qHi": "इनमें से किस जानवर को पर्यावरण को साफ करने वाले अपमार्जक के रूप में जाना जाता है?",
+  "optsEn": [
+   "Vulture",
+   "Tiger",
+   "Cow",
+   "Rabbit"
+  ],
+  "optsHi": [
+   "गिद्ध",
+   "बाघ",
+   "गाय",
+   "खरगोश"
+  ],
+  "correct": 0,
+  "explainEn": "Vultures feed on dead animals and act as natural scavengers.",
+  "sourceHint": "NCERT Class 5 Environmental Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T13:20:46Z"
  }
 ]

@@ -58406,5 +58406,285 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-27T05:49:49Z"
+ },
+ {
+  "id": "q_1cb69186fa9775f5",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the letter 'S' stand for in the financial acronym IFSC?",
+  "qHi": "वित्तीय संक्षिप्त नाम IFSC में अक्षर 'S' का क्या अर्थ है?",
+  "optsEn": [
+   "System",
+   "State",
+   "Standard",
+   "Society"
+  ],
+  "optsHi": [
+   "सिस्टम",
+   "स्टेट",
+   "स्टैंडर्ड",
+   "सोसाइटी"
+  ],
+  "correct": 0,
+  "explainEn": "IFSC stands for Indian Financial System Code, which is an 11-character alphanumeric code used for electronic funds transfers.",
+  "sourceHint": "RBI Guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T13:20:18Z"
+ },
+ {
+  "id": "q_35e2b2976003aa4e",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the maximum limit of characters in a standard Indian PAN card number?",
+  "qHi": "एक मानक भारतीय पैन कार्ड नंबर में अधिकतम वर्णों की सीमा क्या है?",
+  "optsEn": [
+   "10",
+   "12",
+   "14",
+   "16"
+  ],
+  "optsHi": [
+   "10",
+   "12",
+   "14",
+   "16"
+  ],
+  "correct": 0,
+  "explainEn": "A Permanent Account Number (PAN) is a ten-digit alphanumeric number issued by the Income Tax Department.",
+  "sourceHint": "Income Tax Department of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T13:20:18Z"
+ },
+ {
+  "id": "q_aef4f9d80eb8e7d9",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization in India regulates and develops the microfinance, cooperative, and regional rural banking sectors in rural areas alongside NABARD?",
+  "qHi": "नाबार्ड के अलावा ग्रामीण क्षेत्रों में सूक्ष्म वित्त, सहकारी और क्षेत्रीय ग्रामीण बैंकिंग क्षेत्रों को कौन सा संगठन विनियमित और विकसित करता है?",
+  "optsEn": [
+   "SIDBI",
+   "EXIM Bank",
+   "NABARD",
+   "NHB"
+  ],
+  "optsHi": [
+   "सिडबी",
+   "एक्सिम बैंक",
+   "नाबार्ड",
+   "एनएचबी"
+  ],
+  "correct": 2,
+  "explainEn": "NABARD (National Bank for Agriculture and Rural Development) is the apex regulatory body for overall policy, planning, and operations in rural credit and agriculture.",
+  "sourceHint": "NABARD Act, 1981",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T13:23:14Z"
+ },
+ {
+  "id": "q_0b6133ca9ec7bea7",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which Indian financial institution is exclusively established to promote, finance, and develop Micro, Small, and Medium Enterprises (MSMEs) and coordinates the functions of other institutions engaged in similar activities?",
+  "qHi": "सूक्ष्म, लघु और मध्यम उद्यमों (MSMEs) को बढ़ावा देने, वित्तपोषण करने और विकसित करने के लिए विशेष रूप से कौन सा भारतीय वित्तीय संस्थान स्थापित किया गया है?",
+  "optsEn": [
+   "SIDBI",
+   "NABARD",
+   "EXIM Bank",
+   "IDBI Bank"
+  ],
+  "optsHi": [
+   "सिडबी",
+   "नाबार्ड",
+   "एक्सिम बैंक",
+   "आईडीबीआई बैंक"
+  ],
+  "correct": 0,
+  "explainEn": "Small Industries Development Bank of India (SIDBI) is the principal financial institution for the promotion, financing, and development of the MSME sector.",
+  "sourceHint": "SIDBI Official Website / RBI Master Directions",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T13:23:14Z"
+ },
+ {
+  "id": "q_df48ff99b3641161",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which term is used in banking to describe a loan that is in default or is close to being in default because the borrower has not made scheduled payments for a specific period, usually 90 days?",
+  "qHi": "बैंकिंग में उस ऋण का वर्णन करने के लिए किस शब्द का उपयोग किया जाता है जो डिफ़ॉल्ट में है या डिफ़ॉल्ट के करीब है क्योंकि उधारकर्ता ने एक विशिष्ट अवधि (आमतौर पर 90 दिन) के लिए निर्धारित भुगतान नहीं किया है?",
+  "optsEn": [
+   "Standard Asset",
+   "Non-Performing Asset",
+   "Subordinated Debt",
+   "Letter of Credit"
+  ],
+  "optsHi": [
+   "मानक संपत्ति",
+   "गैर-निष्पादित परिसंपत्ति",
+   "अधीनस्थ ऋण",
+   "साख पत्र"
+  ],
+  "correct": 1,
+  "explainEn": "A Non-Performing Asset (NPA) is a classification used by financial institutions for loans on which principal or interest payments have been overdue for a specific period, typically 90 days.",
+  "sourceHint": "RBI Master Circular on Prudential Norms on Income Recognition, Asset Classification and Provisioning",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T13:23:14Z"
+ },
+ {
+  "id": "q_3d7f4a75d0723a0e",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the minimum net owned fund requirement mandated by the Reserve Bank of India for setting up a new Non-Banking Financial Company (NBFC)?",
+  "qHi": "एक नई गैर-बैंकिंग वित्तीय कंपनी (NBFC) स्थापित करने के लिए भारतीय रिजर्व बैंक द्वारा अनिवार्य न्यूनतम शुद्ध स्वामित्व कोष (Net Owned Fund) आवश्यकता क्या है?",
+  "optsEn": [
+   "2 Crore Rupees",
+   "5 Crore Rupees",
+   "10 Crore Rupees",
+   "25 Crore Rupees"
+  ],
+  "optsHi": [
+   "2 करोड़ रुपये",
+   "5 करोड़ रुपये",
+   "10 करोड़ रुपये",
+   "25 करोड़ रुपये"
+  ],
+  "correct": 2,
+  "explainEn": "As per RBI regulations for NBFC registration, the minimum Net Owned Fund (NOF) required is generally 10 crore rupees for specialized categories like NBFC-ICC.",
+  "sourceHint": "RBI Master Directions on NBFCs",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T13:25:25Z"
+ },
+ {
+  "id": "q_9251250c5c96fa89",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under Basel III norms, what minimum capital conservation buffer (CCB) must be maintained by scheduled commercial banks in India out of common equity Tier 1 capital?",
+  "qHi": "बेसल III मानदंडों के तहत, भारत में अनुसूचित वाणिज्यिक बैंकों को सामान्य इक्विटी टियर 1 पूंजी से बाहर कितना न्यूनतम पूंजी संरक्षण बफर (CCB) बनाए रखना चाहिए?",
+  "optsEn": [
+   "1.25 percent",
+   "2.50 percent",
+   "3.00 percent",
+   "4.50 percent"
+  ],
+  "optsHi": [
+   "1.25 प्रतिशत",
+   "2.50 प्रतिशत",
+   "3.00 प्रतिशत",
+   "4.50 प्रतिशत"
+  ],
+  "correct": 1,
+  "explainEn": "RBI guidelines on Basel III capital regulations stipulate a Capital Conservation Buffer (CCB) of 2.50% to be met with Common Equity Tier 1 capital.",
+  "sourceHint": "RBI Master Circular - Basel III Capital Regulations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T13:25:25Z"
+ },
+ {
+  "id": "q_d60ff9e1a5a46860",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which organization in India acts as the principal regulator for Micro Finance Institutions (MFIs) that are structured as Non-Banking Financial Companies?",
+  "qHi": "भारत में कौन सा संगठन गैर-बैंकिंग वित्तीय कंपनियों के रूप में संरचित सूक्ष्म वित्त संस्थानों (MFIs) के लिए मुख्य नियामक के रूप में कार्य करता है?",
+  "optsEn": [
+   "NABARD",
+   "SEBI",
+   "Reserve Bank of India",
+   "SIDBI"
+  ],
+  "optsHi": [
+   "नाबार्ड",
+   "सेबी",
+   "भारतीय रिजर्व बैंक",
+   "सिडबी"
+  ],
+  "correct": 2,
+  "explainEn": "The Reserve Bank of India regulates NBFC-MFIs under the provisions of the Reserve Bank of India Act, 1934 and the Banking Regulation Act, 1949.",
+  "sourceHint": "RBI Regulatory Framework for Microfinance Loans",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T13:25:25Z"
+ },
+ {
+  "id": "q_dcbedf54fd7c08fa",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of government securities in India, what does the term 'When Issued' (WI) trading refer to?",
+  "qHi": "भारत में सरकारी प्रतिभूतियों के संदर्भ में, 'व्हेन इश्यू्ड' (WI) ट्रेडिंग शब्द का क्या तात्पर्य है?",
+  "optsEn": [
+   "Trading of securities after their maturity date",
+   "Trading of securities prior to their actual issuance in the primary market",
+   "Trading of securities exclusively between foreign institutional investors",
+   "Trading of securities suspended by the central bank"
+  ],
+  "optsHi": [
+   "उनकी परिपक्वता तिथि के बाद प्रतिभूतियों का व्यापार",
+   "प्राथमिक बाजार में उनके वास्तविक निर्गम से पहले प्रतिभूतियों का व्यापार",
+   "विशेष रूप से विदेशी संस्थागत निवेशकों के बीच प्रतिभूतियों का व्यापार",
+   "केंद्रीय बैंक द्वारा निलंबित प्रतिभूतियों का व्यापार"
+  ],
+  "correct": 1,
+  "explainEn": "'When, as, and if issued' (commonly known as 'When Issued' or WI) is a security trading conditionally prior to the issue and distribution of the actual security.",
+  "sourceHint": "RBI Guidelines on When Issued Transactions in Central Government Securities",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T13:25:25Z"
+ },
+ {
+  "id": "q_65bc3ea7b9db66de",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the maximum permissible tenor for Commercial Paper (CP) issued by corporate entities in India as per RBI guidelines?",
+  "qHi": "RBI के दिशानिर्देशों के अनुसार भारत में कॉर्पोरेट संस्थाओं द्वारा जारी वाणिज्यिक पत्र (CP) के लिए अधिकतम स्वीकार्य अवधि क्या है?",
+  "optsEn": [
+   "90 days",
+   "182 days",
+   "364 days",
+   "3 years"
+  ],
+  "optsHi": [
+   "90 दिन",
+   "182 दिन",
+   "364 दिन",
+   "3 वर्ष"
+  ],
+  "correct": 2,
+  "explainEn": "Commercial Paper can be issued for maturities between a minimum of 7 days and a maximum of up to one year (364 days) from the date of issue.",
+  "sourceHint": "RBI Directions on Commercial Paper and Non-Convertible Debentures",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T13:25:25Z"
  }
 ]

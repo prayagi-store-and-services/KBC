@@ -32282,5 +32282,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-27T05:50:13Z"
+ },
+ {
+  "id": "q_8514a9d0cd48c67f",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "The famous Sun Temple at Konark was built during the reign of which dynasty?",
+  "qHi": "कोणार्क का प्रसिद्ध सूर्य मंदिर किस राजवंश के शासनकाल में बनाया गया था?",
+  "optsEn": [
+   "Maurya dynasty",
+   "Gupta dynasty",
+   "Eastern Ganga dynasty",
+   "Chola dynasty"
+  ],
+  "optsHi": [
+   "मौर्य वंश",
+   "गुप्त वंश",
+   "पूर्वी गंगा वंश",
+   "चोल वंश"
+  ],
+  "correct": 2,
+  "explainEn": "The Konark Sun Temple was built in the 13th century by King Narasimhadeva I of the Eastern Ganga dynasty.",
+  "sourceHint": "UNESCO World Heritage Centre",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T13:23:19Z"
+ },
+ {
+  "id": "q_cd6088d1290d05c1",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which wildlife sanctuary in Assam is famous as the primary habitat of the Indian rhinoceros?",
+  "qHi": "असम का कौन सा वन्यजीव अभयारण्य भारतीय गैंडे के प्राथमिक आवास के रूप में प्रसिद्ध है?",
+  "optsEn": [
+   "Jim Corbett National Park",
+   "Kaziranga National Park",
+   "Bandipur National Park",
+   "Sundarbans National Park"
+  ],
+  "optsHi": [
+   "जिम कार्बेट नेशनल पार्क",
+   "काजीरंगा नेशनल पार्क",
+   "बांदीपुर नेशनल पार्क",
+   "सुंदरबन नेशनल पार्क"
+  ],
+  "correct": 1,
+  "explainEn": "Kaziranga National Park in Assam hosts two-thirds of the world's great one-horned rhinoceroses.",
+  "sourceHint": "UNESCO World Heritage Centre",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T13:23:19Z"
  }
 ]
