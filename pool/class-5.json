@@ -44630,5 +44630,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-27T13:20:46Z"
+ },
+ {
+  "id": "q_afb85314aa7bea41",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which traditional Indian stepwell is designed to store rainwater underground?",
+  "qHi": "वर्षा के पानी को भूमिगत स्टोर करने के लिए कौन सी पारंपरिक भारतीय सीढ़ीनुमा कुएं (बावड़ी) की संरचना बनाई जाती है?",
+  "optsEn": [
+   "Baoli",
+   "Igloo",
+   "Tent",
+   "Skyscraper"
+  ],
+  "optsHi": [
+   "बावड़ी",
+   "इग्लू",
+   "तंबू",
+   "गरम हवा"
+  ],
+  "correct": 0,
+  "explainEn": "Baolis or stepwells were traditionally used to store rainwater in dry regions.",
+  "sourceHint": "NCERT Class 5 Environmental Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T22:17:46Z"
+ },
+ {
+  "id": "q_94cb862b0418009c",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which sense organ helps humans feel temperature and texture?",
+  "qHi": "कौन सा ज्ञानेंद्रिय अंग मनुष्यों को तापमान और बनावट महसूस करने में मदद करता है?",
+  "optsEn": [
+   "Eyes",
+   "Nose",
+   "Skin",
+   "Ears"
+  ],
+  "optsHi": [
+   "आँखें",
+   "नाक",
+   "त्वचा",
+   "कान"
+  ],
+  "correct": 2,
+  "explainEn": "Skin has receptors that detect touch, pressure, heat, and cold.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T22:17:46Z"
+ },
+ {
+  "id": "q_525f3a43cc955f82",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which national festival is celebrated in India on the 26th of January every year?",
+  "qHi": "भारत में हर साल 26 जनवरी को कौन सा राष्ट्रीय त्योहार मनाया जाता है?",
+  "optsEn": [
+   "Independence Day",
+   "Republic Day",
+   "Gandhi Jayanti",
+   "Teachers Day"
+  ],
+  "optsHi": [
+   "स्वतंत्रता दिवस",
+   "गणतंत्र दिवस",
+   "गांधी जयंती",
+   "शिक्षक दिवस"
+  ],
+  "correct": 1,
+  "explainEn": "Republic Day marks the date on which the Constitution of India came into effect in 1950.",
+  "sourceHint": "NCERT Class 5 Civics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T22:17:46Z"
+ },
+ {
+  "id": "q_59b66f916079250b",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What type of natural resource is coal classified as?",
+  "qHi": "कोयले को किस प्रकार का प्राकृतिक संसाधन माना जाता है?",
+  "optsEn": [
+   "Renewable resource",
+   "Non-renewable resource",
+   "Inexhaustible resource",
+   "Biotic resource"
+  ],
+  "optsHi": [
+   "नवीकरणीय संसाधन",
+   "अनवीकरणीय संसाधन",
+   "अक्षय संसाधन",
+   "जैविक संसाधन"
+  ],
+  "correct": 1,
+  "explainEn": "Coal takes millions of years to form and is finite, making it a non-renewable resource.",
+  "sourceHint": "NCERT Geography textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T22:18:59Z"
+ },
+ {
+  "id": "q_fb295cbc503c7f2f",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organ in the human respiratory system is primarily responsible for exchanging oxygen and carbon dioxide?",
+  "qHi": "मानव श्वसन तंत्र में कौन सा अंग मुख्य रूप से ऑक्सीजन और कार्बन डाइऑक्साइड के आदान-प्रदान के लिए जिम्मेदार है?",
+  "optsEn": [
+   "Heart",
+   "Lungs",
+   "Liver",
+   "Kidneys"
+  ],
+  "optsHi": [
+   "हृदय",
+   "फेफड़े",
+   "यकृत",
+   "गुर्दे"
+  ],
+  "correct": 1,
+  "explainEn": "Lungs facilitate the entry of oxygen into the blood and the removal of carbon dioxide during breathing.",
+  "sourceHint": "NCERT Class 5 Science / EVS",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T22:18:59Z"
  }
 ]

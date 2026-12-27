@@ -58686,5 +58686,341 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-27T13:25:25Z"
+ },
+ {
+  "id": "q_4ce54f79f8a9bfeb",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does 'CRR' stand for in Indian monetary policy?",
+  "qHi": "भारतीय मौद्रिक नीति में 'CRR' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Cash Reserve Ratio",
+   "Credit Risk Rate",
+   "Current Repo Return",
+   "Central Reserve Regulation"
+  ],
+  "optsHi": [
+   "कैश रिजर्व रेशो",
+   "क्रेडिट रिस्क रेट",
+   "करेंट रेपो रिटर्न",
+   "सेंट्रल रिजर्व रेगुलेशन"
+  ],
+  "correct": 0,
+  "explainEn": "CRR stands for Cash Reserve Ratio, which is the minimum percentage of a bank's total deposits that must be maintained with the RBI in liquid cash.",
+  "sourceHint": "RBI Monetary Policy Report",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T22:17:40Z"
+ },
+ {
+  "id": "q_5d35759f74db6a38",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the maximum limit of digits in an Indian PAN (Permanent Account Number) card?",
+  "qHi": "भारतीय PAN (स्थायी खाता संख्या) कार्ड में अंकों या वर्णों की अधिकतम संख्या कितनी होती है?",
+  "optsEn": [
+   "10",
+   "12",
+   "16",
+   "9"
+  ],
+  "optsHi": [
+   "10",
+   "12",
+   "16",
+   "9"
+  ],
+  "correct": 0,
+  "explainEn": "PAN is a ten-digit alphanumeric number issued in the form of a laminated card by the Income Tax Department of India.",
+  "sourceHint": "Income Tax Department of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T22:17:40Z"
+ },
+ {
+  "id": "q_2827a05099e64b80",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, a cheque becomes stale (invalid for payment) after the expiry of how many months from the date of issue?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत, जारी होने की तारीख से कितने महीनों की समाप्ति के बाद एक चेक पुराना (भुगतान के लिए अमान्य) हो जाता है?",
+  "optsEn": [
+   "1 month",
+   "3 months",
+   "6 months",
+   "12 months"
+  ],
+  "optsHi": [
+   "1 महीना",
+   "3 महीने",
+   "6 महीने",
+   "12 महीने"
+  ],
+  "correct": 1,
+  "explainEn": "RBI guidelines mandate that cheques are valid for 3 months from the date of issuance.",
+  "sourceHint": "RBI Master Circular on Banking Operations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T22:18:52Z"
+ },
+ {
+  "id": "q_28b7d04d82fcccb6",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following institutions is the promoter of the National Payments Corporation of India (NPCI)?",
+  "qHi": "निम्नलिखित में से कौन सी संस्था नेशनल पेमेंट्स कॉर्पोरेशन ऑफ इंडिया (NPCI) की प्रमोटर है?",
+  "optsEn": [
+   "Ministry of Finance",
+   "Reserve Bank of India and Indian Banks' Association",
+   "State Bank of India only",
+   "Bombay Stock Exchange"
+  ],
+  "optsHi": [
+   "वित्त मंत्रालय",
+   "भारतीय रिजर्व बैंक और भारतीय बैंक संघ",
+   "केवल भारतीय स्टेट बैंक",
+   "बॉम्बे स्टॉक एक्सचेंज"
+  ],
+  "correct": 1,
+  "explainEn": "NPCI was promoted by the Reserve Bank of India and Indian Banks' Association under the provisions of the Payment and Settlement Systems Act, 2007.",
+  "sourceHint": "NPCI official background documentation",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T22:18:52Z"
+ },
+ {
+  "id": "q_e67c64840e55d8d4",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which market in the financial system deals with the raising of long-term capital through equity and debt instruments?",
+  "qHi": "वित्तीय प्रणाली में कौन सा बाजार इक्विटी और ऋण साधनों के माध्यम से दीर्घकालिक पूंजी जुटाने का काम करता है?",
+  "optsEn": [
+   "Money Market",
+   "Capital Market",
+   "Call Money Market",
+   "Foreign Exchange Market"
+  ],
+  "optsHi": [
+   "मुद्रा बाजार",
+   "पूंजी बाजार",
+   "कॉल मनी मार्केट",
+   "विदेशी मुद्रा बाजार"
+  ],
+  "correct": 1,
+  "explainEn": "The capital market is a financial market where long-term debt or equity-backed securities are bought and sold.",
+  "sourceHint": "NCERT Business Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T22:18:52Z"
+ },
+ {
+  "id": "q_bec506f3a77e8dfb",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the context of banking technology, what does 'IFSC' stand for?",
+  "qHi": "बैंकिंग तकनीक के संदर्भ में, 'IFSC' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Indian Financial System Code",
+   "International Fund Settlement Corporation",
+   "Interbank Foreign Security Code",
+   "Indian Fund Standard Currency"
+  ],
+  "optsHi": [
+   "इंडियन फाइनेंशियल सिस्टम कोड",
+   "इंटरनेशनल फंड सेटलमेंट कॉर्पोरेशन",
+   "इंटरबैंक फॉरेन सिक्योरिटी कोड",
+   "इंडियन फंड स्टैंडर्ड करेंसी"
+  ],
+  "correct": 0,
+  "explainEn": "IFSC stands for Indian Financial System Code, an 11-character alphanumeric code used for electronic fund transfers in India.",
+  "sourceHint": "RBI Payment Systems documentation",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T22:18:52Z"
+ },
+ {
+  "id": "q_8e0bb8696e141130",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which section of the Banking Regulation Act, 1949 restricts a banking company from paying out any dividend on its shares until all its capitalized expenses have been completely written off?",
+  "qHi": "बैंकिंग विनियमन अधिनियम, 1949 की कौन सी धारा एक बैंकिंग कंपनी को अपने शेयरों पर किसी भी लाभांश का भुगतान करने से तब तक रोकती है जब तक कि उसके सभी पूंजीकृत खर्चों को पूरी तरह से बट्टे खाते में नहीं डाल दिया जाता?",
+  "optsEn": [
+   "Section 12",
+   "Section 15",
+   "Section 20",
+   "Section 24"
+  ],
+  "optsHi": [
+   "धारा 12",
+   "धारा 15",
+   "धारा 20",
+   "धारा 24"
+  ],
+  "correct": 1,
+  "explainEn": "Section 15 of the Banking Regulation Act, 1949 prohibits payment of dividend until capitalized expenses are completely written off.",
+  "sourceHint": "Banking Regulation Act, 1949",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T22:19:47Z"
+ },
+ {
+  "id": "q_53a16932aec570d3",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the maximum permissible period for which an inland usance bill of exchange can be drawn under the Negotiable Instruments Act, 1881?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत अंतरदेशीय उपयोग की हुंडी (usance bill of exchange) अधिकतम कितने समय के लिए खींची जा सकती है?",
+  "optsEn": [
+   "30 days",
+   "60 days",
+   "90 days",
+   "No statutory time limit is prescribed in the Act"
+  ],
+  "optsHi": [
+   "30 दिन",
+   "60 दिन",
+   "90 दिन",
+   "अिनियम में कोई कानूनी समय सीमा निर्धारित नहीं है"
+  ],
+  "correct": 3,
+  "explainEn": "The Negotiable Instruments Act does not prescribe a maximum time limit for the tenure of a bill of exchange; the duration is governed by commercial usage and contract.",
+  "sourceHint": "Negotiable Instruments Act, 1881",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T22:19:47Z"
+ },
+ {
+  "id": "q_da33abbe61ca7ce2",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Basel III guidelines implemented in India, what is the minimum Capital Conservation Buffer (CCB) requirement that banks must maintain as a percentage of Risk-Weighted Assets (RWAs)?",
+  "qHi": "भारत में लागू बेसल III दिशानिर्देशों के तहत, बैंकों को जोखिम-भारित संपत्तियों (RWAs) के प्रतिशत के रूप में न्यूनतम पूंजी संरक्षण बफर (CCB) कितना बनाए रखना आवश्यक है?",
+  "optsEn": [
+   "1.00%",
+   "2.00%",
+   "2.50%",
+   "3.00%"
+  ],
+  "optsHi": [
+   "1.00%",
+   "2.00%",
+   "2.50%",
+   "3.00%"
+  ],
+  "correct": 2,
+  "explainEn": "RBI guidelines on Basel III capital regulations mandate a Capital Conservation Buffer of 2.50% of Risk-Weighted Assets.",
+  "sourceHint": "RBI Master Circular on Basel III Capital Regulations",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T22:19:47Z"
+ },
+ {
+  "id": "q_a3f5c557347b0286",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific category of Non-Banking Financial Companies (NBFCs) is statutorily exempted from registering with the Reserve Bank of India under the RBI Act, 1934?",
+  "qHi": "RBI अधिनियम, 1934 के तहत गैर-बैंकिंग वित्तीय कंपनियों (NBFCs) की किस विशिष्ट श्रेणी को भारतीय रिजर्व बैंक के पास पंजीकरण से कानूनी रूप से छूट प्राप्त है?",
+  "optsEn": [
+   "Housing Finance Companies regulated by National Housing Bank",
+   "Core Investment Companies with assets below 100 crore rupees",
+   "Venture Capital Fund Companies regulated by SEBI",
+   "Nidhi Companies incorporated under the Companies Act"
+  ],
+  "optsHi": [
+   "राष्ट्रीय आवास बैंक द्वारा विनियमित आवास वित्त कंपनियां",
+   "100 करोड़ रुपये से कम संपत्ति वाली कोर इन्वेस्टमेंट कंपनियां",
+   "सेबी द्वारा विनियमित उद्यम पूंजी कोष कंपनियां",
+   "कंपनियां अधिनियम के तहत शामिल निधि कंपनियां"
+  ],
+  "correct": 2,
+  "explainEn": "NBFCs registered with other regulators like SEBI (Venture Capital Funds, Merchant Bankers) or IRDAI are exempt from registration with RBI under Section 45-IA.",
+  "sourceHint": "RBI Act, 1934 Section 45-IA",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T22:19:47Z"
+ },
+ {
+  "id": "q_19b826b71892e264",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of government securities in India, what does the term 'WI' stand for in market terminology?",
+  "qHi": "भारत में सरकारी प्रतिभूतियों के संदर्भ में, बाजार शब्दावली में 'WI' शब्द का क्या अर्थ है?",
+  "optsEn": [
+   "Weighted Index",
+   "When Issued",
+   "Wholesale Interest",
+   "Warrant Instrument"
+  ],
+  "optsHi": [
+   "भारित सूचकांक (Weighted Index)",
+   "जब जारी किया गया (When Issued)",
+   "थोक ब्याज (Wholesale Interest)",
+   "वारंट साधन (Warrant Instrument)"
+  ],
+  "correct": 1,
+  "explainEn": "'When Issued' (WI) is a trading practice that arises before a new security is actually issued, allowing trading prior to settlement date.",
+  "sourceHint": "RBI Guidelines on When Issued Transactions in Government Securities",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T22:19:47Z"
+ },
+ {
+  "id": "q_56be1c9a9ac46e70",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which organization in India acts as the central node for the Central KYC Records Registry (CKYCRR)?",
+  "qHi": "भारत में कौन सा संगठन सेंट्रल केवाईसी रिकॉर्ड्स रजिस्ट्री (CKYCRR) के लिए केंद्रीय नोडल एजेंसी के रूप में कार्य करता है?",
+  "optsEn": [
+   "National Payments Corporation of India",
+   "Credit Information Bureau India Limited",
+   "Central Registry of Securitisation Asset Reconstruction and Security Interest of India",
+   "Information Utility India Limited"
+  ],
+  "optsHi": [
+   "भारतीय राष्ट्रीय भुगतान निगम",
+   "क्रेडिट इंफॉर्मेशन ब्यूरो इंडिया लिमिटेड",
+   "भारत की प्रतिभूतिकરણ संपत्ति पुनर्निर्माण और सुरक्षा हित की केंद्रीय रजिस्ट्री",
+   "इन्फॉर्मेशन यूटिलिटी इंडिया लिमिटेड"
+  ],
+  "correct": 2,
+  "explainEn": "CERSAI (Central Registry of Securitisation Asset Reconstruction and Security Interest of India) has been authorized by the Central Government to act as the CKYCRR.",
+  "sourceHint": "Prevention of Money-Keeping (Maintenance of Records) Rules",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-27T22:19:47Z"
  }
 ]
