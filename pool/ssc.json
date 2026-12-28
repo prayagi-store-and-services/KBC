@@ -32674,5 +32674,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-28T06:42:16Z"
+ },
+ {
+  "id": "q_80b7c7524b099a8f",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which planet in our solar system has the maximum number of natural satellites (moons) as confirmed by IAU?",
+  "qHi": "अंतर्राष्ट्रीय खगोलीय संघ (IAU) द्वारा पुष्ट हमारे सौर मंडल के किस ग्रह के पास प्राकृतिक उपग्रहों (चंद्रमाओं) की संख्या सबसे अधिक है?",
+  "optsEn": [
+   "Jupiter",
+   "Saturn",
+   "Uranus",
+   "Neptune"
+  ],
+  "optsHi": [
+   "बृहस्पति",
+   "शनि",
+   "अरुण",
+   "वरुण"
+  ],
+  "correct": 1,
+  "explainEn": "Saturn currently holds the record for having the highest number of confirmed natural satellites in the solar system.",
+  "sourceHint": "NASA Solar System Exploration",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T22:31:28Z"
+ },
+ {
+  "id": "q_b52fcafdc6012aa5",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which soil type, also known as regur soil, is ideal for cotton cultivation in India?",
+  "qHi": "भारत में कपास की खेती के लिए कौन सी मिट्टी, जिसे रेगुर मिट्टी भी कहा जाता है, आदर्श है?",
+  "optsEn": [
+   "Laterite soil",
+   "Red soil",
+   "Black soil",
+   "Alluvial soil"
+  ],
+  "optsHi": [
+   "लैटेराइट मिट्टी",
+   "लाल मिट्टी",
+   "काली मिट्टी",
+   "जलोढ़ मिट्टी"
+  ],
+  "correct": 2,
+  "explainEn": "Black soils are also known as regur soils and are best suited for growing cotton, hence called black cotton soil.",
+  "sourceHint": "NCERT Geography Class 10",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T22:31:28Z"
  }
 ]

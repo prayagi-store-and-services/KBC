@@ -59330,5 +59330,285 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-28T06:42:23Z"
+ },
+ {
+  "id": "q_0c7d424c6a59406a",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the letter 'L' stand for in the widely used banking term 'NEFT'?",
+  "qHi": "व्यापक रूप से प्रयुक्त बैंकिंग शब्द 'NEFT' में अक्षर 'L' का क्या अर्थ है?",
+  "optsEn": [
+   "Limited",
+   "Liquidity",
+   "Ledger",
+   "Not Applicable"
+  ],
+  "optsHi": [
+   "लिमिटेड",
+   "लिक्विडिटी",
+   "लेजर",
+   "लागू नहीं"
+  ],
+  "correct": 3,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer. The word Transfer ends with F, so there is no L in NEFT.",
+  "sourceHint": "RBI official website glossary",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T22:30:08Z"
+ },
+ {
+  "id": "q_dc0678bb9046cbf1",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which organization issues currency notes in India under the statutory provisions?",
+  "qHi": "वैधानिक प्रावधानों के तहत भारत में कौन सा संगठन करेंसी नोट जारी करता है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "State Bank of India",
+   "Ministry of Finance",
+   "Comptroller and Auditor General"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "भारतीय स्टेट बैंक",
+   "वित्त मंत्रालय",
+   "भारत के नियंत्रक और महालेखा परीक्षक"
+  ],
+  "correct": 0,
+  "explainEn": "Under Section 22 of the Reserve Bank of India Act, 1934, the RBI has the sole right to issue bank notes in India.",
+  "sourceHint": "Reserve Bank of India Act, 1934",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T22:30:08Z"
+ },
+ {
+  "id": "q_7f93fbd08ecdbe78",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the full form of the term 'ATM' as used in the banking sector?",
+  "qHi": "बैंकिंग क्षेत्र में प्रयुक्त होने वाले शब्द 'ATM' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Automated Teller Machine",
+   "Any Time Money",
+   "Automatic Transaction Module",
+   "Assisted Transfer Machine"
+  ],
+  "optsHi": [
+   "ऑटोमेटेड टेलर मशीन",
+   "एनी टाइम मनी",
+   "ऑटोमैटिक ट्रांजैक्शन मॉड्यूल",
+   "असिस्टेड ट्रांसफर मशीन"
+  ],
+  "correct": 0,
+  "explainEn": "ATM stands for Automated Teller Machine, which is an electronic telecommunication device that enables customers to perform financial transactions.",
+  "sourceHint": "Indian Institute of Banking and Finance (IIBF) study material",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T22:30:08Z"
+ },
+ {
+  "id": "q_abb7973a73209e89",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following accounts generally offers no interest to the account holder?",
+  "qHi": "निम्नलिखित में से किस खाते में आमतौर पर खाताधारक को कोई ब्याज नहीं मिलता है?",
+  "optsEn": [
+   "Savings Account",
+   "Current Account",
+   "Fixed Deposit Account",
+   "Recurring Deposit Account"
+  ],
+  "optsHi": [
+   "बचत खाता",
+   "चालू खाता",
+   "सावधि जमा खाता",
+   "आवर्ती जमा खाता"
+  ],
+  "correct": 1,
+  "explainEn": "Current accounts are meant for businesses and commercial transactions, and they generally do not provide any interest to the account holder.",
+  "sourceHint": "NCERT Business Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T22:30:08Z"
+ },
+ {
+  "id": "q_ad77940a004257e7",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "In the context of Indian banking, what does 'IFSC' stand for?",
+  "qHi": "भारतीय बैंकिंग के संदर्भ में, 'IFSC' का क्या अर्थ है?",
+  "optsEn": [
+   "Indian Financial System Code",
+   "International Fund Security Check",
+   "Interbank Foreign Settlement Corporation",
+   "Indian Fund Transfer Standard Code"
+  ],
+  "optsHi": [
+   "इंडियन फाइनेंशियल सिस्टम कोड",
+   "इंटरनेशनल फंड सिक्योरिटी चेक",
+   "इंटरबैंक फॉरेन सेटलमेंट कॉरपोरेशन",
+   "इंडियन फंड ट्रांसफर स्टैंडर्ड कोड"
+  ],
+  "correct": 0,
+  "explainEn": "IFSC stands for Indian Financial System Code, an alphanumeric code that facilitates electronic funds transfer in India.",
+  "sourceHint": "Reserve Bank of India Guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T22:30:08Z"
+ },
+ {
+  "id": "q_5c31c7f5f66f58c1",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which institution regulates the capital markets and stock exchanges in India?",
+  "qHi": "कौन सी संस्था भारत में पूंजी बाजारों और स्टॉक एक्सचेंजों को नियंत्रित करती है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "Securities and Exchange Board of India",
+   "National Bank for Agriculture and Rural Development",
+   "Insurance Regulatory and Development Authority"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "भारतीय प्रतिभूति and विनिमय बोर्ड",
+   "राष्ट्रीय कृषि और ग्रामीण विकास बैंक",
+   "बीमा विनियामक और विकास प्राधिकरण"
+  ],
+  "correct": 1,
+  "explainEn": "The Securities and Exchange Board of India (SEBI) is the statutory regulatory body established to protect the interests of investors in securities and to regulate the securities market.",
+  "sourceHint": "SEBI Act, 1992",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T22:30:08Z"
+ },
+ {
+  "id": "q_d403cbbe866bf10a",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What type of financial institution is NABARD primarily focused on supporting?",
+  "qHi": "NABARD मुख्य रूप से किस प्रकार के वित्तीय संस्थान का समर्थन करने पर केंद्रित है?",
+  "optsEn": [
+   "Agriculture and Rural Development",
+   "Heavy Manufacturing Industries",
+   "Information Technology Startups",
+   "International Import and Export"
+  ],
+  "optsHi": [
+   "कृषि और ग्रामीण विकास",
+   "भारी विनिर्माण उद्योग",
+   "सूचना प्रौद्योगिकी स्टार्टअप",
+   "अंतर्राष्ट्रीय आयात और निर्यात"
+  ],
+  "correct": 0,
+  "explainEn": "NABARD stands for National Bank for Agriculture and Rural Development, established for policy, planning, and operations in agricultural credit and rural development.",
+  "sourceHint": "NABARD Act, 1981",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T22:30:08Z"
+ },
+ {
+  "id": "q_7db71be428f580b6",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which monetary policy tool refers to the rate at which the Reserve Bank of India is willing to lend short-term funds to commercial banks?",
+  "qHi": "कौन सा मौद्रिक नीति उपकरण उस दर को संदर्भित करता है जिस पर भारतीय रिजर्व बैंक वाणिज्यिक बैंकों को अल्पकालिक धन उधार देने के लिए तैयार रहता है?",
+  "optsEn": [
+   "Repo Rate",
+   "Reverse Repo Rate",
+   "Cash Reserve Ratio",
+   "Statutory Liquidity Ratio"
+  ],
+  "optsHi": [
+   "रेपो रेट",
+   "रिवर्स रेपो रेट",
+   "नकद आरक्षित अनुपात",
+   "वैधानिक तरलता अनुपात"
+  ],
+  "correct": 0,
+  "explainEn": "Repo rate is the rate at which the central bank lends money to commercial banks in the event of any shortfall of funds.",
+  "sourceHint": "RBI Monetary Policy Report",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T22:31:32Z"
+ },
+ {
+  "id": "q_923af3709499fd43",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does 'S' stand for in the context of the financial acronym 'SFB'?",
+  "qHi": "वित्तीय संक्षिप्त नाम 'SFB' के संदर्भ में 'S' का क्या अर्थ है?",
+  "optsEn": [
+   "Standard",
+   "State",
+   "Small",
+   "Secured"
+  ],
+  "optsHi": [
+   "मानक",
+   "राज्य",
+   "लघु (स्मॉल)",
+   "सुरक्षित"
+  ],
+  "correct": 2,
+  "explainEn": "SFB stands for Small Finance Bank, a category of niche banks in India set up to provide basic banking services to unserved and underserved sections.",
+  "sourceHint": "RBI Guidelines on Small Finance Banks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T22:31:32Z"
+ },
+ {
+  "id": "q_6d167f22c4c67dc5",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization in India calculates the Index of Industrial Production (IIP) on a monthly basis?",
+  "qHi": "भारत में कौन सा संगठन मासिक आधार पर औद्योगिक उत्पादन सूचकांक (IIP) की गणना करता है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "National Statistical Office",
+   "NITI Aayog",
+   "Ministry of Finance"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "राष्ट्रीय सांख्यकीय कार्यालय",
+   "नीति आयोग",
+   "वित्त मंत्रालय"
+  ],
+  "correct": 1,
+  "explainEn": "The National Statistical Office (NSO) under the Ministry of Statistics and Programme Implementation compiles and publishes the IIP data monthly.",
+  "sourceHint": "Ministry of Statistics and Programme Implementation (MoSPI)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T22:31:32Z"
  }
 ]

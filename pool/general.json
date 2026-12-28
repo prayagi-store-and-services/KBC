@@ -32506,5 +32506,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-28T06:43:30Z"
+ },
+ {
+  "id": "q_cee262601dee7a32",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the freezing point of pure water in degrees Celsius at standard atmospheric pressure?",
+  "qHi": "मानक वायुमंडलीय दबाव पर शुद्ध पानी का हिमांक डिग्री सेल्सियस में कितना होता है?",
+  "optsEn": [
+   "-10",
+   "0",
+   "100",
+   "32"
+  ],
+  "optsHi": [
+   "-10",
+   "0",
+   "100",
+   "32"
+  ],
+  "correct": 1,
+  "explainEn": "Pure water freezes at 0 degrees Celsius or 32 degrees Fahrenheit at standard pressure.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T22:29:39Z"
+ },
+ {
+  "id": "q_587d84852c2eb1ba",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the primary gas that makes up Earth's atmosphere?",
+  "qHi": "पृथ्वी के वायुमंडल में मुख्य रूप से कौन सी गैस पाई जाती है?",
+  "optsEn": [
+   "Oxygen",
+   "Carbon Dioxide",
+   "Nitrogen",
+   "Argon"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "कार्बन डाइऑक्साइड",
+   "नाइट्रोजन",
+   "आर्गन"
+  ],
+  "correct": 2,
+  "explainEn": "Nitrogen makes up about 78 percent of Earth's atmosphere, followed by oxygen at roughly 21 percent.",
+  "sourceHint": "NCERT Geography Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T22:30:12Z"
+ },
+ {
+  "id": "q_c1f54e2ef75622c7",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Mughal Emperor ordered the construction of the Buland Darwaza at Fatehpur Sikri?",
+  "qHi": "किस मुगल सम्राट ने फतेहपुर सीकरी में बुलंद दरवाजे के निर्माण का आदेश दिया था?",
+  "optsEn": [
+   "Babur",
+   "Akbar",
+   "Shah Jahan",
+   "Aurangzeb"
+  ],
+  "optsHi": [
+   "बाबर",
+   "अकबर",
+   "शाहजहाँ",
+   "औरंगजेब"
+  ],
+  "correct": 1,
+  "explainEn": "Akbar built the Buland Darwaza in 1601 to commemorate his victory over Gujarat.",
+  "sourceHint": "NCERT History Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T22:31:59Z"
+ },
+ {
+  "id": "q_4dc6c2ebd67ad774",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which classical dance form originates from the state of Kerala and is traditionally performed with elaborate facial makeup?",
+  "qHi": "कौन सा शास्त्रीय नृत्य रूप केरल राज्य से उत्पन्न हुआ है और पारंपरिक रूप से विस्तृत चेहरे के मेकअप के साथ किया जाता है?",
+  "optsEn": [
+   "Bharatanatyam",
+   "Kathakali",
+   "Kuchipudi",
+   "Odissi"
+  ],
+  "optsHi": [
+   "भरतनाट्यम",
+   "कथकली",
+   "कुचिपुड़ी",
+   "ओडिसी"
+  ],
+  "correct": 1,
+  "explainEn": "Kathakali is a major form of classical Indian dance from Kerala known for its distinctive make-up and costumes.",
+  "sourceHint": "Ministry of Culture, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T22:31:59Z"
  }
 ]
