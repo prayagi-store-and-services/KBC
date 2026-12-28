@@ -59022,5 +59022,313 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-27T22:19:47Z"
+ },
+ {
+  "id": "q_72414b6c5d7da9ab",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following cards is generally issued by payment networks like RuPay, Visa, or Mastercard for withdrawing cash from savings accounts?",
+  "qHi": "बचत खातों से नकद निकालने के लिए आमतौर पर RuPay, Visa या Mastercard जैसे भुगतान नेटवर्क द्वारा निम्नलिखित में से कौन सा कार्ड जारी किया जाता है?",
+  "optsEn": [
+   "Debit Card",
+   "Credit Card",
+   "Visiting Card",
+   "Ration Card"
+  ],
+  "optsHi": [
+   "डेबिट कार्ड",
+   "क्रेडिट कार्ड",
+   "विज़िटिंग कार्ड",
+   "राशन कार्ड"
+  ],
+  "correct": 0,
+  "explainEn": "A debit card is linked directly to a customer's bank account for withdrawals and purchases.",
+  "sourceHint": "RBI Financial Education",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T06:37:45Z"
+ },
+ {
+  "id": "q_27c9d4efa7d7c9a6",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization in India regulates and develops the micro, small, and medium enterprises sector and also operates the Credit Guarantee Fund Trust for Micro and Small Enterprises?",
+  "qHi": "भारत में कौन सा संगठन सूक्ष्म, लघु और मध्यम उद्यम क्षेत्र को विनियमित और विकसित करता है और सूक्ष्म एवं लघु उद्यमों के लिए क्रेडिट गारंटी फंड ट्रस्ट का संचालन भी करता है?",
+  "optsEn": [
+   "SEBI",
+   "SIDBI",
+   "NABARD",
+   "IRDAI"
+  ],
+  "optsHi": [
+   "सेबी",
+   "सिडबी",
+   "नाबार्ड",
+   "इरडाई"
+  ],
+  "correct": 1,
+  "explainEn": "SIDBI (Small Industries Development Bank of India) manages various credit guarantee funds and promotes MSMEs.",
+  "sourceHint": "SIDBI official portal and Ministry of MSME guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T06:39:05Z"
+ },
+ {
+  "id": "q_85c38ecfb6be5a20",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the context of banking technology, what does the letter 'C' stand for in the acronym CBS?",
+  "qHi": "बैंकिंग तकनीक के संदर्भ में, संक्षिप्त नाम CBS में अक्षर 'C' का क्या अर्थ है?",
+  "optsEn": [
+   "Central",
+   "Core",
+   "Commercial",
+   "Credit"
+  ],
+  "optsHi": [
+   "सेंट्रल",
+   "कोर",
+   "कमर्शियल",
+   "क्रेडिट"
+  ],
+  "correct": 1,
+  "explainEn": "CBS stands for Core Banking Solution, which allows customers to operate their accounts from any branch of the bank.",
+  "sourceHint": "Indian Institute of Banking and Finance (IIBF) publications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T06:39:05Z"
+ },
+ {
+  "id": "q_dd74966390df51a9",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which institution in India is the primary apex organization for providing credit and other facilities for agriculture and rural development?",
+  "qHi": "भारत में कौन सी संस्था कृषि और ग्रामीण विकास के लिए ऋण और अन्य सुविधाएं प्रदान करने वाली प्राथमिक शीर्ष संस्था है?",
+  "optsEn": [
+   "NABARD",
+   "RBI",
+   "EXIM Bank",
+   "NHB"
+  ],
+  "optsHi": [
+   "नाबार्ड",
+   "आरबीआई",
+   "एक्जिम बैंक",
+   "एनएचबी"
+  ],
+  "correct": 0,
+  "explainEn": "NABARD (National Bank for Agriculture and Rural Development) is the apex development bank in India.",
+  "sourceHint": "NABARD official mandate and Act",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T06:39:05Z"
+ },
+ {
+  "id": "q_7d8450c825979ec4",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which market deals with the trading of short-term monetary assets, typically instruments with a maturity of up to one year?",
+  "qHi": "कौन सा बाजार अल्पकालिक मौद्रिक परिसंपत्तियों के व्यापार से संबंधित है, आमतौर पर एक वर्ष तक की परिपक्वता वाले साधन?",
+  "optsEn": [
+   "Capital Market",
+   "Money Market",
+   "Commodity Market",
+   "Foreign Exchange Market"
+  ],
+  "optsHi": [
+   "पूंजी बाजार",
+   "मुद्रा बाजार",
+   "कमोडिटी बाजार",
+   "विदेशी मुद्रा बाजार"
+  ],
+  "correct": 1,
+  "explainEn": "The money market is a financial market for short-term debt instruments with maturities ranging from overnight to one year.",
+  "sourceHint": "Reserve Bank of India functions and economic textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T06:39:05Z"
+ },
+ {
+  "id": "q_ee1e568af402c442",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which section of the Banking Regulation Act, 1949 restricts a banking company from engaging in trading activities or undertaking any trade other than those permitted under the Act?",
+  "qHi": "बैंकिंग विनियमन अधिनियम, 1949 की कौन सी धारा किसी बैंकिंग कंपनी को व्यापारिक गतिविधियों में शामिल होने या अधिनियम के तहत अनुमति प्राप्त के अलावा किसी अन्य व्यापार को करने से प्रतिबंधित करती है?",
+  "optsEn": [
+   "Section 8",
+   "Section 6",
+   "Section 12",
+   "Section 21"
+  ],
+  "optsHi": [
+   "धारा 8",
+   "धारा 6",
+   "धारा 12",
+   "धारा 21"
+  ],
+  "correct": 0,
+  "explainEn": "Section 8 of the Banking Regulation Act, 1949 prohibits a banking company from directly or indirectly dealing in buying or selling or bartering of goods.",
+  "sourceHint": "Banking Regulation Act, 1949",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T06:42:23Z"
+ },
+ {
+  "id": "q_524e02e74ddf1a27",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which committee was constituted by the Reserve Bank of India to review the governance of boards of banks in India, submitting its report in 2014?",
+  "qHi": "भारत में बैंकों के बोर्ड के शासन की समीक्षा के लिए भारतीय रिजर्व बैंक द्वारा कौन सी समिति गठित की गई थी, जिसने 2014 में अपनी रिपोर्ट सौंपी थी?",
+  "optsEn": [
+   "P. J. Nayak Committee",
+   "Urijit Patel Committee",
+   "Nachiket Mor Committee",
+   "M. Damodaran Committee"
+  ],
+  "optsHi": [
+   "पी. जे. नायक समिति",
+   "उर्जित पटेल समिति",
+   "नचिकेत मोर समिति",
+   "एम. दामोदरन समिति"
+  ],
+  "correct": 0,
+  "explainEn": "The Committee to Review Governance of Boards of Banks in India was headed by P. J. Nayak and submitted its report in May 2014.",
+  "sourceHint": "RBI Official Publications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T06:42:23Z"
+ },
+ {
+  "id": "q_7cb999bfa9ccf4a2",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What does the letter 'S' stand for in the context of the LEI code used in financial transactions globally and in India?",
+  "qHi": "वैश्विक स्तर पर और भारत में वित्तीय लेनदेन में उपयोग किए जाने वाले LEI कोड के संदर्भ में अक्षर 'S' का क्या अर्थ है?",
+  "optsEn": [
+   "Structured",
+   "Security",
+   "Systemic",
+   "Standard"
+  ],
+  "optsHi": [
+   "स्ट्रक्चर्ड",
+   "सिक्योरिटी",
+   "सिस्टमिक",
+   "स्टैंडर्ड"
+  ],
+  "correct": 0,
+  "explainEn": "LEI stands for Legal Entity Identifier, which is a 20-character alphanumeric code based on the ISO 17443 standard developed by the International Organization for Standardization.",
+  "sourceHint": "Global Legal Entity Identifier Foundation (GLEIF)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T06:42:23Z"
+ },
+ {
+  "id": "q_7d82383be9254c1c",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "As per the framework for Scale Based Regulation (SBR) for Non-Banking Financial Companies (NBFCs), which layer includes upper-tier NBFCs identified based on a scoring methodology?",
+  "qHi": "गैर-बैंकिंग वित्तीय कंपनियों (NBFCs) के लिए स्केल बेस्ड रेगुलेशन (SBR) के ढांचे के अनुसार, किस परत में स्कोरिंग पद्धति के आधार पर पहचाने जाने वाले अपर-टियर NBFC शामिल हैं?",
+  "optsEn": [
+   "Upper Layer",
+   "Base Layer",
+   "Middle Layer",
+   "Top Layer"
+  ],
+  "optsHi": [
+   "अपर लेयर",
+   "बेस लेयर",
+   "मिडिल लेयर",
+   "टॉप लेयर"
+  ],
+  "correct": 0,
+  "explainEn": "The SBR framework classifies NBFCs into Base Layer, Middle Layer, Upper Layer, and Top Layer based on their size, activity, and perceived risk.",
+  "sourceHint": "RBI Scale Based Regulation Framework",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T06:42:23Z"
+ },
+ {
+  "id": "q_caef9a3affe9bfa4",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific type of risk arises from potential losses due to inadequate or failed internal processes, people, and systems or from external events?",
+  "qHi": "अपर्याप्त या विफल आंतरिक प्रक्रियाओं, लोगों और प्रणालियों या बाहरी घटनाओं के कारण होने वाले संभावित नुकसान से किस विशिष्ट प्रकार का जोखिम उत्पन्न होता है?",
+  "optsEn": [
+   "Operational Risk",
+   "Credit Risk",
+   "Market Risk",
+   "Liquidity Risk"
+  ],
+  "optsHi": [
+   "परिचालन जोखिम (Operational Risk)",
+   "क्रेडिट जोखिम (Credit Risk)",
+   "बाजार जोखिम (Market Risk)",
+   "तरलता जोखिम (Liquidity Risk)"
+  ],
+  "correct": 0,
+  "explainEn": "Basel Committee on Banking Supervision defines operational risk as the risk of loss resulting from inadequate or failed internal processes, people and systems or from external events.",
+  "sourceHint": "Basel III Guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T06:42:23Z"
+ },
+ {
+  "id": "q_439e3767c922cbdd",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Prompt Corrective Action (PCA) framework for Scheduled Commercial Banks, which of the following parameters is not explicitly used for monitoring?",
+  "qHi": "अनुसूचित वाणिज्यिक बैंकों के लिए त्वरित सुधार कार्रवाई (PCA) ढांचे के तहत, निगरानी के लिए निम्नलिखित में से किस पैरामीटर का स्पष्ट रूप से उपयोग नहीं किया जाता है?",
+  "optsEn": [
+   "Return on Equity",
+   "Capital to Risk-weighted Assets Ratio",
+   "Net Non-Performing Assets",
+   "Leverage Ratio"
+  ],
+  "optsHi": [
+   "रिटर्न ऑन इक्विटी (Return on Equity)",
+   "पूंजी से जोखिम-भारित संपत्ति अनुपात (CRAR)",
+   "शुद्ध गैर-निष्पादित परिसंपत्तियां (Net NPA)",
+   "उत्तोलन अनुपात (Leverage Ratio)"
+  ],
+  "correct": 0,
+  "explainEn": "The PCA framework monitors banks based on three key parameters: Capital (CRAR/CET1), Asset Quality (Net NPA), and Profitability/Leverage (Leverage ratio). Return on Equity is not a direct PCA trigger metric.",
+  "sourceHint": "RBI PCA Framework for Scheduled Commercial Banks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T06:42:23Z"
  }
 ]

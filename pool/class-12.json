@@ -53814,5 +53814,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-27T22:19:11Z"
+ },
+ {
+  "id": "q_e96c4c8a6555e679",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the primary commercial crop grown in the Nilgiri hills of southern India?",
+  "qHi": "दक्षिण भारत की नीलगिरी पहाड़ियों में उगाई जाने वाली प्रमुख व्यावसायिक फसल कौन सी है?",
+  "optsEn": [
+   "Tea",
+   "Jute",
+   "Wheat",
+   "Apple"
+  ],
+  "optsHi": [
+   "चाय",
+   "जूट",
+   "गेहूं",
+   "सेब"
+  ],
+  "correct": 0,
+  "explainEn": "Tea cultivation is extensive in the Nilgiri hills due to the region's cool climate, heavy rainfall, and sloping terrain.",
+  "sourceHint": "NCERT Class 10 Geography Chapter 4",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T06:38:05Z"
+ },
+ {
+  "id": "q_ff3ce52acbc535f3",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which climatic region is characterized by hot, dry summers and mild, rainy winters?",
+  "qHi": "किस जलवायु क्षेत्र की विशेषता गर्म, शुष्क ग्रीष्मकाल और हल्की, बरसात वाली सर्दियाँ हैं?",
+  "optsEn": [
+   "Tropical rainforest",
+   "Mediterranean",
+   "Tundra",
+   "Desert"
+  ],
+  "optsHi": [
+   "उष्णकटिबंधीय वर्षावन",
+   "भूमध्यसागरीय",
+   "टुंड्रा",
+   "मरुस्थल"
+  ],
+  "correct": 1,
+  "explainEn": "Mediterranean climate is known for its distinctive dry summers and wet winters.",
+  "sourceHint": "NCERT Class 11 Geography, Fundamentals of Physical Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T06:41:19Z"
+ },
+ {
+  "id": "q_d28325f992f89013",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What type of bonding is primarily responsible for the secondary structure (alpha-helix) of proteins?",
+  "qHi": "प्रोटीन की द्वितीयक संरचना (अल्फा-हेलिक्स) के लिए मुख्य रूप से किस प्रकार का बंधन उत्तरदायी है?",
+  "optsEn": [
+   "Covalent bonds",
+   "Hydrogen bonds",
+   "Ionic bonds",
+   "Metallic bonds"
+  ],
+  "optsHi": [
+   "सहसंयोजक बंध",
+   "हाइड्रोजन बंध",
+   "आयनिक बंध",
+   "धात्विक बंध"
+  ],
+  "correct": 1,
+  "explainEn": "The alpha-helix is stabilized by hydrogen bonds formed between the carbonyl oxygen and amino hydrogen of peptide bonds.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 14 (Biomolecules)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T06:41:19Z"
+ },
+ {
+  "id": "q_3d375204e399f440",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which process of soil erosion involves the removal of a thin uniform layer of soil by running water?",
+  "qHi": "मृदा अपरदन की किस प्रक्रिया में बहते पानी द्वारा मिट्टी की एक पतली एक समान परत का हटना शामिल है?",
+  "optsEn": [
+   "Gully erosion",
+   "Sheet erosion",
+   "Rill erosion",
+   "Wind erosion"
+  ],
+  "optsHi": [
+   "अवनालिका अपरदन",
+   "चादर अपरदन",
+   "रिल अपरदन",
+   "वायु अपरदन"
+  ],
+  "correct": 1,
+  "explainEn": "Sheet erosion occurs when water moves down a slope as a thin layer, removing topsoil uniformly.",
+  "sourceHint": "NCERT Class 10/12 Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T06:41:19Z"
  }
 ]

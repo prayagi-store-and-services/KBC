@@ -32394,5 +32394,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-27T22:18:55Z"
+ },
+ {
+  "id": "q_bba8835498a7874c",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What was the primary chemical propellant used in the upper cryogenic stage of the GSLV-Mk III launch vehicle?",
+  "qHi": "जीएसएलवी-एमके III प्रक्षेपण वाहन के ऊपरी क्रायोजेनिक चरण में प्रयुक्त प्राथमिक रासायनिक प्रणोदक क्या था?",
+  "optsEn": [
+   "Liquid Hydrogen and Liquid Oxygen",
+   "Kerosene and Liquid Oxygen",
+   "Hydrazine and Nitrogen Tetroxide",
+   "Solid Ammonium Perchlorate"
+  ],
+  "optsHi": [
+   "तरल हाइड्रोजन और तरल ऑक्सीजन",
+   "केरोसिन और तरल ऑक्सीजन",
+   "हाइड्रैजीन और नाइट्रोजन टेट्राऑक्साइड",
+   "ठोस अमोनियम परक्लोरेट"
+  ],
+  "correct": 0,
+  "explainEn": "The cryogenic upper stage of ISRO's GSLV-Mk III uses liquid hydrogen (LH2) as fuel and liquid oxygen (LOX) as oxidizer.",
+  "sourceHint": "ISRO official documentation",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T06:43:30Z"
+ },
+ {
+  "id": "q_407a5a9408be191c",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which classical dance form originates from the southern state of Andhra Pradesh?",
+  "qHi": "कौन सा शास्त्रीय नृत्य रूप दक्षिणी राज्य आंध्र प्रदेश से उत्पन्न हुआ है?",
+  "optsEn": [
+   "Kathakali",
+   "Kuchipudi",
+   "Mohiniyattam",
+   "Bharatnatyam"
+  ],
+  "optsHi": [
+   "कथकली",
+   "कुचिपुड़ी",
+   "मोहिनीअट्टम",
+   "भरतनाट्यम"
+  ],
+  "correct": 1,
+  "explainEn": "Kuchipudi is a major classical dance form originating from the Indian state of Andhra Pradesh.",
+  "sourceHint": "CCRT India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T06:43:30Z"
+ },
+ {
+  "id": "q_8cd0e31eeb06101e",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Indian Penal Code, which section deals with the offense of sedition?",
+  "qHi": "भारतीय दंड संहिता के तहत कौन सा अनुभाग राजद्रोह के अपराध से संबंधित है?",
+  "optsEn": [
+   "Section 302",
+   "Section 420",
+   "Section 124A",
+   "Section 376"
+  ],
+  "optsHi": [
+   "धारा 302",
+   "धारा 420",
+   "धारा 124ए",
+   "धारा 376"
+  ],
+  "correct": 2,
+  "explainEn": "Section 124A of the IPC defines and prescribes punishment for the offense of sedition.",
+  "sourceHint": "Indian Penal Code",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T06:43:30Z"
+ },
+ {
+  "id": "q_d755644cb80f458e",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Who founded the Asiatic Society of Bengal in Kolkata in the year 1784?",
+  "qHi": "वर्ष 1784 में कोलकाता में एशियाटिक सोसाइटी ऑफ बंगाल की स्थापना किसने की थी?",
+  "optsEn": [
+   "William Jones",
+   "Warren Hastings",
+   "Charles Cornwallis",
+   "Thomas Macaulay"
+  ],
+  "optsHi": [
+   "विलियम जोन्स",
+   "वॉरेन हेस्टिंग्स",
+   "चार्ल्स कार्नवालिस",
+   "थॉमस मैकाले"
+  ],
+  "correct": 0,
+  "explainEn": "Sir William Jones founded the Asiatic Society of Bengal to encourage Oriental studies.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-28T06:43:30Z"
  }
 ]
