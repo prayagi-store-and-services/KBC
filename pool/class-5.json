@@ -45330,5 +45330,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-29T07:14:55Z"
+ },
+ {
+  "id": "q_abbce9a8a3a4e045",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In which part of the plant does photosynthesis mainly take place?",
+  "qHi": "पौधे के किस भाग में मुख्य रूप से प्रकाश संश्लेषण होता है?",
+  "optsEn": [
+   "Roots",
+   "Flowers",
+   "Leaves",
+   "Fruits"
+  ],
+  "optsHi": [
+   "जड़ें",
+   "फूल",
+   "पत्तियाँ",
+   "फल"
+  ],
+  "correct": 2,
+  "explainEn": "Leaves contain chlorophyll, which traps sunlight to make food for the plant.",
+  "sourceHint": "NCERT Class 6 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:01:52Z"
+ },
+ {
+  "id": "q_62933b3cfa0fedcd",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which national symbol of India is depicted on currency notes and coins?",
+  "qHi": "करेंसी नोटों और सिक्कों पर भारत का कौन सा राष्ट्रीय प्रतीक अंकित है?",
+  "optsEn": [
+   "National Flag",
+   "National Anthem",
+   "State Emblem of India (Lion Capital)",
+   "National Bird"
+  ],
+  "optsHi": [
+   "राष्ट्रीय ध्वज",
+   "राष्ट्रगान",
+   "भारत का राज्य प्रतीक (सिंहशीर्ष)",
+   "राष्ट्रीय पक्षी"
+  ],
+  "correct": 2,
+  "explainEn": "The Lion Capital of Ashoka from Sarnath is India's State Emblem and appears on currency.",
+  "sourceHint": "NCERT Class 6 Social Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:01:52Z"
+ },
+ {
+  "id": "q_d7965c13ce56fb1a",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What type of skeleton do insects generally have?",
+  "qHi": "कीटों में आमतौर पर किस प्रकार का कंकाल होता है?",
+  "optsEn": [
+   "Endoskeleton inside the body",
+   "Exoskeleton on the outside",
+   "No skeleton at all",
+   "Liquid skeleton"
+  ],
+  "optsHi": [
+   "शरीर के अंदर अंतःकंकाल",
+   "बाहर की ओर बाह्यकंकाल",
+   "कोई कंकाल नहीं",
+   "तरल कंकाल"
+  ],
+  "correct": 1,
+  "explainEn": "Insects have an exoskeleton, which is a hard outer covering that protects their body.",
+  "sourceHint": "NCERT Class 6 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:01:52Z"
  }
 ]

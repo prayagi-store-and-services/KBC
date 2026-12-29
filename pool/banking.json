@@ -59862,5 +59862,341 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-29T07:14:22Z"
+ },
+ {
+  "id": "q_5297879ca5c0d869",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "In the context of priority sector lending, what does MSME stand for?",
+  "qHi": "प्राथमिकता प्राप्त क्षेत्र को ऋण (Priority Sector Lending) के संदर्भ में, MSME का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Medium and Small Monetary Enterprises",
+   "Micro, Small and Medium Enterprises",
+   "Macro and Small Manufacturing Entities",
+   "Micro Sector Monetary Economy"
+  ],
+  "optsHi": [
+   "मीडियम एंड स्मॉल मॉनेटरी एंटरप्राइजेज",
+   "माइक्रो, स्मॉल एंड मीडियम एंटरप्राइजेज",
+   "मैक्रो एंड स्मॉल मैन्युफैक्चरिंग एंटिटीज",
+   "माइक्रो सेक्टर मॉनेटरी इकोनॉमी"
+  ],
+  "correct": 1,
+  "explainEn": "MSME stands for Micro, Small and Medium Enterprises, which form a crucial segment for lending targets in Indian banking.",
+  "sourceHint": "Ministry of Micro, Small and Medium Enterprises, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T19:59:22Z"
+ },
+ {
+  "id": "q_d91a363b20211dba",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following is considered the primary objective of monetary policy in India as mandated by the RBI Act, 1934?",
+  "qHi": "RBI अधिनियम, 1934 द्वारा अनिवार्य भारत में मौद्रिक नीति का प्राथमिक उद्देश्य निम्नलिखित में से किसे माना जाता है?",
+  "optsEn": [
+   "Maximizing employment generation",
+   "Maintaining price stability while keeping in mind the objective of growth",
+   "Stabilizing foreign exchange reserves above a fixed threshold",
+   "Directing credit exclusively to the agricultural sector"
+  ],
+  "optsHi": [
+   "रोजगार सृजन को अधिकतम करना",
+   "विकास के उद्देश्य को ध्यान में रखते हुए मूल्य स्थिरता बनाए रखना",
+   "एक निश्चित सीमा से ऊपर विदेशी मुद्रा भंडार को स्थिर करना",
+   "कृषि क्षेत्र को विशेष रूप से ऋण देना"
+  ],
+  "correct": 1,
+  "explainEn": "The primary objective of the monetary policy is price stability while keeping in mind the objective of growth, as per the amended RBI Act.",
+  "sourceHint": "RBI Act, Section 45ZA",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:01:28Z"
+ },
+ {
+  "id": "q_a7bb166c1fd7a88c",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the full form of the acronym 'NEFT' used in banking fund transfers?",
+  "qHi": "बैंकिंग फंड ट्रांसफर में प्रयुक्त संक्षिप्त नाम 'NEFT' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "National Electronic Funds Transfer",
+   "Network Exchange Financial Terminal",
+   "National Equity Finance Transaction",
+   "New Electronic Foreign Transfer"
+  ],
+  "optsHi": [
+   "नेशनल इलेक्ट्रॉनिक फंड्स ट्रांसफर",
+   "नेटवर्क एक्सचेंज फाइनेंशियल टर्मिनल",
+   "नेशनल इक्विटी फाइनेंस ट्रांजैक्शन",
+   "न्यू इलेक्ट्रॉनिक फॉरेन ट्रांसफर"
+  ],
+  "correct": 0,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer, a nation-wide centralized payment system owned and operated by the RBI.",
+  "sourceHint": "RBI Payment Systems",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:01:28Z"
+ },
+ {
+  "id": "q_585b47c6b79ed72b",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which institution in India acts as the apex refinancing agency for the micro, small, and medium enterprises (MSME) sector?",
+  "qHi": "भारत में सूक्ष्म, लघु और मध्यम उद्यम (MSME) क्षेत्र के लिए शीर्ष पुनर्वित्त एजेंसी के रूप में कौन सी संस्था कार्य करती है?",
+  "optsEn": [
+   "NABARD",
+   "SIDBI",
+   "EXIM Bank",
+   "IFCI"
+  ],
+  "optsHi": [
+   "नाबार्ड",
+   "सिडबी",
+   "एक्जिम बैंक",
+   "IFCI"
+  ],
+  "correct": 1,
+  "explainEn": "Small Industries Development Bank of India (SIDBI) is the principal financial institution for the promotion, financing, and development of the MSME sector.",
+  "sourceHint": "SIDBI Act and Government of India notifications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:01:28Z"
+ },
+ {
+  "id": "q_0ebb91c73e515333",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which rate is charged by the Reserve Bank of India on the liquidity adjustment facility (LAF) reverse repo operations?",
+  "qHi": "भारतीय रिजर्व बैंक द्वारा तरलता समायोजन सुविधा (LAF) रिवर्स रेपो ऑपरेशनों पर कौन सी दर ली या दी जाती है?",
+  "optsEn": [
+   "The rate at which RBI borrows funds from commercial banks",
+   "The rate at which commercial banks borrow overnight funds without collateral",
+   "The long-term lending rate charged to agricultural borrowers",
+   "The penal interest rate for maintaining deficient Cash Reserve Ratio"
+  ],
+  "optsHi": [
+   "वह दर जिस पर RBI वाणिज्यिक बैंकों से धन उधार लेता है",
+   "वह दर जिस पर वाणिज्यिक बैंक बिना संपार्श्विक के रातोंरात धन उधार लेते हैं",
+   "कृषि उधारकर्ताओं से लिया जाने वाला दीर्घकालिक ऋण ब्याज",
+   "नकद आरक्षित अनुपात की कमी बनाए रखने के लिए दंडात्मक ब्याज दर"
+  ],
+  "correct": 0,
+  "explainEn": "The reverse repo rate is the rate at which the RBI absorbs liquidity from commercial banks, effectively borrowing from them.",
+  "sourceHint": "RBI Monetary Policy terminology",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:01:28Z"
+ },
+ {
+  "id": "q_0dcc77deb5d51e64",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which of the following monetary policy instruments acts as a quantitative tool used by the Reserve Bank of India to regulate liquidity by altering the proportion of total deposits that commercial banks must maintain as liquid assets?",
+  "qHi": "निम्नलिखित में से कौन सा मौद्रिक नीति उपकरण भारतीय रिजर्व बैंक द्वारा तरलता को विनियमित करने के लिए उपयोग किया जाने वाला एक मात्रात्मक उपकरण है, जो कुल जमा के उस अनुपात को बदलकर कार्य करता है जिसे वाणिज्यिक बैंकों को तरल परिसंपत्तियों के रूप में बनाए रखना आवश्यक है?",
+  "optsEn": [
+   "Statutory Liquidity Ratio",
+   "Cash Reserve Ratio",
+   "Repo Rate",
+   "Marginal Standing Facility"
+  ],
+  "optsHi": [
+   "वैधानिक तरलता अनुपात",
+   "नकद आरक्षित अनुपात",
+   "रेपो दर",
+   "सीमांत स्थायी सुविधा"
+  ],
+  "correct": 0,
+  "explainEn": "Statutory Liquidity Ratio (SLR) requires commercial banks to maintain a specified percentage of their net demand and time liabilities in liquid assets like cash, gold, or approved securities.",
+  "sourceHint": "Reserve Bank of India Act and RBI Publications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:04:13Z"
+ },
+ {
+  "id": "q_ae1a64cb35bf6bf3",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Basel III norms implemented for the banking sector, what does the Tier 1 Capital primarily consist of?",
+  "qHi": "बैंकिंग क्षेत्र के लिए कार्यान्वित बासेल III मानदंडों के तहत, टीयर 1 पूंजी में मुख्य रूप से क्या शामिल होता है?",
+  "optsEn": [
+   "Subordinated debt and general provisions",
+   "Common equity and disclosed reserves",
+   "Revaluation reserves and undisclosed reserves",
+   "Term subordinated debt and hybrid instruments"
+  ],
+  "optsHi": [
+   "अवरुद्ध ऋण और सामान्य प्रावधान",
+   "सामान्य इक्विटी और प्रकट भंडार",
+   "पुनर्मूल्यांकन भंडार और अप्रकट भंडार",
+   "अवधि अवरुद्ध ऋण और संकर उपकरण"
+  ],
+  "correct": 1,
+  "explainEn": "Tier 1 capital represents going-concern capital, consisting primarily of common equity and disclosed reserves (retained earnings), which absorb losses transparently.",
+  "sourceHint": "Bank for International Settlements (BIS) Basel III guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:04:13Z"
+ },
+ {
+  "id": "q_f96f164cb997828d",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which institutional body in India is statutorily mandated to regulate and develop micro, small, and medium enterprises by refinancing lending institutions?",
+  "qHi": "भारत में कौन सा सांविधिक निकाय ऋण देने वाले संस्थानों का पुनर्वित्त करके सूक्ष्म, लघु और मध्यम उद्यमों को विनियमित और विकसित करने के लिए अधिकृत है?",
+  "optsEn": [
+   "NABARD",
+   "SIDBI",
+   "EXIM Bank",
+   "IFCI"
+  ],
+  "optsHi": [
+   "नाबार्ड",
+   "सिडबी",
+   "एक्सिम बैंक",
+   "आईएफसीआई"
+  ],
+  "correct": 1,
+  "explainEn": "The Small Industries Development Bank of India (SIDBI) acts as the principal financial institution for the promotion, financing, and development of the MSME sector.",
+  "sourceHint": "SIDBI Act, 1989 and Government of India notifications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:04:13Z"
+ },
+ {
+  "id": "q_f7bd7fcb4c4500e0",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian financial markets, what does the term 'Commercial Paper' denote?",
+  "qHi": "भारतीय वित्तीय बाजारों के संदर्भ में, 'वाणिज्यिक पत्र' (Commercial Paper) शब्द का क्या अर्थ है?",
+  "optsEn": [
+   "A long-term promissory note issued by the central government",
+   "An unsecured short-term debt instrument issued by highly rated corporations",
+   "A negotiable instrument used exclusively for international trade settlements",
+   "A fixed deposit certificate issued by cooperative banks"
+  ],
+  "optsHi": [
+   "केंद्र सरकार द्वारा जारी एक दीर्घकालिक वचन पत्र",
+   "उच्च रेटिंग वाली निगमों द्वारा जारी एक असुरक्षित अल्पकालिक ऋण साधन",
+   "विशेष रूप से अंतरराष्ट्रीय व्यापार निपटान के लिए उपयोग किया जाने वाला परक्राम्य साधन",
+   "सहकारी बैंकों द्वारा जारी सावधि जमा प्रमाण पत्र"
+  ],
+  "correct": 1,
+  "explainEn": "Commercial Paper is an unsecured, short-term debt instrument issued by corporations to finance short-term debt obligations, typically sold at a discount to face value.",
+  "sourceHint": "Reserve Bank of India Guidelines on Money Market Instruments",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:04:13Z"
+ },
+ {
+  "id": "q_27eabfb3ec61f2db",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "As per the Negotiable Instruments Act, 1881, a 'Cheque' is fundamentally a special type of which financial instrument?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के अनुसार, 'चेक' मूल रूप से किस वित्तीय साधन का एक विशेष प्रकार है?",
+  "optsEn": [
+   "Promissory note",
+   "Bill of exchange",
+   "Letter of credit",
+   "Certificate of deposit"
+  ],
+  "optsHi": [
+   "वचन पत्र",
+   "विनिमय पत्र",
+   "साख पत्र",
+   "जमा प्रमाण पत्र"
+  ],
+  "correct": 1,
+  "explainEn": "Section 6 of the Negotiable Instruments Act defines a cheque as a bill of exchange drawn on a specified banker and expressed to be payable otherwise than on demand.",
+  "sourceHint": "The Negotiable Instruments Act, 1881",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:04:13Z"
+ },
+ {
+  "id": "q_840025e70580e576",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which specific ratio measures the proportion of a bank's total deposits that is invested in government and other approved securities, distinct from the Cash Reserve Ratio?",
+  "qHi": "कौन सा विशिष्ट अनुपात बैंक की कुल जमा के उस अनुपात को मापता है जिसे सरकारी और अन्य स्वीकृत प्रतिभूतियों में निवेश किया जाता है, जो नकद आरक्षित अनुपात से भिन्न है?",
+  "optsEn": [
+   "Capital Adequacy Ratio",
+   "Statutory Liquidity Ratio",
+   "Credit-Deposit Ratio",
+   "Net Stable Funding Ratio"
+  ],
+  "optsHi": [
+   "पूंजी पर्याप्तता अनुपात",
+   "वैधानिक तरलता अनुपात",
+   "ऋด-जमा अनुपात",
+   "शुद्ध स्थिर वित्त पोषण अनुपात"
+  ],
+  "correct": 1,
+  "explainEn": "Statutory Liquidity Ratio (SLR) is mandated by the RBI under Section 24 of the Banking Regulation Act, 1949, requiring banks to hold liquid assets in government securities.",
+  "sourceHint": "Banking Regulation Act, 1949",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:04:13Z"
+ },
+ {
+  "id": "q_877b78f06ee9a7b1",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What does the term 'CASA ratio' signify in the analysis of a commercial bank's financial health?",
+  "qHi": "वाणिज्यिक बैंक के वित्तीय स्वास्थ्य के विश्लेषण में 'कसा अनुपात' (CASA ratio) शब्द क्या दर्शाता है?",
+  "optsEn": [
+   "Proportion of deposits coming from Current Accounts and Savings Accounts",
+   "Ratio of capital assets to stressed assets in rural branches",
+   "Cost of acquiring sovereign assets versus private assets",
+   "Comparison of agricultural advances to statutory advances"
+  ],
+  "optsHi": [
+   "चालू खातों और बचत खातों से आने वाली जमा का अनुपात",
+   "ग्रामीण शाखाओं में तनावग्रस्त संपत्तियों के लिए पूंजी संपत्तियों का अनुपात",
+   "निजी संपत्तियों के मुकाबले संप्रभु संपत्तियों को प्राप्त करने की लागत",
+   "वैधानिक अग्रिमों के लिए कृषि अग्रिमों की तुलना"
+  ],
+  "correct": 0,
+  "explainEn": "The CASA (Current Account Savings Account) ratio indicates the proportion of total deposits that a bank raises through current and savings accounts, which are low-cost sources of funds.",
+  "sourceHint": "Banking terminology and commercial bank financial statements",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:04:13Z"
  }
 ]

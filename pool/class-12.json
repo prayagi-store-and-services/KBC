@@ -54346,5 +54346,257 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-29T07:12:57Z"
+ },
+ {
+  "id": "q_05dcec658448c0c6",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Who wrote the novel 'Pride and Prejudice'?",
+  "qHi": "'प्राइड एंड प्रिजुडिस' उपन्यास किसने लिखा था?",
+  "optsEn": [
+   "Jane Austen",
+   "Charles Dickens",
+   "William Shakespeare",
+   "George Orwell"
+  ],
+  "optsHi": [
+   "जेन ऑस्टिन",
+   "चार्ल्स डिकेंस",
+   "विलियम शेक्सपियर",
+   "जॉर्ज ओरवेल"
+  ],
+  "correct": 0,
+  "explainEn": "Pride and Prejudice is an 1813 romantic novel of manners written by Jane Austen.",
+  "sourceHint": "NCERT Class 12 English",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T19:58:39Z"
+ },
+ {
+  "id": "q_01483a66693e6923",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which transition metal compound is commonly used as a catalyst in the manufacture of polyethylene by the Ziegler-Natta process?",
+  "qHi": "जीग्लर-नाटा प्रक्रिया द्वारा पॉलीथीन के निर्माण में किस संक्रमण धातु यौगिक का उपयोग आमतौर पर उत्प्रेरक के रूप में किया जाता है?",
+  "optsEn": [
+   "Titanium tetrachloride",
+   "Iron(III) oxide",
+   "Manganese dioxide",
+   "Copper(II) sulfate"
+  ],
+  "optsHi": [
+   "टाइटेनियम टेट्राक्लोराइड",
+   "आयरन (III) ऑक्साइड",
+   "मैंगनीज डाइऑक्साइड",
+   "कॉपर (II) सल्फेट"
+  ],
+  "correct": 0,
+  "explainEn": "The Ziegler-Natta catalyst typically consists of titanium tetrachloride combined with an organoaluminum compound.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 8",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T19:59:56Z"
+ },
+ {
+  "id": "q_8170a4e4bc9c4b84",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In macroeconomics, which of the following is considered a component of M1 measure of money supply?",
+  "qHi": "समष्टि अर्थशास्त्र में, निम्नलिखित में से किसे मुद्रा आपूर्ति के M1 माप का घटक माना जाता है?",
+  "optsEn": [
+   "Time deposits with banks",
+   "Currency held by the public",
+   "Total post office savings",
+   "Net fixed assets of commercial banks"
+  ],
+  "optsHi": [
+   "बैंकों के साथ सावधि जमा",
+   "जनता के पास मुद्रा",
+   "कुल डाकघर बचत",
+   "वाणिज्यिक बैंकों की शुद्ध अचल संपत्तियां"
+  ],
+  "correct": 1,
+  "explainEn": "M1 money supply includes currency with the public, demand deposits with commercial banks, and other deposits with the RBI.",
+  "sourceHint": "NCERT Class 12 Economics, Introductory Macroeconomics, Chapter 3",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T19:59:56Z"
+ },
+ {
+  "id": "q_61f2f99678dc0413",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which remote sensing satellite series was specifically launched by ISRO for earth observation and resource monitoring?",
+  "qHi": "पृथ्वी अवलोकन और संसाधन निगरानी के लिए इसरो द्वारा विशेष रूप से कौन सी सुदूर संवेदन उपग्रह श्रृंखला लॉन्च की गई थी?",
+  "optsEn": [
+   "INSAT series",
+   "IRS series",
+   "GSLV series",
+   "Mars Orbiter Mission"
+  ],
+  "optsHi": [
+   "इनसैट श्रृंखला",
+   "आईआरएस श्रृंखला",
+   "जीएसएलवी श्रृंखला",
+   "मंगल ऑर्बिटर मिशन"
+  ],
+  "correct": 1,
+  "explainEn": "The Indian Remote Sensing (IRS) satellite series was established by ISRO for monitoring and managing natural resources.",
+  "sourceHint": "ISRO official records and NCERT geography textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T19:59:56Z"
+ },
+ {
+  "id": "q_dbf6189887ecd649",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under Article 352 of the Constitution of India, a Proclamation of National Emergency can be issued on which specific grounds?",
+  "qHi": "भारत के संविधान के अनुच्छेद 352 के तहत, राष्ट्रीय आपातकाल की उद्घोषणा किन विशिष्ट आधारों पर की जा सकती है?",
+  "optsEn": [
+   "War, external aggression, or internal disturbance",
+   "War, external aggression, or armed rebellion",
+   "Financial instability, external aggression, or war",
+   "Failure of constitutional machinery in states, war, or external aggression"
+  ],
+  "optsHi": [
+   "युद्ध, बाह्य आक्रमण, या आंतरिक अशांति",
+   "युद्ध, बाह्य आक्रमण, या सशस्त्र विद्रोह",
+   "वित्तीय अस्थिरता, बाह्य आक्रमण, या युद्ध",
+   "राज्यों में संवैधानिक तंत्र की विफलता, युद्ध, या बाह्य आक्रमण"
+  ],
+  "correct": 1,
+  "explainEn": "The 44th Amendment Act of 1978 replaced 'internal disturbance' with 'armed rebellion' as one of the grounds for proclaiming a National Emergency under Article 352.",
+  "sourceHint": "Constitution of India, Article 352 / NCERT Class 12 Political Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:03:40Z"
+ },
+ {
+  "id": "q_dc6431ad3908e6ab",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In which type of natural selection do individuals at both extremes of a phenotypic distribution have higher fitness than individuals near the center?",
+  "qHi": "प्राकृतिक चयन के किस प्रकार में फेनोटाइपिक वितरण के दोनों सिरों (चरम सीमाओं) के व्यक्तियों की फिटनेस केंद्र के पास के व्यक्तियों की तुलना में अधिक होती है?",
+  "optsEn": [
+   "Stabilising selection",
+   "Directional selection",
+   "Disruptive selection",
+   "Normalising selection"
+  ],
+  "optsHi": [
+   "स्थिरकारी चयन (Stabilising selection)",
+   "दिशात्मक चयन (Directional selection)",
+   "विघटनकारी चयन (Disruptive selection)",
+   "सामान्यीकरण चयन (Normalising selection)"
+  ],
+  "correct": 2,
+  "explainEn": "Disruptive selection favors individuals at both extremes of the phenotypic range, splitting the population into two distinct groups and reducing the number of intermediate forms.",
+  "sourceHint": "NCERT Class 12 Biology, Chapter 7 - Evolution",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:03:40Z"
+ },
+ {
+  "id": "q_c588dddd1661542e",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which named organic reaction involves the conversion of a carboxylic acid into an amine with one carbon atom less by treatment with bromine and sodium hydroxide?",
+  "qHi": "ब्रोमीन और सोडियम हाइड्रॉक्साइड के साथ उपचार द्वारा कार्बोक्जिलिक एसिड को एक कम कार्बन वाले एमीन में बदलने वाली नामित कार्बनिक अभिक्रिया कौन सी है?",
+  "optsEn": [
+   "Hofmann bromamide degradation reaction",
+   "Sandmeyer reaction",
+   "Gattermann reaction",
+   "Cannizzaro reaction"
+  ],
+  "optsHi": [
+   "हॉफमैन ब्रोमामाइड डिग्रेडेशन अभिक्रिया",
+   "सैंडमेयर अभिक्रिया",
+   "गाटरमान अभिक्रिया",
+   "कैनिज़ारो अभिक्रिया"
+  ],
+  "correct": 0,
+  "explainEn": "Hofmann bromamide degradation involves treating an amide with bromine and aqueous or ethanolic NaOH to yield primary amines with one carbon atom less than the parent amide.",
+  "sourceHint": "NCERT Class 12 Chemistry, Chapter 13 - Amines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:03:40Z"
+ },
+ {
+  "id": "q_fa82601b72029de6",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "During the British colonial period in India, the Ryotwari system of land revenue settlement was primarily introduced and implemented in which region?",
+  "qHi": "भारत में ब्रिटिश औपनिवेशिक काल के दौरान, भू-राजस्व बंदोबस्त की रयतवाड़ी व्यवस्था मुख्य रूप से किस क्षेत्र में शुरू और लागू की गई थी?",
+  "optsEn": [
+   "Bengal Presidency",
+   "Madras and Bombay Presidencies",
+   "United Provinces of Agra and Oudh",
+   "Punjab region"
+  ],
+  "optsHi": [
+   "बंगाल प्रेसीडेंसी",
+   "मद्रास और बॉम्बे प्रेसीडेंसी",
+   "आगरा और अवध के संयुक्त प्रांत",
+   "पंजाब क्षेत्र"
+  ],
+  "correct": 1,
+  "explainEn": "The Ryotwari system was instituted primarily in the Madras and Bombay presidencies, pioneered by Alexander Read and Thomas Munro, where the revenue settlement was made directly with the cultivators (ryots).",
+  "sourceHint": "NCERT Class 12 History, Themes in Indian History Part III, Chapter 10",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:03:40Z"
+ },
+ {
+  "id": "q_391ec911138ea1f6",
+  "group": "class-12",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the focal length of a thin symmetrical biconvex lens made of glass (refractive index = 1.5) if the radius of curvature of each surface is 20 cm?",
+  "qHi": "कांच (अपवर्तनांक = 1.5) से बने पतले सममित उभयउत्तल लेंस की फोकस दूरी क्या होगी यदि प्रत्येक पृष्ठ की वक्रता त्रिज्या 20 सेमी है?",
+  "optsEn": [
+   "10 cm",
+   "20 cm",
+   "40 cm",
+   "infinity"
+  ],
+  "optsHi": [
+   "10 सेमी",
+   "20 सेमी",
+   "40 सेमी",
+   "अनंत"
+  ],
+  "correct": 1,
+  "explainEn": "Using the Lens Maker's Formula: 1/f = (n - 1) * (1/R1 - 1/R2). Here n = 1.5, R1 = +20 cm, R2 = -20 cm. 1/f = (1.5 - 1) * (1/20 - (-1/20)) = 0.5 * (2/20) = 0.5 / 10 = 1/20. Thus, f = 20 cm.",
+  "sourceHint": "NCERT Class 12 Physics, Part 2, Chapter 9 - Ray Optics and Optical Instruments",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:03:40Z"
  }
 ]

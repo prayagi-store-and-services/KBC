@@ -32730,5 +32730,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-28T22:31:28Z"
+ },
+ {
+  "id": "q_9413cdf88e7a4d5b",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Who among the following was the founder of the Servants of India Society?",
+  "qHi": "निम्नलिखित में से कौन सर्वेंट्स् ऑफ़ इंडिया सोसाइटी के संस्थापक थे?",
+  "optsEn": [
+   "Gopal Krishna Gokhale",
+   "Bal Gangadhar Tilak",
+   "Mahadev Govind Ranade",
+   "Dadabhai Naoroji"
+  ],
+  "optsHi": [
+   "गोपाल कृष्ण गोखले",
+   "बाल गंगाधर तिलक",
+   "महादेव गोविंद रानाडे",
+   "दादाभाई नौरोजी"
+  ],
+  "correct": 0,
+  "explainEn": "Gopal Krishna Gokhale founded the Servants of India Society in Pune in 1905 to unite and train Indians for service to the country.",
+  "sourceHint": "NCERT Class 8 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:01:03Z"
+ },
+ {
+  "id": "q_b82c65ea6653e357",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "The famous Mauryan pillar capital featuring four lions back-to-back is located at which historical site?",
+  "qHi": "चार शेरों की पीठ से जुड़ी प्रसिद्ध मौर्य कालीन स्तंभ राजधानी किस ऐतिहासिक स्थल पर स्थित है?",
+  "optsEn": [
+   "Sarnath",
+   "Sanchi",
+   "Lumbini",
+   "Vaishali"
+  ],
+  "optsHi": [
+   "सारनाथ",
+   "सांची",
+   "लुम्बिनी",
+   "वैशाली"
+  ],
+  "correct": 0,
+  "explainEn": "The Lion Capital of Ashoka was discovered at the archaeological site of Sarnath.",
+  "sourceHint": "NCERT Class 6 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:01:03Z"
+ },
+ {
+  "id": "q_2b67e2b964b61072",
+  "group": "ssc",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian classical dance, the 'Natya Shastra' was authored by whom?",
+  "qHi": "भारतीय शास्त्रीय नृत्य के संदर्भ में, 'नाट्यशास्त्र' के रचयिता कौन थे?",
+  "optsEn": [
+   "Kalidasa",
+   "Bharata Muni",
+   "Panini",
+   "Tumburu"
+  ],
+  "optsHi": [
+   "कालिदास",
+   "भरत मुनि",
+   "पाणिनी",
+   "तुम्बुरु"
+  ],
+  "correct": 1,
+  "explainEn": "Natya Shastra, the foundational treatise on Indian performing arts, is attributed to sage Bharata Muni.",
+  "sourceHint": "CCRT India Culture",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:04:04Z"
  }
 ]

@@ -32758,5 +32758,201 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-29T07:14:47Z"
+ },
+ {
+  "id": "q_487bd85d8b3052e8",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which city is home to the famous monument Gateway of India?",
+  "qHi": "प्रसिद्ध स्मारक गेटवे ऑफ इंडिया किस शहर में स्थित है?",
+  "optsEn": [
+   "New Delhi",
+   "Mumbai",
+   "Kolkata",
+   "Chennai"
+  ],
+  "optsHi": [
+   "नई दिल्ली",
+   "मुंबई",
+   "कोलकाता",
+   "चेन्नई"
+  ],
+  "correct": 1,
+  "explainEn": "The Gateway of India is an arch monument built in Mumbai during the 20th century.",
+  "sourceHint": "Archaeological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T19:59:31Z"
+ },
+ {
+  "id": "q_f5a03d0de000b31d",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which Indian state is known as the Land of Five Rivers?",
+  "qHi": "किस भारतीय राज्य को पांच नदियों की भूमि के रूप में जाना जाता है?",
+  "optsEn": [
+   "Punjab",
+   "Haryana",
+   "Kerala",
+   "Assam"
+  ],
+  "optsHi": [
+   "पंजाब",
+   "हरियाणा",
+   "केरल",
+   "असम"
+  ],
+  "correct": 0,
+  "explainEn": "The name Punjab is a compound of two Persian words meaning five and waters.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T19:59:31Z"
+ },
+ {
+  "id": "q_d2b7086a89490433",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In which Indian state is the Kaziranga National Park, known for the one-horned rhinoceros, primarily located?",
+  "qHi": "एक सींग वाले गैंडे के लिए प्रसिद्ध काजीरंगा राष्ट्रीय उद्यान मुख्य रूप से किस भारतीय राज्य में स्थित है?",
+  "optsEn": [
+   "West Bengal",
+   "Assam",
+   "Bihar",
+   "Odisha"
+  ],
+  "optsHi": [
+   "पश्चिम बंगाल",
+   "असम",
+   "बिहार",
+   "ओडिशा"
+  ],
+  "correct": 1,
+  "explainEn": "Kaziranga National Park is located in the Golaghat and Nagaon districts of Assam.",
+  "sourceHint": "Ministry of Environment, Forest and Climate Change, India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:01:44Z"
+ },
+ {
+  "id": "q_5a0051a6d08d3eae",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Indian city serves as the headquarters of both the Geological Survey of India and the Botanical Survey of India?",
+  "qHi": "भारतीय भूवैज्ञानिक सर्वेक्षण और भारतीय वनस्पति सर्वेक्षण दोनों का मुख्यालय किस भारतीय शहर में स्थित है?",
+  "optsEn": [
+   "Dehradun",
+   "Bengaluru",
+   "Kolkata",
+   "New Delhi"
+  ],
+  "optsHi": [
+   "देहरादून",
+   "बेंगलुरु",
+   "कोलकाता",
+   "नई दिल्ली"
+  ],
+  "correct": 2,
+  "explainEn": "Both the Geological Survey of India and the Botanical Survey of India have their headquarters in Kolkata.",
+  "sourceHint": "Government of India portal",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:04:22Z"
+ },
+ {
+  "id": "q_690b2f12b7d10fe4",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the chemical formula of the mineral magnetite, which is a major iron ore found in India?",
+  "qHi": "खनिज मैग्नेटाइट का रासायनिक सूत्र क्या है, जो भारत में पाया जाने वाला एक प्रमुख लौह अयस्क है?",
+  "optsEn": [
+   "Fe2O3",
+   "Fe3O4",
+   "FeCO3",
+   "FeS2"
+  ],
+  "optsHi": [
+   "Fe2O3",
+   "Fe3O4",
+   "FeCO3",
+   "FeS2"
+  ],
+  "correct": 1,
+  "explainEn": "Magnetite is an iron oxide with the chemical formula Fe3O4.",
+  "sourceHint": "NCERT Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:04:22Z"
+ },
+ {
+  "id": "q_e2ca00f4907f0d35",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In Indian classical music, which thaat does the raga 'Yaman' belong to?",
+  "qHi": "भारतीय शास्त्रीय संगीत में, राग 'यमन' किस थाट के अंतर्गत आता है?",
+  "optsEn": [
+   "Kalyan",
+   "Bhairav",
+   "Khamaj",
+   "Bilawal"
+  ],
+  "optsHi": [
+   "कल्याण",
+   "भैरव",
+   "खमाज",
+   "बिलावल"
+  ],
+  "correct": 0,
+  "explainEn": "Raga Yaman is one of the most popular evening ragas and belongs to the Kalyan thaat.",
+  "sourceHint": "Centre for Cultural Resources and Training (CCRT)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:04:22Z"
+ },
+ {
+  "id": "q_4e32f57185b50cd3",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which planet in our solar system has a rotational period (day) that is longer than its orbital period (year)?",
+  "qHi": "हमारे सौरमंडल के किस ग्रह का घूर्णन काल (दिन) उसके परिक्रमण काल (वर्ष) से अधिक लंबा है?",
+  "optsEn": [
+   "Mercury",
+   "Venus",
+   "Mars",
+   "Neptune"
+  ],
+  "optsHi": [
+   "बुध",
+   "शुक्र",
+   "मंगल",
+   "वरुण"
+  ],
+  "correct": 1,
+  "explainEn": "Venus takes about 243 Earth days to rotate once on its axis, but only 225 Earth days to complete one orbit around the Sun.",
+  "sourceHint": "ISRO / NASA",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T20:04:22Z"
  }
 ]
