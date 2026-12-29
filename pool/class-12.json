@@ -54262,5 +54262,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-28T22:33:46Z"
+ },
+ {
+  "id": "q_cfc225a79d8ece4c",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "In which year did the Cabinet Mission arrive in India?",
+  "qHi": "कैबिनेट मिशन भारत किस वर्ष आया था?",
+  "optsEn": [
+   "1942",
+   "1946",
+   "1947",
+   "1945"
+  ],
+  "optsHi": [
+   "1942",
+   "1946",
+   "1947",
+   "1945"
+  ],
+  "correct": 1,
+  "explainEn": "The Cabinet Mission arrived in India in March 1946 to discuss the transfer of power.",
+  "sourceHint": "NCERT Class 12 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T07:10:21Z"
+ },
+ {
+  "id": "q_736c8ad8f37b9181",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which article of the Indian Constitution provides for the abolition of untouchability?",
+  "qHi": "भारतीय संविधान का कौन सा अनुच्छेद अस्पृश्यता के उन्मूलन का प्रावधान करता है?",
+  "optsEn": [
+   "Article 14",
+   "Article 17",
+   "Article 19",
+   "Article 21"
+  ],
+  "optsHi": [
+   "अनुच्छेद 14",
+   "अनुच्छेद 17",
+   "अनुच्छेद 19",
+   "अनुच्छेद 21"
+  ],
+  "correct": 1,
+  "explainEn": "Article 17 of the Constitution of India abolishes 'untouchability' and forbids its practice in any form.",
+  "sourceHint": "NCERT Class 11 Political Science, Indian Constitution at Work",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T07:12:57Z"
+ },
+ {
+  "id": "q_32a46ac4bf179d13",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which micro-organism is commonly used in commercial production of ethanol from sugars?",
+  "qHi": "शर्करा से इथेनॉल के व्यावसायिक उत्पादन में आमतौर पर किस सूक्ष्म जीव का उपयोग किया जाता है?",
+  "optsEn": [
+   "Lactobacillus",
+   "Yeast",
+   "Penicillium",
+   "Acetobacter"
+  ],
+  "optsHi": [
+   "लैक्टोबैसिलस",
+   "यीस्ट (खमीर)",
+   "पेनिसिलियम",
+   "एसीटोबैक्टर"
+  ],
+  "correct": 1,
+  "explainEn": "Yeast (specifically Saccharomyces cerevisiae) ferments sugars to produce ethanol and carbon dioxide.",
+  "sourceHint": "NCERT Class 12 Biology, Microbes in Human Welfare",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T07:12:57Z"
  }
 ]

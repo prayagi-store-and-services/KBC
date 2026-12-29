@@ -59610,5 +59610,257 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-28T22:31:32Z"
+ },
+ {
+  "id": "q_d7fafabb6c6465f7",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the letter 'I' stand for in the abbreviation 'NEFT' used in Indian banking?",
+  "qHi": "भारतीय बैंकिंग में प्रयुक्त संक्षिप्त नाम 'NEFT' में अक्षर 'I' का क्या अर्थ है?",
+  "optsEn": [
+   "Interchange",
+   "India",
+   "Instant",
+   "Internal"
+  ],
+  "optsHi": [
+   "इंटरचेंज",
+   "इंडिया",
+   "इंस्टेंट",
+   "इंटरनल"
+  ],
+  "correct": 1,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer.",
+  "sourceHint": "RBI FAQ on NEFT",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T07:11:08Z"
+ },
+ {
+  "id": "q_fc9eadfd7cdddfa5",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which monetary policy tool represents the rate at which the Reserve Bank of India lends short-term money to commercial banks?",
+  "qHi": "कौन सा मौद्रिक नीति उपकरण उस दर का प्रतिनिधित्व करता है जिस पर भारतीय रिजर्व बैंक वाणिज्यिक बैंकों को अल्पकालिक धन उधार देता है?",
+  "optsEn": [
+   "Cash Reserve Ratio",
+   "Repo Rate",
+   "Statutory Liquidity Ratio",
+   "Bank Rate"
+  ],
+  "optsHi": [
+   "नकद आरक्षित अनुपात",
+   "रेपो रेट",
+   "वैधानिक तरलता अनुपात",
+   "बैंक रेट"
+  ],
+  "correct": 1,
+  "explainEn": "Repo rate is the interest rate at which the central bank lends money to commercial banks in the event of any shortfall of funds.",
+  "sourceHint": "RBI Monetary Policy Documentation",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T07:11:08Z"
+ },
+ {
+  "id": "q_d953fbad3f77a551",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which institution in India acts as the lender of last resort to commercial banks?",
+  "qHi": "भारत में कौन सा संस्थान व्यावसायिक बैंकों के लिए अंतिम ऋणदाता के रूप में कार्य करता है?",
+  "optsEn": [
+   "State Bank of India",
+   "Reserve Bank of India",
+   "Ministry of Finance",
+   "Securities and Exchange Board of India"
+  ],
+  "optsHi": [
+   "भारतीय स्टेट बैंक",
+   "भारतीय रिजर्व बैंक",
+   "वित्त मंत्रालय",
+   "भारतीय प्रतिभूति and विनिमय बोर्ड"
+  ],
+  "correct": 1,
+  "explainEn": "The Reserve Bank of India (RBI) acts as the lender of last resort, providing emergency liquidity to banks facing financial distress.",
+  "sourceHint": "RBI official website and Reserve Bank of India Act, 1934",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T07:14:22Z"
+ },
+ {
+  "id": "q_c4f33f97720225f7",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under which act was the Securities and Exchange Board of India (SEBI) established as a statutory body?",
+  "qHi": "भारतीय प्रतिभूति and विनिमय बोर्ड (SEBI) को किस अधिनियम के तहत एक वैधानिक निकाय के रूप में स्थापित किया गया था?",
+  "optsEn": [
+   "SEBI Act, 1992",
+   "Banking Regulation Act, 1949",
+   "Companies Act, 2013",
+   "Negotiable Instruments Act, 1881"
+  ],
+  "optsHi": [
+   "सेबी अधिनियम, 1992",
+   "बैंकिंग विनियमन अधिनियम, 1949",
+   "कंपनियां अधिनियम, 2013",
+   "परक्राम्य लिखित अधिनियम, 1881"
+  ],
+  "correct": 0,
+  "explainEn": "SEBI was given statutory status through the Securities and Exchange Board of India Act, 1992, on 30 January 1992.",
+  "sourceHint": "SEBI official website",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T07:14:22Z"
+ },
+ {
+  "id": "q_bb640c7566dbde6b",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the primary objective of 'Priority Sector Lending' mandated by the RBI?",
+  "qHi": "RBI द्वारा अनिवार्य 'प्राथमिकता प्राप्त क्षेत्र को ऋण' का मुख्य उद्देश्य क्या है?",
+  "optsEn": [
+   "Financing large multinational corporations",
+   "Providing credit to underserved and vulnerable sectors of the economy",
+   "Funding government defense projects",
+   "Issuing foreign currency loans to exporters"
+  ],
+  "optsHi": [
+   "बड़ी बहुराष्ट्रीय निगमों को वित्तपोषित करना",
+   "अर्थव्यवस्था के कम सेवा प्राप्त और कमजोर क्षेत्रों को ऋण प्रदान करना",
+   "सरकारी रक्षा परियोजनाओं को निधि देना",
+   "निर्यातकों को विदेशी मुद्रा ऋण जारी करना"
+  ],
+  "correct": 1,
+  "explainEn": "Priority Sector Lending ensures that vulnerable sectors like agriculture, micro enterprises, and weaker sections receive adequate bank credit.",
+  "sourceHint": "RBI Master Directions on Priority Sector Lending",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T07:14:22Z"
+ },
+ {
+  "id": "q_3f30eca79948abf1",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following terms is used to describe a market condition where share prices are rising, encouraging optimism?",
+  "qHi": "शेयर की कीमतों में वृद्धि और आशावाद को बढ़ावा देने वाली बाजार स्थिति का वर्णन करने के लिए निम्नलिखित में से किस शब्द का उपयोग किया जाता है?",
+  "optsEn": [
+   "Bear Market",
+   "Bull Market",
+   "Stagflation",
+   "Deflation"
+  ],
+  "optsHi": [
+   "मंदी बाजार",
+   "तेजी बाजार",
+   "स्टैगफ्लेशन",
+   "अपस्फीति"
+  ],
+  "correct": 1,
+  "explainEn": "A bull market is characterized by rising stock prices and investor confidence, whereas a bear market denotes falling prices.",
+  "sourceHint": "Britannica financial terms glossary",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T07:14:22Z"
+ },
+ {
+  "id": "q_44046ee0eb4cb507",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the letter 'C' stand for in the context of the CAMELS rating system used for banking supervision?",
+  "qHi": "बैंकिंग पर्यवेक्षण के लिए प्रयुक्त CAMELS रेटिंग प्रणाली के संदर्भ में अक्षर 'C' का क्या अर्थ है?",
+  "optsEn": [
+   "Capital Adequacy",
+   "Creditability",
+   "Currency",
+   "Collateral"
+  ],
+  "optsHi": [
+   "पूंजी पर्याप्तता",
+   "साख",
+   "मुद्रा",
+   "संपार्श्विक"
+  ],
+  "correct": 0,
+  "explainEn": "In the CAMELS framework, C stands for Capital Adequacy, followed by Asset quality, Management, Earnings, Liquidity, and Sensitivity.",
+  "sourceHint": "RBI supervisory guidelines and Basel Committee reports",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T07:14:22Z"
+ },
+ {
+  "id": "q_b55c76f2689f0366",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the expansion of 'NEFT', a nationwide payment system maintained by RBI?",
+  "qHi": "RBI द्वारा अनुरक्षित राष्ट्रव्यापी भुगतान प्रणाली 'NEFT' का विस्तार क्या है?",
+  "optsEn": [
+   "National Electronic Funds Transfer",
+   "New Economic Financial Transaction",
+   "Net Equity Fund Transfer",
+   "National Exchange For Trade"
+  ],
+  "optsHi": [
+   "नेशनल इलेक्ट्रॉनिक फंड्स ट्रांसफर",
+   "न्यू इकोनॉमिक फाइनेंशियल ट्रांजैक्शन",
+   "नेट इक्विटी फंड ट्रांसफर",
+   "नेशनल एक्सचेंज फॉर ट्रेड"
+  ],
+  "correct": 0,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer, which is an electronic funds transfer system operating on a deferred net settlement basis.",
+  "sourceHint": "RBI payment systems overview",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T07:14:22Z"
+ },
+ {
+  "id": "q_3100c1bf32aaa518",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following refers to a negotiable instrument that contains an unconditional order, drawn on a specified banker, to pay a certain sum of money only to or to the order of a certain person?",
+  "qHi": "निम्नलिखित में से कौन सा एक परक्राम्य लिखत को संदर्भित करता है जिसमें एक निश्चित बैंकर पर आरेखित एक विशिष्ट व्यक्ति को या उसके आदेश पर एक निश्चित राशि का भुगतान करने का एक बिना शर्त आदेश होता है?",
+  "optsEn": [
+   "Promissory Note",
+   "Cheque",
+   "Bill of Exchange",
+   "Letter of Credit"
+  ],
+  "optsHi": [
+   "वचन पत्र",
+   "चेक",
+   "विनिमय पत्र",
+   "साख पत्र"
+  ],
+  "correct": 1,
+  "explainEn": "According to the Negotiable Instruments Act, 1881, a cheque is a bill of exchange drawn on a specified banker and payable on demand.",
+  "sourceHint": "Negotiable Instruments Act, 1881, Section 6",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T07:14:22Z"
  }
 ]

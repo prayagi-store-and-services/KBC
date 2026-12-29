@@ -32618,5 +32618,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-28T22:31:59Z"
+ },
+ {
+  "id": "q_f81febd108431541",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "How many players are there on the field for a single team in a standard game of cricket?",
+  "qHi": "क्रिकेट के एक मानक खेल में एक टीम के लिए मैदान पर कितने खिलाड़ी होते हैं?",
+  "optsEn": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "optsHi": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "correct": 2,
+  "explainEn": "A standard cricket team consists of eleven players on the field during a match.",
+  "sourceHint": "Marylebone Cricket Club",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T07:11:37Z"
+ },
+ {
+  "id": "q_5a53f3e1a3f67bd3",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the primary chemical compound found in natural gas, which is extracted extensively in India's Krishna-Godavari basin?",
+  "qHi": "प्राकृतिक गैस में पाया जाने वाला प्रमुख रासायनिक यौगिक क्या है, जिसे भारत के कृष्णा-गोदावरी बेसिन में बड़े पैमाने पर निकाला जाता है?",
+  "optsEn": [
+   "Methane",
+   "Propane",
+   "Butane",
+   "Ethane"
+  ],
+  "optsHi": [
+   "मीथेन",
+   "प्रोपेन",
+   "ब्यूटेन",
+   "एथेन"
+  ],
+  "correct": 0,
+  "explainEn": "Natural gas is predominantly composed of methane, typically making up 70 to 90 percent of the mixture.",
+  "sourceHint": "NCERT Science Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T07:14:47Z"
+ },
+ {
+  "id": "q_ba27f6076b6cac89",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which wildlife sanctuary in Assam is globally renowned as the primary habitat for the Indian rhinoceros?",
+  "qHi": "असम का कौन सा वन्यजीव अभयारण्य भारतीय गैंडे के मुख्य निवास स्थान के रूप में विश्व प्रसिद्ध है?",
+  "optsEn": [
+   "Jim Corbett National Park",
+   "Gir National Park",
+   "Kaziranga National Park",
+   "Sundarbans National Park"
+  ],
+  "optsHi": [
+   "जिम कॉर्बेट राष्ट्रीय उद्यान",
+   "गिर राष्ट्रीय उद्यान",
+   "काजीरंगा राष्ट्रीय उद्यान",
+   "सुंदरबन राष्ट्रीय उद्यान"
+  ],
+  "correct": 2,
+  "explainEn": "Kaziranga National Park in Assam hosts two-thirds of the world's great one-horned rhinoceroses.",
+  "sourceHint": "UNESCO World Heritage Centre",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T07:14:47Z"
+ },
+ {
+  "id": "q_c951333eff2f9f4c",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which Indian institution launched the Mars Orbiter Mission, also known as Mangalyaan?",
+  "qHi": "किस भारतीय संस्था ने मंगल ऑर्बिटर मिशन, जिसे मंगलयान भी कहा जाता है, का प्रक्षेपण किया था?",
+  "optsEn": [
+   "DRDO",
+   "ISRO",
+   "BARC",
+   "HAL"
+  ],
+  "optsHi": [
+   "डीआरडीओ",
+   "इसरो",
+   "भाभा परमाणु अनुसंधान केंद्र",
+   "हिन्दुस्तान एयरोनॉटिक्स लिमिटेड"
+  ],
+  "correct": 1,
+  "explainEn": "Mangalyaan was launched by the Indian Space Research Organisation (ISRO) in November 2013.",
+  "sourceHint": "ISRO official website",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T07:14:47Z"
+ },
+ {
+  "id": "q_1185e9825d385432",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the currency of Bangladesh, which shares the longest land border with India?",
+  "qHi": "बांग्लादेश की मुद्रा क्या है, जो भारत के साथ सबसे लंबी भू-सीमा साझा करता है?",
+  "optsEn": [
+   "Taka",
+   "Rupee",
+   "Kyat",
+   "Ngultrum"
+  ],
+  "optsHi": [
+   "टका",
+   "रुपया",
+   "क्यात",
+   "नगुल्ट्रम"
+  ],
+  "correct": 0,
+  "explainEn": "The Bangladeshi Taka is the currency of the People's Republic of Bangladesh.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-29T07:14:47Z"
  }
 ]
