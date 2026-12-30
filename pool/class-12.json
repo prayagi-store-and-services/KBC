@@ -54682,5 +54682,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-30T06:35:41Z"
+ },
+ {
+  "id": "q_e4b3b07e950fd496",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the process by which plants release water vapor through stomata called?",
+  "qHi": "पौधों द्वारा रंध्रों के माध्यम से जल वाष्प छोड़ने की प्रक्रिया क्या कहलाती है?",
+  "optsEn": [
+   "Photosynthesis",
+   "Respiration",
+   "Transpiration",
+   "Germination"
+  ],
+  "optsHi": [
+   "प्रकाश संश्लेषण",
+   "श्वसन",
+   "वाष्पोत्सर्जन",
+   "अंकुरण"
+  ],
+  "correct": 2,
+  "explainEn": "Transpiration is the evaporation of water from plant surfaces, mostly through stomata.",
+  "sourceHint": "NCERT Class 11 Biology",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T19:36:07Z"
+ },
+ {
+  "id": "q_f326ba14d0b0ff5f",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which tropical deciduous tree species is famous for its hard, durable timber and is characteristic of the monsoon forests of Central India?",
+  "qHi": "कौन सी उष्णकटिबंधीय पर्णपाती वृक्ष प्रजाति अपनी कठोर, टिकाऊ लकड़ी के लिए प्रसिद्ध है और मध्य भारत के मानसूनी वनों की विशेषता है?",
+  "optsEn": [
+   "Teak",
+   "Pine",
+   "Spruce",
+   "Mahogany"
+  ],
+  "optsHi": [
+   "सागवान",
+   "चीड़",
+   "स्प्रूस",
+   "महोगनी"
+  ],
+  "correct": 0,
+  "explainEn": "Teak (Tectona grandis) is a prominent deciduous tree species found in the monsoon forests of India, valued for its durable timber.",
+  "sourceHint": "NCERT Class 11 Geography, India Physical Environment",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T19:37:58Z"
+ },
+ {
+  "id": "q_a55dd21f698570b3",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following macroeconomic variables is a stock variable rather than a flow variable?",
+  "qHi": "निम्नलिखित में से कौन सा व्यापक आर्थिक चर प्रवाह चर के बजाय एक स्टॉक चर है?",
+  "optsEn": [
+   "National Income",
+   "Capital",
+   "Investment",
+   "Consumption"
+  ],
+  "optsHi": [
+   "राष्ट्रीय आय",
+   "पूंजी",
+   "निवेश",
+   "उपभोग"
+  ],
+  "correct": 1,
+  "explainEn": "Capital is measured at a specific point in time, making it a stock variable, whereas income, investment, and consumption are measured over a period of time (flow variables).",
+  "sourceHint": "NCERT Class 12 Macroeconomics, Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T19:37:58Z"
  }
 ]

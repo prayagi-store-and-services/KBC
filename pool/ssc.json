@@ -33122,5 +33122,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-30T06:36:22Z"
+ },
+ {
+  "id": "q_666c803a79b09f0c",
+  "group": "ssc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following parts of the Indian Constitution contains the Fundamental Rights?",
+  "qHi": "भारतीय संविधान के निम्नलिखित में से किस भाग में मौलिक अधिकार शामिल हैं?",
+  "optsEn": [
+   "Part I",
+   "Part II",
+   "Part III",
+   "Part IV"
+  ],
+  "optsHi": [
+   "भाग I",
+   "भाग II",
+   "भाग III",
+   "भाग IV"
+  ],
+  "correct": 2,
+  "explainEn": "Fundamental Rights are enshrined in Part III of the Indian Constitution from Article 12 to 35.",
+  "sourceHint": "Constitution of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T19:36:25Z"
+ },
+ {
+  "id": "q_d720d6bd07f55a89",
+  "group": "ssc",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which river flows through the city of London?",
+  "qHi": "लंदन शहर से होकर कौन सी नदी बहती है?",
+  "optsEn": [
+   "Thames",
+   "Seine",
+   "Danube",
+   "Rhine"
+  ],
+  "optsHi": [
+   "टेम्स",
+   "सीन",
+   "डैन्यूब",
+   "राइन"
+  ],
+  "correct": 0,
+  "explainEn": "The River Thames flows through southern England, including London.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T19:36:25Z"
  }
 ]

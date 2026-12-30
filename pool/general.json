@@ -33038,5 +33038,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-30T06:34:07Z"
+ },
+ {
+  "id": "q_13feab5cc7e508c2",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which ocean lies to the south of the Indian subcontinent?",
+  "qHi": "भारतीय उपमहाद्वीप के दक्षिण में कौन सा महासागर स्थित है?",
+  "optsEn": [
+   "Atlantic Ocean",
+   "Pacific Ocean",
+   "Indian Ocean",
+   "Arctic Ocean"
+  ],
+  "optsHi": [
+   "अटलांटिक महासागर",
+   "प्रशांत महासागर",
+   "हिंद महासागर",
+   "आर्कटिक महासागर"
+  ],
+  "correct": 2,
+  "explainEn": "The Indian Ocean is named after India and bounds the country to the south.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T19:33:31Z"
+ },
+ {
+  "id": "q_0e0d275123efe516",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which schedule of the Constitution of India contains provisions regarding the allocation of seats in the Rajya Sabha?",
+  "qHi": "भारत के संविधान की किस अनुसूची में राज्य सभा में सीटों के आवंटन से संबंधित प्रावधान हैं?",
+  "optsEn": [
+   "First Schedule",
+   "Third Schedule",
+   "Fourth Schedule",
+   "Seventh Schedule"
+  ],
+  "optsHi": [
+   "पहली अनुसूची",
+   "तीसरी अनुसूची",
+   "चौथी अनुसूची",
+   "सातवीं अनुसूची"
+  ],
+  "correct": 2,
+  "explainEn": "The Fourth Schedule of the Indian Constitution deals with the allocation of seats in the Council of States (Rajya Sabha) to the States and Union Territories.",
+  "sourceHint": "Constitution of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T19:37:07Z"
  }
 ]

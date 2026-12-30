@@ -60534,5 +60534,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-30T06:36:35Z"
+ },
+ {
+  "id": "q_781d9c8f3a91dc8e",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which monetary policy tool refers to the rate at which the RBI lends money to commercial banks in the short term?",
+  "qHi": "कौन सा मौद्रिक नीति उपकरण उस दर को संदर्भित करता है जिस पर आरबीआई अल्प अवधि के लिए वाणिज्यिक बैंकों को ऋण देता है?",
+  "optsEn": [
+   "Repo Rate",
+   "Reverse Repo Rate",
+   "Cash Reserve Ratio",
+   "Statutory Liquidity Ratio"
+  ],
+  "optsHi": [
+   "रेपो रेट",
+   "रिवर्स रेपो रेट",
+   "नकद आरक्षित अनुपात (CRR)",
+   "वैधानिक तरलता अनुपात (SLR)"
+  ],
+  "correct": 0,
+  "explainEn": "Repo rate is the rate at which the central bank lends short-term money to commercial banks.",
+  "sourceHint": "RBI Monetary Policy Report",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T19:36:57Z"
  }
 ]
