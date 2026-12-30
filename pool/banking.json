@@ -60198,5 +60198,341 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-29T20:04:13Z"
+ },
+ {
+  "id": "q_c5a279232cec1ef3",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following entities issues currency notes in India?",
+  "qHi": "भारत में निम्नलिखित में से कौन सी संस्था करेंसी नोट जारी करती है?",
+  "optsEn": [
+   "State Bank of India",
+   "Reserve Bank of India",
+   "Ministry of Finance",
+   "Controller of Currency"
+  ],
+  "optsHi": [
+   "भारतीय स्टेट बैंक",
+   "भारतीय रिजर्व बैंक",
+   "वित्त मंत्रालय",
+   "कंट्रोलर ऑफ करेंसी"
+  ],
+  "correct": 1,
+  "explainEn": "Under Section 22 of the Reserve Bank of India Act, 1934, the RBI has the sole right to issue bank notes in India.",
+  "sourceHint": "RBI Act, Section 22",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:31:32Z"
+ },
+ {
+  "id": "q_c0b6c3929af5910c",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What type of account is generally best suited for business entities that require frequent transactions?",
+  "qHi": "किस प्रकार का खाता आमतौर पर उन व्यावसायिक संस्थाओं के लिए सबसे उपयुक्त होता है जिन्हें लगातार लेनदेन की आवश्यकता होती है?",
+  "optsEn": [
+   "Savings Account",
+   "Fixed Deposit Account",
+   "Current Account",
+   "Recurring Deposit Account"
+  ],
+  "optsHi": [
+   "बचत खाता",
+   "सावधि जमा खाता",
+   "चालू खाता",
+   "आवर्ती जमा खाता"
+  ],
+  "correct": 2,
+  "explainEn": "A Current Account is designed for businesses and offers high liquidity with no restriction on the number of daily transactions.",
+  "sourceHint": "NCERT Business Studies / Banking Basics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:31:32Z"
+ },
+ {
+  "id": "q_2cb77d8b49cfc975",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the acronym 'KYC' stand for in banking?",
+  "qHi": "बैंकिंग में संक्षिप्त नाम 'KYC' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Know Your Customer",
+   "Keep Your Cash",
+   "Key Yield Calculation",
+   "Known Yardstick for Credit"
+  ],
+  "optsHi": [
+   "नो योर कस्टमर",
+   "कीप योर कैश",
+   "की यील्ड कैलकुलेशन",
+   "नोन यारडस्टिक फॉर क्रेडिट"
+  ],
+  "correct": 0,
+  "explainEn": "KYC stands for Know Your Customer, a mandatory process by financial institutions to verify the identity of their clients.",
+  "sourceHint": "RBI KYC Master Directions",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:31:32Z"
+ },
+ {
+  "id": "q_145035ee1dfc31f4",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following financial instruments represents an ownership position in a publicly traded corporation?",
+  "qHi": "निम्नलिखित में से कौन सा वित्तीय साधन सार्वजनिक रूप से कारोबार करने वाली निगम में स्वामित्व स्थिति का प्रतिनिधित्व करता है?",
+  "optsEn": [
+   "Treasury Bill",
+   "Corporate Bond",
+   "Equity Share",
+   "Certificate of Deposit"
+  ],
+  "optsHi": [
+   "राजकोषीय बिल",
+   "कॉर्पोरेट बॉंड",
+   "इक्विटी शेयर",
+   "साझा जमा प्रमाण पत्र"
+  ],
+  "correct": 2,
+  "explainEn": "An equity share represents a unit of ownership in a company, entitling the shareholder to a claim on a portion of the assets and earnings.",
+  "sourceHint": "NCERT Business Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:33:32Z"
+ },
+ {
+  "id": "q_1bbc3161d5157708",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the term 'Repo Rate' signify in monetary economics?",
+  "qHi": "मौद्रिक अर्थशास्त्र में 'रेपो रेट' शब्द का क्या तात्पर्य है?",
+  "optsEn": [
+   "Rate at which commercial banks lend long-term funds to the central bank",
+   "Rate at which the central bank lends short-term money to commercial banks",
+   "Rate charged by commercial banks to their prime corporate borrowers",
+   "Interest rate paid by commercial banks on savings bank accounts"
+  ],
+  "optsHi": [
+   "वह दर जिस पर वाणिज्यिक बैंक केंद्रीय बैंक को दीर्घकालिक फंड उधार देते हैं",
+   "वह दर जिस पर केंद्रीय बैंक वाणिज्यिक बैंकों को अल्पकालिक पैसा उधार देता है",
+   "वाणिज्यिक बैंकों द्वारा अपने प्रमुख कॉर्पोरेट उधारकर्ताओं से ली जाने वाली दर",
+   "बचत बैंक खातों पर वाणिज्यिक बैंकों द्वारा भुगतान किया जाने वाला ब्याज दर"
+  ],
+  "correct": 1,
+  "explainEn": "Repo rate is the rate at which the Reserve Bank of India lends short-term money to commercial banks against government securities.",
+  "sourceHint": "RBI Monetary Policy Department",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:33:32Z"
+ },
+ {
+  "id": "q_195cf1d1f58e51ef",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization in India is responsible for calculating and publishing the Index of Industrial Production (IIP)?",
+  "qHi": "भारत में औद्योगिक उत्पादन सूचकांक (IIP) की गणना और प्रकाशन के लिए कौन सा संगठन जिम्मेदार है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "National Statistical Office",
+   "Securities and Exchange Board of India",
+   "NITI Aayog"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "राष्ट्रीय सांख्यिकी कार्यालय",
+   "भारतीय प्रतिभूति और विनिमय बोर्ड",
+   "नीति आयोग"
+  ],
+  "correct": 1,
+  "explainEn": "The National Statistical Office (NSO) under the Ministry of Statistics and Programme Implementation compiles and publishes the IIP monthly.",
+  "sourceHint": "Ministry of Statistics and Programme Implementation (MoSPI)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:33:32Z"
+ },
+ {
+  "id": "q_ddbc91e24d6ebf1f",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which section of the Banking Regulation Act, 1949 restricts a banking company from engaging in trading activities or undertaking any trading risk?",
+  "qHi": "बैंकिंग विनियमन अधिनियम, 1949 की कौन सी धारा किसी बैंकिंग कंपनी को व्यापारिक गतिविधियों में शामिल होने या किसी व्यापारिक जोखिम को उठाने से प्रतिबंधित करती है?",
+  "optsEn": [
+   "Section 6",
+   "Section 8",
+   "Section 12",
+   "Section 15"
+  ],
+  "optsHi": [
+   "धारा 6",
+   "धारा 8",
+   "धारा 12",
+   "धारा 15"
+  ],
+  "correct": 1,
+  "explainEn": "Section 8 of the Banking Regulation Act, 1949 prohibits a banking company from directly or indirectly dealing in buying or selling goods, except in connection with the realization of security given to or held by it.",
+  "sourceHint": "Banking Regulation Act, 1949",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:36:35Z"
+ },
+ {
+  "id": "q_f44ef661a774b619",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the minimum net owned fund (NOF) requirement prescribed by the Reserve Bank of India for setting up a new Non-Banking Financial Company (NBFC)?",
+  "qHi": "भारतीय रिजर्व बैंक द्वारा एक नई गैर-बैंकिंग वित्तीय कंपनी (NBFC) स्थापित करने के लिए निर्धारित न्यूनतम शुद्ध स्वामित्व कोष (NOF) आवश्यकता क्या है?",
+  "optsEn": [
+   "Rs 2 crore",
+   "Rs 5 crore",
+   "Rs 10 crore",
+   "Rs 20 crore"
+  ],
+  "optsHi": [
+   "₹2 करोड़",
+   "₹5 करोड़",
+   "₹10 करोड़",
+   "₹20 करोड़"
+  ],
+  "correct": 2,
+  "explainEn": "As per RBI regulations under the scale-based regulation framework, the minimum Net Owned Fund (NOF) required for a new NBFC-ICC is Rs 10 crore.",
+  "sourceHint": "RBI Master Directions on NBFCs",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:36:35Z"
+ },
+ {
+  "id": "q_f2fe3f125d74fecb",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which institution acts as the primary clearing and settlement agency for the money, government securities, and foreign exchange markets in India?",
+  "qHi": "भारत में मुद्रा, सरकारी प्रतिभूति और विदेशी मुद्रा बाजारों के लिए कौन सी संस्था प्राथमिक समाशोधन और निपटान एजेंसी के रूप में कार्य करती है?",
+  "optsEn": [
+   "National Payments Corporation of India",
+   "Clearing Corporation of India Limited",
+   "Securities and Exchange Board of India",
+   "National Stock Exchange of India"
+  ],
+  "optsHi": [
+   "नेशनल पेमेंट्स कॉर्पोरेशन ऑफ इंडिया",
+   "क्लीयरिंग कॉरपोरेशन ऑफ इंडिया लिमिटेड",
+   "भारतीय प्रतिभूति और विनिमय बोर्ड",
+   "नेशनल स्टॉक एक्सचेंज ऑफ इंडिया"
+  ],
+  "correct": 1,
+  "explainEn": "CCIL (Clearing Corporation of India Limited) was set up in 2001 to provide clearing and settlement services for money, G-secs, and foreign exchange markets in India.",
+  "sourceHint": "RBI Annual Report and CCIL official portal",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:36:35Z"
+ },
+ {
+  "id": "q_71d266d91ee6ad29",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "According to the negotiable Instruments Act, 1881, what is the maximum validity period for the presentation of a cheque in India from the date of its issuance?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के अनुसार, भारत में चेक जारी करने की तिथि से उसकी प्रस्तुति के लिए अधिकतम वैधता अवधि क्या है?",
+  "optsEn": [
+   "1 month",
+   "3 months",
+   "6 months",
+   "12 months"
+  ],
+  "optsHi": [
+   "1 महीना",
+   "3 महीने",
+   "6 महीने",
+   "12 महीने"
+  ],
+  "correct": 1,
+  "explainEn": "Effective April 1, 2012, the Reserve Bank of India directed that the validity period of cheques, drafts, pay orders, and banker's cheques be reduced from 6 months to 3 months from the date of issuance.",
+  "sourceHint": "RBI Circular DBOD.AMLBC.No.73/14.01.001/2011-12",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:36:35Z"
+ },
+ {
+  "id": "q_bcb7f5f8271d46f2",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the maximum amount of deposit insured by the Deposit Insurance and Credit Guarantee Corporation (DICGC) per depositor per bank in India?",
+  "qHi": "भारत में डिपॉजिट इंश्योरेंस एंड क्रेडिट गारंटी कॉरपोरेशन (DICGC) द्वारा प्रति जमाकर्ता प्रति बैंक बीमाकृत जमा की अधिकतम राशि क्या है?",
+  "optsEn": [
+   "Rs 1 lakh",
+   "Rs 2 lakh",
+   "Rs 5 lakh",
+   "Rs 10 lakh"
+  ],
+  "optsHi": [
+   "₹1 लाख",
+   "₹2 लाख",
+   "₹5 लाख",
+   "₹10 लाख"
+  ],
+  "correct": 2,
+  "explainEn": "The deposit insurance coverage limit was increased from Rs 1 lakh to Rs 5 lakh per depositor per bank, effective from February 4, 2020.",
+  "sourceHint": "DICGC Act, 1961 and RBI notifications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:36:35Z"
+ },
+ {
+  "id": "q_58fee7bcc79df816",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which category of financial institution is regulated under the Insolvency and Bankruptcy Code (IBC), 2016 for resolution processes involving financial service providers?",
+  "qHi": "वित्तीय सेवा प्रदाताओं से जुड़ी समाधान प्रक्रियाओं के लिए किस श्रेणी के वित्तीय संस्थान को दिवाला और दिवालियापन संहिता (IBC), 2016 के तहत विनियमित किया जाता है?",
+  "optsEn": [
+   "Scheduled Commercial Banks",
+   "Regional Rural Banks",
+   "Specified Non-Banking Financial Companies",
+   "Primary Agricultural Credit Societies"
+  ],
+  "optsHi": [
+   "अनुसूचित वाणिज्यिक बैंक",
+   "क्षेत्रीय ग्रामीण बैंक",
+   "निर्दिष्ट गैर-बैंकिंग वित्तीय कंपनियां",
+   "प्राथमिक कृषि साख समितियां"
+  ],
+  "correct": 2,
+  "explainEn": "The Central Government, in consultation with financial regulators, notified specific categories of Non-Banking Financial Companies (with asset size of Rs 500 crore and above) to be dealt with under the IBC, 2016 framework for financial service providers.",
+  "sourceHint": "Ministry of Corporate Affairs Notifications under Section 227 of IBC 2016",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:36:35Z"
  }
 ]

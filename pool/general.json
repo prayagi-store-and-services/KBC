@@ -32954,5 +32954,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-29T20:04:22Z"
+ },
+ {
+  "id": "q_831fe804692c1116",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "The Ajanta Caves, known for their rock-cut Buddhist monuments and paintings, are located in which Indian state?",
+  "qHi": "रॉक-कट बौद्ध स्मारकों और चित्रों के लिए प्रसिद्ध अजंता गुफाएँ किस भारतीय राज्य में स्थित हैं?",
+  "optsEn": [
+   "Maharashtra",
+   "Karnataka",
+   "Madhya Pradesh",
+   "Andhra Pradesh"
+  ],
+  "optsHi": [
+   "महाराष्ट्र",
+   "कर्नाटक",
+   "मध्य प्रदेश",
+   "आंध्र प्रदेश"
+  ],
+  "correct": 0,
+  "explainEn": "The Ajanta Caves are located in the Aurangabad district of Maharashtra and are a UNESCO World Heritage Site.",
+  "sourceHint": "Archaeological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:34:07Z"
+ },
+ {
+  "id": "q_019bb9a751c4e73e",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Who wrote the famous historical and political treatise 'Arthashastra' in ancient India?",
+  "qHi": "प्राचीन भारत में प्रसिद्ध ऐतिहासिक और राजनीतिक ग्रंथ 'अर्थशास्त्र' किसने लिखा था?",
+  "optsEn": [
+   "Kalidasa",
+   "Banabhatta",
+   "Kautilya",
+   "Valmiki"
+  ],
+  "optsHi": [
+   "कालिदास",
+   "बाणभट्ट",
+   "कौटिल्य",
+   "वाल्मीकि"
+  ],
+  "correct": 2,
+  "explainEn": "Arthashastra was authored by Kautilya, also known as Chanakya, who was the chief minister and mentor of Emperor Chandragupta Maurya.",
+  "sourceHint": "NCERT History Textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:34:07Z"
+ },
+ {
+  "id": "q_5a257573594ac441",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "The Kaziranga National Park, famous for its population of the great Indian one-horned rhinoceros, is situated in which state?",
+  "qHi": "एक सींग वाले गैंडे की आबादी के लिए प्रसिद्ध काजीरंगा राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+  "optsEn": [
+   "Assam",
+   "West Bengal",
+   "Uttarakhand",
+   "Gujarat"
+  ],
+  "optsHi": [
+   "असम",
+   "पश्चिम बंगाल",
+   "उत्तराखंड",
+   "गुजरात"
+  ],
+  "correct": 0,
+  "explainEn": "Kaziranga National Park is located in the state of Assam and is a UNESCO World Heritage Site.",
+  "sourceHint": "Ministry of Environment, Forest and Climate Change",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:34:07Z"
  }
 ]

@@ -54598,5 +54598,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-29T20:03:40Z"
+ },
+ {
+  "id": "q_c1af10d8ef9f7ff9",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In macroeconomics, what is the term for the total market value of all final goods and services produced within a domestic territory of a country in a year?",
+  "qHi": "मैक्रोइकोनॉमिक्स में, एक वर्ष में देश के घरेलू क्षेत्र के भीतर उत्पादित सभी अंतिम वस्तुओं और सेवाओं के कुल बाजार मूल्य को क्या कहा जाता है?",
+  "optsEn": [
+   "Gross National Product",
+   "Gross Domestic Product",
+   "Net National Product",
+   "National Income"
+  ],
+  "optsHi": [
+   "सकल राष्ट्रीय उत्पाद",
+   "सकल घरेलू उत्पाद",
+   "शुद्ध राष्ट्रीय उत्पाद",
+   "राष्ट्रीय आय"
+  ],
+  "correct": 1,
+  "explainEn": "GDP measures the monetary value of final goods and services produced within a country's geographic borders over a specific period.",
+  "sourceHint": "NCERT Class 12 Economics, Introductory Macroeconomics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:35:41Z"
+ },
+ {
+  "id": "q_638eeb3e70589528",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which type of crystalline solid is silicon carbide, known for its extreme hardness and covalent network structure?",
+  "qHi": "सिलिकॉन कार्बाइड, जो अपनी अत्यधिक कठोरता और सहसंयोजक नेटवर्क संरचना के लिए जाना जाता है, किस प्रकार का क्रिस्टलीय ठोस है?",
+  "optsEn": [
+   "Ionic solid",
+   "Metallic solid",
+   "Covalent or Network solid",
+   "Molecular solid"
+  ],
+  "optsHi": [
+   "आयनिक ठोस",
+   "धात्विक ठोस",
+   "सहसंयोजक या नेटवर्क ठोस",
+   "आणविक ठोस"
+  ],
+  "correct": 2,
+  "explainEn": "Silicon carbide has a giant three-dimensional covalent network structure, making it a covalent/network solid.",
+  "sourceHint": "NCERT Class 12 Chemistry, The Solid State",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:35:41Z"
+ },
+ {
+  "id": "q_26e5747537e9222a",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the phenomenon called when pollen grains are transferred from the anther to the stigma of a different flower of the same plant?",
+  "qHi": "उस घटना को क्या कहा जाता है जब परागकण परागकोश से उसी पौधे के दूसरे फूल के वर्तिकाग्र पर स्थानांतरित होते हैं?",
+  "optsEn": [
+   "Autogamy",
+   "Geitonogamy",
+   "Xenogamy",
+   "Cleistogamy"
+  ],
+  "optsHi": [
+   "ऑटोगैमी",
+   "गीटोनोगैमी",
+   "जेनोगैमी",
+   "क्लिस्टोगैमी"
+  ],
+  "correct": 1,
+  "explainEn": "Geitonogamy is the transfer of pollen grains from the anther to the stigma of another flower of the same plant, functionally cross-pollination but genetically similar to autogamy.",
+  "sourceHint": "NCERT Class 12 Biology, Sexual Reproduction in Flowering Plants",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:35:41Z"
  }
 ]

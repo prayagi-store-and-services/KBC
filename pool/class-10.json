@@ -46254,5 +46254,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-29T20:03:34Z"
+ },
+ {
+  "id": "q_4009a0807d5a7517",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which chemical is responsible for the sour taste of tamarind?",
+  "qHi": "इमली के खट्टे स्वाद के लिए कौन सा रसायन उत्तरदायी है?",
+  "optsEn": [
+   "Acetic acid",
+   "Citric acid",
+   "Tartaric acid",
+   "Lactic acid"
+  ],
+  "optsHi": [
+   "एसिटिक अम्ल",
+   "साइट्रिक अम्ल",
+   "टार्टरिक अम्ल",
+   "लेक्टिक अम्ल"
+  ],
+  "correct": 2,
+  "explainEn": "Tartaric acid is naturally present in tamarind, grapes, and unripened mangoes.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:32:45Z"
+ },
+ {
+  "id": "q_8268adc4b3ebe8de",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which is the main constituent of biogas?",
+  "qHi": "बायोगैस का मुख्य घटक कौन सा है?",
+  "optsEn": [
+   "Carbon dioxide",
+   "Methane",
+   "Hydrogen",
+   "Nitrogen"
+  ],
+  "optsHi": [
+   "कार्बन डाइऑक्साइड",
+   "मीथेन",
+   "हाइड्रोजन",
+   "नाइट्रोजन"
+  ],
+  "correct": 1,
+  "explainEn": "Biogas is mainly composed of methane gas, which makes up about 75% of it.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 14",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:32:45Z"
+ },
+ {
+  "id": "q_dde4f67d12193b6f",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does Gross Domestic Product (GDP) measure for a country?",
+  "qHi": "सकल घरेलू उत्पाद (GDP) किसी देश के लिए क्या मापता है?",
+  "optsEn": [
+   "Total value of all final goods and services produced within a country",
+   "Total gold and silver reserves",
+   "Total volume of exports only",
+   "Total agricultural production only"
+  ],
+  "optsHi": [
+   "एक देश के भीतर उत्पादित सभी अंतिम वस्तुओं और सेवाओं का कुल मूल्य",
+   "कुल स्वर्ण और रजत भंडार",
+   "केवल निर्यात की कुल मात्रा",
+   "केवल कुल कृषि उत्पादन"
+  ],
+  "correct": 0,
+  "explainEn": "GDP is the value of all final goods and services produced within a country during a particular year.",
+  "sourceHint": "NCERT Class 10 Economics, Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:32:45Z"
+ },
+ {
+  "id": "q_cdb5c2dcbfdf3924",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which constitutional body conducts elections to Panchayats and Municipalities in each state?",
+  "qHi": "प्रत्येक राज्य में पंचायतों और नगर पालिकाओं के चुनाव कौन सा निकाय करवाता है?",
+  "optsEn": [
+   "Election Commission of India",
+   "State Election Commission",
+   "Union Public Service Commission",
+   "Supreme Court of India"
+  ],
+  "optsHi": [
+   "भारत का निर्वाचन आयोग",
+   "राज्य निर्वाचन आयोग",
+   "संघ लोक सेवा आयोग",
+   "भारत का उच्चतम न्यायालय"
+  ],
+  "correct": 1,
+  "explainEn": "State Election Commissions are empowered by the Constitution to superintend, direct, and control local body elections.",
+  "sourceHint": "NCERT Class 10 Civics, Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-30T06:35:05Z"
  }
 ]
