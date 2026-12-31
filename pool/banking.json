@@ -60730,5 +60730,397 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-31T06:26:29Z"
+ },
+ {
+  "id": "q_29150f0d750be516",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the expanded form of 'ATM' in banking terminology?",
+  "qHi": "बैंकिंग शब्दावली में 'ATM' का विस्तारित रूप क्या है?",
+  "optsEn": [
+   "Any Time Money",
+   "Automated Teller Machine",
+   "Automated Transfer Machine",
+   "Automatic Transaction Module"
+  ],
+  "optsHi": [
+   "एनी टाइम मनी",
+   "ऑटोमेटेड टेलर मशीन",
+   "ऑटोमेटेड ट्रांसफर मशीन",
+   "ऑटोमेटिक ट्रांजैक्शन मॉड्यूल"
+  ],
+  "correct": 1,
+  "explainEn": "ATM stands for Automated Teller Machine, an electronic telecommunication device that enables customers to perform financial transactions.",
+  "sourceHint": "Banking Glossary, Indian Institute of Banking and Finance",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T19:52:17Z"
+ },
+ {
+  "id": "q_7f7e64fafca91bac",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does 'C' stand for in the KYC guidelines issued by banks?",
+  "qHi": "बैंकों द्वारा जारी केवाईसी (KYC) दिशानिर्देशों में 'C' का क्या अर्थ है?",
+  "optsEn": [
+   "Customer",
+   "Credit",
+   "Currency",
+   "Capital"
+  ],
+  "optsHi": [
+   "कस्टमर",
+   "क्रेडिट",
+   "करेंसी",
+   "कैपिटल"
+  ],
+  "correct": 0,
+  "explainEn": "KYC stands for Know Your Customer, which is a mandatory process by financial institutions to verify the identity of their clients.",
+  "sourceHint": "RBI Master Directions on KYC",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T19:52:17Z"
+ },
+ {
+  "id": "q_7fa63b1723794913",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which Indian currency note features the motif of the 'Mangalyaan' on its reverse side?",
+  "qHi": "किस भारतीय करेंसी नोट के पीछे 'मंगलयान' का चित्र बना हुआ है?",
+  "optsEn": [
+   "Rs. 100",
+   "Rs. 500",
+   "Rs. 2000",
+   "Rs. 200"
+  ],
+  "optsHi": [
+   "100 रुपये",
+   "500 रुपये",
+   "2000 रुपये",
+   "200 रुपये"
+  ],
+  "correct": 2,
+  "explainEn": "The magenta-coloured Rs. 2000 currency note features the motif of Mangalyaan (Mars Orbiter Mission) on the reverse side.",
+  "sourceHint": "RBI press release on Mahatma Gandhi (New) Series banknotes",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T19:52:17Z"
+ },
+ {
+  "id": "q_d5e6e8849af5a5c8",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which monetary policy instrument is used by the Reserve Bank of India to directly control the quantity of credit by fixing a statutory limit on advances for commercial banks?",
+  "qHi": "भारतीय रिजर्व बैंक द्वारा वाणिज्यिक बैंकों के लिए अग्रिमों पर एक सांविधिक सीमा तय करके ऋण की मात्रा को सीधे नियंत्रित करने के लिए किस मौद्रिक नीति उपकरण का उपयोग किया जाता है?",
+  "optsEn": [
+   "Credit Ceiling",
+   "Repo Rate",
+   "Cash Reserve Ratio",
+   "Open Market Operations"
+  ],
+  "optsHi": [
+   "क्रेडिट सीलिंग (साख की अधिकतम सीमा)",
+   "रेपो रेट",
+   "नकद आरक्षित अनुपात",
+   "खुले बाजार की क्रियाएं"
+  ],
+  "correct": 0,
+  "explainEn": "Credit ceiling is a direct instrument of monetary control where the central bank sets a limit on the maximum amount of loans and advances that commercial banks can grant.",
+  "sourceHint": "RBI official publications and Indian Economy textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T19:53:57Z"
+ },
+ {
+  "id": "q_6543c121ec8997e1",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization in India regulates and develops the microfinance and agricultural sectors through rural credit in India?",
+  "qHi": "भारत में कौन सा संगठन ग्रामीण ऋण के माध्यम से सूक्ष्म वित्त और कृषि क्षेत्रों को विनियमित और विकसित करता है?",
+  "optsEn": [
+   "NABARD",
+   "SIDBI",
+   "SEBI",
+   "EXIM Bank"
+  ],
+  "optsHi": [
+   "नाबार्ड (NABARD)",
+   "सिडबी (SIDBI)",
+   "सेबी (SEBI)",
+   "एक्सिम बैंक (EXIM Bank)"
+  ],
+  "correct": 0,
+  "explainEn": "NABARD (National Bank for Agriculture and Rural Development) is the apex regulatory body for overall licensing and regulation of regional rural banks and apex cooperative banks in India.",
+  "sourceHint": "NABARD Act, 1981 and RBI website",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T19:53:57Z"
+ },
+ {
+  "id": "q_6aa8b643b2557fdd",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the primary objective of a 'Certificate of Deposit' issued by scheduled commercial banks in India?",
+  "qHi": "भारत में अनुसूचित वाणिज्यिक बैंकों द्वारा जारी किए जाने 'प्रमाण पत्र जमा' (Certificate of Deposit) का मुख्य उद्देश्य क्या है?",
+  "optsEn": [
+   "To mobilize wholesale funds from the money market",
+   "To provide long-term equity capital to promoters",
+   "To finance retail housing loans exceeding fifteen years",
+   "To settle international trade transactions in foreign currency"
+  ],
+  "optsHi": [
+   "मुद्रा बाजार से थोक धन जुटाना",
+   "प्रवर्तकों को दीर्घकालिक इक्विटी पूंजी प्रदान करना",
+   "पंद्रह वर्ष से अधिक के खुदरा गृह ऋणों को वित्तपोषण करना",
+   "विदेशी मुद्रा में अंतरराष्ट्रीय व्यापार लेनदेन का निपटान करना"
+  ],
+  "correct": 0,
+  "explainEn": "A Certificate of Deposit is a negotiable money market instrument issued in dematerialized form or as a usance promissory note, enabling banks to mobilize wholesale deposits from corporates and institutions.",
+  "sourceHint": "RBI Guidelines on Money Market Instruments",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T19:53:57Z"
+ },
+ {
+  "id": "q_554aa84f1b040a88",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which financial statement provides a summary of a company's revenues and expenses over a specific accounting period?",
+  "qHi": "कौन सा वित्तीय विवरण एक विशिष्ट लेखा अवधि में किसी कंपनी के राजस्व और खर्चों का सारांश प्रदान करता है?",
+  "optsEn": [
+   "Income Statement",
+   "Balance Sheet",
+   "Cash Flow Statement",
+   "Statement of Changes in Equity"
+  ],
+  "optsHi": [
+   "आय विवरण (Income Statement)",
+   "बैलेंस शीट (Balance Sheet)",
+   "नकद प्रवाह विवरण (Cash Flow Statement)",
+   "इक्विटी में परिवर्तन का विवरण (Statement of Changes in Equity)"
+  ],
+  "correct": 0,
+  "explainEn": "The Income Statement (also known as the profit and loss statement) shows the financial performance of a company over a specific period by detailing revenues and expenses.",
+  "sourceHint": "NCERT Accountancy textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T19:53:57Z"
+ },
+ {
+  "id": "q_6fd1cf2b564bcf90",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What type of financial risk arises from the potential loss due to failure of internal processes, people, and systems or from external events?",
+  "qHi": "आंतरिक प्रक्रियाओं, लोगों और प्रणालियों की विफलता या बाहरी घटनाओं के कारण होने वाले संभावित नुकसान से किस प्रकार का वित्तीय जोखिम उत्पन्न होता है?",
+  "optsEn": [
+   "Operational Risk",
+   "Credit Risk",
+   "Market Risk",
+   "Liquidity Risk"
+  ],
+  "optsHi": [
+   "परिचालन जोखिम (Operational Risk)",
+   "क्रेडिट जोखिम (Credit Risk)",
+   "बाजार जोखिम (Market Risk)",
+   "तरलता जोखिम (Liquidity Risk)"
+  ],
+  "correct": 0,
+  "explainEn": "Operational risk is defined as the risk of loss resulting from inadequate or failed internal processes, people and systems or from external events, according to the Basel framework.",
+  "sourceHint": "Basel II and III Framework definitions",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T19:53:57Z"
+ },
+ {
+  "id": "q_2b3e89321a813feb",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian financial markets, what does the term 'T-Bills' stand for and who issues them?",
+  "qHi": "भारतीय वित्तीय बाजारों के संदर्भ में, 'T-Bills' शब्द का क्या अर्थ है और इन्हें कौन जारी करता है?",
+  "optsEn": [
+   "Trade Bills issued by commercial banks",
+   "Treasury Bills issued by the Government of India",
+   "Tax Bills issued by the Income Tax Department",
+   "Term Bills issued by the Export-Import Bank"
+  ],
+  "optsHi": [
+   "वाणिज्यिक बैंकों द्वारा जारी ट्रेड बिल",
+   "भारत सरकार द्वारा जारी ट्रेजरी बिल",
+   "आयकर विभाग द्वारा जारी टैक्स बिल",
+   "आयात-निर्यात बैंक द्वारा जारी टर्म बिल"
+  ],
+  "correct": 1,
+  "explainEn": "Treasury Bills (T-Bills) are money market instruments issued by the Government of India to meet short-term liquidity mismatches.",
+  "sourceHint": "RBI Publications on Money Market Instruments",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T19:55:06Z"
+ },
+ {
+  "id": "q_524397884cb5ea84",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the minimum paid-up capital requirement for setting up a Small Finance Bank in India as per the RBI guidelines?",
+  "qHi": "RBI के दिशा-निर्देशों के अनुसार भारत में लघु वित्त बैंक (Small Finance Bank) स्थापित करने के लिए न्यूनतम चुकता पूंजी आवश्यकता क्या है?",
+  "optsEn": [
+   "Rs. 100 crore",
+   "Rs. 200 crore",
+   "Rs. 500 crore",
+   "Rs. 1000 crore"
+  ],
+  "optsHi": [
+   "रु. 100 करोड़",
+   "रु. 200 करोड़",
+   "रु. 500 करोड़",
+   "रु. 1000 करोड़"
+  ],
+  "correct": 1,
+  "explainEn": "As per the guidelines for Small Finance Banks issued by RBI, the minimum paid-up voting equity capital for setting up a small finance bank is Rs. 200 crore.",
+  "sourceHint": "RBI Licensing Guidelines for Small Finance Banks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T19:55:06Z"
+ },
+ {
+  "id": "q_a003e666ddfd5610",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which organization in India regulates and supervises the functioning of Regional Rural Banks (RRBs)?",
+  "qHi": "भारत में कौन सा संगठन क्षेत्रीय ग्रामीण बैंकों (RRBs) के कामकाज को विनियमित और पर्यवेक्षित करता है?",
+  "optsEn": [
+   "NABARD",
+   "SIDBI",
+   "SEBI",
+   "EXIM Bank"
+  ],
+  "optsHi": [
+   "नाबार्ड (NABARD)",
+   "सिडबी (SIDBI)",
+   "सेबी (SEBI)",
+   "एक्जिम बैंक"
+  ],
+  "correct": 0,
+  "explainEn": "National Bank for Agriculture and Rural Development (NABARD) is statutorily mandated to inspect and supervise Regional Rural Banks under the NABARD Act, 1981.",
+  "sourceHint": "NABARD Act and RBI Annual Report",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T19:55:06Z"
+ },
+ {
+  "id": "q_450ade9e263f86c0",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What does the letter 'L' stand for in the Liquidity Coverage Ratio (LCR), a standard introduced under Basel III norms?",
+  "qHi": "बेसल III मानदंडों के तहत शुरू किए गए मानक, तरलता कवरेज अनुपात (LCR) में अक्षर 'L' का क्या अर्थ है?",
+  "optsEn": [
+   "Liability",
+   "Leverage",
+   "Liquidity",
+   "Ledger"
+  ],
+  "optsHi": [
+   "दायित्व (Liability)",
+   "उत्तोलन (Leverage)",
+   "तरलता (Liquidity)",
+   "खाता बही (Ledger)"
+  ],
+  "correct": 2,
+  "explainEn": "LCR stands for Liquidity Coverage Ratio, which ensures that banks have an adequate stock of unencumbered high-quality liquid assets.",
+  "sourceHint": "Basel Committee on Banking Supervision (BCBS) guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T19:55:06Z"
+ },
+ {
+  "id": "q_f76481140837cff9",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which institutional mechanism in India acts as the lender of last resort to commercial banks?",
+  "qHi": "भारत में कौन सी संस्थागत व्यवस्था वाणिज्यिक बैंकों के लिए अंतिम ऋणदाता (lender of last resort) के रूप में कार्य करती है?",
+  "optsEn": [
+   "State Bank of India",
+   "Reserve Bank of India",
+   "Ministry of Finance",
+   "Indian Banks Association"
+  ],
+  "optsHi": [
+   "भारतीय स्टेट बैंक",
+   "भारतीय रिजर्व बैंक",
+   "वित्त मंत्रालय",
+   "भारतीय बैंक संघ"
+  ],
+  "correct": 1,
+  "explainEn": "The Reserve Bank of India acts as the lender of last resort by providing liquidity support to banks facing temporary financial distress.",
+  "sourceHint": "RBI Functions and Publications",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T19:55:06Z"
+ },
+ {
+  "id": "q_122a7839cd45575b",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of priority sector lending (PSL) in India, what is the overall PSL target for domestic commercial banks as a percentage of Adjusted Net Bank Credit (ANBC) or Credit Equivalent Amount of Off-Balance Sheet Exposure, whichever is higher?",
+  "qHi": "भारत में प्राथमिकता प्राप्त क्षेत्र को ऋण (PSL) के संदर्भ में, समायोजित शुद्ध बैंक ऋण (ANBC) या ऑफ-बैलेंस शीट एक्सपोजर के क्रेडिट समतुल्य राशि (जो भी अधिक हो) के प्रतिशत के रूप में घरेलू वाणिज्यिक बैंकों के लिए कुल PSL लक्ष्य क्या है?",
+  "optsEn": [
+   "30 percent",
+   "40 percent",
+   "50 percent",
+   "75 percent"
+  ],
+  "optsHi": [
+   "30 प्रतिशत",
+   "40 प्रतिशत",
+   "50 प्रतिशत",
+   "75 प्रतिशत"
+  ],
+  "correct": 1,
+  "explainEn": "Domestic commercial banks and foreign banks with 20 branches and above must achieve a total Priority Sector Lending target of 40 percent of ANBC.",
+  "sourceHint": "RBI Master Directions on Priority Sector Lending",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T19:55:06Z"
  }
 ]

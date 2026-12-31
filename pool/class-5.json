@@ -45694,5 +45694,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-30T19:37:13Z"
+ },
+ {
+  "id": "q_a2534195d6410df6",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which animal is known as the national animal of India?",
+  "qHi": "किस जानवर को भारत का राष्ट्रीय पशु कहा जाता है?",
+  "optsEn": [
+   "Lion",
+   "Elephant",
+   "Tiger",
+   "Leopard"
+  ],
+  "optsHi": [
+   "शेर",
+   "हाथी",
+   "बाघ",
+   "तेंदुआ"
+  ],
+  "correct": 2,
+  "explainEn": "The Royal Bengal Tiger is recognized as the national animal of India.",
+  "sourceHint": "Government of India official symbols",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T19:52:28Z"
+ },
+ {
+  "id": "q_c5e9a7bcd8b306d1",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What type of resource is coal, which takes millions of years to form and cannot be easily replaced once used?",
+  "qHi": "कोयला किस प्रकार का संसाधन है, जिसे बनने में लाखों वर्ष लगते हैं और एक बार उपयोग करने के बाद इसे आसानी से प्रतिस्थापित नहीं किया जा सकता है?",
+  "optsEn": [
+   "Renewable resource",
+   "Non-renewable resource",
+   "Biotic resource",
+   "Ubiquitous resource"
+  ],
+  "optsHi": [
+   "नवीकरणीय संसाधन",
+   "अनवीकरणीय संसाधन",
+   "जैविक संसाधन",
+   "सर्वव्यापी संसाधन"
+  ],
+  "correct": 1,
+  "explainEn": "Coal and petroleum are fossil fuels that exist in limited amounts and are non-renewable.",
+  "sourceHint": "NCERT Class 8 Geography Chapter 1 (Resources)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T19:54:08Z"
+ },
+ {
+  "id": "q_f0b803a80e309be9",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the name of the process by which plants make their own food using sunlight, water, and carbon dioxide?",
+  "qHi": "उस प्रक्रिया का नाम क्या है जिसके द्वारा पौधे सूर्य के प्रकाश, पानी और कार्बन डाइऑक्साइड का उपयोग करके अपना भोजन बनाते हैं?",
+  "optsEn": [
+   "Respiration",
+   "Photosynthesis",
+   "Transpiration",
+   "Germination"
+  ],
+  "optsHi": [
+   "श्वसन",
+   "प्रकाश संश्लेषण",
+   "वाष्पोत्सर्जन",
+   "अंकुरण"
+  ],
+  "correct": 1,
+  "explainEn": "Photosynthesis is the process in green plants where sunlight is captured to convert water and carbon dioxide into food.",
+  "sourceHint": "NCERT Class 6 Science Chapter 7",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T19:54:08Z"
+ },
+ {
+  "id": "q_d69bf3510dbe3f4e",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the main constituent of natural gas that is commonly used as a fuel in homes?",
+  "qHi": "प्राकृतिक गैस का मुख्य घटक क्या है जिसका उपयोग आमतौर पर घरों में ईंधन के रूप में किया जाता है?",
+  "optsEn": [
+   "Methane",
+   "Oxygen",
+   "Nitrogen",
+   "Hydrogen"
+  ],
+  "optsHi": [
+   "मीथेन",
+   "ऑक्सीजन",
+   "नाइट्रोजन",
+   "हाइड्रोजन"
+  ],
+  "correct": 0,
+  "explainEn": "Methane is the primary component of natural gas.",
+  "sourceHint": "NCERT Science textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T19:54:08Z"
  }
 ]

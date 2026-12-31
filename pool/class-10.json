@@ -46702,5 +46702,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-31T06:25:55Z"
+ },
+ {
+  "id": "q_26dcd7e2e9e8fdcd",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In which state is the Tehri Dam project located?",
+  "qHi": "टिहरी बांध परियोजना किस राज्य में स्थित है?",
+  "optsEn": [
+   "Uttarakhand",
+   "Himachal Pradesh",
+   "Punjab",
+   "Uttar Pradesh"
+  ],
+  "optsHi": [
+   "उत्तराखंड",
+   "हिमाचल प्रदेश",
+   "पंजाब",
+   "उत्तर प्रदेश"
+  ],
+  "correct": 0,
+  "explainEn": "The Tehri Dam is built on the Bhagirathi River in the state of Uttarakhand.",
+  "sourceHint": "NCERT Geography Class 10 Chapter 3",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T19:54:43Z"
+ },
+ {
+  "id": "q_e25ad8cdaace23d4",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which plant material was primarily used by Gregor Mendel for his experiments on inheritance?",
+  "qHi": "ग्रेगर मेंडल ने वंशागति के प्रयोगों के लिए मुख्य रूप से किस पौधे की सामग्री का उपयोग किया था?",
+  "optsEn": [
+   "Hibiscus",
+   "Garden pea",
+   "Tomato",
+   "Sunflower"
+  ],
+  "optsHi": [
+   "गुड़हल",
+   "उद्यान मटर",
+   "टमाटर",
+   "सूरजमुखी"
+  ],
+  "correct": 1,
+  "explainEn": "Gregor Mendel conducted his hybridization experiments on the garden pea plant (Pisum sativum).",
+  "sourceHint": "NCERT Science Class 10 Chapter 9",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T19:54:43Z"
  }
 ]
