@@ -60562,5 +60562,173 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-30T19:36:57Z"
+ },
+ {
+  "id": "q_c89aaa5e5bdb33ee",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following is a specialized bank in India focusing primarily on agriculture and rural development?",
+  "qHi": "निम्नलिखित में से कौन सा भारत में एक विशेष बैंक है जो मुख्य रूप से कृषि और ग्रामीण विकास पर ध्यान केंद्रित करता है?",
+  "optsEn": [
+   "NABARD",
+   "SIDBI",
+   "EXIM Bank",
+   "NHB"
+  ],
+  "optsHi": [
+   "नाबार्ड",
+   "सिडबी",
+   "एक्सिम बैंक",
+   "एनएचबी"
+  ],
+  "correct": 0,
+  "explainEn": "NABARD (National Bank for Agriculture and Rural Development) is an apex development bank in India providing credit for agriculture and rural development.",
+  "sourceHint": "NABARD Act, 1981",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T06:24:44Z"
+ },
+ {
+  "id": "q_09617dd7d880e059",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What does the letter 'P' stand for in the widely used financial acronym 'PAN'?",
+  "qHi": "व्यापक रूप से उपयोग किए जाने वाले वित्तीय संक्षिप्त नाम 'PAN' में अक्षर 'P' का क्या अर्थ है?",
+  "optsEn": [
+   "Primary",
+   "Public",
+   "Permanent",
+   "Personal"
+  ],
+  "optsHi": [
+   "प्राइमरी",
+   "पब्लिक",
+   "परमानेंट",
+   "पर्सनल"
+  ],
+  "correct": 2,
+  "explainEn": "PAN stands for Permanent Account Number, a ten-digit alphanumeric number issued by the Income Tax Department.",
+  "sourceHint": "Income Tax Department of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T06:24:44Z"
+ },
+ {
+  "id": "q_dbf6023ef5e57cda",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the priority sector lending (PSL) guidelines in India, what is the overall target for lending to the priority sector for domestic commercial banks?",
+  "qHi": "भारत में प्राथमिकता प्राप्त क्षेत्र को ऋण (PSL) दिशानिर्देशों के तहत, घरेलू वाणिज्यिक बैंकों के लिए प्राथमिकता प्राप्त क्षेत्र को ऋण देने का समग्र लक्ष्य क्या है?",
+  "optsEn": [
+   "30 percent of Adjusted Net Bank Credit",
+   "40 percent of Adjusted Net Bank Credit",
+   "50 percent of Adjusted Net Bank Credit",
+   "60 percent of Adjusted Net Bank Credit"
+  ],
+  "optsHi": [
+   "समायोजित शुद्ध बैंक ऋण का 30 प्रतिशत",
+   "समायोजित शुद्ध बैंक ऋण का 40 प्रतिशत",
+   "समायोजित शुद्ध बैंक ऋण का 50 प्रतिशत",
+   "समायोजित शुद्ध बैंक ऋण का 60 प्रतिशत"
+  ],
+  "correct": 1,
+  "explainEn": "Domestic commercial banks are mandated to allocate 40 percent of their Adjusted Net Bank Credit (ANBC) to priority sectors.",
+  "sourceHint": "RBI Master Directions on Priority Sector Lending",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T06:26:29Z"
+ },
+ {
+  "id": "q_edf1d2ec78b6ba5c",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which institution in India regulates and develops micro, small, and medium enterprises (MSME) by providing refinancing facilities?",
+  "qHi": "भारत में कौन सा संस्थान पुनर्वित्त सुविधाएं प्रदान करके सूक्ष्म, लघु और मध्यम उद्यमों (MSME) को विनियमित और विकसित करता है?",
+  "optsEn": [
+   "SIDBI",
+   "NABARD",
+   "EXIM Bank",
+   "NHB"
+  ],
+  "optsHi": [
+   "सिडबी",
+   "नाबार्ड",
+   "एक्जिम बैंक",
+   "राष्ट्रीय आवास बैंक"
+  ],
+  "correct": 0,
+  "explainEn": "Small Industries Development Bank of India (SIDBI) is the principal financial institution for the promotion, financing, and development of MSME sectors.",
+  "sourceHint": "SIDBI official website and RBI guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T06:26:29Z"
+ },
+ {
+  "id": "q_3811cc8d43432f23",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the full form of the term 'NEFT', an electronic fund transfer system operating in India?",
+  "qHi": "भारत में संचालित एक इलेक्ट्रॉनिक फंड ट्रांसफर प्रणाली, 'NEFT' शब्द का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "National Electronic Funds Transfer",
+   "Net Electronic Financial Transaction",
+   "National Economy Fund Transfer",
+   "Networked Electronic Finance Terminal"
+  ],
+  "optsHi": [
+   "नेशनल इलेक्ट्रॉनिक फंड्स ट्रांसफर",
+   "नेट इलेक्ट्रॉनिक फाइनेंशियल ट्रांजैक्शन",
+   "नेशनल इकोनॉमी फंड ट्रांसफर",
+   "नेटवर्क्ड इलेक्ट्रॉनिक फाइनेंस टर्मिनल"
+  ],
+  "correct": 0,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer, a nationwide centralized payment system.",
+  "sourceHint": "RBI Payment Systems",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T06:26:29Z"
+ },
+ {
+  "id": "q_ff2cf2b7d7c75d61",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which entity acts as the regulator of the insurance sector in India?",
+  "qHi": "भारत में बीमा क्षेत्र के नियामक के रूप में कौन सी संस्था कार्य करती है?",
+  "optsEn": [
+   "SEBI",
+   "IRDAI",
+   "PFRDA",
+   "TRAI"
+  ],
+  "optsHi": [
+   "सेबी",
+   "इरडाई",
+   "पीएफआरडीए",
+   "ट्राई"
+  ],
+  "correct": 1,
+  "explainEn": "Insurance Regulatory and Development Authority of India (IRDAI) is the statutory body tasked with regulating and promoting the insurance industry.",
+  "sourceHint": "IRDAI official portal",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T06:26:29Z"
  }
 ]

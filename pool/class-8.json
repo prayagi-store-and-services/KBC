@@ -40066,5 +40066,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-30T19:33:44Z"
+ },
+ {
+  "id": "q_8f11342f29ffcef8",
+  "group": "class-8",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the minimum age required to cast a vote in elections in India?",
+  "qHi": "भारत में चुनावों में वोट डालने के लिए आवश्यक न्यूनतम आयु क्या है?",
+  "optsEn": [
+   "18 years",
+   "21 years",
+   "25 years",
+   "16 years"
+  ],
+  "optsHi": [
+   "18 वर्ष",
+   "21 वर्ष",
+   "25 वर्ष",
+   "16 वर्ष"
+  ],
+  "correct": 0,
+  "explainEn": "According to the Constitution of India, every citizen of 18 years and above has the right to vote.",
+  "sourceHint": "NCERT Class 8 Civics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T06:24:13Z"
+ },
+ {
+  "id": "q_42d79bf570274a97",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which part of the plant cell is responsible for giving it a rigid shape and protection?",
+  "qHi": "पादप कोशिका का कौन सा भाग इसे एक कठोर आकार और सुरक्षा प्रदान करने के लिए जिम्मेदार है?",
+  "optsEn": [
+   "Cell membrane",
+   "Nucleus",
+   "Cell wall",
+   "Cytoplasm"
+  ],
+  "optsHi": [
+   "कोशिका झिल्ली",
+   "केंद्रक",
+   "कोशिका भित्ति",
+   "कोशिकाद्रव्य"
+  ],
+  "correct": 2,
+  "explainEn": "The cell wall is an outer rigid layer present in plant cells that provides structural support and protection.",
+  "sourceHint": "NCERT Class 8 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T06:25:25Z"
+ },
+ {
+  "id": "q_2d8a8085a7e3c2a9",
+  "group": "class-8",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Who led the Santhal rebellion against the British in 1855-1856?",
+  "qHi": "1855-1856 में अंग्रेजों के खिलाफ संथाल विद्रोह का नेतृत्व किसने किया था?",
+  "optsEn": [
+   "Birsa Munda",
+   "Sidhu and Kanhu",
+   "Tantia Tope",
+   "Rani Lakshmibai"
+  ],
+  "optsHi": [
+   "बिरसा मुंडा",
+   "सिद्धू और कान्हू",
+   "तांत्या टोपे",
+   "रानी लक्ष्मीबाई"
+  ],
+  "correct": 1,
+  "explainEn": "Sidhu and Kanhu Murmu led the Santhal rebellion in the Rajmahal hills.",
+  "sourceHint": "NCERT Class 8 History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-31T06:25:25Z"
  }
 ]
