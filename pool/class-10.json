@@ -46758,5 +46758,173 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-31T19:54:43Z"
+ },
+ {
+  "id": "q_6e759bfc434eb37a",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the full form of GDP?",
+  "qHi": "GDP का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Gross Domestic Product",
+   "General Domestic Production",
+   "Gross Development Project",
+   "Global Domestic Product"
+  ],
+  "optsHi": [
+   "ग्रॉस डोमेस्टिक प्रोडक्ट",
+   "जनरल डोमेस्टिक प्रोडक्शन",
+   "ग्रॉस डेवलपमेंट प्रोजेक्ट",
+   "ग्लोबल डोमेस्टिक प्रोडक्ट"
+  ],
+  "correct": 0,
+  "explainEn": "GDP stands for Gross Domestic Product, which measures the value of all final goods and services produced within a country.",
+  "sourceHint": "NCERT Class 10 Economics Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:56:57Z"
+ },
+ {
+  "id": "q_c9ed4d5ae9caee2e",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which energy resource is obtained from the heat of the Earth's interior?",
+  "qHi": "पृथ्वी के आंतरिक भाग की ऊष्मा से कौन सा ऊर्जा संसाधन प्राप्त होता है?",
+  "optsEn": [
+   "Solar energy",
+   "Wind energy",
+   "Geothermal energy",
+   "Biomass energy"
+  ],
+  "optsHi": [
+   "सौर ऊर्जा",
+   "पवन ऊर्जा",
+   "भू-तापीय ऊर्जा",
+   "बायोमास ऊर्जा"
+  ],
+  "correct": 2,
+  "explainEn": "Geothermal energy refers to electricity and heat produced from underground steam and hot water.",
+  "sourceHint": "NCERT Class 10 Geography Chapter 5",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:56:57Z"
+ },
+ {
+  "id": "q_37cca786fb046227",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which element is oxidized in the reaction: $\\text{ZnO} + \\text{C} \\rightarrow \\text{Zn} + \\text{CO}$?",
+  "qHi": "अभिक्रिया $\\text{ZnO} + \\text{C} \\rightarrow \\text{Zn} + \\text{CO}$ में किस तत्व का उपचयन (ऑक्सीकरण) होता है?",
+  "optsEn": [
+   "ZnO",
+   "C",
+   "Zn",
+   "CO"
+  ],
+  "optsHi": [
+   "ZnO",
+   "C",
+   "Zn",
+   "CO"
+  ],
+  "correct": 1,
+  "explainEn": "Carbon (C) gains oxygen to form carbon monoxide (CO), so carbon is oxidized.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:59:20Z"
+ },
+ {
+  "id": "q_aaafa5553f030b45",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the pH range of a neutral solution at 298 K?",
+  "qHi": "298 K पर एक उदासीन विलयन के pH का मान कितना होता है?",
+  "optsEn": [
+   "0",
+   "7",
+   "10",
+   "14"
+  ],
+  "optsHi": [
+   "0",
+   "7",
+   "10",
+   "14"
+  ],
+  "correct": 1,
+  "explainEn": "A neutral solution has a pH of exactly 7 at standard temperature.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:59:20Z"
+ },
+ {
+  "id": "q_87812a4393c43d0c",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the human eye, which part controls the amount of light entering?",
+  "qHi": "मानव नेत्र में प्रवेश करने वाले प्रकाश की मात्रा को कौन सा भाग नियंत्रित करता है?",
+  "optsEn": [
+   "Cornea",
+   "Iris",
+   "Retina",
+   "Optic nerve"
+  ],
+  "optsHi": [
+   "कॉर्निया",
+   "परितारिका (आइरिस)",
+   "दृष्टि पटल (रेटिना)",
+   "दृक तंत्रिका"
+  ],
+  "correct": 1,
+  "explainEn": "The iris is a dark muscular diaphragm that controls the size of the pupil and thereby regulates the amount of light entering the eye.",
+  "sourceHint": "NCERT Class 10 Science, Chapter 11",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:59:20Z"
+ },
+ {
+  "id": "q_65b02aa7b157a34c",
+  "group": "class-10",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which institution maintains the central bank functions in India?",
+  "qHi": "भारत में केंद्रीय बैंक के कार्य कौन सी संस्था संचालित करती है?",
+  "optsEn": [
+   "State Bank of India",
+   "Reserve Bank of India",
+   "Ministry of Finance",
+   "NITI Aayog"
+  ],
+  "optsHi": [
+   "भारतीय स्टेट बैंक",
+   "भारतीय रिजर्व बैंक",
+   "वित्त मंत्रालय",
+   "नीति आयोग"
+  ],
+  "correct": 1,
+  "explainEn": "The Reserve Bank of India (RBI) is the central bank of the country and controls the monetary policy.",
+  "sourceHint": "NCERT Class 10 Economics, Chapter 3",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:59:20Z"
  }
 ]

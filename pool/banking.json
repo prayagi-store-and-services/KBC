@@ -61122,5 +61122,425 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-31T19:55:06Z"
+ },
+ {
+  "id": "q_9415c574a702c3e8",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following is a cashless digital payment method in India backed by NPCI?",
+  "qHi": "एनपीसीआई द्वारा समर्थित भारत में निम्नलिखित में से कौन सी कैशलेस डिजिटल भुगतान पद्धति है?",
+  "optsEn": [
+   "UPI",
+   "FD",
+   "PPF",
+   "NSC"
+  ],
+  "optsHi": [
+   "यूपीआई",
+   "एफडी",
+   "पीपीएफ",
+   "एनएससी"
+  ],
+  "correct": 0,
+  "explainEn": "Unified Payments Interface (UPI) is an instant real-time payment system developed by the National Payments Corporation of India (NPCI).",
+  "sourceHint": "NPCI official portal",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:56:44Z"
+ },
+ {
+  "id": "q_6376c96e6fb63385",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which monetary policy instrument refers to the minimum percentage of total deposits that commercial banks must keep with the Reserve Bank of India in the form of liquid cash?",
+  "qHi": "कौन सा मौद्रिक नीति उपकरण कुल जमा राशि के उस न्यूनतम प्रतिशत को संदर्भित करता है जिसे वाणिज्यिक बैंकों को भारतीय रिजर्व बैंक के पास तरल नकदी के रूप में रखना होता है?",
+  "optsEn": [
+   "Statutory Liquidity Ratio",
+   "Cash Reserve Ratio",
+   "Repo Rate",
+   "Bank Rate"
+  ],
+  "optsHi": [
+   "वैधानिक तरलता अनुपात",
+   "नकद आरक्षित अनुपात",
+   "रेपो रेट",
+   "बैंक रेट"
+  ],
+  "correct": 1,
+  "explainEn": "Cash Reserve Ratio (CRR) is the specified minimum fraction of the total deposits of customers, which commercial banks have to hold as reserves either in cash with the central bank.",
+  "sourceHint": "RBI official publications and NCERT Economics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:57:56Z"
+ },
+ {
+  "id": "q_d7a0b95ea5341a72",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What does the letter 'L' stand for in the abbreviation 'NEFT', which is widely used for electronic fund transfers in India?",
+  "qHi": "भारत में इलेक्ट्रॉनिक फंड ट्रांसफर के लिए व्यापक रूप से उपयोग किए जाने वाले संक्षिप्त नाम 'NEFT' में अक्षर 'L' का क्या अर्थ है?",
+  "optsEn": [
+   "Limited",
+   "Liquidity",
+   "Liability",
+   "Local"
+  ],
+  "optsHi": [
+   "लिमिटेड",
+   "लिक्विडिटी",
+   "लायबिलिटी",
+   "लोकल"
+  ],
+  "correct": 0,
+  "explainEn": "NEFT stands for National Electronic Funds Transfer.",
+  "sourceHint": "Reserve Bank of India (RBI) payment systems glossary",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:57:56Z"
+ },
+ {
+  "id": "q_fc7a675a0f48c47f",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under which regulatory body does the National Housing Bank (NHB) currently operate as a wholly-owned subsidiary in India?",
+  "qHi": "भारत में राष्ट्रीय आवास बैंक (NHB) वर्तमान में किस नियामक निकाय के पूर्ण स्वामित्व वाली सहायक कंपनी के रूप में कार्य करता है?",
+  "optsEn": [
+   "Securities and Exchange Board of India",
+   "Reserve Bank of India",
+   "Ministry of Finance",
+   "Insurance Regulatory and Development Authority"
+  ],
+  "optsHi": [
+   "भारतीय प्रतिभूति और विनिमय बोर्ड",
+   "भारतीय रिजर्व बैंक",
+   "वित्त मंत्रालय",
+   "बीमा नियामक और विकास प्राधिकरण"
+  ],
+  "correct": 1,
+  "explainEn": "NHB was established in 1988 under the National Housing Bank Act, 1987. The ownership was transferred from RBI to the Government of India, and later RBI holds it as a wholly-owned subsidiary after amendments.",
+  "sourceHint": "RBI annual report and statutory guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:57:56Z"
+ },
+ {
+  "id": "q_1fbf3d8dd49720ed",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which financial market segment deals with the lending and borrowing of short-term funds, typically for a period ranging from overnight up to fourteen days?",
+  "qHi": "कौन सा वित्तीय बाजार खंड अल्पकालिक धन के ऋण और उधार से संबंधित है, आमतौर पर रात्रभर से लेकर चौदह दिनों तक की अवधि के लिए?",
+  "optsEn": [
+   "Capital Market",
+   "Call Money Market",
+   "Foreign Exchange Market",
+   "Derivatives Market"
+  ],
+  "optsHi": [
+   "पूंजी बाजार",
+   "कॉल मनी मार्केट",
+   "विदेशी मुद्रा बाजार",
+   "डेलिरेविटिव बाजार"
+  ],
+  "correct": 1,
+  "explainEn": "Call money market is a market for extremely short-term loans, typically overnight or up to 14 days, used by banks to manage their liquidity.",
+  "sourceHint": "Indian Institute of Banking and Finance (IIBF) textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:57:56Z"
+ },
+ {
+  "id": "q_9283dfab62923afa",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the maximum deposit insurance coverage limit provided per depositor per bank by the Deposit Insurance and Credit Guarantee Corporation (DICGC) in India?",
+  "qHi": "भारत में जमा बीमा और ऋण गारंटी निगम (DICGC) द्वारा प्रति बैंक प्रति जमाकर्ता को अधिकतम जमा बीमा कवरेज सीमा क्या प्रदान की जाती है?",
+  "optsEn": [
+   "Rupees One Lakh",
+   "Rupees Two Lakhs",
+   "Rupees Five Lakhs",
+   "Rupees Ten Lakhs"
+  ],
+  "optsHi": [
+   "एक लाख रुपये",
+   "दो लाख रुपये",
+   "पांच लाख रुपये",
+   "दस लाख रुपये"
+  ],
+  "correct": 2,
+  "explainEn": "DICGC insures all bank deposits up to a limit of Rupees Five Lakh per depositor per bank.",
+  "sourceHint": "DICGC official website and RBI guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:57:56Z"
+ },
+ {
+  "id": "q_93da045d2f7f6eb3",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which term describes a situation of high inflation accompanied by stagnant economic growth and a high unemployment rate?",
+  "qHi": "कौन सी स्थिति स्थिर आर्थिक विकास और उच्च बेरोजगारी दर के साथ उच्च मुद्रास्फीति की स्थिति का वर्णन करती है?",
+  "optsEn": [
+   "Stagflation",
+   "Deflation",
+   "Disinflation",
+   "Reflation"
+  ],
+  "optsHi": [
+   "स्टैगफ्लेशन",
+   "अपस्फीति",
+   "डिसइन्फ्लेशन",
+   "रीफ्लेशन"
+  ],
+  "correct": 0,
+  "explainEn": "Stagflation is an economic condition characterized by slow economic growth and relatively high unemployment—economic stagnation—accompanied by rising prices.",
+  "sourceHint": "Standard macroeconomic textbooks and NCERT Economics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:57:56Z"
+ },
+ {
+  "id": "q_0b27f34b312e79ef",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In the context of banking technology and cards, what does the 'CVV' number printed on a debit or credit card stand for?",
+  "qHi": "बैंकिंग प्रौद्योगिकी और कार्ड के संदर्भ में, डेबिट या क्रेडिट कार्ड पर छपे 'CVV' नंबर का क्या अर्थ है?",
+  "optsEn": [
+   "Card Verification Value",
+   "Customer Validation Voucher",
+   "Credit Verification Variable",
+   "Centralized Validation Vector"
+  ],
+  "optsHi": [
+   "कार्ड वेरिफिकेशन वैल्यू",
+   "कस्टमर वैलिडेशन वाउचर",
+   "क्रेडिट वेरिफिकेशन वेरिएबल",
+   "सेंट्रलाइज्ड वैलिडेशन वेक्टर"
+  ],
+  "correct": 0,
+  "explainEn": "CVV stands for Card Verification Value, a security feature for card not present transactions.",
+  "sourceHint": "National Payments Corporation of India (NPCI) documentation",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:57:56Z"
+ },
+ {
+  "id": "q_05d51cf1d91c5d48",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which organization in India acts as the central regulator for micro-pension and pension schemes, excluding the Employees' Provident Fund Organisation?",
+  "qHi": "भारत में कर्मचारियों भविष्य निधि संगठन को छोड़कर, सूक्ष्म-पेंशन और पेंशन योजनाओं के लिए केंद्रीय नियामक के रूप में कौन सा संगठन कार्य करता है?",
+  "optsEn": [
+   "IRDAI",
+   "SEBI",
+   "PFRDA",
+   "NABARD"
+  ],
+  "optsHi": [
+   "इरडाई",
+   "सेबी",
+   "पीएफआरडीए",
+   "नाबार्ड"
+  ],
+  "correct": 2,
+  "explainEn": "Pension Fund Regulatory and Development Authority (PFRDA) is the statutory body established by the Government of India to promote, develop and regulate pension sector in India.",
+  "sourceHint": "PFRDA official portal and Ministry of Finance",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:57:56Z"
+ },
+ {
+  "id": "q_3229fa339b41c84e",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In the context of Indian monetary policy, what does the term 'Marginal Standing Facility' (MSF) primarily signify?",
+  "qHi": "भारतीय मौद्रिक नीति के संदर्भ में, 'सीमांत स्थायी सुविधा' (एमएसएफ) शब्द मुख्य रूप से क्या दर्शाता है?",
+  "optsEn": [
+   "The rate at which commercial banks borrow funds overnight from the RBI by dipping into their SLR portfolio up to a prescribed limit",
+   "The long-term lending rate charged by the RBI to apex financial institutions like NABARD and EXIM",
+   "The minimum interest rate below which banks cannot lend to general retail customers",
+   "The interest rate paid by commercial banks on mandatory cash reserve maintenance"
+  ],
+  "optsHi": [
+   "वह दर जिस पर वाणिज्यिक बैंक एक निर्धारित सीमा तक अपने एसएलआर पोर्टफोलियो का उपयोग करके आरबीआई से रातों-रात धन उधार लेते हैं",
+   "नाबार्ड और एक्जिम जैसे शीर्ष वित्तीय संस्थानों को आरबीआई द्वारा ली जाने वाली दीर्घकालिक ऋण दर",
+   "वह न्यूनतम ब्याज दर जिसके नीचे बैंक सामान्य खुदकुशी ग्राहकों को ऋण नहीं दे सकते",
+   "अनिवार्य नकद आरक्षित रखरखाव पर वाणिज्यिक बैंकों द्वारा भुगतान की जाने वाली ब्याज दर"
+  ],
+  "correct": 0,
+  "explainEn": "MSF is a window for scheduled commercial banks to borrow overnight from the RBI in emergency situations by pledging government securities in excess of the Statutory Liquidity Ratio (SLR) requirement.",
+  "sourceHint": "RBI Publications and Monetary Policy Framework",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:59:44Z"
+ },
+ {
+  "id": "q_5edf5798eab84f60",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which institutional body in India is statutorily mandated to calculate and release the Index of Industrial Production (IIP) monthly?",
+  "qHi": "भारत में कौन सा संस्थागत निकाय मासिक आधार पर औद्योगिक उत्पादन सूचकांक (आईआईपी) की गणना और जारी करने के लिए कानूनी रूप से अधिकृत है?",
+  "optsEn": [
+   "Reserve Bank of India",
+   "NITI Aayog",
+   "National Statistical Office",
+   "Securities and Exchange Board of India"
+  ],
+  "optsHi": [
+   "भारतीय रिजर्व बैंक",
+   "नीति आयोग",
+   "राष्ट्रीय सांख्यिकी कार्यालय",
+   "भारतीय प्रतिभूति और विनिमय बोर्ड"
+  ],
+  "correct": 2,
+  "explainEn": "The National Statistical Office (NSO) operating under the Ministry of Statistics and Programme Implementation (MoSPI) compiles and publishes the IIP data monthly.",
+  "sourceHint": "Ministry of Statistics and Programme Implementation, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:59:44Z"
+ },
+ {
+  "id": "q_050e5dff7e4643aa",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, a cheque is defined as a bill of exchange drawn on a specified banker and not expressed to be payable otherwise than on demand. Which section of the Act contains this definition?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत, चेक को एक निर्दिष्ट बैंकर पर आरेखित विनिमय पत्र के रूप में परिभाषित किया गया है और मांग के अलावा अन्य किसी प्रकार से देय नहीं होने के रूप में व्यक्त नहीं किया गया है। अधिनियम की कौन सी धारा में यह परिभाषा शामिल है?",
+  "optsEn": [
+   "Section 5",
+   "Section 6",
+   "Section 13",
+   "Section 25"
+  ],
+  "optsHi": [
+   "धारा 5",
+   "धारा 6",
+   "धारा 13",
+   "धारा 25"
+  ],
+  "correct": 1,
+  "explainEn": "Section 6 of the Negotiable Instruments Act, 1881 specifically defines a 'cheque' as a bill of exchange drawn on a specified banker and payable on demand.",
+  "sourceHint": "Negotiable Instruments Act, 1881",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:59:44Z"
+ },
+ {
+  "id": "q_08223342de338a02",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which organization in India acts as the nodal agency for operating the Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE)?",
+  "qHi": "भारत में सूक्ष्म और लघु उद्यमों के लिए क्रेडिट गारंटी फंड ट्रस्ट (CGTMSE) का संचालन करने के लिए कौन सा संगठन नोडल एजेंसी के रूप में कार्य करता है?",
+  "optsEn": [
+   "SIDBI",
+   "NABARD",
+   "EXIM Bank",
+   "IDBI Bank"
+  ],
+  "optsHi": [
+   "सिडबी",
+   "नाबार्ड",
+   "एक्जिम बैंक",
+   "आईडीबीआई बैंक"
+  ],
+  "correct": 0,
+  "explainEn": "CGTMSE was set up by the Ministry of Micro, Small and Medium Enterprises (MSME) and Small Industries Development Bank of India (SIDBI) to implement the credit guarantee scheme for micro and small enterprises.",
+  "sourceHint": "SIDBI and Ministry of MSME guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:59:44Z"
+ },
+ {
+  "id": "q_b99cbe524dd1db98",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In international banking and finance, what does the acronym 'LEI' stand for?",
+  "qHi": "अंतर्राष्ट्रीय बैंकिंग और वित्त में, संक्षिप्त नाम 'LEI' का पूर्ण रूप क्या है?",
+  "optsEn": [
+   "Legal Entity Identifier",
+   "Liquidity Enhancement Instrument",
+   "Liability Evaluation Index",
+   "Lending Exposure Indicator"
+  ],
+  "optsHi": [
+   "लीगल एंटिटी आइडेंटिफायर",
+   "लिक्विडिटी एनहांसमेंट इंस्ट्रूमेंट",
+   "लाइबिलिटी इवैल्यूएशन इंडेक्स",
+   "लेंडिंग एक्सपोजर इंडिकेटर"
+  ],
+  "correct": 0,
+  "explainEn": "LEI stands for Legal Entity Identifier, a 20-character alphanumeric code used to uniquely identify legally distinct entities that engage in financial transactions globally.",
+  "sourceHint": "Reserve Bank of India Guidelines on LEI",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:59:44Z"
+ },
+ {
+  "id": "q_dd77bc2d5e43847b",
+  "group": "banking",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which financial market segment in India deals with the issuance and trading of short-term debt instruments such as Treasury Bills, Commercial Papers, and Certificates of Deposit?",
+  "qHi": "भारत में कौन सा वित्तीय बाजार खंड ट्रेजरी बिल, कमर्शियल पेपर और सर्टिफिकेट ऑफ डिपॉजिट जैसे अल्पकालिक ऋण उपकरणों के निर्गमन और व्यापार से संबंधित है?",
+  "optsEn": [
+   "Capital Market",
+   "Money Market",
+   "Foreign Exchange Market",
+   "Derivatives Market"
+  ],
+  "optsHi": [
+   "पूंजी बाजार",
+   "मुद्रा बाजार",
+   "विदेशी मुद्रा बाजार",
+   "व्युत्पन्न (डिफरेंशियल) बाजार"
+  ],
+  "correct": 1,
+  "explainEn": "The money market is the wholesale debt market for low-risk, short-term funds with maturity periods up to one year, featuring instruments like T-Bills, CPs, and CDs.",
+  "sourceHint": "NCERT Economics and RBI Financial Education literature",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:59:44Z"
  }
 ]

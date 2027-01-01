@@ -33150,5 +33150,285 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-31T19:54:00Z"
+ },
+ {
+  "id": "q_d6fbf4a732c75ea1",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which gas do living human beings primarily exhale during respiration?",
+  "qHi": "जीवित मनुष्य श्वसन के दौरान मुख्य रूप से कौन सी गैस छोड़ते हैं?",
+  "optsEn": [
+   "Oxygen",
+   "Carbon dioxide",
+   "Nitrogen",
+   "Hydrogen"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "कार्बन डाइऑक्साइड",
+   "नाइट्रोजन",
+   "हाइड्रोजन"
+  ],
+  "correct": 1,
+  "explainEn": "Humans inhale oxygen and exhale carbon dioxide as a waste product of cellular respiration.",
+  "sourceHint": "NCERT Science Textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:56:47Z"
+ },
+ {
+  "id": "q_8f5bbbe3e662620d",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the primary ingredient used to make traditional idli in Indian cuisine?",
+  "qHi": "भारतीय भोजन में पारंपरिक इडली बनाने के लिए मुख्य सामग्री क्या उपयोग की जाती है?",
+  "optsEn": [
+   "Wheat flour",
+   "Rice and black gram",
+   "Cornmeal",
+   "Gram flour"
+  ],
+  "optsHi": [
+   "गेहूं का आटा",
+   "चावल और उड़द की दाल",
+   "मक्के का आटा",
+   "बेसन"
+  ],
+  "correct": 1,
+  "explainEn": "Idli is made from a batter consisting of fermented rice and de-husked black lentils.",
+  "sourceHint": "Traditional Indian Culinary Arts",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:56:47Z"
+ },
+ {
+  "id": "q_202d04aa305f37c3",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which Indian state is the primary producer of black pepper?",
+  "qHi": "कौन सा भारतीय राज्य काली मिर्च का प्रमुख उत्पादक है?",
+  "optsEn": [
+   "Kerala",
+   "Punjab",
+   "Assam",
+   "Rajasthan"
+  ],
+  "optsHi": [
+   "केरल",
+   "पंजाब",
+   "असम",
+   "राजस्थान"
+  ],
+  "correct": 0,
+  "explainEn": "Kerala has traditionally been the leading producer of black pepper in India due to its tropical climate.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:58:00Z"
+ },
+ {
+  "id": "q_346416beedc2ecb1",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which wildlife sanctuary in Assam is famous for being a habitat for the one-horned rhinoceros?",
+  "qHi": "असम का कौन सा वन्यजीव अभ्यारण्य एक सींग वाले गैंडे का निवास स्थान होने के लिए प्रसिद्ध है?",
+  "optsEn": [
+   "Kaziranga",
+   "Jim Corbett",
+   "Ranthambore",
+   "Gir"
+  ],
+  "optsHi": [
+   "काजीरंगा",
+   "जिम कॉर्बेट",
+   "रणथंभौर",
+   "गीर"
+  ],
+  "correct": 0,
+  "explainEn": "Kaziranga National Park in Assam hosts a significant population of the great Indian one-horned rhinoceros.",
+  "sourceHint": "UNESCO World Heritage Centre",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:58:00Z"
+ },
+ {
+  "id": "q_d0896d11b29abb01",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Under which Article of the Constitution of India is the annual financial statement or the Union Budget presented?",
+  "qHi": "भारत के संविधान के किस अनुच्छेद के तहत वार्षिक वित्तीय विवरण या केंद्रीय बजट प्रस्तुत किया जाता है?",
+  "optsEn": [
+   "Article 110",
+   "Article 112",
+   "Article 114",
+   "Article 116"
+  ],
+  "optsHi": [
+   "अनुच्छेद 110",
+   "अनुच्छेद 112",
+   "अनुच्छेद 114",
+   "अनुच्छेद 116"
+  ],
+  "correct": 1,
+  "explainEn": "Article 112 of the Constitution of India refers to the annual financial statement, commonly known as the Budget.",
+  "sourceHint": "Constitution of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:59:48Z"
+ },
+ {
+  "id": "q_9e55e669e2b35c83",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which classical dance form of India originated as a solo performance by male temple dancers known as Bhagavata Melas?",
+  "qHi": "भारत की कौन सी शास्त्रीय नृत्य शैली 'भागवत मेला' के रूप में जाने जाने वाले पुरुष मंदिर नर्तकों द्वारा एक एकल प्रदर्शन के रूप में शुरू हुई थी?",
+  "optsEn": [
+   "Kathakali",
+   "Kuchipudi",
+   "Odissi",
+   "Manipuri"
+  ],
+  "optsHi": [
+   "कथकली",
+   "कुचिपुड़ी",
+   "ओडिसी",
+   "मणिपुरी"
+  ],
+  "correct": 1,
+  "explainEn": "Kuchipudi developed from a tradition of dance-drama in Andhra Pradesh, historically performed by itinerant male troupes and Bhagavata Mela artists.",
+  "sourceHint": "Centre for Cultural Resources and Training (CCRT)",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:59:48Z"
+ },
+ {
+  "id": "q_1af47a8f8d8f108c",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Gupta ruler assumed the title of 'Kaviraja' or King of Poets, as evidenced by his gold coins depicting him playing the veena?",
+  "qHi": "किस गुप्त शासक ने 'कविराज' या कवियों के राजा की उपाधि धारण की थी, जैसा कि वीणा बजाते हुए दर्शाए गए उनके स्वर्ण सिक्कों से स्पष्ट होता है?",
+  "optsEn": [
+   "Chandragupta I",
+   "Samudragupta",
+   "Chandragupta II",
+   "Skandagupta"
+  ],
+  "optsHi": [
+   "चंद्रगुप्त प्रथम",
+   "समुद्रगुप्त",
+   "चंद्रगुप्त द्वितीय",
+   "स्कंदगुप्त"
+  ],
+  "correct": 1,
+  "explainEn": "Samudragupta was a patron of arts and literature and issued coins portraying him playing the veena, earning him the title Kaviraja.",
+  "sourceHint": "NCERT History",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:59:48Z"
+ },
+ {
+  "id": "q_5d9463d2ca4ea11d",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What is the primary chemical compound responsible for the pungent aroma and flavor profile of garlic and onions?",
+  "qHi": "लहसुन और प्याज की तीखी गंध और स्वाद के लिए जिम्मेदार प्राथमिक रासायनिक यौगिक कौन सा है?",
+  "optsEn": [
+   "Capsaicin",
+   "Allicin",
+   "Curcumin",
+   "Piperine"
+  ],
+  "optsHi": [
+   "कैप्सैसिन",
+   "एलिसिन",
+   "कर्क्यूमिन",
+   "पाइपरिन"
+  ],
+  "correct": 1,
+  "explainEn": "Allicin is released when garlic or onions are chopped or crushed, creating their characteristic pungent smell.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:59:48Z"
+ },
+ {
+  "id": "q_6ec84b2c2d5c60fa",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which Indian observatory was established in 1899 at Kodaikanal primarily to study solar physics?",
+  "qHi": "मुख्य रूप से सौर भौतिकी का अध्ययन करने के लिए 1899 में कोडाइकनाल में कौन सी भारतीय वेधशाला स्थापित की गई थी?",
+  "optsEn": [
+   "Indian Astronomical Observatory",
+   "Kodaikanal Solar Observatory",
+   "Aryabhatta Research Institute",
+   "Gauribidanur Observatory"
+  ],
+  "optsHi": [
+   "भारतीय खगोलीय वेधशाला",
+   "कोडाइकनाल सौर वेधशाला",
+   "आर्यभट्ट अनुसंधान संस्थान",
+   "गौरिबिदानूर वेधशाला"
+  ],
+  "correct": 1,
+  "explainEn": "The Kodaikanal Solar Observatory was set up by the British colonial administration in 1899 and is currently operated by the Indian Institute of Astrophysics.",
+  "sourceHint": "Indian Institute of Astrophysics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:59:48Z"
+ },
+ {
+  "id": "q_841ae4bd88b04122",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which tributary of the Brahmaputra River originates in the Tibetan plateau and flows through Bhutan before entering Assam?",
+  "qHi": "ब्रह्मपुत्र नदी की कौन सी सहायक नदी तिब्बती पठार से निकलती है और असम में प्रवेश करने से पहले भूटान से होकर बहती है?",
+  "optsEn": [
+   "Subansiri",
+   "Manas",
+   "Teesta",
+   "Dibang"
+  ],
+  "optsHi": [
+   "सुबनसिरी",
+   "मानस",
+   "तीस्ता",
+   "दिबांग"
+  ],
+  "correct": 1,
+  "explainEn": "The Manas River is a trans-boundary river in the Himalayan foothills between southern Bhutan and India, and it is a major tributary of the Brahmaputra.",
+  "sourceHint": "NCERT Geography",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T06:59:48Z"
  }
 ]
