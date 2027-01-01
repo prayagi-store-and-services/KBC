@@ -33430,5 +33430,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2027-01-01T06:59:48Z"
+ },
+ {
+  "id": "q_d6a1d7bc6299a3d1",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which traditional Indian dance form originated in the state of Tamil Nadu?",
+  "qHi": "कौन सा पारंपरिक भारतीय नृत्य रूप तमिलनाडु राज्य में उत्पन्न हुआ था?",
+  "optsEn": [
+   "Kathak",
+   "Bharatanatyam",
+   "Kuchipudi",
+   "Odissi"
+  ],
+  "optsHi": [
+   "कथक",
+   "भरतनाट्यम",
+   "कुचिपुड़ी",
+   "ओडिसी"
+  ],
+  "correct": 1,
+  "explainEn": "Bharatanatyam is a classical dance form that originated in the temples of Tamil Nadu.",
+  "sourceHint": "Ministry of Culture, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:53:22Z"
+ },
+ {
+  "id": "q_1f71f9919742869f",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which Mughal emperor commissioned the construction of the Taj Mahal in Agra?",
+  "qHi": "किस मुगल सम्राट ने आगरा में ताजमहल के निर्माण का आदेश दिया था?",
+  "optsEn": [
+   "Akbar",
+   "Jahangir",
+   "Shah Jahan",
+   "Aurangzeb"
+  ],
+  "optsHi": [
+   "अकबर",
+   "जहांगीर",
+   "शाहजहाँ",
+   "औरंगजेब"
+  ],
+  "correct": 2,
+  "explainEn": "Shah Jahan commissioned the Taj Mahal as a mausoleum for his wife Mumtaz Mahal.",
+  "sourceHint": "Archaeological Survey of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:54:27Z"
+ },
+ {
+  "id": "q_7995d124f46d56fb",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the primary filament material used in traditional incandescent light bulbs?",
+  "qHi": "पारंपरिक गरमागरम (इनकैंडेसेंट) लाइट बल्ब में प्रयुक्त होने वाला प्राथमिक फिलामेंट सामग्री क्या है?",
+  "optsEn": [
+   "Tungsten",
+   "Copper",
+   "Platinum",
+   "Aluminum"
+  ],
+  "optsHi": [
+   "टंगस्टन",
+   "तांबा",
+   "प्लैटिनम",
+   "एल्युमीनियम"
+  ],
+  "correct": 0,
+  "explainEn": "Tungsten is widely used as the filament in incandescent bulbs due to its extremely high melting point.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:54:27Z"
+ },
+ {
+  "id": "q_25499d23fc4f0cfd",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Who designed the current national flag of India?",
+  "qHi": "भारत के वर्तमान राष्ट्रीय ध्वज को किसने डिज़ाइन किया था?",
+  "optsEn": [
+   "Pingali Venkayya",
+   "Bankim Chandra Chatterjee",
+   "Rabindranath Tagore",
+   "Abanindranath Tagore"
+  ],
+  "optsHi": [
+   "पिंगली वेंकैया",
+   "बंकिम चंद्र चटर्जी",
+   "रवींद्रनाथ टैगोर",
+   "अवनिंद्रनाथ टैगोर"
+  ],
+  "correct": 0,
+  "explainEn": "Pingali Venkayya is credited with designing the flag on which the Indian national flag is based.",
+  "sourceHint": "Encyclopaedia Britannica",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:54:57Z"
+ },
+ {
+  "id": "q_ed9022ec973525d1",
+  "group": "general",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which constitutional article in India deals with the amendment of the Constitution?",
+  "qHi": "भारत का कौन सा संवैधानिक अनुच्छेद संविधान के संशोधन से संबंधित है?",
+  "optsEn": [
+   "Article 356",
+   "Article 370",
+   "Article 368",
+   "Article 32"
+  ],
+  "optsHi": [
+   "अनुच्छेद 356",
+   "अनुच्छेद 370",
+   "अनुच्छेद 368",
+   "अनुच्छेद 32"
+  ],
+  "correct": 2,
+  "explainEn": "Article 368 of the Constitution of India in Part XX deals with the powers of Parliament to amend the Constitution.",
+  "sourceHint": "Constitution of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:54:57Z"
  }
 ]

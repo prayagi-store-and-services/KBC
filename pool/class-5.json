@@ -46030,5 +46030,425 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2027-01-01T06:59:52Z"
+ },
+ {
+  "id": "q_06398fa32f18d62a",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which gas do plants absorb from the air to make their food?",
+  "qHi": "पौधे अपना भोजन बनाने के लिए हवा से कौन सी गैस सोखते हैं?",
+  "optsEn": [
+   "Oxygen",
+   "Carbon dioxide",
+   "Nitrogen",
+   "Hydrogen"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "कार्बन डाइऑक्साइड",
+   "नाइट्रोजन",
+   "हाइड्रोजन"
+  ],
+  "correct": 1,
+  "explainEn": "Plants use carbon dioxide, water, and sunlight to perform photosynthesis.",
+  "sourceHint": "NCERT Science textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:53:25Z"
+ },
+ {
+  "id": "q_8f6211f1514254eb",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of these water bodies is the largest?",
+  "qHi": "इनमें से कौन सा जल निकाय सबसे बड़ा है?",
+  "optsEn": [
+   "Pond",
+   "Lake",
+   "River",
+   "Ocean"
+  ],
+  "optsHi": [
+   "तालाब",
+   "झील",
+   "नदी",
+   "महासागर"
+  ],
+  "correct": 3,
+  "explainEn": "Oceans are vast expanses of saltwater that cover most of the Earth's surface, making them much larger than ponds, lakes, or rivers.",
+  "sourceHint": "NCERT Social Science textbooks",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:53:25Z"
+ },
+ {
+  "id": "q_695ee93c082f467b",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which layer of the Earth is the outermost solid shell on which we live?",
+  "qHi": "पृथ्वी की कौन सी परत सबसे बाहरी ठोस आवरण है जिस पर हम रहते हैं?",
+  "optsEn": [
+   "Mantle",
+   "Outer core",
+   "Crust",
+   "Inner core"
+  ],
+  "optsHi": [
+   "मैंटल",
+   "बाहरी क्रोड",
+   "पर्पटी (क्रस्ट)",
+   "आंतरिक क्रोड"
+  ],
+  "correct": 2,
+  "explainEn": "The crust is the outermost solid layer of the Earth.",
+  "sourceHint": "NCERT Geography textbook basics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:54:31Z"
+ },
+ {
+  "id": "q_8129a4238f70620d",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which instrument is commonly used to measure body temperature?",
+  "qHi": "शरीर के तापमान को मापने के लिए आमतौर पर किस उपकरण का उपयोग किया जाता है?",
+  "optsEn": [
+   "Barometer",
+   "Thermometer",
+   "Anemometer",
+   "Rain gauge"
+  ],
+  "optsHi": [
+   "बैरोमीटर",
+   "थर्मोमीटर",
+   "एनीमोमीटर",
+   "वर्षा मापी"
+  ],
+  "correct": 1,
+  "explainEn": "A thermometer is the standard instrument used for measuring temperature.",
+  "sourceHint": "NCERT General Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:54:31Z"
+ },
+ {
+  "id": "q_492d0159c201fbb0",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the direction indicated by the glowing needle of a magnetic compass?",
+  "qHi": "चुंबकीय कम्पास की चमकती हुई सुई द्वारा कौन सी दिशा इंगित की जाती है?",
+  "optsEn": [
+   "East and West",
+   "North and South",
+   "Up and Down",
+   "Left and Right"
+  ],
+  "optsHi": [
+   "पूर्व और पश्चिम",
+   "उत्तर और दक्षिण",
+   "ऊपर और नीचे",
+   "बाएँ और दाएँ"
+  ],
+  "correct": 1,
+  "explainEn": "A magnetic compass needle always aligns with the Earth's magnetic poles, pointing North and South.",
+  "sourceHint": "NCERT Science textbook",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:54:31Z"
+ },
+ {
+  "id": "q_8f04ca661feabc61",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which of the following bodies revolves around planets in our solar system?",
+  "qHi": "हमारे सौर मंडल में निम्नलिखित में से कौन सा पिंड ग्रहों के चक्कर लगाता है?",
+  "optsEn": [
+   "Stars",
+   "Comets",
+   "Satellites",
+   "Asteroids"
+  ],
+  "optsHi": [
+   "तारे",
+   "धूमकेतु",
+   "उपग्रह",
+   "क्षुद्रग्रह"
+  ],
+  "correct": 2,
+  "explainEn": "Natural satellites or moons revolve around planets.",
+  "sourceHint": "NCERT Class 6 / Class 5 Science basics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:54:31Z"
+ },
+ {
+  "id": "q_ba3bf4ad4946c9fe",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What state of matter is water vapor when it evaporates into the air?",
+  "qHi": "जब पानी हवा में वाष्पित होता है तो जल वाष्प पदार्थ की किस अवस्था में होता है?",
+  "optsEn": [
+   "Solid",
+   "Liquid",
+   "Gas",
+   "Plasma"
+  ],
+  "optsHi": [
+   "ठोस",
+   "तरल",
+   "गैस",
+   "प्लाज्मा"
+  ],
+  "correct": 2,
+  "explainEn": "Water vapor is the gaseous state of water.",
+  "sourceHint": "NCERT Science - States of Matter",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:54:31Z"
+ },
+ {
+  "id": "q_1bb893db76671d80",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which of these seeds is known for having tiny hook-like structures that help it cling to animal fur and clothes for dispersal?",
+  "qHi": "इनमें से किस बीज में छोटे हुक जैसी संरचनाएं होती हैं जो इसे फैलने के लिए जानवरों के फर और कपड़ों से चिपकने में मदद करती हैं?",
+  "optsEn": [
+   "Lotus seed",
+   "Xanthium seed",
+   "Maple seed",
+   "Coconut seed"
+  ],
+  "optsHi": [
+   "कमल का बीज",
+   "जैंथियम (गोखरू) का बीज",
+   "मैपेल का बीज",
+   "नारियल का बीज"
+  ],
+  "correct": 1,
+  "explainEn": "Xanthium seeds have hooks which attach to animal fur and human clothing to travel to distant places, as discussed in NCERT Class 5 Environmental Studies.",
+  "sourceHint": "NCERT Class 5 EVS, Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:55:04Z"
+ },
+ {
+  "id": "q_1102a18b192790d9",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "At which of the following historical sites in Madhya Pradesh did archaeologists find cave paintings dating back thousands of years?",
+  "qHi": "मध्य प्रदेश के निम्नलिखित में से किस ऐतिहासिक स्थल पर पुरातत्वविदों को हज़ारों साल पुरानी गुफा चित्रकारी मिली?",
+  "optsEn": [
+   "Sanchi",
+   "Bhimbetka",
+   "Khajuraho",
+   "Mandu"
+  ],
+  "optsHi": [
+   "सांची",
+   "भीमबेटका",
+   "खजुराहो",
+   "मांडू"
+  ],
+  "correct": 1,
+  "explainEn": "Bhimbetka in Madhya Pradesh is famous for its prehistoric rock shelters and ancient cave paintings.",
+  "sourceHint": "NCERT Class 5 EVS, Chapter 12",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:55:04Z"
+ },
+ {
+  "id": "q_f32a286aa44a5a4d",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What was the main purpose of building the stepwells, historically known as 'baolis' or 'baoris' in dry regions of India?",
+  "qHi": "भारत के शुष्क क्षेत्रों में ऐतिहासिक रूप से 'बावली' के रूप में जानी जाने वाली सीढ़ीदार कुओं के निर्माण का मुख्य उद्देश्य क्या था?",
+  "optsEn": [
+   "To store rainwater and tackle water scarcity",
+   "To serve as royal palaces for kings",
+   "To hide military weapons during wars",
+   "To conduct religious sacrifices"
+  ],
+  "optsHi": [
+   "वर्षा जल का संचयन करना और पानी की कमी से निपटना",
+   "राजाओं के लिए शाही महलों के रूप में काम करना",
+   "युद्ध के दौरान सैन्य हथियार छुपाना",
+   "धार्मिक बलिदान करना"
+  ],
+  "correct": 0,
+  "explainEn": "Stepwells or baolis were constructed primarily to collect and store rainwater for use during dry months.",
+  "sourceHint": "NCERT Class 5 EVS, Chapter 6",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:55:04Z"
+ },
+ {
+  "id": "q_a375a0370c9c42c0",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "In a map drawn to a standard scale where 1 centimetre represents 100 metres on the ground, what actual distance does a 5 centimetre line on the map denote?",
+  "qHi": "एक मानक पैमाने पर बने नक्शे में जहाँ 1 सेंटीमीटर ज़मीन पर 100 मीटर को दर्शाता है, नक्शे पर 5 सेंटीमीटर की रेखा वास्तविक रूप से कितनी दूरी को दर्शाती है?",
+  "optsEn": [
+   "200 metres",
+   "500 metres",
+   "1000 metres",
+   "50 metres"
+  ],
+  "optsHi": [
+   "200 मीटर",
+   "500 मीटर",
+   "1000 मीटर",
+   "50 मीटर"
+  ],
+  "correct": 1,
+  "explainEn": "If 1 cm equals 100 metres, then 5 cm equals 5 multiplied by 100, which is 500 metres.",
+  "sourceHint": "NCERT Class 5 EVS, Chapter 10",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:55:04Z"
+ },
+ {
+  "id": "q_2da3f5132d98ceeb",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which traditional Indian grain is commonly known as 'finger millet' and is widely grown in regions with dry climates?",
+  "qHi": "किस पारंपरिक भारतीय अनाज को आमतौर पर 'फिंगर मिलिट' (रागी) के नाम से जाना जाता है और यह सूखे जलवायु वाले क्षेत्रों में व्यापक रूप से उगाया जाता है?",
+  "optsEn": [
+   "Wheat",
+   "Rice",
+   "Ragi",
+   "Barley"
+  ],
+  "optsHi": [
+   "गेहूं",
+   "चावल",
+   "रागी",
+   "जौ"
+  ],
+  "correct": 2,
+  "explainEn": "Ragi is the common English and regional name for finger millet, a nutritious grain frequently discussed in agricultural contexts.",
+  "sourceHint": "NCERT Class 5 EVS, Chapter 15",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:55:04Z"
+ },
+ {
+  "id": "q_e69048c3409f753b",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "What unique feature do adult mosquitoes share with many other insects regarding their breathing mechanism?",
+  "qHi": "वयस्क मच्छरों में उनकी श्वसन प्रणाली के संबंध में अन्य कई कीटों के साथ कौन सी अनूठी विशेषता होती है?",
+  "optsEn": [
+   "They breathe through lungs in their chest",
+   "They breathe through tiny openings on their body called spiracles",
+   "They breathe through moist skin",
+   "They breathe using gills on their head"
+  ],
+  "optsHi": [
+   "वे अपनी छाती में फेफड़ों के माध्यम से सांस लेते हैं",
+   "वे अपने शरीर पर मौजूद छोटे छिद्रों (स्पिरैकल्स) के माध्यम से सांस लेते हैं",
+   "वे नम त्वचा के माध्यम से सांस लेते हैं",
+   "वे अपने सिर पर मौजूद गिल्स (गलफड़े) का उपयोग करके सांस लेते हैं"
+  ],
+  "correct": 1,
+  "explainEn": "Insects, including mosquitoes, take in air through a network of tiny external openings along their body segments called spiracles.",
+  "sourceHint": "NCERT Class 5 Science curriculum",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:55:04Z"
+ },
+ {
+  "id": "q_97785687bad7fc4d",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "When liquid water turns into water vapour and mixes with the air due to heat from the sun, what is this specific process called?",
+  "qHi": "सूरज की गर्मी के कारण जब तरल पानी जल वाष्प में बदल जाता है और हवा में मिल जाता है, तो इस विशिष्ट प्रक्रिया को क्या कहा जाता है?",
+  "optsEn": [
+   "Condensation",
+   "Precipitation",
+   "Evaporation",
+   "Transpiration"
+  ],
+  "optsHi": [
+   "संघनन",
+   "वर्षा",
+   "वाष्पीकरण",
+   "वाष्पोत्सर्जन"
+  ],
+  "correct": 2,
+  "explainEn": "Evaporation is the process by which water changes from a liquid to a gas or vapour when heated.",
+  "sourceHint": "NCERT Class 5 Science/EVS curriculum",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:55:04Z"
+ },
+ {
+  "id": "q_174e6b527672c86a",
+  "group": "class-5",
+  "band": "hard",
+  "tierFrom": 12,
+  "tierTo": 17,
+  "special": null,
+  "qEn": "Which organ in the human body is primarily responsible for filtering waste products and excess water from the blood to form urine?",
+  "qHi": "मानव शरीर में कौन सा अंग मुख्य रूप से मूत्र बनाने के लिए रक्त से अपशिष्ट उत्पादों और अतिरिक्त पानी को छानने के लिए जिम्मेदार है?",
+  "optsEn": [
+   "Heart",
+   "Kidneys",
+   "Stomach",
+   "Liver"
+  ],
+  "optsHi": [
+   "दिल",
+   "गुर्दे (किडनी)",
+   "पेट",
+   "यकृत (लिवर)"
+  ],
+  "correct": 1,
+  "explainEn": "The kidneys filter blood to remove waste and excess water, producing urine which is then sent to the bladder.",
+  "sourceHint": "NCERT Class 5 Science curriculum",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:55:04Z"
  }
 ]

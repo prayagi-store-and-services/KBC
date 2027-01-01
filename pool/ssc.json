@@ -33710,5 +33710,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2027-01-01T06:59:37Z"
+ },
+ {
+  "id": "q_75d5a81a48678e04",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which committee recommended the incorporation of Fundamental Duties in the Indian Constitution?",
+  "qHi": "किस समिति ने भारतीय संविधान में मौलिक कर्तव्यों को शामिल करने की सिफारिश की थी?",
+  "optsEn": [
+   "Sarkaria Commission",
+   "Swaran Singh Committee",
+   "Balwant Rai Mehta Committee",
+   "Verma Committee"
+  ],
+  "optsHi": [
+   "सरकारिया आयोग",
+   "स्वर्ण सिंह समिति",
+   "बलवंत राय मेहता समिति",
+   "వర్मा समिति"
+  ],
+  "correct": 1,
+  "explainEn": "The Swaran Singh Committee advised the addition of Fundamental Duties, leading to the 42nd Constitutional Amendment Act, 1976.",
+  "sourceHint": "Indian Polity by M. Laxmikanth",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:54:48Z"
+ },
+ {
+  "id": "q_437a368b1ad30834",
+  "group": "ssc",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which Indian state is the largest producer of bauxite, according to recent mineral summaries?",
+  "qHi": "हाल के खनिज सारांश के अनुसार, कौन सा भारतीय राज्य बॉक्साइट का सबसे बड़ा उत्पादक है?",
+  "optsEn": [
+   "Odisha",
+   "Gujarat",
+   "Jharkhand",
+   "Maharashtra"
+  ],
+  "optsHi": [
+   "ओडिशा",
+   "गुजरात",
+   "झारखंड",
+   "महाराष्ट्र"
+  ],
+  "correct": 0,
+  "explainEn": "Odisha accounts for a major share of the total bauxite production in India.",
+  "sourceHint": "Ministry of Mines, Government of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-01T19:54:48Z"
  }
 ]
