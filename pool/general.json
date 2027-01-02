@@ -33598,5 +33598,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2027-01-02T06:20:46Z"
+ },
+ {
+  "id": "q_62b49e06869433f1",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which metal is used to make the traditional Indian cooking utensil commonly known as a 'kadhai'?",
+  "qHi": "पारंपरिक भारतीय खाना पकाने के बर्तन, जिसे आमतौर पर 'कढ़ाई' कहा जाता है, को बनाने के लिए किस धातु का उपयोग किया जाता है?",
+  "optsEn": [
+   "Gold",
+   "Cast Iron",
+   "Platinum",
+   "Lead"
+  ],
+  "optsHi": [
+   "सोना",
+   "ढलवां लोहा",
+   "प्लैटिनम",
+   "सीसा"
+  ],
+  "correct": 1,
+  "explainEn": "Kadhais are traditionally made of cast iron, aluminum, or stainless steel for deep frying and cooking.",
+  "sourceHint": "NCERT Home Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T18:25:43Z"
+ },
+ {
+  "id": "q_c296a1f2514774a9",
+  "group": "general",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What is the primary ingredient in the popular Indian beverage called 'nimbu pani'?",
+  "qHi": "लोकप्रिय भारतीय पेय 'नींबू पानी' में मुख्य सामग्री क्या है?",
+  "optsEn": [
+   "Lemon",
+   "Tomato",
+   "Cucumber",
+   "Spinach"
+  ],
+  "optsHi": [
+   "नींबू",
+   "टमाटर",
+   "खीरा",
+   "पालक"
+  ],
+  "correct": 0,
+  "explainEn": "Nimbu pani translates literally to lemon water, making lemon the primary ingredient.",
+  "sourceHint": "Culinary Tradition of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T18:25:43Z"
  }
 ]

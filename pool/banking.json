@@ -62046,5 +62046,201 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2027-01-02T06:20:43Z"
+ },
+ {
+  "id": "q_39a23124c41aef43",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which currency is the official legal tender of India?",
+  "qHi": "भारत की आधिकारिक कानूनी निविदा (करेंसी) कौन सी है?",
+  "optsEn": [
+   "Taka",
+   "Rupee",
+   "Yen",
+   "Dollar"
+  ],
+  "optsHi": [
+   "टका",
+   "रुपया",
+   "येन",
+   "डॉलर"
+  ],
+  "correct": 1,
+  "explainEn": "The Indian Rupee (INR) is the official currency of the Republic of India.",
+  "sourceHint": "Constitution of India and RBI Act",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T18:25:28Z"
+ },
+ {
+  "id": "q_3fe8bbbcf012c17e",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which sector does NABARD primarily cater to for development and credit?",
+  "qHi": "नाबार्ड (NABARD) मुख्य रूप से विकास और ऋण के लिए किस क्षेत्र को पूरा करता है?",
+  "optsEn": [
+   "Information Technology",
+   "Agriculture and Rural Development",
+   "Heavy Industries",
+   "Stock Broking"
+  ],
+  "optsHi": [
+   "सूचना प्रौद्योगिकी",
+   "कृषि और ग्रामीण विकास",
+   "भारी उद्योग",
+   "स्टॉक ब्रोकिंग"
+  ],
+  "correct": 1,
+  "explainEn": "NABARD stands for National Bank for Agriculture and Rural Development, established for policy, planning, and operations in agricultural credit.",
+  "sourceHint": "NABARD Act, 1981",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T18:25:28Z"
+ },
+ {
+  "id": "q_1d4bfefceb04fd68",
+  "group": "banking",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What type of account is generally opened by salaried individuals who receive a regular monthly income?",
+  "qHi": "वेतनभोगी व्यक्तियों द्वारा आम तौर पर किस प्रकार का खाता खोला जाता है जो नियमित मासिक आय प्राप्त करते हैं?",
+  "optsEn": [
+   "Current Account",
+   "Savings Account",
+   "Fixed Deposit Account",
+   "Recurring Deposit Account"
+  ],
+  "optsHi": [
+   "चालू खाता",
+   "बचत खाता",
+   "सावधि जमा खाता",
+   "आवर्ती जमा खाता"
+  ],
+  "correct": 1,
+  "explainEn": "A Savings Account is designed for individuals to save money while earning modest interest, suitable for salaried employees.",
+  "sourceHint": "Basic banking concepts, NCERT commerce",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T18:25:28Z"
+ },
+ {
+  "id": "q_ca92a3b4ac773b27",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Under the Negotiable Instruments Act, 1881, a cheque becomes stale after how many months from its date of issuance in India?",
+  "qHi": "परक्राम्य लिखत अधिनियम, 1881 के तहत, भारत में जारी होने की तारीख से कितने महीनों के बाद एक चेक पुराना (बासी) हो जाता है?",
+  "optsEn": [
+   "1 month",
+   "3 months",
+   "6 months",
+   "12 months"
+  ],
+  "optsHi": [
+   "1 महीना",
+   "3 महीने",
+   "6 महीने",
+   "12 महीने"
+  ],
+  "correct": 1,
+  "explainEn": "RBI directed that the validity period of cheques, demand drafts, and pay orders was reduced from 6 months to 3 months.",
+  "sourceHint": "RBI Circulars",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T18:29:50Z"
+ },
+ {
+  "id": "q_e5d43390edd424aa",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "What is the maximum limit of amount that can be transferred through Immediate Payment Service (IMPS)?",
+  "qHi": "तत्काल भुगतान सेवा (IMPS) के माध्यम से हस्तांतरित की जाने वाली राशि की अधिकतम सीमा क्या है?",
+  "optsEn": [
+   "Rs 1 Lakh",
+   "Rs 2 Lakhs",
+   "Rs 5 Lakhs",
+   "No upper limit set by RBI"
+  ],
+  "optsHi": [
+   "₹1 लाख",
+   "₹2 लाख",
+   "₹5 लाख",
+   "RBI द्वारा कोई ऊपरी सीमा तय नहीं की गई है"
+  ],
+  "correct": 2,
+  "explainEn": "The upper limit for IMPS transactions routed through NPCI is Rs 5 Lakhs.",
+  "sourceHint": "NPCI Guidelines",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T18:29:50Z"
+ },
+ {
+  "id": "q_c75ae444a9a0d079",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which institution provides refinancing facilities exclusively to Micro, Small and Medium Enterprises in India?",
+  "qHi": "भारत में कौन सी संस्था विशेष रूप से सूक्ष्म, लघु और मध्यम उद्यमों को पुनर्वित्त सुविधाएं प्रदान करती है?",
+  "optsEn": [
+   "SIDBI",
+   "NABARD",
+   "EXIM Bank",
+   "IFCI"
+  ],
+  "optsHi": [
+   "सिडबी",
+   "नाबार्ड",
+   "एक्सिम बैंक",
+   "आईएफसीआई"
+  ],
+  "correct": 0,
+  "explainEn": "Small Industries Development Bank of India (SIDBI) is the principal financial institution for the promotion, financing and development of the MSME sector.",
+  "sourceHint": "SIDBI Official Portal",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T18:29:50Z"
+ },
+ {
+  "id": "q_b1f2683adcded543",
+  "group": "banking",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which type of inflation is caused by an increase in the cost of wages and raw materials?",
+  "qHi": "मजदूरी और कच्चे माल की लागत में वृद्धि के कारण किस प्रकार की मुद्रास्फीति होती है?",
+  "optsEn": [
+   "Demand-pull inflation",
+   "Cost-push inflation",
+   "Structural inflation",
+   "Creeping inflation"
+  ],
+  "optsHi": [
+   "मांग-जनित मुद्रास्फीति",
+   "लागत-प्रेरित मुद्रास्फीति",
+   "संरचनात्मक मुद्रास्फीति",
+   "रेंगती मुद्रास्फीति"
+  ],
+  "correct": 1,
+  "explainEn": "Cost-push inflation occurs when overall prices increase (inflation) due to increases in the cost of wages and raw materials.",
+  "sourceHint": "NCERT Macroeconomics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T18:29:50Z"
  }
 ]

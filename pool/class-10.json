@@ -47486,5 +47486,61 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2027-01-02T06:20:59Z"
+ },
+ {
+  "id": "q_d785f1c0b50a47a0",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What type of power-sharing system exists in Belgium where power is shared among different social groups?",
+  "qHi": "बेल्जियम में किस प्रकार की सत्ता की साझेदारी प्रणाली है जहाँ विभिन्न सामाजिक समूहों के बीच सत्ता साझा की जाती है?",
+  "optsEn": [
+   "Unitary government",
+   "Community government",
+   "Military dictatorship",
+   "Absolute monarchy"
+  ],
+  "optsHi": [
+   "एकात्मक सरकार",
+   "सामुदायिक सरकार",
+   "सैन्य तानाशाही",
+   "निरंकुश राजशाही"
+  ],
+  "correct": 1,
+  "explainEn": "Belgium has a unique 'community government' elected by people belonging to one language community.",
+  "sourceHint": "NCERT Class 10 Civics, Chapter 1",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T18:28:03Z"
+ },
+ {
+  "id": "q_2acb87027629672e",
+  "group": "class-10",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which sector is primarily associated with the extraction of natural resources, such as agriculture and mining?",
+  "qHi": "कौन सा क्षेत्र मुख्य रूप से प्राकृतिक संसाधनों के निष्कर्षण, जैसे कृषि और खनन से जुड़ा है?",
+  "optsEn": [
+   "Primary sector",
+   "Secondary sector",
+   "Tertiary sector",
+   "Quaternary sector"
+  ],
+  "optsHi": [
+   "प्राथमिक क्षेत्रक",
+   "द्वितीयक क्षेत्रक",
+   "तृतीयक क्षेत्रक",
+   "चतुर्थक क्षेत्रक"
+  ],
+  "correct": 0,
+  "explainEn": "The primary sector includes activities undertaken by directly using natural resources.",
+  "sourceHint": "NCERT Class 10 Economics, Chapter 2",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T18:28:03Z"
  }
 ]

@@ -56026,5 +56026,145 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2027-01-02T06:22:04Z"
+ },
+ {
+  "id": "q_913d3547f0bdc3ea",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of the following is a non-tariff barrier to trade?",
+  "qHi": "व्यापार के लिए निम्नलिखित में से कौन सी गैर-प्रशुल्क बाधा है?",
+  "optsEn": [
+   "Import quota",
+   "Customs duty",
+   "Export duty",
+   "Sales tax"
+  ],
+  "optsHi": [
+   "आयात कोटा",
+   "सीमा शुल्क",
+   "निर्यात शुल्क",
+   "बिक्री कर"
+  ],
+  "correct": 0,
+  "explainEn": "Import quotas restrict the physical quantity of goods imported, acting as a non-tariff barrier, whereas duties and taxes are financial tariffs.",
+  "sourceHint": "NCERT Class 12 Economics",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T18:24:51Z"
+ },
+ {
+  "id": "q_a6d11fdbe95a4600",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which biochemical pathway is responsible for the conversion of glucose into pyruvate?",
+  "qHi": "कौन सी जैव रासायनिक प्रक्रिया ग्लूकोज को पायरुवेट में बदलने के लिए उत्तरदायी है?",
+  "optsEn": [
+   "Glycolysis",
+   "Krebs cycle",
+   "Photophosphorylation",
+   "Beta-oxidation"
+  ],
+  "optsHi": [
+   "ग्लाइकोलिसिस",
+   "क्रेब्स चक्र",
+   "फोटोफास्फोरिलीकरण",
+   "बीटा-ऑक्सीकरण"
+  ],
+  "correct": 0,
+  "explainEn": "Glycolysis is the metabolic pathway that converts glucose into pyruvate, occurring in the cytoplasm of cells.",
+  "sourceHint": "NCERT Class 12 Biology",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T18:24:51Z"
+ },
+ {
+  "id": "q_84e37172dbd652f2",
+  "group": "class-12",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Who wrote the novel 'The Guide' published in 1958?",
+  "qHi": "1958 में प्रकाशित उपन्यास 'द गाइड' के लेखक कौन थे?",
+  "optsEn": [
+   "R. K. Narayan",
+   "Salman Rushdie",
+   "Arundhati Roy",
+   "Mulk Raj Anand"
+  ],
+  "optsHi": [
+   "आर. के. नारायण",
+   "सलमान रुश्दी",
+   "अरुंधति रॉय",
+   "मुल्क राज आनंद"
+  ],
+  "correct": 0,
+  "explainEn": "R. K. Narayan authored the famous English-language novel 'The Guide', set in the fictional town of Malgudi.",
+  "sourceHint": "NCERT Class 12 English",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T18:24:51Z"
+ },
+ {
+  "id": "q_1ca02755298f865c",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Who among the following was a prominent leader of the Non-Cooperation Movement in India?",
+  "qHi": "निम्नलिखित में से कौन भारत में असहयोग आंदोलन के एक प्रमुख नेता थे?",
+  "optsEn": [
+   "Mahatma Gandhi",
+   "Subhas Chandra Bose",
+   "Sardar Vallabhbhai Patel",
+   "Jawaharlal Nehru"
+  ],
+  "optsHi": [
+   "महात्मा गांधी",
+   "सुभाष चंद्र बोस",
+   "सरदार वल्लभभाई पटेल",
+   "जवाहरलाल नेहरू"
+  ],
+  "correct": 0,
+  "explainEn": "Mahatma Gandhi was the chief architect and leader of the Non-Cooperation Movement launched in 1920.",
+  "sourceHint": "NCERT Class 12 History, Themes in Indian History Part III",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T18:28:16Z"
+ },
+ {
+  "id": "q_a00dee9afb68a935",
+  "group": "class-12",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "In computer science, which logic gate outputs true only if all its inputs are true?",
+  "qHi": "कंप्यूटर विज्ञान में, कौन सा लॉजिक गेट केवल तभी सत्य आउटपुट देता है जब उसके सभी इनपुट सत्य होते हैं?",
+  "optsEn": [
+   "AND gate",
+   "OR gate",
+   "NOT gate",
+   "NOR gate"
+  ],
+  "optsHi": [
+   "एएनडी (AND) गेट",
+   "ओआर (OR) गेट",
+   "नॉट (NOT) गेट",
+   "नॉर (NOR) गेट"
+  ],
+  "correct": 0,
+  "explainEn": "The AND gate gives an output of true (1) only if all the inputs to the gate are true (1).",
+  "sourceHint": "NCERT Class 12 Computer Science, Boolean Logic",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T18:28:16Z"
  }
 ]

@@ -46534,5 +46534,117 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2027-01-02T06:20:50Z"
+ },
+ {
+  "id": "q_e189f5a02a167aa8",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which national festival of India is celebrated on the 15th of August every year?",
+  "qHi": "भारत का कौन सा राष्ट्रीय त्योहार हर साल 15 अगस्त को मनाया जाता है?",
+  "optsEn": [
+   "Republic Day",
+   "Independence Day",
+   "Gandhi Jayanti",
+   "Children's Day"
+  ],
+  "optsHi": [
+   "गणतंत्र दिवस",
+   "स्वतंत्रता दिवस",
+   "गांधी जयंती",
+   "बाल दिवस"
+  ],
+  "correct": 1,
+  "explainEn": "India celebrates its Independence Day on August 15 every year.",
+  "sourceHint": "NCERT Class 5 Social Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T18:26:40Z"
+ },
+ {
+  "id": "q_744e34c3dc907a9b",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "What type of gas do green plants take in from the air to make their food?",
+  "qHi": "हरे पौधे अपना भोजन बनाने के लिए हवा से कौन सी गैस लेते हैं?",
+  "optsEn": [
+   "Oxygen",
+   "Carbon dioxide",
+   "Nitrogen",
+   "Hydrogen"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "कार्बन डाइऑक्साइड",
+   "नाइट्रोजन",
+   "हाइड्रोजन"
+  ],
+  "correct": 1,
+  "explainEn": "Plants use carbon dioxide, water, and sunlight to perform photosynthesis.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T18:26:40Z"
+ },
+ {
+  "id": "q_c28f96eac4690dd7",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Who designed the Indian National Flag in its present form?",
+  "qHi": "भारतीय राष्ट्रीय ध्वज को उसके वर्तमान स्वरूप में किसने डिज़ाइन किया था?",
+  "optsEn": [
+   "Pingali Venkayya",
+   "Rabindranath Tagore",
+   "Bankim Chandra Chatterjee",
+   "Subhash Chandra Bose"
+  ],
+  "optsHi": [
+   "पिंगला वेंकैया",
+   "रवींद्रनाथ टैगोर",
+   "बंकिम चंद्र चटर्जी",
+   "सुभाष चंद्र बोस"
+  ],
+  "correct": 0,
+  "explainEn": "Pingali Venkayya is credited with designing the tricolor Indian National Flag.",
+  "sourceHint": "NCERT Civics / Cultural Heritage",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T18:26:40Z"
+ },
+ {
+  "id": "q_af4119fd9b73745a",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which is the primary source of energy for the Earth's water cycle?",
+  "qHi": "पृथ्वी के जल चक्र के लिए ऊर्जा का प्राथमिक स्रोत कौन सा है?",
+  "optsEn": [
+   "Moon",
+   "Wind",
+   "Sun",
+   "Ocean waves"
+  ],
+  "optsHi": [
+   "चंद्रमा",
+   "हवा",
+   "सूरज",
+   "समुद्र की लहरें"
+  ],
+  "correct": 2,
+  "explainEn": "The Sun provides heat energy which causes water to evaporate, driving the water cycle.",
+  "sourceHint": "NCERT Class 5 Environmental Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T18:26:40Z"
  }
 ]
