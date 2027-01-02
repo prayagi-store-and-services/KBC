@@ -46450,5 +46450,89 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2027-01-01T19:55:04Z"
+ },
+ {
+  "id": "q_2946ac49112d89f2",
+  "group": "class-5",
+  "band": "easy",
+  "tierFrom": 1,
+  "tierTo": 5,
+  "special": null,
+  "qEn": "Which of these is a water-borne disease caused by contaminated water?",
+  "qHi": "इनमें से कौन सी जल जनित बीमारी दूषित पानी के कारण होती है?",
+  "optsEn": [
+   "Common cold",
+   "Cholera",
+   "Chickenpox",
+   "Asthma"
+  ],
+  "optsHi": [
+   "सामान्य सर्दी",
+   "हैजा",
+   "चेचक",
+   "दमा"
+  ],
+  "correct": 1,
+  "explainEn": "Cholera is an infectious disease caused by drinking water or eating food contaminated with cholera bacteria.",
+  "sourceHint": "NCERT Class 5 Environmental Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T06:19:58Z"
+ },
+ {
+  "id": "q_2caa9e647ae2fc4d",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which gas do green plants take in from the air to perform photosynthesis?",
+  "qHi": "प्रकाश संश्लेषण करने के लिए हरे पौधे हवा से कौन सी गैस लेते हैं?",
+  "optsEn": [
+   "Oxygen",
+   "Nitrogen",
+   "Carbon dioxide",
+   "Hydrogen"
+  ],
+  "optsHi": [
+   "ऑक्सीजन",
+   "नाइट्रोजन",
+   "कार्बन डाइऑक्साइड",
+   "हाइड्रोजन"
+  ],
+  "correct": 2,
+  "explainEn": "Plants absorb carbon dioxide from the atmosphere and use sunlight to make their food.",
+  "sourceHint": "NCERT Class 5 Science",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T06:20:50Z"
+ },
+ {
+  "id": "q_5c58dd969cde40cb",
+  "group": "class-5",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which famous Indian monument is built of white marble and situated on the banks of the Yamuna River?",
+  "qHi": "कौन सा प्रसिद्ध भारतीय स्मारक सफेद संगमरमर से बना है और यमुना नदी के तट पर स्थित है?",
+  "optsEn": [
+   "Red Fort",
+   "Taj Mahal",
+   "Qutub Minar",
+   "Hawa Mahal"
+  ],
+  "optsHi": [
+   "लाल किला",
+   "ताजमहल",
+   "कुतुब मीनार",
+   "हवा महल"
+  ],
+  "correct": 1,
+  "explainEn": "The Taj Mahal in Agra is made of white marble and stands on the right bank of the Yamuna River.",
+  "sourceHint": "NCERT Class 5 Social Studies",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T06:20:50Z"
  }
 ]

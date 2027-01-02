@@ -33570,5 +33570,33 @@
   "verifiedBy": "AI second pass agreed (high confidence)",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2027-01-01T19:54:57Z"
+ },
+ {
+  "id": "q_66a884202172351f",
+  "group": "general",
+  "band": "medium",
+  "tierFrom": 6,
+  "tierTo": 11,
+  "special": null,
+  "qEn": "Which amendment to the Constitution of India lowered the voting age from 21 years to 18 years?",
+  "qHi": "भारत के संविधान के किस संशोधन ने मतदान की आयु 21 वर्ष से घटाकर 18 वर्ष कर दी?",
+  "optsEn": [
+   "42nd Amendment",
+   "44th Amendment",
+   "61st Amendment",
+   "73rd Amendment"
+  ],
+  "optsHi": [
+   "42वां संशोधन",
+   "44वां संशोधन",
+   "61वां संशोधन",
+   "73वां संशोधन"
+  ],
+  "correct": 2,
+  "explainEn": "The 61st Amendment Act of 1988 lowered the voting age of elections to the Lok Sabha and Legislative Assemblies of States from 21 years to 18 years.",
+  "sourceHint": "Constitution of India",
+  "verifiedBy": "AI second pass agreed (high confidence)",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2027-01-02T06:20:46Z"
  }
 ]
